@@ -150,5 +150,157 @@
     "angleOuvert": "La thèse traite le défigement à l'intérieur de l'arabe marocain ; le mémoire étudie le défigement en situation de contact (français, darija algérienne, arabe standard) et dans le genre propre aux réseaux sociaux qu'est le mème.",
     "startup": null,
     "motsCles": ["figement", "défigement", "mèmes", "publicité", "Facebook", "darija"]
+  },
+  {
+    "num": null,
+    "slug": "expressions-somatiques-darija-francais-traduction-automatique",
+    "titre": "Les expressions figées somatiques de la darija algérienne et du français à l'épreuve de la traduction automatique : Google Traduction, DeepL et ChatGPT",
+    "question": "Les systèmes de traduction automatique rendent-ils le sens figé des expressions construites sur les parties du corps entre la darija algérienne et le français, et quels types d'erreurs sémantiques commettent-ils ?",
+    "sousDomaine": "syntaxe-semantique",
+    "resume": "Les expressions construites sur les noms du corps (tête, œil, main, cœur, ventre…) sont nombreuses en darija comme en français et leur sens est rarement compositionnel. Le mémoire constitue un inventaire d'expressions somatiques de la darija de la région de Bordj Bou Arréridj, en décrit la structure sémantico-syntaxique et le type de figement, puis fait traduire ces expressions en contexte par trois systèmes (Google Traduction, DeepL, ChatGPT). Les traductions sont évaluées et les erreurs classées (traduction littérale, perte de la métaphore, contresens, équivalent idiomatique trouvé). L'étude prolonge une thèse marocaine sur la représentation du corps dans les séquences figées.",
+    "methode": "Analyse sémantico-syntaxique des séquences figées + évaluation humaine de traductions automatiques avec une grille de typologie d'erreurs",
+    "corpus": "120 expressions somatiques de la darija recueillies auprès de 15 locuteurs de Bordj Bou Arréridj et vérifiées dans des sources écrites, chacune insérée dans une phrase, traduites vers le français par trois systèmes (360 traductions)",
+    "faisabilite": "Le recueil se fait auprès de l'entourage et d'étudiants ; les traductions s'obtiennent en ligne gratuitement. L'évaluation par l'étudiant et deux juges bilingues tient dans un semestre.",
+    "langues": ["francais", "arabe-algerien"],
+    "technologie": [
+      { "type": "ia", "role": "objet", "detail": "Les traductions produites par Google Traduction, DeepL et ChatGPT sont évaluées." }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "La représentation du corps humain dans les séquences figées marocaines : Approche sémantico-syntaxique",
+      "auteur": "Charaf Laassel",
+      "institution": "Université Sidi Mohamed Ben Abdellah, Faculté des Lettres et des Sciences Humaines Dhar El Mahraz, Fès",
+      "pays": "Maroc",
+      "annee": 2021,
+      "type": "these",
+      "url": "https://toubkal.imist.ma/handle/123456789/34287",
+      "verifie": "2026-11-30",
+      "preuve": "Page Toubkal: citation_title=La représentation du corps humain dans les séquences figées marocaines : Approche sémantico-syntaxique; citation_author=Charaf LAASSEL; citation_publication_date=2021; citation_publisher=Faculté des Lettres et des Sciences Humaines, Dhar El Mehraz, Fès. PDF ouvert: « Thèse pour l'obtention du Doctorat », année universitaire 2020/2021."
+    },
+    "angleOuvert": "La thèse décrit les séquences figées somatiques de l'arabe marocain ; le mémoire porte sur la darija algérienne, met ces expressions en regard du français et teste ce que la traduction automatique et l'IA générative font du sens figé.",
+    "startup": null,
+    "motsCles": ["figement", "expressions somatiques", "traduction automatique", "sémantique", "darija"]
+  },
+  {
+    "num": null,
+    "slug": "enonciation-publicite-operateurs-mobiles-algeriens",
+    "titre": "Énonciation et stratégies persuasives dans la publicité numérique des opérateurs de téléphonie mobile en Algérie (Djezzy, Mobilis, Ooredoo)",
+    "question": "Quelles marques énonciatives et quelles stratégies persuasives les opérateurs de téléphonie mobile algériens emploient-ils dans leurs publicités en ligne, et comment y combinent-ils français, darija et arabe standard ?",
+    "sousDomaine": "analyse-du-discours",
+    "resume": "Les trois opérateurs de téléphonie mobile algériens publient chaque semaine des publicités sur Facebook, Instagram et YouTube. Le mémoire analyse un corpus de ces publications : personnes et pronoms (on, nous, vous), modalités, actes directifs, argumentation par l'émotion ou par le prix, et choix de langue selon l'offre et le public visé. L'étudiant compare les trois opérateurs et dégage leur image de marque discursive. Il applique à l'Algérie la démarche énonciative et pragmatique d'une thèse marocaine consacrée au discours publicitaire, avec un terrain entièrement numérique.",
+    "methode": "Analyse du discours publicitaire d'orientation énonciative et pragmatique (Benveniste, Kerbrat-Orecchioni, Adam et Bonhomme) + comptage des choix de langue",
+    "corpus": "150 publications publicitaires (texte et vidéo courte) des pages officielles de Djezzy, Mobilis et Ooredoo Algérie, 2023-2025",
+    "faisabilite": "Les publications sont publiques et archivables ; 50 par opérateur suffisent pour une analyse qualitative et quantitative simple dans le semestre.",
+    "langues": ["francais", "arabe-algerien", "arabe-standard"],
+    "technologie": [
+      { "type": "application", "role": "objet", "detail": "Les publicités étudiées sont publiées sur Facebook, Instagram et YouTube." }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Vers une approche énonciative et pragmatique de l'analyse du discours publicitaire au Maroc",
+      "auteur": "Ilham Khiyali",
+      "institution": "Université Sidi Mohamed Ben Abdellah, Faculté des Lettres et des Sciences Humaines Dhar El Mahraz, Fès",
+      "pays": "Maroc",
+      "annee": 2021,
+      "type": "these",
+      "url": "https://toubkal.imist.ma/handle/123456789/34291",
+      "verifie": "2026-11-30",
+      "preuve": "Page Toubkal: citation_title=Vers une approche énonciative et pragmatique de l'analyse du discours publicitaire au Maroc; citation_author=Ilham KHIYALI; citation_publication_date=2021; citation_publisher=Faculté des Lettres et des Sciences Humaines, Dhar El Mehraz, Fès. PDF ouvert: « Thèse pour l'obtention du Doctorat », année universitaire 2020-2021."
+    },
+    "angleOuvert": "La thèse porte sur la publicité marocaine en général ; le mémoire se concentre sur un secteur algérien (la téléphonie mobile), sur la seule publicité numérique et sur le rôle du choix de langue dans la stratégie persuasive.",
+    "startup": null,
+    "motsCles": ["discours publicitaire", "énonciation", "persuasion", "téléphonie mobile", "réseaux sociaux"]
+  },
+  {
+    "num": null,
+    "slug": "stereotypes-caricature-presse-algerienne-lecture-ia",
+    "titre": "Discours et stéréotypes dans la caricature de presse algérienne en ligne : analyse sémio-linguistique et lecture par une IA multimodale",
+    "question": "Comment texte et image construisent-ils les stéréotypes dans la caricature de presse algérienne en ligne, et une IA multimodale en reconstitue-t-elle le sens implicite ?",
+    "sousDomaine": "semiotique",
+    "resume": "Le mémoire analyse un corpus de caricatures publiées par la presse algérienne en ligne : relation texte/image, bulles en français, en darija ou mêlant les langues, figures récurrentes (le citoyen, le responsable, le jeune harraga…) et stéréotypes mobilisés. L'analyse sémio-linguistique (signes iconiques, plastiques et linguistiques, implicite, ironie) est ensuite confrontée à l'interprétation que donne une IA multimodale (ChatGPT avec image) des mêmes dessins, pour mesurer ce que la machine saisit du contexte culturel algérien et ce qu'elle manque. Le travail prolonge une thèse marocaine sur la caricature politique du site Hespress.",
+    "methode": "Analyse sémiotique de l'image (Barthes, Groupe µ) et analyse linguistique de l'implicite + comparaison avec des interprétations produites par une IA multimodale",
+    "corpus": "60 caricatures de dessinateurs algériens publiées sur des sites de presse et des pages Facebook de presse algériennes, 2019-2025, et 60 interprétations générées par IA",
+    "faisabilite": "Les dessins sont accessibles en ligne et le corpus reste de taille modeste ; la comparaison avec l'IA se fait avec un protocole de questions fixe en quelques jours.",
+    "langues": ["francais", "arabe-algerien"],
+    "technologie": [
+      { "type": "site-web", "role": "objet", "detail": "Les caricatures sont tirées des sites et pages de presse algérienne en ligne." },
+      { "type": "ia", "role": "objet", "detail": "Les interprétations d'une IA multimodale sont comparées à l'analyse sémiotique humaine." }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Discours et stéréotype dans la caricature politique de Hespress : Approche sémio-linguistique",
+      "auteur": "Meryeme Zinoune",
+      "institution": "Université Mohammed V, Faculté des Lettres et des Sciences Humaines Agdal, Rabat",
+      "pays": "Maroc",
+      "annee": 2019,
+      "type": "these",
+      "url": "https://toubkal.imist.ma/handle/123456789/14659",
+      "verifie": "2026-11-30",
+      "preuve": "Page Toubkal: citation_title=Discours et stéréotype dans la caricature politique de Hespress : Approche sémio-linguistique; citation_author=Zinoune Meryeme; citation_publication_date=2019; citation_publisher=Université Mohammed V, Faculté des Lettres et Sciences Humaines - Agdal -, Rabat. PDF ouvert: « Thèse de Doctorat », année universitaire 2018-2019."
+    },
+    "angleOuvert": "La thèse étudie la caricature politique d'un site marocain ; le mémoire porte sur la caricature algérienne, au plurilinguisme français/darija plus marqué, et ajoute la question nouvelle de la lecture des implicites culturels par une IA multimodale.",
+    "startup": null,
+    "motsCles": ["caricature", "stéréotype", "sémiotique de l'image", "implicite", "IA multimodale"]
+  },
+  {
+    "num": null,
+    "slug": "alternance-codique-instagram-identification-automatique-langues",
+    "titre": "Alternance codique français/darija/anglais dans les commentaires Instagram d'étudiants algériens : typologie et identification automatique des langues",
+    "question": "Quels types d'alternance codique apparaissent dans les commentaires Instagram d'étudiants algériens, et un outil automatique d'identification des langues parvient-il à les repérer correctement, y compris en arabizi ?",
+    "sousDomaine": "linguistique-de-corpus-tal",
+    "resume": "Le mémoire constitue et annote un petit corpus de commentaires Instagram d'étudiants algériens où se mêlent français, darija (en graphie arabe ou latine, l'arabizi), arabe standard et anglais. L'étudiant annote chaque mot selon sa langue et classe les alternances (inter-, intraphrastiques, emblématiques). Il soumet ensuite le corpus à un outil d'identification automatique des langues (fastText, puis ChatGPT avec une consigne d'annotation) et compare les résultats à son annotation manuelle (précision, rappel, erreurs typiques sur l'arabizi). Le travail reprend la question d'une thèse marocaine sur le code-switching des jeunes sur Facebook, avec une dimension de traitement automatique.",
+    "methode": "Annotation manuelle de corpus au niveau du mot + évaluation d'outils d'identification automatique des langues (précision, rappel, matrice de confusion)",
+    "corpus": "1 500 commentaires publics sous des publications de pages d'étudiants et de clubs universitaires algériens sur Instagram, anonymisés (environ 15 000 mots)",
+    "faisabilite": "L'annotation de 15 000 mots dans un tableur prend environ un mois ; fastText s'utilise sans programmation avancée via un carnet Colab fourni en ligne, et ChatGPT via l'interface gratuite.",
+    "langues": ["francais", "arabe-algerien", "arabe-standard", "anglais"],
+    "technologie": [
+      { "type": "ia", "role": "outil", "detail": "Des outils d'identification automatique des langues (fastText, ChatGPT) sont évalués sur le corpus annoté." },
+      { "type": "application", "role": "objet", "detail": "Les commentaires proviennent de l'application Instagram." }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Code-switching Practices of Young Moroccans in Facebook: A Mixed-Method Study of Attitudes, Patterns, and Motivations",
+      "auteur": "Khaoula El Khamsi (nom affiché en arabe : خولة الخمسي)",
+      "institution": "Université Sidi Mohamed Ben Abdellah, Faculté des Lettres et des Sciences Humaines Saïs, Fès",
+      "pays": "Maroc",
+      "annee": 2019,
+      "type": "these",
+      "url": "https://toubkal.imist.ma/handle/123456789/38090",
+      "verifie": "2026-11-30",
+      "preuve": "Page Toubkal: citation_title=Code-switching Practices of Young Moroccans in Facebook: A Mixed-Method Study of Attitudes, Patterns, and Motivations; citation_author=خولة الخمسي; citation_publication_date=2019; citation_publisher=Faculté des Lettres et des Sciences Humaines - Saïs - Fès. PDF ouvert (thèse en anglais, sommaire « Thesis overview »). La translittération latine du nom de l'auteure est la nôtre."
+    },
+    "angleOuvert": "La thèse décrit attitudes, schémas et motivations du code-switching des jeunes Marocains sur Facebook ; le mémoire porte sur des étudiants algériens sur Instagram, intègre l'arabizi et teste ce que les outils automatiques d'identification des langues savent faire de ce plurilinguisme.",
+    "startup": null,
+    "motsCles": ["alternance codique", "arabizi", "identification automatique des langues", "Instagram", "annotation de corpus"]
+  },
+  {
+    "num": null,
+    "slug": "neologie-kabyle-chaoui-numerique-wikipedia",
+    "titre": "La néologie dans le tamazight numérique : création lexicale sur Wikipédia en kabyle et sur les pages Facebook amazighes",
+    "question": "Quels procédés de création lexicale les contributeurs amazighophones emploient-ils pour dire les réalités modernes et numériques, et quelle place y tiennent les emprunts au français ?",
+    "sousDomaine": "lexicologie",
+    "resume": "Le tamazight, langue nationale et officielle en Algérie, se dote d'un vocabulaire moderne largement fabriqué en ligne. Le mémoire relève les néologismes du domaine numérique, scolaire et administratif dans les articles de Wikipédia en kabyle et sur des pages Facebook amazighes algériennes, puis les classe selon leur procédé (dérivation, composition, emprunt au français ou à l'arabe, calque, réactivation de mots anciens, emprunt panberbère). L'étudiant interroge aussi 10 à 15 locuteurs kabylophones ou chaouiphones sur la compréhension et l'acceptation de ces mots. Le travail part d'une thèse marocaine sur la néologie amazighe et l'applique aux variétés algériennes et au support numérique.",
+    "methode": "Relevé et classement lexicologique des néologismes (Sablayrolles) + test de compréhension et d'acceptabilité auprès de locuteurs",
+    "corpus": "200 néologismes relevés dans 40 articles de Wikipédia en kabyle (kab.wikipedia.org) et 10 pages Facebook amazighes algériennes ; 10 à 15 locuteurs de Bordj Bou Arréridj (communes berbérophones des Bibans) ou de Béjaïa",
+    "faisabilite": "Les sources sont en ligne et la wilaya voisine de Béjaïa comme le nord de la wilaya offrent des locuteurs ; l'étudiant doit lire le kabyle en graphie latine ou travailler avec un informateur.",
+    "langues": ["tamazight", "francais", "arabe-standard"],
+    "technologie": [
+      { "type": "site-web", "role": "objet", "detail": "Les néologismes sont relevés sur Wikipédia en kabyle et sur des pages amazighes en ligne." }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "La néologie dans la langue amazighe",
+      "auteur": "Hassana Boulahfa",
+      "institution": "Université Sidi Mohamed Ben Abdellah, Faculté des Lettres et des Sciences Humaines Saïs, Fès",
+      "pays": "Maroc",
+      "annee": 2019,
+      "type": "these",
+      "url": "https://toubkal.imist.ma/handle/123456789/38031",
+      "verifie": "2026-11-30",
+      "preuve": "Page Toubkal: citation_title=LA NÉOLOGIE DANS LA LANGUE AMAZIGHE; citation_author=Hassana BOULAHFA; citation_publication_date=2019; citation_publisher=Faculté des Lettres et des Sciences Humaines - Saïs - Fès; mots-clés Néologie; langue amazighe; création lexicale. Pas de PDF en ligne sur la notice : type « thèse » déduit du catalogue national des thèses Toubkal."
+    },
+    "angleOuvert": "La thèse étudie la néologie de l'amazighe du Maroc ; le mémoire porte sur le kabyle et le chaoui d'Algérie, sur la néologie spontanée des contributeurs en ligne et sur la réception de ces mots par les locuteurs.",
+    "startup": null,
+    "motsCles": ["néologie", "tamazight", "kabyle", "Wikipédia", "emprunt"]
   }
 ]
