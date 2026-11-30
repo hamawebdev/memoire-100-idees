@@ -83,7 +83,11 @@ export function mots(s) {
  * La page catalogue compare chaque mot cherché à cet index (mot entier si court, n'importe où dans un mot sinon).
  */
 export function indexRecherche(i) {
-  const champs = [i.titre, i.question, i.resume, i.methode, i.corpus, ...(i.motsCles ?? []), i.source?.titre, i.source?.auteur,
+  // Tout texte visible sur la fiche : champs rédigés, détails de technologie, projet startup, source (titre, auteur, établissement, pays)
+  // et angle resté ouvert ; plus les libellés.
+  const champs = [i.titre, i.question, i.resume, i.methode, i.corpus, i.faisabilite, i.angleOuvert,
+    ...(i.technologie ?? []).map((t) => t.detail), typeof i.startup === 'string' ? i.startup : null,
+    ...(i.motsCles ?? []), i.source?.titre, i.source?.auteur, i.source?.institution, i.source?.pays,
     SOUS_DOMAINES[i.sousDomaine], ...(i.technologie ?? []).map((t) => TECH_TYPES[t.type]),
     i.startup ? 'Projet startup start-up' : null,
     ...(i.langues ?? []).map((l) => LANGUES_RECHERCHE[l]).filter(Boolean)];

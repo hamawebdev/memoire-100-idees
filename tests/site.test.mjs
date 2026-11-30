@@ -14,6 +14,10 @@ const racine = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const dist = resolve(process.argv[2] ?? join(racine, 'dist'));
 const idees = JSON.parse(readFileSync(join(racine, 'src/data/ideas.json'), 'utf8'));
 const N = idees.length;
+// Tout le texte rédigé qu'un lecteur voit sur une fiche (sans les libellés).
+const texteVisible = (i) => [i.titre, i.question, i.resume, i.methode, i.corpus, i.faisabilite, i.angleOuvert,
+  ...i.technologie.map((t) => t.detail), typeof i.startup === 'string' ? i.startup : null,
+  ...i.motsCles, i.source?.titre, i.source?.auteur, i.source?.institution, i.source?.pays].filter(Boolean).join(' ');
 
 let echecs = 0, ok = 0;
 const verifier = (cond, msg) => { if (cond) ok++; else { echecs++; console.error('ÉCHEC : ' + msg); } };
@@ -123,7 +127,7 @@ async function essai(nom, base) {
   await page.fill('#f-q', saisie);
   verifier(await visibles() === attenduRech && attenduRech > 0, t(`recherche « ${saisie} » (pour « ${mot} ») : ${await visibles()} au lieu de ${attenduRech}`));
   // Sigles et mots courts : mot entier, pas un morceau d'un autre mot (« ia » dans « étudiants », « app » dans « apprenants »).
-  const motEntier = (i, re) => re.test(` ${normaliser([i.titre, i.question, i.resume, i.methode, i.corpus, ...i.motsCles, i.source?.titre, i.source?.auteur].filter(Boolean).join(' ')).replace(/[^a-z0-9]+/g, ' ')} `);
+  const motEntier = (i, re) => re.test(` ${normaliser(texteVisible(i)).replace(/[^a-z0-9]+/g, ' ')} `);
     const attenduIA = idees.filter((i) => i.technologie.some((x) => x.type === 'ia') || motEntier(i, / (ia|intelligence artificielle) /)).length;
   for (const q of ['IA', 'ia', 'l’IA', 'intelligence artificielle']) {
     await page.fill('#f-q', q);
@@ -166,9 +170,9 @@ async function essai(nom, base) {
   const startupsVues = await page.locator('#liste > .carte:visible').evaluateAll((cs) => cs.filter((c) => c.dataset.startup === '1').length);
   verifier(startupsVues === attendu.startup(), t(`recherche « startup » : ${startupsVues} projets startup trouvés sur ${attendu.startup()}`));
   // Langues : le libellé de langue de la fiche est cherchable (« Arabe algérien », « darija », « Tamazight »…),
-  // mais pas ses exemples entre parenthèses : « chaoui », « kabyle », « mozabite » ne trouvent que les idées qui les nomment.
+  // mais pas ses exemples entre parenthèses : « chaoui », « kabyle », « mozabite » ne trouvent que les idées dont un texte visible les nomme (angle et faisabilité compris).
   for (const q of ['chaoui', 'kabyle', 'mozabite']) {
-    const nomment = idees.filter((i) => normaliser([i.titre, i.question, i.resume, i.methode, i.corpus, ...i.motsCles, i.source?.titre, i.source?.auteur].filter(Boolean).join(' ')).includes(q)).map((i) => i.num);
+    const nomment = idees.filter((i) => normaliser(texteVisible(i)).includes(q)).map((i) => i.num);
     await page.fill('#f-q', q);
     const vus = await page.locator('#liste > .carte:visible .carte-num').evaluateAll((ns) => ns.map((n) => Number(n.textContent.replace(/\D+/g, ''))));
     verifier(vus.length === nomment.length && nomment.every((n) => vus.includes(n)), t(`recherche « ${q} » : n° ${vus.join(', ')} au lieu des idées qui le nomment (n° ${nomment.join(', ')})`));
