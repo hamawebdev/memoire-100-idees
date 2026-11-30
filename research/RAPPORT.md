@@ -6,7 +6,7 @@ Recherche menée le 30 novembre 2026, pour un mémoire de Master 2 de langue fra
 
 - **Environ 2 800 notices** de mémoires et de thèses parcourues dans **une vingtaine de dépôts** portant sur **dix pays** : Algérie, Maroc, Tunisie, Liban, Mauritanie (par une thèse française), France, Belgique, Suisse, Canada (Québec) et Cameroun (avec un mémoire sur le Tchad).
 - **200 idées candidates** : 131 appuyées sur un travail de fin d'études réel, dont le lien a été ouvert et comparé au travail annoncé (titre, auteur, établissement, année), et 69 idées nouvelles, rédigées après une recherche d'originalité.
-- **100 idées retenues** : **69 travaux existants** (avec leur lien et l'angle resté ouvert) et **31 idées nouvelles**. **95 idées sur 100** mobilisent l'IA, une application ou un site web. **7 idées** sont marquées « start-up » (projet d'entreprise), le mécanisme étant confirmé par les textes.
+- **100 idées retenues** : **67 travaux existants** (avec leur lien et l'angle resté ouvert) et **33 idées nouvelles**. **93 idées sur 100** mobilisent l'IA, une application ou un site web. **6 idées** sont marquées « start-up » (projet d'entreprise), le mécanisme étant confirmé par les textes.
 
 ## 1. Comment la recherche a été menée
 
@@ -80,12 +80,13 @@ Le détail, avec toutes les sources, figure dans le document de recherche sur le
 1. **Mise en commun** des 200 candidats des huit fichiers (5 zones de recherche, 2 rédacteurs d'idées nouvelles).
 2. **Doublons.** Deux idées qui portent sur le même objet avec le même corpus, ou qu'un jury considérerait comme le même sujet, ont été fusionnées. On a gardé, dans l'ordre de préférence : une source de Bordj Bou Arréridj, puis de l'Est algérien, puis d'une autre université algérienne, puis la source étrangère la plus proche du sujet, puis l'idée nouvelle. Aucune adresse de source n'apparaissait deux fois.
 3. **Originalité à BBA.** La liste complète des mémoires de master du dépôt de BBA (369 notices) a été téléchargée et comparée aux idées. Un sujet a été écarté parce qu'un mémoire très proche y a été soutenu en 2023 (alternance codique en classe de français à l'université de BBA).
-4. **Équilibre** entre les sous-domaines (au moins 8 idées chacun ; didactique limitée à 9, la spécialité étant la linguistique) et entre les langues en contact.
+4. **Équilibre** entre les sous-domaines et entre les langues en contact. Les règles sont celles des décisions D6 et D12 : au moins 5 idées par sous-domaine, au plus 12 en didactique (la spécialité étant la linguistique). Résultat obtenu : de 8 à 17 idées par sous-domaine, dont 9 en didactique, chacune avec un angle linguistique.
 5. **Relecture** de chaque fiche : titre de page de garde, question de recherche, méthode nommée, corpus chiffré et accessible depuis BBA, faisabilité en un semestre, technologie déclarée honnêtement (type et rôle), langues en jeu. Deux fiches ont été recentrées pour ne plus recouper une voisine.
-6. **Sources jamais modifiées** : aucun titre, auteur, établissement, année ou lien n'a été changé. Chaque lien a été rouvert et comparé à la notice.
-7. **Start-up** : seules les idées dont le livrable est un produit destiné à de vrais utilisateurs sont marquées.
+6. **Corrections après les tests indépendants.** Deux paires d'idées trop proches ont été défaites : on a gardé la source de l'Est algérien (publicités des opérateurs : Biskra ; humour des sketchs en ligne : Batna 2) et remplacé l'autre idée par un candidat du même sous-domaine (langues des annonces d'Ouedkniss ; excuses publiques des influenceurs). Une seule règle classe désormais les plateformes (décision D17) : les marques « application » et « site web » ont été harmonisées sur les 100 idées, et quatre marques qui ne correspondaient à rien d'étudié ont été retirées. Trois idées de didactique ont reçu un angle linguistique explicite. L'idée sur les voyelles au primaire vise la 4e année, où le français commence depuis 2026-2027.
+7. **Sources jamais modifiées** : aucun titre, auteur, établissement, année ou lien n'a été changé. Chaque lien a été rouvert et comparé à la notice.
+8. **Start-up** : seules les idées dont le livrable est un produit destiné à de vrais utilisateurs sont marquées. Les ressources de recherche mises en ligne (carte du paysage linguistique, atlas sonore, archive des contes) ne le sont pas.
 
-Pourquoi **69 travaux existants** : 131 travaux ont été confirmés, et la règle était de garder tous ceux qui conviennent. Après fusion des doublons, ceux qui restent ont une source proche du sujet et un angle ouvert réel. 45 d'entre eux viennent d'universités algériennes, dont 6 de Bordj Bou Arréridj.
+Pourquoi **67 travaux existants** : 131 travaux ont été confirmés, et la règle était de garder tous ceux qui conviennent. Après fusion des doublons, ceux qui restent ont une source proche du sujet et un angle ouvert réel. 44 d'entre eux viennent d'universités algériennes, dont 6 de Bordj Bou Arréridj.
 
 ## 6. Statistiques finales
 
@@ -93,24 +94,24 @@ Pourquoi **69 travaux existants** : 131 travaux ont été confirmés, et la règ
 
 | Sous-domaine | Idées | Travaux existants | Idées nouvelles | Avec IA, application ou site web |
 |---|---|---|---|---|
-| Sociolinguistique | 17 | 14 | 3 | 16 |
-| Analyse du discours | 14 | 8 | 6 | 14 |
-| Pragmatique et interactions | 10 | 6 | 4 | 9 |
+| Sociolinguistique | 17 | 13 | 4 | 15 |
+| Analyse du discours | 14 | 8 | 6 | 13 |
+| Pragmatique et interactions | 10 | 5 | 5 | 9 |
 | Sémiotique | 12 | 8 | 4 | 11 |
 | Lexicologie, terminologie et néologie | 10 | 7 | 3 | 10 |
 | Linguistique de corpus et TAL | 10 | 7 | 3 | 10 |
 | Didactique du FLE | 9 | 6 | 3 | 8 |
 | Phonétique et phonologie | 10 | 8 | 2 | 10 |
 | Syntaxe et sémantique | 8 | 5 | 3 | 7 |
-| **Total** | **100** | **69** | **31** | **95** |
+| **Total** | **100** | **67** | **33** | **93** |
 
-**Travaux existants par pays** : Algérie 45 ; France 8 ; Maroc 6 ; Belgique 5 ; Canada (Québec) 3 ; France et Tunisie (cotutelle) 1 ; Suisse 1. Par type : 42 mémoires de master, 22 thèses de doctorat, 5 mémoires de magister ou équivalents.
+**Travaux existants par pays** : Algérie 44 ; France 7 ; Maroc 6 ; Belgique 5 ; Canada (Québec) 3 ; France et Tunisie (cotutelle) 1 ; Suisse 1. Par type : 40 mémoires de master, 22 thèses de doctorat, 5 mémoires de magister ou équivalents.
 
-**Technologie** (une idée peut en combiner plusieurs) : IA dans 43 idées, application dans 44, site web dans 45 ; 95 idées sur 100 en mobilisent au moins une. Par rôle : objet d'étude dans 80 idées, outil d'analyse dans 31, livrable remis avec le mémoire dans 11. Les 5 idées sans technologie sont des sujets classiques gardés parce qu'ils sont solides et proches du terrain.
+**Technologie** (une idée peut en combiner plusieurs) : IA dans 42 idées, application dans 45, site web dans 51 ; 93 idées sur 100 en mobilisent au moins une. Par rôle : objet d'étude dans 77 idées, outil d'analyse dans 29, livrable remis avec le mémoire dans 11. Règle de classement (D17) : TikTok, Instagram, WhatsApp, Messenger et les logiciels sont des « applications » ; les pages et groupes Facebook, YouTube et la presse en ligne sont des « sites web » ; les modèles de langue, la traduction et la transcription automatiques relèvent de l'« IA ». Les 7 idées sans technologie sont des sujets classiques gardés parce qu'ils sont solides et proches du terrain.
 
-**Langues en jeu** : français 100 ; arabe algérien (darija) 78 ; arabe standard 48 ; tamazight 30 ; anglais 20 ; autre 1.
+**Langues en jeu** : français 100 ; arabe algérien (darija) 78 ; arabe standard 49 ; tamazight 29 ; anglais 19 ; autre 1.
 
-**Start-up** : 7 idées (n° 53, 54, 55, 58, 80, 81, 88).
+**Start-up** : 6 idées (n° 54, 55, 58, 80, 81, 88).
 
 ## 7. Limites
 

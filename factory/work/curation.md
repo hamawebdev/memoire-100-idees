@@ -21,7 +21,7 @@ Aucune URL de source n'apparaît dans deux fichiers (contrôle fait sur les 131 
 
 1. **Doublons.** Deux idées sont des doublons quand elles ont le même objet et le même corpus (ou le même terrain), ou quand un jury y verrait le même sujet, même si la méthode change. On garde alors, dans l'ordre : la source de Bordj Bou Arréridj, puis une source de l'Est algérien, puis une autre source algérienne, puis la source étrangère la plus proche du sujet, puis l'idée nouvelle.
 2. **Originalité (arrêté 1082, art. 5).** Le dépôt DSpace de BBA (collection des mémoires de master du département, 369 notices, liste complète téléchargée par l'API) a été comparé aux idées qui portent sur BBA. Un candidat a été écarté pour cette raison (alternance codique en classe de français à l'université de BBA, déjà soutenue en 2023), un autre pour recoupement (anglicismes des étudiants, 2025).
-3. **Équilibre.** Les plafonds et planchers du plan sont respectés : chaque sous-domaine a au moins 8 idées ; didactique 9 (≤ 12), sociolinguistique 17 et analyse du discours 14 (≤ 20).
+3. **Équilibre.** Les cibles du plan (D6, D12) : au moins 5 idées par sous-domaine, didactique ≤ 12, sociolinguistique et analyse du discours ≤ 20. Résultat : de 8 à 17 idées par sous-domaine ; didactique 9, sociolinguistique 17, analyse du discours 14.
 4. **Terrain.** Un candidat écarté pour terrain trop lointain (mozabite, Ghardaïa) ; le chaoui n'apparaît que dans des corpus en ligne (pages Facebook), conformément à la section 5 du cadre.
 5. **Sources jamais modifiées.** Aucun titre, auteur, établissement, année ou URL de source n'a été changé.
 
@@ -44,7 +44,7 @@ Les 69 liens des travaux existants retenus ont été rouverts le 30/11/2026 (`fa
 
 ## Écarts au plan
 
-- **69 travaux existants au lieu de 35 à 55.** Les recherches et les rédacteurs ont confirmé 131 travaux ; la règle première du plan est de garder « every confirmed one that is a good fit ». Après dédoublonnage, chaque existant retenu a une source proche du sujet et un angle ouvert réel. 45 des 69 sources sont algériennes. Les 31 idées nouvelles couvrent les objets qu'aucun travail trouvé ne traite.
+- **67 travaux existants au lieu de 35 à 55** (69 à la curation, 67 après les corrections de doublons). Les recherches et les rédacteurs ont confirmé 131 travaux ; la règle première du plan est de garder « every confirmed one that is a good fit ». Après dédoublonnage, chaque existant retenu a une source proche du sujet et un angle ouvert réel. 44 des 67 sources sont algériennes. Les 33 idées nouvelles couvrent les objets qu'aucun travail trouvé ne traite.
 
 ## Corrections après les tests (fixer contenu, 30/11/2026)
 
