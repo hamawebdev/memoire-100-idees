@@ -9,9 +9,15 @@
     "methode": "Analyse d'erreurs et de reformulations sur corpus apparié (grille inspirée de la typologie de Catach et des opérations de révision de Fabre) + entretiens d'explicitation avec les scripteurs",
     "corpus": "30 à 40 paires de textes argumentatifs produits par des étudiants de L1/L2 de français à l'Université Mohamed El Bachir El Ibrahimi (BBA), avec leur accord, et la version révisée par ChatGPT version gratuite ; 8 à 10 entretiens enregistrés",
     "faisabilite": "Les textes sont recueillis en une séance de TD et la révision par ChatGPT se fait en ligne gratuitement. L'annotation de 30 à 40 paires et une dizaine d'entretiens tiennent en un semestre pour une seule personne.",
-    "langues": ["francais"],
+    "langues": [
+      "francais"
+    ],
     "technologie": [
-      { "type": "ia", "role": "objet", "detail": "Les révisions produites par ChatGPT sont l'objet même de l'analyse linguistique." }
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les révisions produites par ChatGPT sont l'objet même de l'analyse linguistique."
+      }
     ],
     "statut": "existant",
     "source": {
@@ -27,7 +33,13 @@
     },
     "angleOuvert": "Le travail source mesure un effet global par pré-test et post-test. Il n'analyse pas linguistiquement ce que l'IA modifie dans les textes, ni ce que les étudiants retiennent de ces modifications.",
     "startup": null,
-    "motsCles": ["intelligence artificielle", "ChatGPT", "révision", "production écrite", "analyse d'erreurs"]
+    "motsCles": [
+      "intelligence artificielle",
+      "ChatGPT",
+      "révision",
+      "production écrite",
+      "analyse d'erreurs"
+    ]
   },
   {
     "num": null,
@@ -39,10 +51,22 @@
     "methode": "Analyse de contenu et analyse lexicométrique d'un corpus d'items extraits de l'application + questionnaire et focus group",
     "corpus": "Items des 3 premières unités des parcours Duolingo « français depuis l'arabe » et « français depuis l'anglais », relevés par captures d'écran (environ 600 phrases) ; 40 étudiants de licence de français de BBA",
     "faisabilite": "L'application est gratuite et le relevé se fait sur smartphone. Le traitement lexicométrique avec un outil libre (AntConc ou TXM) et un questionnaire en ligne tiennent en un semestre.",
-    "langues": ["francais", "arabe-standard", "anglais"],
+    "langues": [
+      "francais",
+      "arabe-standard",
+      "anglais"
+    ],
     "technologie": [
-      { "type": "application", "role": "objet", "detail": "L'application Duolingo est le corpus analysé." },
-      { "type": "application", "role": "outil", "detail": "Un concordancier libre (AntConc ou TXM) sert à traiter le corpus d'items." }
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "L'application Duolingo est le corpus analysé."
+      },
+      {
+        "type": "application",
+        "role": "outil",
+        "detail": "Un concordancier libre (AntConc ou TXM) sert à traiter le corpus d'items."
+      }
     ],
     "statut": "existant",
     "source": {
@@ -58,7 +82,13 @@
     },
     "angleOuvert": "Le mémoire source mesure l'influence des applications sur les apprenants. Il ne décrit pas linguistiquement la langue qu'elles enseignent (norme, registres, culture) et ne la confronte pas au français tel qu'il est parlé en Algérie.",
     "startup": null,
-    "motsCles": ["Duolingo", "application mobile", "norme", "FLE", "analyse de contenu"]
+    "motsCles": [
+      "Duolingo",
+      "application mobile",
+      "norme",
+      "FLE",
+      "analyse de contenu"
+    ]
   },
   {
     "num": null,
@@ -70,9 +100,19 @@
     "methode": "Analyse sociolinguistique interactionnelle des alternances codiques (Gumperz, Poplack) + comptage par type d'alternance et par script + entretiens semi-directifs",
     "corpus": "2 000 à 3 000 messages de 3 groupes WhatsApp de promotion (L1, L3, M1 de français à BBA), recueillis avec le consentement des membres et anonymisés ; 10 entretiens",
     "faisabilite": "Le corpus est accessible à l'étudiant, membre de sa propre promotion, et WhatsApp permet d'exporter une discussion en texte. Le codage manuel de 2 000 messages tient en deux mois.",
-    "langues": ["francais", "arabe-algerien", "arabe-standard", "tamazight", "anglais"],
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard",
+      "tamazight",
+      "anglais"
+    ],
     "technologie": [
-      { "type": "application", "role": "objet", "detail": "Les échanges sur l'application WhatsApp forment le terrain étudié." }
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les échanges sur l'application WhatsApp forment le terrain étudié."
+      }
     ],
     "statut": "existant",
     "source": {
@@ -88,7 +128,13 @@
     },
     "angleOuvert": "Le travail source observe les échanges des étudiants en contexte universitaire, oral et en classe. Les échanges écrits numériques (WhatsApp), où l'arabizi et la translittération ajoutent la question du choix d'écriture, n'y sont pas traités.",
     "startup": null,
-    "motsCles": ["plurilinguisme", "alternance codique", "WhatsApp", "arabizi", "étudiants"]
+    "motsCles": [
+      "plurilinguisme",
+      "alternance codique",
+      "WhatsApp",
+      "arabizi",
+      "étudiants"
+    ]
   },
   {
     "num": null,
@@ -100,9 +146,17 @@
     "methode": "Enquête par questionnaire (échelles d'attitudes) + test d'association libre de mots + entretiens de groupe",
     "corpus": "150 élèves de deux CEM et d'un lycée de BBA (questionnaire), 3 entretiens de groupe de 6 élèves, avec autorisation de la direction de l'éducation",
     "faisabilite": "Les établissements de la wilaya sont accessibles via les stages et les enseignants associés. Le questionnaire, administré en une séance, est traité dans un tableur.",
-    "langues": ["francais", "anglais", "arabe-algerien"],
+    "langues": [
+      "francais",
+      "anglais",
+      "arabe-algerien"
+    ],
     "technologie": [
-      { "type": "site-web", "role": "objet", "detail": "Les plateformes TikTok et YouTube sont étudiées comme lieux d'exposition à l'anglais et au français." }
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les plateformes TikTok et YouTube sont étudiées comme lieux d'exposition à l'anglais et au français."
+      }
     ],
     "statut": "existant",
     "source": {
@@ -118,7 +172,13 @@
     },
     "angleOuvert": "Le mémoire source se limite aux interactions en classe de FLE en 2AM. Il n'étudie ni les représentations de l'anglais face au français, ni les pratiques numériques des élèves, ni l'effet de l'introduction de l'anglais au primaire.",
     "startup": null,
-    "motsCles": ["anglais", "représentations", "concurrence des langues", "élèves", "réseaux sociaux"]
+    "motsCles": [
+      "anglais",
+      "représentations",
+      "concurrence des langues",
+      "élèves",
+      "réseaux sociaux"
+    ]
   },
   {
     "num": null,
@@ -130,10 +190,21 @@
     "methode": "Sociolinguistique variationniste et lexicologie (typologie des procédés de création lexicale) sur corpus oral numérique transcrit + transcription assistée par IA (Whisper) corrigée manuellement",
     "corpus": "40 vidéos TikTok publiques (environ 2 heures) de 8 à 10 créateurs de Sétif et de BBA, sélectionnées par mots-dièse locaux ; métadonnées (vues, commentaires)",
     "faisabilite": "Les vidéos sont publiques et téléchargeables. Whisper fournit un premier jet de transcription en ligne ou en local, corrigé à la main en quelques semaines.",
-    "langues": ["francais", "arabe-algerien"],
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
     "technologie": [
-      { "type": "site-web", "role": "objet", "detail": "La plateforme TikTok fournit le corpus de vidéos analysées." },
-      { "type": "ia", "role": "outil", "detail": "Le modèle de reconnaissance vocale Whisper produit le premier jet de transcription, corrigé ensuite." }
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "La plateforme TikTok fournit le corpus de vidéos analysées."
+      },
+      {
+        "type": "ia",
+        "role": "outil",
+        "detail": "Le modèle de reconnaissance vocale Whisper produit le premier jet de transcription, corrigé ensuite."
+      }
     ],
     "statut": "existant",
     "source": {
@@ -149,7 +220,13 @@
     },
     "angleOuvert": "La thèse repose sur questionnaires, entretiens et tableaux lexicaux recueillis sur le terrain. Elle ne traite ni la production numérique des jeunes (TikTok), ni la région de BBA, ni l'apport d'outils automatiques de transcription.",
     "startup": null,
-    "motsCles": ["parler jeune", "TikTok", "néologie", "alternance codique", "Sétif"]
+    "motsCles": [
+      "parler jeune",
+      "TikTok",
+      "néologie",
+      "alternance codique",
+      "Sétif"
+    ]
   },
   {
     "num": null,
@@ -161,9 +238,17 @@
     "methode": "Analyse sémantico-pragmatique (implicite, inférence selon Kerbrat-Orecchioni et Grice) + protocole comparatif humains/IA avec grille d'évaluation des interprétations",
     "corpus": "40 proverbes en arabe algérien recueillis à BBA et dans la littérature parémiologique ; réponses de ChatGPT et de Gemini (versions gratuites) ; interprétations écrites de 30 locuteurs natifs",
     "faisabilite": "Les modèles sont accessibles gratuitement en ligne et les locuteurs sont l'entourage et les étudiants. La grille d'évaluation se remplit en quelques semaines.",
-    "langues": ["arabe-algerien", "francais", "arabe-standard"],
+    "langues": [
+      "arabe-algerien",
+      "francais",
+      "arabe-standard"
+    ],
     "technologie": [
-      { "type": "ia", "role": "objet", "detail": "Les interprétations de proverbes produites par ChatGPT et Gemini sont analysées et comparées à celles des locuteurs." }
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les interprétations de proverbes produites par ChatGPT et Gemini sont analysées et comparées à celles des locuteurs."
+      }
     ],
     "statut": "existant",
     "source": {
@@ -179,7 +264,13 @@
     },
     "angleOuvert": "La thèse décrit l'interprétation humaine des proverbes des Aurès. Elle ne teste pas la capacité des outils d'IA à saisir cet implicite culturel, ne compare pas avec d'autres régions comme BBA et n'aborde pas l'équivalence en français.",
     "startup": null,
-    "motsCles": ["proverbes", "implicite", "pragmatique", "intelligence artificielle", "arabe algérien"]
+    "motsCles": [
+      "proverbes",
+      "implicite",
+      "pragmatique",
+      "intelligence artificielle",
+      "arabe algérien"
+    ]
   },
   {
     "num": null,
@@ -191,10 +282,22 @@
     "methode": "Enquête dialectologique par questionnaire lexical et phrases à lire, analyse acoustique sous Praat + réalisation d'un site statique cartographié (carte libre Leaflet)",
     "corpus": "Enregistrements de 16 locuteurs (4 localités × 4 locuteurs, deux générations), 80 mots et 10 phrases chacun",
     "faisabilite": "Les localités sont à moins de 60 km de l'université, et un smartphone et Praat (gratuit) suffisent. Le site se monte avec un modèle statique gratuit.",
-    "langues": ["arabe-algerien", "tamazight", "francais"],
+    "langues": [
+      "arabe-algerien",
+      "tamazight",
+      "francais"
+    ],
     "technologie": [
-      { "type": "site-web", "role": "livrable", "detail": "Un atlas sonore en ligne présente les enregistrements sur une carte de la wilaya." },
-      { "type": "application", "role": "outil", "detail": "Le logiciel Praat sert aux mesures acoustiques." }
+      {
+        "type": "site-web",
+        "role": "livrable",
+        "detail": "Un atlas sonore en ligne présente les enregistrements sur une carte de la wilaya."
+      },
+      {
+        "type": "application",
+        "role": "outil",
+        "detail": "Le logiciel Praat sert aux mesures acoustiques."
+      }
     ],
     "statut": "existant",
     "source": {
@@ -210,7 +313,13 @@
     },
     "angleOuvert": "La thèse porte sur la seule ville de Jijel et sa description reste imprimée. La wilaya de BBA, où parlers arabes et kabyles se côtoient, n'est pas décrite, et aucune ressource sonore consultable en ligne n'a été produite.",
     "startup": "Un atlas sonore en ligne des parlers locaux peut devenir un produit de valorisation du patrimoine linguistique destiné aux écoles et aux collectivités.",
-    "motsCles": ["dialectologie", "phonétique", "Praat", "contact arabe-berbère", "atlas sonore"]
+    "motsCles": [
+      "dialectologie",
+      "phonétique",
+      "Praat",
+      "contact arabe-berbère",
+      "atlas sonore"
+    ]
   },
   {
     "num": null,
@@ -222,9 +331,16 @@
     "methode": "Corpus de test construit + analyse sémantique et morphosyntaxique des sorties de traduction (grille d'erreurs de genre) + statistiques descriptives",
     "corpus": "120 phrases de test (60 arabe→français, 60 français→arabe) traduites par Google Traduction, DeepL et ChatGPT, soit 360 sorties analysées",
     "faisabilite": "Les trois outils sont gratuits en ligne. La construction du jeu de phrases et l'analyse de 360 sorties tiennent en un semestre.",
-    "langues": ["francais", "arabe-standard"],
+    "langues": [
+      "francais",
+      "arabe-standard"
+    ],
     "technologie": [
-      { "type": "ia", "role": "objet", "detail": "Les sorties de trois systèmes de traduction automatique sont analysées." }
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les sorties de trois systèmes de traduction automatique sont analysées."
+      }
     ],
     "statut": "existant",
     "source": {
@@ -240,6 +356,433 @@
     },
     "angleOuvert": "La thèse compare les deux systèmes linguistiques et recueille l'avis de spécialistes. Elle n'examine pas le traitement du genre par les outils de traduction automatique que les étudiants et traducteurs utilisent chaque jour.",
     "startup": null,
-    "motsCles": ["féminisation", "genre grammatical", "traduction automatique", "arabe-français", "biais"]
+    "motsCles": [
+      "féminisation",
+      "genre grammatical",
+      "traduction automatique",
+      "arabe-français",
+      "biais"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "interlangue-correcteurs-automatiques-marques-transcodiques",
+    "titre": "Les correcteurs automatiques face à l'interlangue des étudiants algériens : détection des interférences arabe/français par LanguageTool, Grammarly et ChatGPT",
+    "question": "Quelles interférences interlinguales (calques syntaxiques, emplois de prépositions et de déterminants, transferts lexicaux) les correcteurs automatiques détectent-ils, ignorent-ils ou corrigent-ils à tort dans les écrits d'étudiants algériens de français ?",
+    "sousDomaine": "linguistique-de-corpus-tal",
+    "resume": "Medjdoub (Sétif 2, 2025) a analysé les interférences interlinguales dans 74 copies d'étudiants de première année de français à Batna, par analyse contrastive et questionnaire. Le sujet proposé reprend cette typologie d'erreurs pour évaluer les outils numériques que les étudiants utilisent réellement. L'étudiant constitue et annote un petit corpus de copies d'étudiants de BBA, le soumet à trois correcteurs, puis mesure rappel et précision pour chaque type d'interférence. Le travail montre quelles erreurs propres au contexte plurilingue algérien échappent aux outils conçus pour des locuteurs natifs.",
+    "methode": "Constitution et annotation d'un corpus d'apprenants (typologie d'interférences de Medjdoub et Debyser) + évaluation des outils (rappel, précision) + analyse qualitative des fausses corrections",
+    "corpus": "60 copies de L1 de français à BBA (environ 15 000 mots), saisies et annotées ; sorties de LanguageTool (gratuit), Grammarly (gratuit) et ChatGPT",
+    "faisabilite": "Les copies sont recueillies en TD avec accord de l'enseignant. L'annotation d'environ 15 000 mots et le passage dans trois outils gratuits tiennent en un semestre.",
+    "langues": [
+      "francais",
+      "arabe-standard",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les performances de trois correcteurs automatiques, dont un modèle de langage, sont évaluées."
+      },
+      {
+        "type": "application",
+        "role": "outil",
+        "detail": "Un tableur ou un outil d'annotation libre sert au codage du corpus d'apprenants."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Analyse des marques transcodiques dans l’interlangue des étudiants algériens apprenant le français dans un contexte plurilingue. Cas des universitaires de Batna",
+      "auteur": "Hynd Medjdoub",
+      "institution": "Université Mohamed Lamine Debaghine Sétif 2",
+      "pays": "Algérie",
+      "annee": 2025,
+      "type": "these",
+      "url": "https://dspace.univ-setif2.dz/items/8013a259-2618-43c3-8135-39987336ea6a",
+      "verifie": "2026-11-30",
+      "preuve": "La notice (HTTP 200) s'affiche côté navigateur ; métadonnées lues via l'API https://dspace.univ-setif2.dz/server/api/core/items/8013a259-2618-43c3-8135-39987336ea6a : dc.title=« Analyse des marques transcodiques dans l’interlangue des étudiants algériens apprenant le français dans un contexte plurilingue. Cas des universitaires de Batna » ; dc.contributor.author=Medjdoub Hynd ; dc.date.issued=2025 ; dc.publisher=Université Mohamed Lamine debaghine Setif2 ; handle 123456789/2965 ; résumé : 74 copies d'étudiants de Batna 2. Page de garde du PDF : « Université Mohamed Lamine Debaghine Sétif 2 … Thèse Doctorat, Spécialité : Didactique, Présentée par : Mme. MEDJDOUB Hynd »."
+    },
+    "angleOuvert": "La thèse décrit les interférences et leurs causes. Elle n'évalue pas les outils de correction automatique qui interviennent aujourd'hui dans l'écriture des étudiants, et ne constitue pas de corpus annoté réutilisable.",
+    "startup": null,
+    "motsCles": [
+      "interlangue",
+      "interférences",
+      "correcteur automatique",
+      "corpus d'apprenants",
+      "TAL"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "expressions-figees-darija-francais-traduction-automatique",
+    "titre": "Expressions figées de l'arabe algérien et du français à l'épreuve de la traduction automatique : littéralité, équivalence et perte de sens",
+    "question": "Les outils de traduction automatique rendent-ils les expressions figées de l'arabe algérien par une équivalence idiomatique française, par un calque ou par un contresens, et quels types de figement leur résistent le plus ?",
+    "sousDomaine": "lexicologie",
+    "resume": "Mekhilef (Sétif, 2009) a comparé des expressions figées du français et de l'arabe dialectal algérien et posé l'hypothèse d'un fonds partagé, actualisé dans l'une ou l'autre langue. Quinze ans plus tard, la question se pose face aux traducteurs automatiques, qui reconnaissent désormais partiellement la darija. L'étudiant constitue un répertoire de 80 expressions figées algériennes, classées selon le degré de figement et l'opacité sémantique. Il les fait traduire vers le français par trois outils, puis évalue chaque sortie (équivalent idiomatique, paraphrase, calque, contresens). Le travail fournit un bilan précis et une base pour un glossaire bilingue.",
+    "methode": "Lexicologie contrastive du figement (G. Gross, Mejri) + évaluation humaine des traductions automatiques selon une grille à 4 niveaux",
+    "corpus": "80 expressions figées de l'arabe algérien recueillies à BBA (entourage, réseaux sociaux, dictionnaires de darija) ; traductions par Google Traduction, Microsoft Translator et ChatGPT",
+    "faisabilite": "Le répertoire se constitue auprès de locuteurs et en ligne, et les outils sont gratuits. 240 traductions s'évaluent en quelques semaines.",
+    "langues": [
+      "arabe-algerien",
+      "francais"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les traductions automatiques des expressions figées sont évaluées."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Etude contrastive d’expressions figées du français et de l’arabe dialectal algérien dans une perspective d’enseignement",
+      "auteur": "Messaouda Mekhilef",
+      "institution": "Université Ferhat Abbas Sétif (dépôt de l'Université Mohamed Lamine Debaghine Sétif 2)",
+      "pays": "Algérie",
+      "annee": 2009,
+      "type": "memoire-autre",
+      "url": "https://dspace.univ-setif2.dz/items/66b6225d-edb7-4a77-98a9-a313b0a3491a",
+      "verifie": "2026-11-30",
+      "preuve": "La notice (HTTP 200) s'affiche côté navigateur ; métadonnées lues via l'API https://dspace.univ-setif2.dz/server/api/core/items/66b6225d-edb7-4a77-98a9-a313b0a3491a : dc.title=« Etude contrastive d’expressions figées du français et de l’arabe dialectal algérien dans une perspective d’enseignement » ; dc.contributor.author=Mekhilef, Messeouda ; dc.date.issued=2009 ; dc.publisher=Université Mohamed Lamine Debaghine -Setif2 ; handle setif2/88. Page de garde du PDF : « Université Ferhat Abbas - Sétif … École Doctorale Algéro-Française, Antenne de Sétif, MÉMOIRE de MAGISTER, Option : Sciences du langage … Présenté par Messaouda MEKHILEF »."
+    },
+    "angleOuvert": "Le mémoire de magister compare les deux systèmes dans une perspective d'enseignement, avant les outils actuels. Il n'étudie pas le traitement des expressions figées algériennes par la traduction automatique et ne propose pas de ressource numérique.",
+    "startup": null,
+    "motsCles": [
+      "figement",
+      "expressions idiomatiques",
+      "darija",
+      "traduction automatique",
+      "lexicologie contrastive"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "formes-adresse-etudiants-enseignants-messagerie",
+    "titre": "« Bonsoir Monsieur, svp… » : formes d'adresse et politesse dans les messages des étudiants à leurs enseignants (courriel, Messenger, groupes de promotion) à l'Université de BBA",
+    "question": "Quelles formes d'adresse et quelles stratégies de politesse les étudiants de français utilisent-ils lorsqu'ils écrivent à leurs enseignants par canaux numériques, et comment ces choix varient-ils selon le canal et la langue ?",
+    "sousDomaine": "pragmatique",
+    "resume": "Lahmar (Sétif, 2009) a étudié les termes d'adresse dans les interactions verbales orales du milieu universitaire francophone algérien, en comparant locuteurs natifs et non natifs. Le sujet proposé suit ces formes dans l'écrit numérique, devenu le premier canal de contact entre étudiants et enseignants. L'étudiant constitue, avec l'accord d'enseignants volontaires, un corpus anonymisé de messages reçus par courriel, Messenger et dans les groupes de promotion. Il analyse les termes d'adresse (Monsieur, Docteur, « ostad », prénom), les formules d'ouverture et de clôture et les actes de requête selon le modèle de Brown et Levinson. Un guide de rédaction des messages académiques peut accompagner le mémoire.",
+    "methode": "Analyse pragmatique des termes d'adresse (Kerbrat-Orecchioni) et des actes de requête (Brown et Levinson, CCSARP) + questionnaire aux enseignants sur la perception de ces messages",
+    "corpus": "300 messages d'étudiants anonymisés fournis par 6 enseignants volontaires du département de français de BBA ; questionnaire à 20 enseignants",
+    "faisabilite": "Les enseignants fournissent eux-mêmes les messages, une fois anonymisés. Le corpus est limité et la grille d'analyse existe déjà.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les messages envoyés par Messenger, courriel et groupes de promotion forment le corpus."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Les formes d’adresse dans les interactions verbales chez les non natifs au milieu universitaire algérien – Région de Sétif",
+      "auteur": "Karima Lahmar",
+      "institution": "Université Ferhat Abbas Sétif (dépôt de l'Université Mohamed Lamine Debaghine Sétif 2)",
+      "pays": "Algérie",
+      "annee": 2009,
+      "type": "memoire-autre",
+      "url": "https://dspace.univ-setif2.dz/items/30c101db-3723-40d4-bb7b-5b0e69613b0a",
+      "verifie": "2026-11-30",
+      "preuve": "La notice (HTTP 200) s'affiche côté navigateur ; métadonnées lues via l'API https://dspace.univ-setif2.dz/server/api/core/items/30c101db-3723-40d4-bb7b-5b0e69613b0a : dc.title=« Les formes d’adresse dans les interactions verbales chez les non natifs au milieu universitaire algérien –Région de Sétif- » ; dc.contributor.author=Lahmer, Karima ; dc.date.issued=2009 ; dc.publisher=Université Mohamed Lamine Debaghine -Setif2 ; handle setif2/118. Page de garde du PDF : « Université Ferhat Abbas, Sétif … École doctorale de français, Antenne de Sétif, Mémoire … diplôme de Magistère, Option : sciences du langage, Préparé par : LAHMAR Karima »."
+    },
+    "angleOuvert": "Le travail source porte sur les interactions orales. Il n'aborde ni l'écrit numérique (courriel, messagerie), ni le choix du canal, ni les actes de requête adressés aux enseignants, qui posent aujourd'hui de vraies questions de politesse.",
+    "startup": null,
+    "motsCles": [
+      "termes d'adresse",
+      "politesse",
+      "requête",
+      "communication numérique",
+      "université"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "neologismes-presse-algerienne-en-ligne-observatoire",
+    "titre": "Repérer les néologismes de la presse algérienne en ligne : extraction semi-automatique et observatoire numérique des créations lexicales (TSA, El Watan, Liberté)",
+    "question": "Quels néologismes formels et sémantiques la presse algérienne francophone en ligne a-t-elle produits récemment, et une méthode d'extraction semi-automatique par comparaison à un dictionnaire de référence permet-elle de les repérer de façon fiable ?",
+    "sousDomaine": "lexicologie",
+    "resume": "Benabid (Biskra, 2022) a recensé et analysé, selon la grille de Sablayrolles, les néologismes de la chronique « Point Zéro » du quotidien El Watan. Le sujet proposé passe d'une chronique dépouillée à la main à un corpus de presse en ligne plus large, traité de façon semi-automatique. L'étudiant aspire des articles récents de trois sites d'information. Il extrait les formes absentes d'un lexique de référence, filtre les candidats, puis classe les néologismes retenus par matrice et par domaine (politique, numérique, sport, darija). Les résultats sont publiés sur une page web consultable, amorce d'un observatoire des néologismes algériens.",
+    "methode": "Lexicologie (typologie de Sablayrolles) + extraction semi-automatique de candidats néologiques par filtrage lexical (script simple ou outil en ligne type Néoveille / AntConc avec liste d'exclusion) + validation manuelle",
+    "corpus": "Environ 300 000 mots d'articles en ligne publiés en 2025-2026 par TSA, El Watan et Liberté (archives en ligne), rubriques société, économie et sport",
+    "faisabilite": "Les articles sont en libre accès et le filtrage se fait avec un concordancier gratuit et une liste de mots du dictionnaire. La validation de quelques centaines de candidats et une page web statique tiennent en un semestre.",
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "livrable",
+        "detail": "Une page web présente les néologismes relevés, classés et datés."
+      },
+      {
+        "type": "application",
+        "role": "outil",
+        "detail": "Un concordancier et une liste d'exclusion servent à l'extraction semi-automatique."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "La néologie journalistique, analyse des néologismes de la presse écrite francophone : le cas du quotidien El Watan",
+      "auteur": "Faïza Benabid",
+      "institution": "Université Mohamed Khider de Biskra",
+      "pays": "Algérie",
+      "annee": 2022,
+      "type": "these",
+      "url": "https://archives.univ-biskra.dz/handle/123456789/29172",
+      "verifie": "2026-11-30",
+      "preuve": "Page de notice ouverte (HTTP 200) : DC.title=« La néologie journalistique, analyse des néologismes de la presse écrite francophone : le cas du quotidien El Watan » ; DC.creator=BENABID_Faïza ; DCTERMS.issued=2022-06 ; DC.publisher=Université Mohamed Khider-Biskra ; DC.description=Sciences du langage. Page de garde du PDF : « Université Mohamed Khider de Biskra … Thèse pour l’obtention du diplôme de Doctorat Sciences, Option : Sciences du langage, Préparée par : Faïza BENABID », dir. Dr Brahim Kethiri."
+    },
+    "angleOuvert": "La thèse porte sur une seule chronique d'El Watan dépouillée manuellement. Le travail source n'exploite ni la presse en ligne récente sur plusieurs titres, ni une méthode d'extraction semi-automatique, ni une ressource consultable.",
+    "startup": null,
+    "motsCles": [
+      "néologie",
+      "presse en ligne",
+      "extraction semi-automatique",
+      "Sablayrolles",
+      "observatoire"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "emprunts-numeriques-francais-darija-integration-phonetique",
+    "titre": "« Partagi, télécharjit, storya » : intégration phonétique et morphologique des emprunts français du numérique dans l'arabe algérien de Bordj Bou Arréridj",
+    "question": "Selon quelles règles phonologiques et morphologiques les emprunts français liés au numérique (téléphone, réseaux sociaux, jeux) s'intègrent-ils dans l'arabe algérien des jeunes de BBA, et l'intégration varie-t-elle avec l'âge et le niveau de français ?",
+    "sousDomaine": "phonetique",
+    "resume": "Moumni (Biskra, 2019) a décrit l'intégration phonologique et morphologique des emprunts au français dans l'arabe dialectal des Ziban. Le sujet proposé se concentre sur une couche lexicale récente, le vocabulaire du numérique, et sur une autre région, les Hauts-Plateaux. L'étudiant enregistre des locuteurs de deux tranches d'âge à qui il fait produire, en situation guidée (images, mini-scénarios), une soixantaine d'emprunts. Il analyse sous Praat la réalisation des voyelles nasales, du /p/ et du /v/ et des groupes consonantiques, puis la morphologie verbale arabe appliquée aux bases françaises. Le travail mesure l'intégration en cours d'un lexique en pleine expansion.",
+    "methode": "Phonétique acoustique (Praat) et morphologie de l'emprunt (adaptation des schèmes verbaux et nominaux) sur enregistrements élicités ; comparaison de deux groupes d'âge",
+    "corpus": "20 locuteurs de BBA (10 de 15-25 ans, 10 de 40-60 ans), 60 items d'emprunts numériques élicités par images, soit environ 1 200 occurrences",
+    "faisabilite": "L'enregistrement par smartphone dure 20 minutes par locuteur, et Praat est gratuit. L'analyse ciblée de quelques traits tient en un semestre.",
+    "langues": [
+      "arabe-algerien",
+      "francais"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "outil",
+        "detail": "Le logiciel Praat sert à l'analyse acoustique des réalisations."
+      },
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Le lexique étudié est celui des réseaux sociaux et du web."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Intégration phonologique et morphologique des emprunts au français en arabe dialectal algérien (région des Ziban)",
+      "auteur": "Yaâkoub Moumni",
+      "institution": "Université Mohamed Khider de Biskra",
+      "pays": "Algérie",
+      "annee": 2019,
+      "type": "these",
+      "url": "https://archives.univ-biskra.dz/handle/123456789/23378",
+      "verifie": "2026-11-30",
+      "preuve": "Page de notice ouverte (HTTP 200) : DC.title=« : INTEGRATION PHONOLOGIQUE ET MORPHOLOGIQUE DES EMPRUNTS AU FRANÇAIS EN ARABE DIALECTAL ALGERIEN (région des Ziban) » ; DC.creator=Yaâkoub, MOUMNI ; DCTERMS.issued=2019. Page de garde du PDF : « Université Mohamed Khider – Biskra … Thèse élaborée pour l’obtention du diplôme de Doctorat, Option : Sciences du langage … Présentée par : MOUMNI Yaâkoub », dir. Pr Bachir Bensalah."
+    },
+    "angleOuvert": "La thèse décrit les emprunts installés de longue date dans la région des Ziban. Les emprunts récents du numérique, la région de BBA, la comparaison entre générations et la mesure acoustique des réalisations restent à faire.",
+    "startup": null,
+    "motsCles": [
+      "emprunt",
+      "intégration phonologique",
+      "darija",
+      "numérique",
+      "Praat"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "publicite-operateurs-mobiles-instagram-semiopragmatique",
+    "titre": "De l'affiche au reel Instagram : approche sémio-pragmatique des publicités numériques des opérateurs de téléphonie mobile en Algérie (Mobilis, Djezzy, Ooredoo)",
+    "question": "Comment les opérateurs de téléphonie mobile algériens combinent-ils image, texte multilingue (arabe, darija, français, tamazight) et format vidéo dans leurs publicités sur Instagram et Facebook, et quelles stratégies de persuasion en résultent ?",
+    "sousDomaine": "semiotique",
+    "resume": "Bourenane (Biskra, 2017) a analysé, selon une approche sémio-pragmatique, les affiches publicitaires de Mobilis, Djezzy et Nedjma. Depuis, la publicité des opérateurs a migré vers les réseaux sociaux : vidéos courtes, reels, publications interactives, darija écrite en caractères latins. L'étudiant constitue un corpus de publications récentes des trois opérateurs. Il analyse les signes iconiques et plastiques (Joly, Barthes), le choix des langues et des écritures ainsi que les actes de langage et l'interpellation du public. Il compare enfin avec les affiches de 2017 pour mesurer le passage au numérique.",
+    "methode": "Analyse sémiologique de l'image (Barthes, Joly) + analyse pragmatique des slogans (actes de langage, implicite) + analyse du choix des langues ; grille appliquée à chaque publication",
+    "corpus": "60 publications (30 visuels fixes, 30 vidéos courtes) publiées en 2025-2026 sur les pages officielles Instagram/Facebook de Mobilis, Djezzy et Ooredoo",
+    "faisabilite": "Les pages officielles sont publiques et la capture est simple. Une grille d'analyse appliquée à 60 publications tient en un semestre.",
+    "langues": [
+      "francais",
+      "arabe-standard",
+      "arabe-algerien",
+      "tamazight"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les publicités publiées sur Instagram et Facebook sont l'objet d'étude."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Apport de la sémio-pragmatique dans les affiches publicitaires. Cas des opérateurs de téléphonie mobile en Algérie : Mobilis, Djezzy, Nedjma",
+      "auteur": "Sarra Bourenane",
+      "institution": "Université Mohamed Khider de Biskra",
+      "pays": "Algérie",
+      "annee": 2017,
+      "type": "memoire-autre",
+      "url": "https://archives.univ-biskra.dz/handle/123456789/24870",
+      "verifie": "2026-11-30",
+      "preuve": "Page de notice ouverte (HTTP 200) : DC.title=« APPROCHE SÉMIO-PRAGMATIQUE DES AFFICHES PUBLICITAIRES CAS DES OPÉRATEURS DE TÉLÉPHONIE MOBILE EN ALGÉRIE MOBILIS, DJEZZY, NEDJMA » ; DC.creator=BOURENANE, SARRA ; DCTERMS.issued=2017. Page de garde du PDF : « Université Mohamed Khider Biskra … Filière de français, Mémoire présenté en vue de l’obtention d’un diplôme de Magistère, Option : Sciences du langage … Apport de la sémio-pragmatique dans les affiches publicitaires … », dir. Pr Bachir Bensalah."
+    },
+    "angleOuvert": "Le mémoire de magister analyse des affiches fixes de 2017, dont celles de Nedjma, aujourd'hui Ooredoo. Le travail source n'aborde ni la publicité vidéo et interactive des réseaux sociaux, ni la darija en écriture latine, ni la comparaison entre les deux époques.",
+    "startup": null,
+    "motsCles": [
+      "publicité",
+      "sémio-pragmatique",
+      "Instagram",
+      "opérateurs mobiles",
+      "multilinguisme"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "memes-caricatures-ia-facebook-algerien",
+    "titre": "Mèmes et caricatures générées par l'IA sur les pages Facebook algériennes : analyse sémiotique d'un nouveau genre satirique",
+    "question": "Quels procédés sémiotiques (détournement, intertexte, rapport texte/image) caractérisent les mèmes et caricatures produits avec des générateurs d'images par IA sur les pages Facebook algériennes, et en quoi diffèrent-ils de la caricature dessinée ?",
+    "sousDomaine": "semiotique",
+    "resume": "Zidou (Biskra, 2022) a analysé sémiotiquement des caricatures diffusées sur Facebook en Algérie. Depuis 2023, les pages humoristiques publient massivement des images créées par IA : personnalités, scènes du quotidien, détournements de films. L'étudiant constitue un corpus de mèmes et de caricatures générés par IA sur des pages algériennes populaires. Il l'analyse avec les outils de la sémiotique de l'image et du texte (Barthes, Groupe µ) et le compare à un échantillon de caricatures dessinées. Les commentaires des internautes, en darija et en français, renseignent sur la réception de ces images. Le travail décrit un genre émergent et pose la question de la satire synthétique.",
+    "methode": "Analyse sémiotique de l'image (signes iconiques, plastiques, linguistiques) + analyse de contenu des commentaires + comparaison avec un échantillon de caricatures dessinées",
+    "corpus": "50 images générées par IA et 20 caricatures dessinées publiées en 2024-2026 sur 4 pages Facebook algériennes publiques, avec 20 commentaires par image",
+    "faisabilite": "Les pages sont publiques et les captures se font sans difficulté. L'échantillon est limité à 70 images et la grille sémiotique existe.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Le corpus est formé d'images satiriques produites par des générateurs d'images par IA."
+      },
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "La circulation et les commentaires de ces images sur Facebook sont étudiés."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "L'analyse sémiotique des caricatures dans les réseaux sociaux en Algérie : cas du Facebook",
+      "auteur": "Karima Zidou",
+      "institution": "Université Mohamed Khider de Biskra",
+      "pays": "Algérie",
+      "annee": 2022,
+      "type": "memoire-master",
+      "url": "https://archives.univ-biskra.dz/handle/123456789/20708",
+      "verifie": "2026-11-30",
+      "preuve": "Page de notice ouverte (HTTP 200) : DC.title=« l'analyse sémiotique des caricatures dans les réseaux sociaux en Algérie cas du Facebook » ; DC.creator=Zidou karima ; DCTERMS.issued=2022-06-20 ; DC.type=Master. Page de garde du PDF : « Université Mohamed Khider de Biskra … Filière de Français, Mémoire de fin d'étude en vue de l'obtention du diplôme de Master académique de français, Option : Sciences Du Langage », encadré par Mme Achour Yasmine."
+    },
+    "angleOuvert": "Le mémoire étudie des caricatures dessinées partagées sur Facebook. Les images satiriques générées par IA, leur grammaire visuelle propre et leur réception par les internautes sont postérieures et n'y figurent pas.",
+    "startup": null,
+    "motsCles": [
+      "mème",
+      "caricature",
+      "image générée par IA",
+      "Facebook",
+      "sémiotique"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "insecurite-linguistique-messages-vocaux-etudiants",
+    "titre": "Écrire ou parler en français sur les réseaux ? Insécurité linguistique et recours aux messages vocaux, aux correcteurs et à l'IA chez les étudiants de français",
+    "question": "Les étudiants de français qui se déclarent en insécurité linguistique contournent-ils l'écrit en français sur les réseaux sociaux (messages vocaux, passage à la darija, correction par l'IA), et ces stratégies réduisent-elles leur sentiment d'insécurité ?",
+    "sousDomaine": "sociolinguistique",
+    "resume": "Mehamdia (Biskra, 2022) a mis en évidence l'insécurité linguistique des étudiants de français dans leurs échanges sur Messenger. Le sujet proposé s'intéresse aux stratégies d'évitement apparues depuis : messages vocaux plutôt qu'écrits, bascule vers l'arabe algérien, passage par un correcteur ou par ChatGPT avant d'envoyer un message en français. L'étudiant mesure l'insécurité par un questionnaire adapté de Labov et de Francard. Il la croise avec les stratégies déclarées et avec un petit corpus de messages avant et après correction. Le travail éclaire un rapport à la norme transformé par les outils numériques.",
+    "methode": "Questionnaire d'insécurité linguistique (indices de Labov et de Francard adaptés) + analyse de corpus de messages + entretiens semi-directifs",
+    "corpus": "100 étudiants de licence et de master de français de BBA (questionnaire en ligne), 12 entretiens, 50 paires de messages « brouillon / version envoyée » fournies volontairement",
+    "faisabilite": "Le terrain est le département de l'étudiant, et Google Forms et l'enregistrement d'entretiens sont gratuits. Le corpus volontaire reste petit.",
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les usages des messageries (Messenger, WhatsApp), notamment des messages vocaux, sont étudiés."
+      },
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Le recours à ChatGPT et aux correcteurs avant l'envoi d'un message fait partie des stratégies observées."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "L’insécurité linguistique dans la communication médiatisée dans les réseaux sociaux des étudiants du département de français université de Biskra. Cas de « Messenger »",
+      "auteur": "Sabrina Mehamdia",
+      "institution": "Université Mohamed Khider de Biskra",
+      "pays": "Algérie",
+      "annee": 2022,
+      "type": "memoire-master",
+      "url": "https://archives.univ-biskra.dz/handle/123456789/20681",
+      "verifie": "2026-11-30",
+      "preuve": "Page de notice ouverte (HTTP 200) : DC.title=« L’insécurité linguistique dans la communication médiatisée dans les réseaux sociaux des étudiants du département de français université de Biskra. Cas de « Messenger » » ; DC.creator=Sabrina MEHAMDIA ; DCTERMS.issued=2022-06-20 ; DC.type=Master. Page de garde du PDF : « Université Mohamed Khider de Biskra … Mémoire pour l’obtention du diplôme de Master 2, Option : Sciences du langage, Préparée par : Sabrina MEHAMDIA », dir. M. Salim Khider."
+    },
+    "angleOuvert": "Le mémoire constate l'insécurité linguistique dans les messages écrits sur Messenger. Il n'étudie pas les stratégies de contournement (vocal, darija, correction par l'IA) ni leur effet sur le rapport à la norme.",
+    "startup": null,
+    "motsCles": [
+      "insécurité linguistique",
+      "messages vocaux",
+      "réseaux sociaux",
+      "norme",
+      "IA"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "subjectivite-discours-scientifique-memoires-vs-ia",
+    "titre": "La subjectivité dans les mémoires de master : marques énonciatives des écrits d'étudiants algériens comparées à des textes scientifiques générés par l'IA",
+    "question": "Comment les marques de subjectivité (pronoms, modalisateurs, évaluatifs, citations) se distribuent-elles dans les mémoires de master de français et dans des textes produits par ChatGPT sur les mêmes sujets, et ces différences permettent-elles de caractériser l'écrit académique humain ?",
+    "sousDomaine": "analyse-du-discours",
+    "resume": "Aouadi (Biskra, 2015) a analysé l'expression de la subjectivité dans les mémoires de magister de français. Avec l'arrivée des modèles de langage, la question de la voix de l'auteur dans l'écrit scientifique devient centrale pour les départements algériens. L'étudiant compare les introductions et conclusions de mémoires de master déposés en ligne avec des textes générés par ChatGPT sur les mêmes sujets. Il relève les marques énonciatives (Kerbrat-Orecchioni, Rabatel) et les quantifie avec un concordancier. Il en tire une description fine de ce qui distingue l'énonciation humaine et des pistes pour l'enseignement de l'écrit universitaire.",
+    "methode": "Analyse du discours énonciative (subjectivème, modalisation, polyphonie) + lexicométrie comparative (AntConc ou TXM) sur deux sous-corpus",
+    "corpus": "30 introductions et 30 conclusions de mémoires de master de français (2020-2025) en libre accès sur les dépôts de BBA, Sétif 2 et Biskra ; 60 textes générés par ChatGPT à partir des mêmes titres",
+    "faisabilite": "Les mémoires sont en libre accès sur les dépôts DSpace et la génération par ChatGPT est gratuite. Deux sous-corpus d'environ 40 000 mots se traitent avec un concordancier libre.",
+    "langues": [
+      "francais"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Des textes scientifiques générés par ChatGPT forment le corpus de comparaison."
+      },
+      {
+        "type": "application",
+        "role": "outil",
+        "detail": "Un concordancier libre (AntConc ou TXM) sert aux mesures lexicométriques."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "L’expression de la subjectivité dans le discours scientifique. Cas des mémoires de magister français",
+      "auteur": "Lemya Aouadi",
+      "institution": "Université Mohamed Khider de Biskra",
+      "pays": "Algérie",
+      "annee": 2015,
+      "type": "memoire-autre",
+      "url": "https://archives.univ-biskra.dz/handle/123456789/24895",
+      "verifie": "2026-11-30",
+      "preuve": "Page de notice ouverte (HTTP 200) : DC.title=« L’EXPRESSION DE LA SUBJECTIVITE DANS LE DISCOURS SCIENTIFIQUE Cas des mémoires de magister français » ; DC.creator=AOUADI, Lemya ; DCTERMS.issued=2015. Page de garde du PDF : « Université de Mohamed Kheider - Biskra … Filière de français, Mémoire élaboré en vue de l’obtention du diplôme de magistère, Option : Sciences du Langage … Réalisé par : AOUADI Lemya », dir. Dr Salah Khennour."
+    },
+    "angleOuvert": "Le travail source décrit la subjectivité dans des mémoires de magister antérieurs à l'IA générative. La comparaison avec des textes générés automatiquement, les mémoires de master du système LMD et une mesure lexicométrique outillée en sont absentes.",
+    "startup": null,
+    "motsCles": [
+      "subjectivité",
+      "énonciation",
+      "discours scientifique",
+      "ChatGPT",
+      "lexicométrie"
+    ]
   }
 ]
