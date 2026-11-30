@@ -2,22 +2,20 @@
 import Base from '../../layouts/Base.astro';
 import CarteIdee from '../../components/CarteIdee.astro';
 import { idees, totaux } from '../../lib/idees';
-import { SOUS_DOMAINES, TECH_TYPES, normaliser } from '../../lib/labels.mjs';
+import { SOUS_DOMAINES, TECH_TYPES, indexRecherche, MOT_COURT } from '../../lib/labels.mjs';
 import { lien } from '../../lib/chemin.mjs';
 
 const p = Astro.url.pathname;
 const compteSd = (sd: string) => idees.filter((i) => i.sousDomaine === sd).length;
 
-// Texte de recherche : titre, question, résumé, méthode, corpus, mots-clés, titre et auteur de la source.
-const texte = (i: (typeof idees)[number]) =>
-  normaliser([i.titre, i.question, i.resume, i.methode, i.corpus, ...i.motsCles, i.source?.titre, i.source?.auteur]
-    .filter(Boolean).join(' \n '));
+// Index de recherche (labels.mjs) : mots du titre, de la question, du résumé, de la méthode, du corpus, des mots-clés,
+// du titre et de l'auteur de la source, plus le sous-domaine et les technologies (IA, application, site web).
 const attrs = (i: (typeof idees)[number]) => ({
   'data-sd': i.sousDomaine,
   'data-statut': i.statut,
   'data-tech': i.technologie.length ? i.technologie.map((t) => t.type).join(' ') : 'aucune',
   'data-startup': i.startup ? '1' : '0',
-  'data-texte': texte(i),
+  'data-texte': indexRecherche(i),
 });
 ---
 <Base titre="Les 100 idées" actif="idees" description="Catalogue des idées de mémoire, avec filtres et recherche.">
@@ -74,7 +72,7 @@ const attrs = (i: (typeof idees)[number]) => ({
   <p><a href={lien(p, 'sous-domaines/')}>Parcourir par sous-domaine</a></p>
 </Base>
 
-<script is:inline>
+<script is:inline define:vars={{ MOT_COURT }}>
   (function () {
     var form = document.getElementById('filtres');
     var q = document.getElementById('f-q');
@@ -86,8 +84,14 @@ const attrs = (i: (typeof idees)[number]) => ({
     var vide = document.getElementById('vide');
     var cartes = Array.prototype.slice.call(document.querySelectorAll('#liste > .carte'));
 
-    function normaliser(s) {
-      return String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[’']/g, "'").toLowerCase();
+    // Même découpage que mots() dans src/lib/labels.mjs : sans accents, minuscules, apostrophes et tirets séparent les mots.
+    function mots(s) {
+      return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+    }
+    // Un mot court (IA, TAL, FLE, app…) doit être un mot entier (ou son pluriel en -s) ; un mot plus long, le début d'un mot.
+    function trouve(index, m) {
+      return m.length <= MOT_COURT ? index.indexOf(' ' + m + ' ') !== -1 || index.indexOf(' ' + m + 's ') !== -1
+        : index.indexOf(' ' + m) !== -1;
     }
     function choisir(select, valeur) {
       for (var k = 0; k < select.options.length; k++) if (select.options[k].value === valeur) { select.value = valeur; return; }
@@ -103,14 +107,14 @@ const attrs = (i: (typeof idees)[number]) => ({
     startup.checked = params.get('startup') === '1';
 
     function appliquer(majAdresse) {
-      var mots = normaliser(q.value).split(/\s+/).filter(Boolean);
+      var cherches = mots(q.value);
       var n = 0;
       cartes.forEach(function (c) {
         var ok = (!sd.value || c.dataset.sd === sd.value)
           && (!statut.value || c.dataset.statut === statut.value)
           && (!tech.value || c.dataset.tech.split(' ').indexOf(tech.value) !== -1)
           && (!startup.checked || c.dataset.startup === '1')
-          && mots.every(function (m) { return c.dataset.texte.indexOf(m) !== -1; });
+          && cherches.every(function (m) { return trouve(c.dataset.texte, m); });
         c.hidden = !ok;
         if (ok) n++;
       });

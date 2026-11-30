@@ -42,3 +42,44 @@ export function normaliser(s) {
     .replace(/[’']/g, "'")
     .toLowerCase();
 }
+
+// Sigles courants et leur forme développée : chercher l'un trouve aussi l'autre.
+export const SIGLES = {
+  'ia': 'intelligence artificielle',
+  'tal': 'traitement automatique des langues',
+  'fle': 'francais langue etrangere',
+  'fos': 'francais sur objectif specifique',
+  'fou': 'francais sur objectif universitaire',
+};
+
+/** Découpe un texte en mots normalisés (sans accents, minuscules) ; apostrophes et tirets séparent les mots. */
+export function mots(s) {
+  return normaliser(s).split(/[^a-z0-9]+/).filter(Boolean);
+}
+
+/**
+ * Index de recherche d'une idée : ses mots, séparés et entourés d'espaces (« ␣mot1␣mot2␣ »),
+ * avec les libellés de technologie et de sous-domaine, et les sigles ↔ formes développées.
+ * La page catalogue compare chaque mot cherché à cet index (mot entier si court, début de mot sinon).
+ */
+export function indexRecherche(i) {
+  const champs = [i.titre, i.question, i.resume, i.methode, i.corpus, ...(i.motsCles ?? []), i.source?.titre, i.source?.auteur,
+    SOUS_DOMAINES[i.sousDomaine], ...(i.technologie ?? []).map((t) => TECH_TYPES[t.type])];
+  const liste = mots(champs.filter(Boolean).join(' \n '));
+  const suite = ` ${liste.join(' ')} `;
+  const ens = new Set(liste);
+  for (const [sigle, forme] of Object.entries(SIGLES)) {
+    if (suite.includes(` ${forme} `)) ens.add(sigle);
+    if (ens.has(sigle)) for (const m of forme.split(' ')) ens.add(m);
+  }
+  return ` ${[...ens].join(' ')} `;
+}
+
+/** Longueur jusqu'à laquelle un mot cherché doit correspondre à un mot entier (IA, TAL, FLE, app…). */
+export const MOT_COURT = 3;
+
+/** Même règle que le script du catalogue : vrai si chaque mot de la requête est trouvé dans l'index. */
+export function correspond(index, requete) {
+  return mots(requete).every((m) =>
+    m.length <= MOT_COURT ? index.includes(` ${m} `) || index.includes(` ${m}s `) : index.includes(` ${m}`));
+}

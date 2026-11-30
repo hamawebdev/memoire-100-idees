@@ -8,7 +8,7 @@ import { createServer } from 'node:http';
 import { join, resolve, dirname, extname } from 'node:path';
 import { pathToFileURL, fileURLToPath } from 'node:url';
 import { chromium } from 'playwright-core';
-import { normaliser, SOUS_DOMAINES } from '../src/lib/labels.mjs';
+import { normaliser, SOUS_DOMAINES, indexRecherche, correspond } from '../src/lib/labels.mjs';
 
 const racine = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const dist = resolve(process.argv[2] ?? join(racine, 'dist'));
@@ -41,7 +41,12 @@ const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 
 const serveur = createServer((req, res) => {
   let f = join(dist, decodeURIComponent(new URL(req.url, 'http://x').pathname));
   if (existsSync(f) && statSync(f).isDirectory()) f = join(f, 'index.html');
-  if (!f.startsWith(dist) || !existsSync(f)) { res.writeHead(404); return res.end('404'); }
+  if (!f.startsWith(dist) || !existsSync(f)) {
+    // Comme `astro preview` : une adresse inconnue reçoit 404.html, s'il existe.
+    const p404 = join(dist, '404.html');
+    res.writeHead(404, { 'content-type': types['.html'] });
+    return res.end(existsSync(p404) ? readFileSync(p404) : '404');
+  }
   res.writeHead(200, { 'content-type': types[extname(f)] ?? 'application/octet-stream' });
   res.end(readFileSync(f));
 });
@@ -114,9 +119,29 @@ async function essai(nom, base) {
   // Recherche insensible aux accents et à la casse : un mot accentué du premier titre, tapé sans accents en majuscules.
   const mot = idees.flatMap((i) => i.titre.split(/[^\p{L}]+/u)).find((m) => m.length > 5 && m !== normaliser(m)) ?? idees[0].motsCles[0];
   const saisie = normaliser(mot).toUpperCase();
-  const attenduRech = idees.filter((i) => normaliser([i.titre, i.question, i.resume, i.methode, i.corpus, ...i.motsCles, i.source?.titre, i.source?.auteur].filter(Boolean).join(' ')).includes(normaliser(mot))).length;
+  const attenduRech = idees.filter((i) => correspond(indexRecherche(i), mot)).length;
   await page.fill('#f-q', saisie);
   verifier(await visibles() === attenduRech && attenduRech > 0, t(`recherche « ${saisie} » (pour « ${mot} ») : ${await visibles()} au lieu de ${attenduRech}`));
+  // Sigles et mots courts : mot entier, pas un morceau d'un autre mot (« ia » dans « étudiants », « app » dans « apprenants »).
+  const motEntier = (i, re) => re.test(` ${normaliser([i.titre, i.question, i.resume, i.methode, i.corpus, ...i.motsCles, i.source?.titre, i.source?.auteur].filter(Boolean).join(' ')).replace(/[^a-z0-9]+/g, ' ')} `);
+    const attenduIA = idees.filter((i) => i.technologie.some((x) => x.type === 'ia') || motEntier(i, / (ia|intelligence artificielle) /)).length;
+  for (const q of ['IA', 'ia', 'l’IA', 'intelligence artificielle']) {
+    await page.fill('#f-q', q);
+    verifier(await visibles() === attenduIA, t(`recherche « ${q} » : ${await visibles()} au lieu de ${attenduIA} (idées IA)`));
+  }
+  const attenduApp = idees.filter((i) => motEntier(i, / apps? /)).length;
+  await page.fill('#f-q', 'app');
+  verifier(await visibles() === attenduApp, t(`recherche « app » : ${await visibles()} au lieu de ${attenduApp} (mot entier seulement)`));
+  for (const [q, f] of [['application', (i) => i.technologie.some((x) => x.type === 'application')], ['site web', (i) => i.technologie.some((x) => x.type === 'site-web')]]) {
+    await page.fill('#f-q', q);
+    const tags = await page.locator('#liste > .carte:visible').evaluateAll((cs) => cs.map((c) => c.dataset.tech));
+    verifier(tags.length >= idees.filter(f).length, t(`recherche « ${q} » : chaque idée étiquetée doit être trouvée`));
+  }
+  for (const [sd, libelle] of Object.entries(SOUS_DOMAINES)) {
+    await page.fill('#f-q', libelle);
+    const sds = await page.locator('#liste > .carte:visible').evaluateAll((cs) => cs.map((c) => c.dataset.sd));
+    verifier(sds.filter((x) => x === sd).length === attendu.sd(sd), t(`recherche du sous-domaine « ${libelle} » : ses idées doivent être trouvées`));
+  }
   await page.fill('#f-q', 'zzzqqqxyz');
   verifier(await visibles() === 0 && await page.locator('#vide').isVisible(), t('recherche sans résultat : message absent'));
   await page.fill('#f-q', '');
@@ -153,8 +178,27 @@ async function essai(nom, base) {
     verifier(!(await page.locator('main').innerText()).includes(existant.source.preuve) || existant.source.preuve.length < 5, t('la preuve ne doit pas s’afficher'));
   }
 
+  // Accueil : l'indication de recherche tient dans la case à 390 px.
+  await page.goto(base + 'index.html');
+  verifier(await page.locator('#q').evaluate((el) => {
+    const c = document.createElement('canvas').getContext('2d'); const st = getComputedStyle(el);
+    c.font = `${st.fontSize} ${st.fontFamily}`;
+    return c.measureText(el.placeholder).width <= el.clientWidth - parseFloat(st.paddingLeft) - parseFloat(st.paddingRight);
+  }), t('accueil : l’exemple de la case de recherche est coupé à 390 px'));
+
   // Sous-domaines, méthode, décisions.
   await page.goto(base + 'sous-domaines/index.html');
+  // Le séparateur « · » termine sa ligne, entouré d'espaces ; il ne commence jamais la ligne suivante.
+  const espaces = await page.locator('section.groupe .detail').evaluateAll((ps) => ps.every((p) => /\S\s+·\s+\S/.test(p.textContent)));
+  verifier(espaces, t('sous-domaines : espaces manquants autour de « · »'));
+  const pointEnDebut = await page.locator('section.groupe .detail').evaluateAll((ps) => ps.some((p) => {
+    const w = document.createTreeWalker(p, NodeFilter.SHOW_TEXT); let n;
+    while ((n = w.nextNode()) && !n.textContent.includes('·'));
+    const k = n.textContent.indexOf('·'); const r = document.createRange();
+    r.setStart(n, k); r.setEnd(n, k + 1);
+    return r.getBoundingClientRect().left - p.getBoundingClientRect().left < 2;
+  }));
+  verifier(!pointEnDebut, t('sous-domaines : « · » seul en début de ligne'));
   verifier(await page.locator('section.groupe').count() === Object.keys(SOUS_DOMAINES).length, t('sous-domaines : 9 sections'));
   verifier(await page.locator('section.groupe ol li').count() === N, t('sous-domaines : toutes les idées listées'));
   for (const pg of ['methode', 'decisions']) {
@@ -164,6 +208,19 @@ async function essai(nom, base) {
   }
 
   verifier(erreurs.length === 0, t(`erreurs dans la console : ${erreurs.join(' | ')}`));
+
+  // Adresse inconnue (serveur seulement) : page « introuvable » en français, dont les liens mènent au site.
+  if (base.startsWith('http')) {
+    const rep = await page.goto(base + 'idees/n-existe-pas/');
+    verifier(rep.status() === 404, t('adresse inconnue : statut 404 attendu'));
+    verifier(await page.locator('html').getAttribute('lang') === 'fr' && (await page.locator('h1').innerText()).includes('introuvable'), t('page 404 en français absente'));
+    const versCatalogue = page.getByRole('link', { name: 'Voir le catalogue des idées' });
+    if (await versCatalogue.count() === 1) {
+      await versCatalogue.click();
+      await page.waitForLoadState();
+      verifier(await visibles() === N, t(`page 404 : le lien vers le catalogue mène à ${page.url()}`));
+    } else verifier(false, t('page 404 : lien vers le catalogue absent'));
+  }
   await ctx.close();
 }
 
