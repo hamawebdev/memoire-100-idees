@@ -22,9 +22,9 @@
   "text": "Check: the site shows 100 distinct ideas, each with its subfield.",
   "kind": "requirement",
   "part": "site",
-  "owner": null,
-  "status": "open",
-  "evidence": null
+  "owner": "site",
+  "status": "built",
+  "evidence": "factory/reports/site.md (builder, seed data, fd29d1a)"
  },
  {
   "id": "R2",
@@ -94,63 +94,63 @@
   "text": "A website built using Astro that organises the 100 ideas.",
   "kind": "requirement",
   "part": "site",
-  "owner": null,
-  "status": "open",
-  "evidence": null
+  "owner": "site",
+  "status": "built",
+  "evidence": "factory/reports/site.md (builder, seed data, fd29d1a)"
  },
  {
   "id": "R6a",
   "text": "browse them by subfield",
   "kind": "requirement",
   "part": "site",
-  "owner": null,
-  "status": "open",
-  "evidence": null
+  "owner": "site",
+  "status": "built",
+  "evidence": "factory/reports/site.md (builder, seed data, fd29d1a)"
  },
  {
   "id": "R6b",
   "text": "browse by existing work versus new idea",
   "kind": "requirement",
   "part": "site",
-  "owner": null,
-  "status": "open",
-  "evidence": null
+  "owner": "site",
+  "status": "built",
+  "evidence": "factory/reports/site.md (builder, seed data, fd29d1a)"
  },
  {
   "id": "R6c",
   "text": "browse by AI / app / website involvement",
   "kind": "requirement",
   "part": "site",
-  "owner": null,
-  "status": "open",
-  "evidence": null
+  "owner": "site",
+  "status": "built",
+  "evidence": "factory/reports/site.md (builder, seed data, fd29d1a)"
  },
  {
   "id": "R6d",
   "text": "search them",
   "kind": "requirement",
   "part": "site",
-  "owner": null,
-  "status": "open",
-  "evidence": null
+  "owner": "site",
+  "status": "built",
+  "evidence": "factory/reports/site.md (builder, seed data, fd29d1a)"
  },
  {
   "id": "R6e",
   "text": "read each idea in full",
   "kind": "requirement",
   "part": "site",
-  "owner": null,
-  "status": "open",
-  "evidence": null
+  "owner": "site",
+  "status": "built",
+  "evidence": "factory/reports/site.md (builder, seed data, fd29d1a)"
  },
  {
   "id": "R6f",
   "text": "one small site for one reader: nothing to log in to and nothing to administer",
   "kind": "limit",
   "part": "site",
-  "owner": null,
-  "status": "open",
-  "evidence": null
+  "owner": "site",
+  "status": "built",
+  "evidence": "factory/reports/site.md (builder, seed data, fd29d1a)"
  },
  {
   "id": "R6g",
@@ -202,9 +202,9 @@
   "text": "The site itself is in French",
   "kind": "recommendation",
   "part": "site",
-  "owner": null,
-  "status": "open",
-  "evidence": null
+  "owner": "site",
+  "status": "built",
+  "evidence": "factory/reports/site.md (builder, seed data, fd29d1a)"
  },
  {
   "id": "REC4",
@@ -238,9 +238,9 @@
   "text": "Any open point is yours to settle; write each decision down with its reason where I can read it later.",
   "kind": "limit",
   "part": "lead+site",
-  "owner": null,
-  "status": "open",
-  "evidence": null
+  "owner": "site",
+  "status": "built",
+  "evidence": "factory/reports/site.md (builder, seed data, fd29d1a)"
  },
  {
   "id": "LIM2",

@@ -7,24 +7,25 @@ Agents: have WebSearch, WebFetch, SendMessage, Agent. WebFetch refused by DUMAS 
 ## Parts
 | part | agent | state | next step |
 |---|---|---|---|
-| site | site | building | spine then pages (factory/parts/site.md) |
-| run | run | building | RUN.md + tools (factory/parts/run.md) |
+| site | site | built fd29d1a; testing (test-site r1 on seed) | final rebuild after curation |
+| run | run | finished 336fea1 | — |
 | rech-dz-est | rech-dz-est | researching | factory/parts/research.md |
-| rech-dz-ouest | rech-dz-ouest | researching | " |
-| rech-maghreb | rech-maghreb | researching | " |
-| rech-france | rech-france | researching | " |
+| rech-dz-ouest | rech-dz-ouest | finished d76cdea (25 cand.) | — |
+| rech-maghreb | rech-maghreb | finished e262a68 (25 cand.) | — |
+| rech-france | rech-france | finished e3902f1 (23 cand.) | — |
 | rech-francophonie | rech-francophonie | researching | " |
 | cadre | rech-cadre | researching | factory/parts/cadre.md |
-| idees-a | idees-a | writing | factory/parts/idees.md |
-| idees-b | idees-b | writing | " |
+| idees-a | idees-a | finished d5f237b (40 cand.) | — |
+| idees-b | idees-b | finished 1fb5286 (37 cand.) | — |
 | curation | curateur | waiting on all research+ideas+cadre | |
 | verif-liens, test-contenu, test-site | — | waiting on curation | |
 
 ## Agents
 (name — id — role — status)
 - probe — a21804f42c58c3ebf — probe — finished
-- site — af737e2f1724870b1 — builder site — running
-- run — a7256db547cfae31c — builder run — running
+- site — af737e2f1724870b1 — builder site — finished fd29d1a
+- test-site — (see spawn) — tester site r1 — running
+- run — a7256db547cfae31c — builder run — finished
 - rech-dz-est — a2353545047b78b1c — research — running
 - rech-dz-ouest — a516d2b18b211d67a — research — running
 - rech-maghreb — a8e897a9408f1424b — research — running
