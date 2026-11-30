@@ -6,7 +6,7 @@
   "part": "curation",
   "owner": "curateur",
   "status": "built",
-  "evidence": "curation 4ee01d0: src/data/ideas.json, research/RAPPORT.md, factory/work/curation.md"
+  "evidence": "fixed by fix-contenu d743cc1; re-check round 2 pending"
  },
  {
   "id": "R1b",
@@ -15,7 +15,7 @@
   "part": "curation",
   "owner": "curateur",
   "status": "built",
-  "evidence": "curation 4ee01d0: src/data/ideas.json, research/RAPPORT.md, factory/work/curation.md"
+  "evidence": "fixed by fix-contenu d743cc1; re-check round 2 pending"
  },
  {
   "id": "R1c",
@@ -24,7 +24,7 @@
   "part": "site",
   "owner": "site",
   "status": "built",
-  "evidence": "factory/reports/site.md (builder, seed data, fd29d1a)"
+  "evidence": "fixed by fix-contenu d743cc1; re-check round 2 pending"
  },
  {
   "id": "R2",
@@ -41,8 +41,8 @@
   "kind": "requirement",
   "part": "research-report",
   "owner": "curateur",
-  "status": "built",
-  "evidence": "curation 4ee01d0: src/data/ideas.json, research/RAPPORT.md, factory/work/curation.md"
+  "status": "verified",
+  "evidence": "factory/findings/contenu-b-1.md (5b15925); re-check after content fixes"
  },
  {
   "id": "R3",
@@ -59,8 +59,8 @@
   "kind": "requirement",
   "part": "link-verification",
   "owner": null,
-  "status": "open",
-  "evidence": null
+  "status": "verified",
+  "evidence": "factory/findings/liens-a-1.md (35/35) + liens-b-1.md (34/34) on 5b15925; 9 via HAL API, 13 via DSpace 7 API + Chrome render; evidence factory/evidence/R3c/. Replaced ideas from fix-contenu to be re-verified."
  },
  {
   "id": "R4",
@@ -69,7 +69,7 @@
   "part": "cadre+curation",
   "owner": "curateur",
   "status": "built",
-  "evidence": "curation 4ee01d0: src/data/ideas.json, research/RAPPORT.md, factory/work/curation.md"
+  "evidence": "contenu-a-1 verified 1–50 (5b15925); 51–100 pending contenu-b"
  },
  {
   "id": "R4b",
@@ -78,7 +78,7 @@
   "part": "curation",
   "owner": "curateur",
   "status": "built",
-  "evidence": "curation 4ee01d0: src/data/ideas.json, research/RAPPORT.md, factory/work/curation.md"
+  "evidence": "fixed by fix-contenu d743cc1; re-check round 2 pending"
  },
  {
   "id": "R5",
@@ -87,7 +87,7 @@
   "part": "curation+site",
   "owner": "curateur",
   "status": "built",
-  "evidence": "curation 4ee01d0: src/data/ideas.json, research/RAPPORT.md, factory/work/curation.md"
+  "evidence": "fixed by fix-contenu d743cc1; re-check round 2 pending"
  },
  {
   "id": "R6",
@@ -167,8 +167,8 @@
   "kind": "recommendation",
   "part": "link-verification",
   "owner": null,
-  "status": "open",
-  "evidence": null
+  "status": "verified",
+  "evidence": "factory/findings/liens-a-1.md (35/35) + liens-b-1.md (34/34) on 5b15925; 9 via HAL API, 13 via DSpace 7 API + Chrome render; evidence factory/evidence/R3c/. Replaced ideas from fix-contenu to be re-verified."
  },
  {
   "id": "REC2",
@@ -177,7 +177,7 @@
   "part": "curation+site",
   "owner": "curateur",
   "status": "built",
-  "evidence": "curation 4ee01d0: src/data/ideas.json, research/RAPPORT.md, factory/work/curation.md"
+  "evidence": "contenu-a-1 verified 1–50 (5b15925); 51–100 pending contenu-b"
  },
  {
   "id": "REC3",
@@ -186,7 +186,7 @@
   "part": "curation",
   "owner": "curateur",
   "status": "built",
-  "evidence": "curation 4ee01d0: src/data/ideas.json, research/RAPPORT.md, factory/work/curation.md"
+  "evidence": "fixed by fix-contenu d743cc1; re-check round 2 pending"
  },
  {
   "id": "REC3b",
@@ -195,7 +195,7 @@
   "part": "curation",
   "owner": "curateur",
   "status": "built",
-  "evidence": "curation 4ee01d0: src/data/ideas.json, research/RAPPORT.md, factory/work/curation.md"
+  "evidence": "contenu-a-1 verified 1–50 (5b15925); 51–100 pending contenu-b"
  },
  {
   "id": "REC3c",
@@ -212,8 +212,8 @@
   "kind": "recommendation",
   "part": "curation",
   "owner": "curateur",
-  "status": "built",
-  "evidence": "curation 4ee01d0: src/data/ideas.json, research/RAPPORT.md, factory/work/curation.md"
+  "status": "verified",
+  "evidence": "factory/findings/contenu-b-1.md (5b15925); re-check after content fixes"
  },
  {
   "id": "REC4b",
@@ -221,8 +221,8 @@
   "kind": "recommendation",
   "part": "curation",
   "owner": "curateur",
-  "status": "built",
-  "evidence": "curation 4ee01d0: src/data/ideas.json, research/RAPPORT.md, factory/work/curation.md"
+  "status": "verified",
+  "evidence": "factory/findings/contenu-b-1.md (5b15925); re-check after content fixes"
  },
  {
   "id": "REC5",
@@ -230,8 +230,8 @@
   "kind": "recommendation",
   "part": "cadre+curation+site",
   "owner": "curateur",
-  "status": "built",
-  "evidence": "curation 4ee01d0: src/data/ideas.json, research/RAPPORT.md, factory/work/curation.md"
+  "status": "verified",
+  "evidence": "factory/findings/contenu-b-1.md (5b15925); re-check after content fixes"
  },
  {
   "id": "LIM1",

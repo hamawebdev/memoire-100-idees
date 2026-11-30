@@ -43,3 +43,6 @@ Agents: have WebSearch, WebFetch, SendMessage, Agent. WebFetch refused by DUMAS 
 - test-contenu-b — a459d77e4b474e4bf — tester content 51–100 + stats — running
 - test-final-site — (spawned) — last-pass site walk on c8cd64c — running
 - fix-site-1 — round 2 done bf45a87/c8cd64c (œ, startup search)
+- fix-contenu — a1695cf1628811efb — fixer data — finished d743cc1
+- verif-liens-a — done: 35/35 verified (liens-a-1.md, cdea1b1)
+- verif-liens-b — done: 34/34 verified (liens-b-1.md, 0b23b49)
