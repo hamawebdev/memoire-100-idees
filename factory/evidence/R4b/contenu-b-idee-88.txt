@@ -1,0 +1,75 @@
+Aller au contenu
+100
+idées de mémoire
+Master 2 · Sciences du langage · Français
+Accueil
+Les 100 idées
+Sous-domaines
+Méthode
+Décisions
+
+← Les 100 idées
+
+IDÉE N° 88
+
+Travail existant
+Phonétique et phonologie
+Application
+Site web
+Projet startup
+Perception et production des voyelles orales du français par des élèves algériens de troisième année primaire : étude acoustique et pistes de remédiation numérique
+
+PROBLÉMATIQUE
+
+Quelles voyelles orales du français (notamment /y/, /ø/, /œ/, /e/-/ɛ/) les élèves de troisième année primaire de Bordj Bou Arréridj perçoivent-ils et produisent-ils mal, et pourquoi au regard de la darija et de l'arabe standard ?
+
+SOUS-DOMAINE
+Phonétique et phonologie
+RÉSUMÉ
+En Algérie, le français commence en troisième année primaire chez des enfants dont les langues (darija, arabe standard, parfois tamazight) n'ont que trois timbres vocaliques de base. Le mémoire fait passer à des élèves un test de discrimination auditive de paires minimales et un test de production (dénomination d'images) ; les productions sont analysées sous Praat (formants F1, F2) et comparées à des locuteurs de référence. L'étudiant explique les confusions par le système vocalique des langues premières et propose une courte série d'exercices audio en ligne pour les enseignants. Il reprend le protocole d'une thèse sur les voyelles françaises chez des enfants tunisiens néo-apprenants.
+MÉTHODE
+Phonétique expérimentale : test de perception (discrimination AX) + test de production analysé acoustiquement sous Praat
+CORPUS OU TERRAIN
+30 élèves de troisième année primaire de deux écoles de Bordj Bou Arréridj (avec autorisation de la direction de l'éducation et des parents) ; 4 locuteurs de référence
+FAISABILITÉ EN UN SEMESTRE
+Les tests durent 10 minutes par élève ; Praat est gratuit. Les autorisations sont à demander dès le début du semestre.
+LANGUES EN JEU
+Français · Arabe algérien (darija) · Arabe standard
+IA, APPLICATION OU SITE WEB
+Application, outil d'analyse : Le logiciel Praat sert à mesurer les formants des voyelles produites.
+Site web, livrable du mémoire : Une courte série d'exercices audio de discrimination est mise en ligne pour les enseignants.
+PROJET STARTUP (« UN DIPLÔME – UNE STARTUP »)
+Les exercices audio de discrimination des voyelles peuvent devenir une ressource en ligne pour les enseignants et les parents d'élèves du primaire, avec un modèle économique de ressource éducative (arrêté 008 de 2025).
+MOTS-CLÉS
+voyelles orales
+perception
+production
+Praat
+école primaire
+Travail existant sur lequel s’appuyer
+TITRE
+Perception et production des voyelles orales françaises par des enfants tunisiens néo-apprenants du français
+AUTEUR
+Zeineb Ammar
+ÉTABLISSEMENT
+Université Sorbonne Paris Cité (France)
+ANNÉE
+2018
+TYPE DE TRAVAIL
+Thèse de doctorat
+LIEN
+Ouvrir le travail (nouvel onglet)
+https://theses.hal.science/tel-02149376v1
+Lien ouvert et vérifié le 30 novembre 2026.
+Angle resté ouvert
+
+La thèse étudie des enfants tunisiens ; le mémoire applique le protocole à des enfants algériens au moment exact où commence l'apprentissage du français, et ajoute une remédiation numérique simple.
+
+← N° 87
+Corriger la prononciation des voyelles antérieures arrondies du français chez des étudiants algériens : apport d'un retour visuel et d'une application de reconnaissance vocale
+N° 89 →
+Les erreurs de la transcription automatique face à la parole plurilingue algérienne : analyse phonétique des sorties de Whisper sur un corpus kabyle–darija–français
+
+Retour au catalogue
+
+Site personnel de consultation, sans compte ni administration. Les titres et problématiques sont rédigés pour une page de garde de mémoire.

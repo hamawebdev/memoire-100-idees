@@ -1,0 +1,3 @@
+# R4b (ideas 51-100) — commit 5b15925
+Steps: read each idea's corpus/faisabilité/langues; compared with research/cadre-algerien.md §5 and with the source it cites (Radio algérienne, 30 July 2026, saved here as contenu-b-radioalgerie-91421.html: « l'anglais … dès la 3e année primaire, tandis que le français sera enseigné à partir de la 4e année primaire », année 2026/2027).
+Seen: all corpora are reachable from BBA (online corpora, the university, schools of the wilaya, Sétif 70 km for n° 80, kabylophone communes of the north for 53/61/82/92) except n° 88 (contenu-b-idee-88.png): its field is 3e année primaire pupils, who in 2026-2027 receive no French teaching.

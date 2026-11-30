@@ -1,0 +1,4 @@
+# R5 — commit 5b15925
+Steps: read the « IA, application ou site web » block of all 100 idea pages; catalogue filter ?tech=aucune (contenu-b-catalogue-sans-tech.png: « 5 idée(s) »).
+Seen: 95/100 marked (IA 43, application 44, site web 45; no tech: 11, 35, 52, 82, 97). Each entry names type + role. Even discounting the 23 ideas whose only mark is "the corpus was collected on Facebook/TikTok/WhatsApp…" (2,4,6,12,13,15,18,21,22,23,24,32,34,37,38,46,48,50,51,59,62,79,93), 72 remain: a clear majority either way.
+Problems: n° 91 marks « Site web, objet d'étude » for a corpus of elicited oral recordings (contenu-b-idee-91.png); the same platform is typed differently from idea to idea (Facebook = Application in 5, 6, 15, 30, 48, 62, 69 but Site web in 13, 21, 23, 28, 34, 41, 43, 46, 47, 50, 51, 56, 67, 68, 98; Instagram, TikTok likewise).

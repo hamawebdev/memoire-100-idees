@@ -1,0 +1,3 @@
+# R4 (ideas 51-100) — commit 5b15925
+Steps: read each idea page; for each existant read the source block and « Angle resté ouvert »; searched the BBA DSpace API (dspace.univ-bba.dz/server/api/discover/search/objects) for the topics of the 50 ideas (Yennayer, emballage, odonymie, contes, néologismes, voyelles nasales, liaison, homophones, passé composé, genre grammatical, WhatsApp, TikTok, traduction automatique, harga, recettes, accent, prononciation, négation, métaphore).
+Seen: no defended BBA mémoire close to any of ideas 51-100; each of the 34 existants changes corpus/terrain/method relative to its source. Scope is a single-student semester mémoire in each case.

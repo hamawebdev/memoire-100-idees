@@ -1,0 +1,72 @@
+Aller au contenu
+100
+idées de mémoire
+Master 2 · Sciences du langage · Français
+Accueil
+Les 100 idées
+Sous-domaines
+Méthode
+Décisions
+
+← Les 100 idées
+
+IDÉE N° 91
+
+Travail existant
+Phonétique et phonologie
+Application
+Site web
+« Partagi, télécharjit, storya » : intégration phonétique et morphologique des emprunts français du numérique dans l'arabe algérien de Bordj Bou Arréridj
+
+PROBLÉMATIQUE
+
+Selon quelles règles phonologiques et morphologiques les emprunts français liés au numérique (téléphone, réseaux sociaux, jeux) s'intègrent-ils dans l'arabe algérien des jeunes de BBA, et l'intégration varie-t-elle avec l'âge et le niveau de français ?
+
+SOUS-DOMAINE
+Phonétique et phonologie
+RÉSUMÉ
+Moumni (Biskra, 2019) a décrit l'intégration phonologique et morphologique des emprunts au français dans l'arabe dialectal des Ziban. Le sujet proposé se concentre sur une couche lexicale récente, le vocabulaire du numérique, et sur une autre région, les Hauts-Plateaux. L'étudiant enregistre des locuteurs de deux tranches d'âge à qui il fait produire, en situation guidée (images, mini-scénarios), une soixantaine d'emprunts. Il analyse sous Praat la réalisation des voyelles nasales, du /p/ et du /v/ et des groupes consonantiques, puis la morphologie verbale arabe appliquée aux bases françaises. Le travail mesure l'intégration en cours d'un lexique en pleine expansion.
+MÉTHODE
+Phonétique acoustique (Praat) et morphologie de l'emprunt (adaptation des schèmes verbaux et nominaux) sur enregistrements élicités ; comparaison de deux groupes d'âge
+CORPUS OU TERRAIN
+20 locuteurs de BBA (10 de 15-25 ans, 10 de 40-60 ans), 60 items d'emprunts numériques élicités par images, soit environ 1 200 occurrences
+FAISABILITÉ EN UN SEMESTRE
+L'enregistrement par smartphone dure 20 minutes par locuteur, et Praat est gratuit. L'analyse ciblée de quelques traits tient en un semestre.
+LANGUES EN JEU
+Français · Arabe algérien (darija)
+IA, APPLICATION OU SITE WEB
+Application, outil d'analyse : Le logiciel Praat sert à l'analyse acoustique des réalisations.
+Site web, objet d'étude : Le lexique étudié est celui des réseaux sociaux et du web.
+MOTS-CLÉS
+emprunt
+intégration phonologique
+darija
+numérique
+Praat
+Travail existant sur lequel s’appuyer
+TITRE
+Intégration phonologique et morphologique des emprunts au français en arabe dialectal algérien (région des Ziban)
+AUTEUR
+Yaâkoub Moumni
+ÉTABLISSEMENT
+Université Mohamed Khider de Biskra (Algérie)
+ANNÉE
+2019
+TYPE DE TRAVAIL
+Thèse de doctorat
+LIEN
+Ouvrir le travail (nouvel onglet)
+https://archives.univ-biskra.dz/handle/123456789/23378
+Lien ouvert et vérifié le 30 novembre 2026.
+Angle resté ouvert
+
+La thèse décrit les emprunts installés de longue date dans la région des Ziban. Les emprunts récents du numérique, la région de BBA, la comparaison entre générations et la mesure acoustique des réalisations restent à faire.
+
+← N° 90
+Voix humaine ou voix de synthèse ? Effets sur la compréhension orale de documents en français chez des étudiants algériens
+N° 92 →
+Pour un atlas sonore en ligne des parlers de la wilaya de Bordj Bou Arréridj : traits phonétiques du contact arabe/berbère et emprunts au français
+
+Retour au catalogue
+
+Site personnel de consultation, sans compte ni administration. Les titres et problématiques sont rédigés pour une page de garde de mémoire.

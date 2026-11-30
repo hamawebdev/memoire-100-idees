@@ -1,0 +1,3 @@
+# R2c — commit 5b15925
+Steps: opened /methode/ (contenu-b-methode-1280.png, contenu-b-methode.txt).
+Seen: « Pays et sources couverts » table: kinds of source (dépôts institutionnels, catalogue national des thèses, HAL/TEL, DUMAS, theses.fr, MatheO, DIAL, Papyrus, CorpusUL, archive UNIGE, DICAMES) per country (Algérie Est / Centre-Ouest-Sud, Maroc, Tunisie-Liban-Mauritanie, France, Belgique, Canada-Québec, Suisse, Cameroun), notices seen and works confirmed, plus what could not be consulted. Statistics in §6 match my own count of the site (69/31, 95 tech, IA 43/app 44/web 45, roles 80/31/11, countries 45/8/6/5/3/1/1, types 42/22/5).
