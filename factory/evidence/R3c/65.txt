@@ -1,0 +1,19 @@
+R3c evidence, idea 65 (ideas.json @5b15925), checked 2026-11-30 by verif-liens-b
+site source: titre='Prétraitement automatique des textes écrits dialecte algérien'
+  auteur='Khazene, Mabrouka ; Smahi, Hadje' institution='Université Kasdi Merbah de Ouargla' annee=2024 type=memoire-master
+  url=https://dspace.univ-ouargla.dz/jspui/handle/123456789/36804
+plain fetch (curl -sL, browser UA): 65 200 text/html 16584 https://dspace.univ-ouargla.dz/jspui/handle/123456789/36804  [code size final-url]
+--- what the page served (metadata extracted from HTML):
+<title>: DSpace at Kasdi Merbah University Ouargla: Prétraitement automatique des textes écrits dialecte Algérien
+DC.creator: KHAZENE, Mabrouka,
+DC.creator: SMAHI r, Hadje
+DCTERMS.issued: 2024
+DC.publisher: KASDI MERBAH UNIVERSITY OUARGLA
+DC.title: Prétraitement automatique des textes écrits dialecte Algérien
+DC.type: Thesis
+citation_dissertation_institution: KASDI MERBAH UNIVERSITY OUARGLA
+citation_title: Prétraitement automatique des textes écrits dialecte Algérien
+citation_author: KHAZENE, Mabrouka,
+citation_author: SMAHI r, Hadje
+citation_date: 2024
+citation_abstract_html_url: https://dspace.univ-ouargla.dz/jspui/handle/123456789/36804

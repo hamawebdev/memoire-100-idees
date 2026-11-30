@@ -1,0 +1,18 @@
+R3c evidence, idea 75 (ideas.json @5b15925), checked 2026-11-30 by verif-liens-b
+site source: titre="A critical study of ChatGPT's potential to support (novice) language teachers in the Wallonia-Brussels Federation"
+  auteur='Konstantina Kokkinis' institution='Université de Liège (ULiège), Master en langues et lettres modernes, finalité didactique' annee=2025 type=memoire-master
+  url=https://matheo.uliege.be/handle/2268.2/23094
+plain fetch (curl -sL, browser UA): 75 200 text/html 57209 https://matheo.uliege.be/handle/2268.2/23094  [code size final-url]
+--- what the page served (metadata extracted from HTML):
+<title>: MatheO: Kokkinis, Konstantina - A critical study of ChatGPT's potential to support (novice) language teachers in the Wallonia-Brussels Federation
+DC.creator: Kokkinis, Konstantina; Université de Liège > Master lang. & lettres mod, or. gén., fin. did.
+DCTERMS.issued: 2025-06-15T22:00:00Z
+DCTERMS.issued: 2025-06-24T22:00:00Z
+DC.publisher: Université de Liège, Liège, Belgique
+DC.title: A critical study of ChatGPT's potential to support (novice) language teachers in the Wallonia-Brussels Federation
+DC.title: Une étude critique du potentiel de ChatGPT à soutenir les professeur(e)s de langues (novices) en Fédération Wallonie-Bruxelles
+citation_title: A critical study of ChatGPT's potential to support (novice) language teachers in the Wallonia-Brussels Federation
+citation_date: 2025-06-15T22:00:00Z
+citation_publisher: Université de Liège, Liège, Belgique
+citation_abstract_html_url: https://matheo.uliege.be/handle/2268.2/23094
+citation_authors: Kokkinis, Konstantina; Université de Liège > Master lang. & lettres mod, or. gén., fin. did.

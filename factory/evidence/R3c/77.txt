@@ -1,0 +1,17 @@
+R3c evidence, idea 77 (ideas.json @5b15925), checked 2026-11-30 by verif-liens-b
+site source: titre='La simplification des textes littéraires en FLE à l’ère de l’IA : de l’édition en Français Facile aux versions simplifiées générées par ChatGPT. Une étude comparative à propos de l’œuvre d’Émile Zola, Au Bonheur des Dames'
+  auteur='Hanh Nguyen' institution='UCLouvain (Université catholique de Louvain), Master en langues et lettres françaises et romanes, orientation FLE' annee=2026 type=memoire-master
+  url=https://thesis.dial.uclouvain.be/handle/2078.2/50495
+plain fetch (curl -sL, browser UA): 77 200 text/html 385586 https://thesis.dial.uclouvain.be/entities/masterthesis/6866431e-ce54-4360-a5fc-1fb1151b3f41  [code size final-url]
+--- what the page served (metadata extracted from HTML):
+<title>: LA SIMPLIFICATION DES TEXTES LITTÉRAIRES EN FLE À L’ÈRE DE L’IA : DE L’ÉDITION EN FRANÇAIS FACILE AUX VERSIONS SIMPLIFIÉES GÉNÉRÉES PAR CHATGPT. UNE ÉTUDE COMPARATIVE À PROPOS DE L’ŒUVRE D’ÉMILE ZOLA, AU BONHEUR DES DAMES
+citation_title: LA SIMPLIFICATION DES TEXTES LITTÉRAIRES EN FLE À L’ÈRE DE L’IA : DE L’ÉDITION EN FRANÇAIS FACILE AUX VERSIONS SIMPLIFIÉES GÉNÉRÉES PAR CHATGPT. UNE ÉTUDE COMPARATIVE À PROPOS DE L’ŒUVRE D’ÉMILE ZOLA, AU BONHEUR DES DAMES
+citation_author: Nguyen, Hanh
+citation_publication_date: 2026
+citation_abstract_html_url: https://hdl.handle.net/2078.2/50495
+--- note: these repositories reject Chrome's default *HeadlessChrome* user agent (Laval: 'Request Rejected'; UCLouvain: 'The URL you requested has been blocked'); with a normal desktop Chrome UA the same link opens the record named above (title shown in tab). curl with browser UA: 200, same record.
+--- site walk (instance liensb1 @5b15925, Chrome): catalogue /idees/index.html -> click card -> http://127.0.0.1:46357/idees/77/index.html
+  a.lien-source count=1 href=https://thesis.dial.uclouvain.be/handle/2078.2/50495 target=_blank text='Ouvrir le travail (nouvel onglet)'
+  source block on page: Travail existant sur lequel s’appuyer TITRE La simplification des textes littéraires en FLE à l’ère de l’IA : de l’édition en Français Facile aux versions simplifiées générées par ChatGPT. Une étude comparative à propos de l’œuvre d’Émile Zola, Au Bonheur des Dames AUTEUR Hanh Nguyen ÉTABLISSEMENT U
+  click -> new tab https://thesis.dial.uclouvain.be/handle/2078.2/50495 | tab title: The URL you requested has been blocked | idea page still open: True
+  screenshot: factory/evidence/R3c/site/77-idee.png

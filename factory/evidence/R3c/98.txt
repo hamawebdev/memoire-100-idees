@@ -1,0 +1,19 @@
+R3c evidence, idea 98 (ideas.json @5b15925), checked 2026-11-30 by verif-liens-b
+site source: titre='Syntaxe des titres journalistiques. Cas du quotidien algérien francophone « Liberté » (2021-2022)'
+  auteur='Leyla Boukadir, Aicha Baba' institution='Université Kasdi Merbah Ouargla, département de lettres et langue française' annee=2022 type=memoire-master
+  url=https://dspace.univ-ouargla.dz/jspui/handle/123456789/32465
+plain fetch (curl -sL, browser UA): 98 200 text/html 16102 https://dspace.univ-ouargla.dz/jspui/handle/123456789/32465  [code size final-url]
+--- what the page served (metadata extracted from HTML):
+<title>: DSpace at Kasdi Merbah University Ouargla: Syntaxe des titres journalistiques. Cas du quotidien algérien francophone
+DC.creator: Boukadir, Leyla
+DC.creator: Baba, Aicha
+DCTERMS.issued: 2022
+DC.publisher: Kasdi Merbah Ouargla University
+DC.title: Syntaxe des titres journalistiques. Cas du quotidien algérien francophone
+DC.type: Thesis
+citation_dissertation_institution: Kasdi Merbah Ouargla University
+citation_title: Syntaxe des titres journalistiques. Cas du quotidien algérien francophone
+citation_author: Boukadir, Leyla
+citation_author: Baba, Aicha
+citation_date: 2022
+citation_abstract_html_url: https://dspace.univ-ouargla.dz/jspui/handle/123456789/32465

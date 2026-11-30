@@ -1,0 +1,12 @@
+R3c evidence, idea 74 (ideas.json @5b15925), checked 2026-11-30 by verif-liens-b
+site source: titre="L'impact du recours à l'intelligence artificielle sur la compétence rédactionnelle. Cas des étudiants de 1ère année au département du français, université de BBA"
+  auteur='Chahd Chougui, Ikram Mouhoubi, Souad Saadaoui' institution='Université Mohamed El Bachir El Ibrahimi de Bordj Bou Arréridj' annee=2025 type=memoire-master
+  url=https://dspace.univ-bba.dz/items/f4403f45-39dc-4a8b-bd0a-452ed4ad07cc
+plain fetch (curl -sL, browser UA): 74 200 text/html 447667 https://dspace.univ-bba.dz/items/f4403f45-39dc-4a8b-bd0a-452ed4ad07cc  [code size final-url]
+--- what the page served (metadata extracted from HTML):
+<title>: L’impact du recours à l’intelligence artificielle sur la compétence rédactionnelle.  Cas des étudiants de 1ère année au département du français, université de BBA
+citation_title: L’impact du recours à l’intelligence artificielle sur la compétence rédactionnelle. Cas des étudiants de 1ère année au département du français, université de BBA
+citation_author: CHAHD CHOUGUI IKRAM MOUHOUBI SAADAOUI SOUAD
+citation_publication_date: 2025
+citation_abstract_html_url: https://dspace.univ-bba.dz/handle/123456789/782
+citation_dissertation_institution: جامعة محمد البشير الابراهمي برج يوعريريج

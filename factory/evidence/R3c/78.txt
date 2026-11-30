@@ -1,0 +1,14 @@
+R3c evidence, idea 78 (ideas.json @5b15925), checked 2026-11-30 by verif-liens-b
+site source: titre="L'influence des applications mobiles Duolingo et Babbel sur la maîtrise du français langue étrangère (FLE) chez les étudiants en licence 3eme de l'université de BBA"
+  auteur='Noureddine Benaissa, Oussama Hammouche, Mohamed Yanis Messagier' institution='Université Mohamed El Bachir El Ibrahimi de Bordj Bou Arréridj' annee=2025 type=memoire-master
+  url=https://dspace.univ-bba.dz/items/cd904b3f-771d-450d-a0cb-b93a3ea8c1d8
+plain fetch (curl -sL, browser UA): 78 200 text/html 445288 https://dspace.univ-bba.dz/items/cd904b3f-771d-450d-a0cb-b93a3ea8c1d8  [code size final-url]
+--- what the page served (metadata extracted from HTML):
+<title>: L'influence des applications mobiles Duolingo et Babbel sur la maîtrise du français langue étrangère (FLE) chez les étudiants en licence 3eme de l'université de BBA
+citation_title: L'influence des applications mobiles Duolingo et Babbel sur la maîtrise du français langue étrangère (FLE) chez les étudiants en licence 3eme de l'université de BBA
+citation_author: Benaissa Noureddine
+citation_author: -Hammouche Oussama
+citation_author: -Messagier Mohamed Yanis
+citation_publication_date: 2025
+citation_abstract_html_url: https://dspace.univ-bba.dz/handle/123456789/807
+citation_dissertation_institution: جامعة محمد البشير الابراهمي برج يوعريريج

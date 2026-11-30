@@ -1,0 +1,12 @@
+R3c evidence, idea 80 (ideas.json @5b15925), checked 2026-11-30 by verif-liens-b
+site source: titre="Le E-Learning au service du FOS et de l'enseignement : Cas du Français Médical"
+  auteur='Meriyem Addad' institution='Université Sidi Mohamed Ben Abdellah, Faculté des Sciences Dhar El Mahraz, Fès' annee=2021 type=these
+  url=https://toubkal.imist.ma/handle/123456789/15008
+plain fetch (curl -sL, browser UA): 80 200 text/html 495059 https://toubkal.imist.ma/items/82fb44c7-3886-4f9f-a7c7-7d57e84f6743  [code size final-url]
+--- what the page served (metadata extracted from HTML):
+<title>: Le E-Learning au service du FOS et de l’enseignement : Cas du Français Médical
+citation_title: Le E-Learning au service du FOS et de l’enseignement : Cas du Français Médical
+citation_author: Addad Meriyem
+citation_publication_date: 2021
+citation_abstract_html_url: https://toubkal.imist.ma/handle/123456789/15008
+citation_publisher: Université Sidi Mohamed Ben Abdellah, Faculté des Sciences - Dhar El Mahraz -, Fès

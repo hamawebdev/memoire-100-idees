@@ -1,0 +1,40 @@
+R3c evidence, idea 86 (ideas.json @5b15925), checked 2026-11-30 by verif-liens-b
+site source: titre='Proximité rythmique entre apprenants et natifs du français : évaluation d’une métrique basée sur le CEFC'
+  auteur='Sylvain Coulange' institution='Université Grenoble Alpes' annee=2019 type=memoire-master
+  url=https://dumas.ccsd.cnrs.fr/dumas-03170291v1
+plain fetch (curl -sL, browser UA): 86 200 text/html 12590 https://dumas.ccsd.cnrs.fr/dumas-03170291v1 (Anubis page "Making sure you're not a bot!")  [code size final-url]
+--- what the page served (metadata extracted from HTML):
+<title>: Making sure you're not a bot!
+--- HAL API: https://api.archives-ouvertes.fr/search/?q=halId_s:dumas-03170291
+  title_s: ['Proximité rythmique entre apprenants et natifs du français : évaluation d’une métrique basée sur le CEFC']
+  authFullName_s: ['Sylvain Coulange']
+  structName_s: ['Université Grenoble Alpes - UFR Langage, lettres et arts du spectacle, information et communication - Dpt Sciences du langage et français langue étrangère', 'Université Grenoble Alpes [2016-2019]']
+  producedDateY_i: 2019
+  defenseDateY_i: 2019
+  docType_s: MEM
+  uri_s: https://dumas.ccsd.cnrs.fr/dumas-03170291v1
+--- opened in headless Chrome with a normal desktop Chrome user agent (Anubis challenge passed), 15 s wait; first lines:
+  url: https://dumas.ccsd.cnrs.fr/dumas-03170291v1
+  title: Proximité rythmique entre apprenants et natifs du français : évaluation d’une métrique basée sur le CEFC - DUMAS - Dépôt Universitaire de Mémoires Après Soutenance
+  Recherche
+  Accéder directement au contenu
+  Pied de page
+  Documentation
+  FR
+  Se connecter
+  Portail HAL dumas
+  Recherche
+  Déposer
+  Accueil
+  Derniers dépôts
+  Collections
+  Consulter
+  Ressources
+  Mémoires Année : 2019
+  Proximité rythmique entre apprenants et natifs du français : évaluation d’une métrique basée sur le CEFC
+  Sylvain Coulange (1)
+  Afficher plus de détails
+  1 UGA UFR LLASIC SLFLE - Université Grenoble Alpes - UFR Langage, lettres et arts du spectacle, information et communication - Dpt Sciences du langage et français langue étrangère
+  Résumé
+  fr
+  Le présent mémoire de recherche s'intéresse à la place du rythme dans l'accent étranger, et à sa modélisation informatique. Nous avons proposé de modéliser le rythme du français dans sa globalité et dans sa variation, grâce au Corpus pour

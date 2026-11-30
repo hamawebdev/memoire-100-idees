@@ -1,0 +1,17 @@
+R3c evidence, idea 54 (ideas.json @5b15925), checked 2026-11-30 by verif-liens-b
+site source: titre='La néologie journalistique, analyse des néologismes de la presse écrite francophone : le cas du quotidien El Watan'
+  auteur='Faïza Benabid' institution='Université Mohamed Khider de Biskra' annee=2022 type=these
+  url=https://archives.univ-biskra.dz/handle/123456789/29172
+plain fetch (curl -sL, browser UA): 54 200 text/html 17167 https://archives.univ-biskra.dz/handle/123456789/29172  [code size final-url]
+--- what the page served (metadata extracted from HTML):
+<title>: DSpace- Biskra University: La néologie journalistique, analyse des néologismes de la presse écrite francophone : le cas du quotidien El Watan
+DC.creator: BENABID_Faïza
+DCTERMS.issued: 2022-06
+DC.publisher: Université Mohamed Khider-Biskra
+DC.title: La néologie journalistique, analyse des néologismes de la presse écrite francophone : le cas du quotidien El Watan
+DC.type: Thesis
+citation_dissertation_institution: Université Mohamed Khider-Biskra
+citation_title: La néologie journalistique, analyse des néologismes de la presse écrite francophone : le cas du quotidien El Watan
+citation_author: BENABID_Faïza
+citation_date: 2022-06
+citation_abstract_html_url: https://archives.univ-biskra.dz/handle/123456789/29172

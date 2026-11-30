@@ -1,0 +1,20 @@
+R3c evidence, idea 91 (ideas.json @5b15925), checked 2026-11-30 by verif-liens-b
+site source: titre='Intégration phonologique et morphologique des emprunts au français en arabe dialectal algérien (région des Ziban)'
+  auteur='Yaâkoub Moumni' institution='Université Mohamed Khider de Biskra' annee=2019 type=these
+  url=https://archives.univ-biskra.dz/handle/123456789/23378
+plain fetch (curl -sL, browser UA): 91 200 text/html 17717 https://archives.univ-biskra.dz/handle/123456789/23378  [code size final-url]
+--- what the page served (metadata extracted from HTML):
+<title>: DSpace- Biskra University: : INTEGRATION PHONOLOGIQUE ET MORPHOLOGIQUE DES EMPRUNTS AU FRANÇAIS EN ARABE DIALECTAL ALGERIEN (région des Ziban)
+DC.creator: Yaâkoub, MOUMNI
+DCTERMS.issued: 2019
+DC.title: : INTEGRATION PHONOLOGIQUE ET MORPHOLOGIQUE DES EMPRUNTS AU FRANÇAIS EN ARABE DIALECTAL ALGERIEN (région des Ziban)
+DC.type: Thesis
+citation_title: : INTEGRATION PHONOLOGIQUE ET MORPHOLOGIQUE DES EMPRUNTS AU FRANÇAIS EN ARABE DIALECTAL ALGERIEN (région des Ziban)
+citation_author: Yaâkoub, MOUMNI
+citation_date: 2019
+citation_abstract_html_url: https://archives.univ-biskra.dz/handle/123456789/23378
+--- site walk (instance liensb1 @5b15925, Chrome): catalogue /idees/index.html -> click card -> http://127.0.0.1:46357/idees/91/index.html
+  a.lien-source count=1 href=https://archives.univ-biskra.dz/handle/123456789/23378 target=_blank text='Ouvrir le travail (nouvel onglet)'
+  source block on page: Travail existant sur lequel s’appuyer TITRE Intégration phonologique et morphologique des emprunts au français en arabe dialectal algérien (région des Ziban) AUTEUR Yaâkoub Moumni ÉTABLISSEMENT Université Mohamed Khider de Biskra (Algérie) ANNÉE 2019 TYPE DE TRAVAIL Thèse de doctorat LIEN Ouvrir le 
+  click -> new tab https://archives.univ-biskra.dz/handle/123456789/23378 | tab title: DSpace- Biskra University: : INTEGRATION PHONOLOGIQUE ET MORPHOLOGIQUE DES EMPRUNTS AU FRANÇAIS EN ARABE DIALECTAL ALGERIEN (région des Ziban) | idea page still open: True
+  screenshot: factory/evidence/R3c/site/91-idee.png

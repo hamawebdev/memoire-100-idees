@@ -1,0 +1,17 @@
+R3c evidence, idea 89 (ideas.json @5b15925), checked 2026-11-30 by verif-liens-b
+site source: titre='Code-Switching Tamazight- Arabe- Français en Reconnaissance Vocale'
+  auteur='Titouh, Hillal' institution='Université Akli Mohand Oulhadj de Bouira' annee=2025 type=memoire-master
+  url=http://dspace.univ-bouira.dz:8080/jspui/handle/123456789/19069
+plain fetch (curl -sL, browser UA): 89 200 text/html 18774 http://dspace.univ-bouira.dz:8080/jspui/handle/123456789/19069  [code size final-url]
+--- what the page served (metadata extracted from HTML):
+<title>: Bouira University Digital Space: Code-Switching Tamazight- Arabe- Français en  Reconnaissance Vocale
+DC.creator: TiTOUH, Hillal
+DCTERMS.issued: 2025
+DC.publisher: AKLI MOHAND OULHADJ UNIVERSITY - BOUIRA
+DC.title: Code-Switching Tamazight- Arabe- Français en Reconnaissance Vocale
+DC.type: Thesis
+citation_dissertation_institution: AKLI MOHAND OULHADJ UNIVERSITY - BOUIRA
+citation_title: Code-Switching Tamazight- Arabe- Français en Reconnaissance Vocale
+citation_author: TiTOUH, Hillal
+citation_date: 2025
+citation_abstract_html_url: http://dspace.univ-bouira.dz:8080/jspui/handle/123456789/19069

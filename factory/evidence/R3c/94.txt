@@ -1,0 +1,13 @@
+R3c evidence, idea 94 (ideas.json @5b15925), checked 2026-11-30 by verif-liens-b
+site source: titre="L'émergence de l'oralité dans les commentaires publiés sur TikTok. Étude quantitative et qualitative"
+  auteur='Djerdi, Nour El Kouloub ; Chenika, Inesse' institution='Université Abou Bekr Belkaïd de Tlemcen' annee=2024 type=memoire-master
+  url=https://dspace.univ-tlemcen.dz/handle/112/21504
+plain fetch (curl -sL, browser UA): 94 200 text/html 369555 https://dspace.univ-tlemcen.dz/items/fb1cf356-0995-497a-89e2-e41995013499  [code size final-url]
+--- what the page served (metadata extracted from HTML):
+<title>: L’émergence de l’oralité dans les commentaires publiés sur TikTok. Etude quantitative et qualitative
+citation_title: L’émergence de l’oralité dans les commentaires publiés sur TikTok. Etude quantitative et qualitative
+citation_author: Djerdi, Nour El Kouloub
+citation_author: Chenika, Inesse
+citation_publication_date: 2024-01-21
+citation_abstract_html_url: https://dspace.univ-tlemcen.dz/handle/112/21504
+citation_dissertation_institution: University of Tlemcen

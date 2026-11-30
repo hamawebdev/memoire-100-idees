@@ -1,0 +1,12 @@
+R3c evidence, idea 62 (ideas.json @5b15925), checked 2026-11-30 by verif-liens-b
+site source: titre="Figement et défigement linguistiques : Cas de l'arabe marocain dans les médias et le multimédia. Approche linguistico-pragmatique"
+  auteur='Hassan Chbani' institution='Université Sidi Mohamed Ben Abdellah, Faculté des Lettres et des Sciences Humaines Dhar El Mahraz, Fès' annee=2023 type=these
+  url=https://toubkal.imist.ma/handle/123456789/37864
+plain fetch (curl -sL, browser UA): 62 200 text/html 492967 https://toubkal.imist.ma/items/8da23a96-aada-4ab3-8547-8d34a6623b8d  [code size final-url]
+--- what the page served (metadata extracted from HTML):
+<title>: Figement et défigement linguistiques : Cas de l’arabe marocain dans les médias et le multimédia. Approche linguistico-pragmatique
+citation_title: Figement et défigement linguistiques : Cas de l’arabe marocain dans les médias et le multimédia. Approche linguistico-pragmatique
+citation_author: Hassan CHBANI
+citation_publication_date: 2023
+citation_abstract_html_url: https://toubkal.imist.ma/handle/123456789/37864
+citation_publisher: Faculté des Lettres et des Sciences Humaines - Dhar El Mahraz - Fès

@@ -1,0 +1,45 @@
+R3c evidence, idea 64 (ideas.json @5b15925), checked 2026-11-30 by verif-liens-b
+site source: titre='Traduction des documents arabes par les transformes'
+  auteur='Ilhem Metaai, Hadjer Yahiaoui' institution="Université Mohamed El Bachir El Ibrahimi de Bordj Bou Arréridj, département d'informatique" annee=2025 type=memoire-master
+  url=https://dspace.univ-bba.dz/items/06404c4e-b244-4487-92cc-fe4b352a54c6
+plain fetch (curl -sL, browser UA): 64 200 text/html 446434 https://dspace.univ-bba.dz/items/06404c4e-b244-4487-92cc-fe4b352a54c6 (first attempt: curl exit 6 could not resolve host; second attempt minutes later OK)  [code size final-url]
+--- what the page served (metadata extracted from HTML):
+<title>: Traduction des documents arabes  par les transformes
+citation_title: Traduction des documents arabes par les transformes
+citation_author: metaai ilhem Yahiaoui hadjer
+citation_author: Yahiaoui hadjer
+citation_publication_date: 2025
+citation_abstract_html_url: https://dspace.univ-bba.dz/handle/123456789/1027
+citation_dissertation_institution: university of bordj bou arreridj
+--- DSpace 7 REST API: https://dspace.univ-bba.dz/server/api/core/items/06404c4e-b244-4487-92cc-fe4b352a54c6
+  dc.contributor.author: metaai ilhem Yahiaoui hadjer | Yahiaoui hadjer
+  dc.date.issued: 2025
+  dc.identifier.uri: https://dspace.univ-bba.dz/handle/123456789/1027
+  dc.publisher: university of bordj bou arreridj
+  dc.title: Traduction des documents arabes par les transformes
+  dc.type: Thesis
+--- opened in headless Chrome with a normal desktop Chrome user agent (Anubis challenge passed), 15 s wait; first lines:
+  url: https://dspace.univ-bba.dz/items/06404c4e-b244-4487-92cc-fe4b352a54c6
+  title: Traduction des documents arabes par les transformes
+  Skip to main content
+  Communautés et collections
+  Tout DSpace
+  Statistiques
+  Se connecter
+  Accueil
+  Faculté des mathématiques et de l'informatique
+  Master Informatique
+  Traduction des documents arabes par les transformes
+  Traduction des documents arabes par les transformes
+  Fichiers
+  belazzoug_memoire.pdf (1.23 MB)
+  Date
+  2025
+  Auteurs
+  metaai ilhem Yahiaoui hadjer
+  Yahiaoui hadjer
+  Éditeur
+  university of bordj bou arreridj
+  Résumé
+  In recent years, the field of machine translation has seen a remarkable development
+  thanks to the rapid advancement of artificial intelligence (AI) technologies, especially with

@@ -1,0 +1,31 @@
+R3c evidence, idea 92 (ideas.json @5b15925), checked 2026-11-30 by verif-liens-b
+site source: titre='Le parler de Jijel. Approche lexico-morphophonétique'
+  auteur='Abdelkader Kimouche' institution='Université Mohamed Lamine Debaghine Sétif 2' annee=2026 type=these
+  url=https://dspace.univ-setif2.dz/items/0885833a-ad95-48de-b929-93ba737b5ac0
+plain fetch (curl -sL, browser UA): 92 200 text/html 1113 https://dspace.univ-setif2.dz/items/0885833a-ad95-48de-b929-93ba737b5ac0  [code size final-url]
+--- what the page served (metadata extracted from HTML):
+<title>: DSpace
+--- DSpace 7 REST API: https://dspace.univ-setif2.dz/server/api/core/items/0885833a-ad95-48de-b929-93ba737b5ac0
+  dc.contributor.author: Kimouche Abdelkader
+  dc.date.issued: 2026
+  dc.identifier.uri: https://dspace.univ-setif2.dz/handle/123456789/3105
+  dc.publisher: Université Mohamed Lamine debaghine Setif2
+  dc.title: Le parler de Jijel. Approche lexico-morphophonétique
+  dc.type: Thesis
+--- page rendered in headless Chrome (factory/tools/shot.mjs --text), lines 9-24:
+  Faculté des lettres et langues
+  Département langue et littérature françaises
+  Théses doctorat
+  Le parler de Jijel. Approche lexico-morphophonétique
+  Le parler de Jijel. Approche lexico-morphophonétique
+  No Thumbnail Available
+  Files
+  KIMOUCHE.pdf (7.22 MB)
+  Date
+  2026
+  Authors
+  Kimouche Abdelkader
+  Publisher
+  Université Mohamed Lamine debaghine Setif2
+  Abstract
+  Le présent travail propose une étude sociolinguistique du parler de la ville de Jijel en situation de contact des langues arabe et berbère. Il s’inscrit dans une optique philologique basée sur une approche empirico-inductive des pratiques langagières

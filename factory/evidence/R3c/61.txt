@@ -1,0 +1,12 @@
+R3c evidence, idea 61 (ideas.json @5b15925), checked 2026-11-30 by verif-liens-b
+site source: titre='La néologie dans la langue amazighe'
+  auteur='Hassana Boulahfa' institution='Université Sidi Mohamed Ben Abdellah, Faculté des Lettres et des Sciences Humaines Saïs, Fès' annee=2019 type=these
+  url=https://toubkal.imist.ma/handle/123456789/38031
+plain fetch (curl -sL, browser UA): 61 200 text/html 477643 https://toubkal.imist.ma/items/517790f6-dd35-48cc-954f-d3482cd8aa98  [code size final-url]
+--- what the page served (metadata extracted from HTML):
+<title>: LA NÉOLOGIE DANS LA LANGUE AMAZIGHE
+citation_title: LA NÉOLOGIE DANS LA LANGUE AMAZIGHE
+citation_author: Hassana BOULAHFA
+citation_publication_date: 2019
+citation_abstract_html_url: https://toubkal.imist.ma/handle/123456789/38031
+citation_publisher: Faculté des Lettres et des Sciences Humaines - Saïs - Fès

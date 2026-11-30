@@ -1,0 +1,19 @@
+R3c evidence, idea 70 (ideas.json @5b15925), checked 2026-11-30 by verif-liens-b
+site source: titre='Alternance codique dans la chanson du rap cas de Raja Meziane'
+  auteur='Djellout, Ghania ; Dikeche, Souhir' institution='Université Akli Mohand Oulhadj de Bouira' annee=2022 type=memoire-master
+  url=http://dspace.univ-bouira.dz:8080/jspui/handle/123456789/13381
+plain fetch (curl -sL, browser UA): 70 200 text/html 13387 http://dspace.univ-bouira.dz:8080/jspui/handle/123456789/13381  [code size final-url]
+--- what the page served (metadata extracted from HTML):
+<title>: Bouira University Digital Space: Alternance codique dans la chanson du rap cas de Raja Meziane
+DC.creator: DJELLOUT, Ghania
+DC.creator: DIKECHE, Souhir
+DCTERMS.issued: 2022-06
+DC.publisher: جامعة البويرة
+DC.title: Alternance codique dans la chanson du rap cas de Raja Meziane
+DC.type: Thesis
+citation_dissertation_institution: جامعة البويرة
+citation_title: Alternance codique dans la chanson du rap cas de Raja Meziane
+citation_author: DJELLOUT, Ghania
+citation_author: DIKECHE, Souhir
+citation_date: 2022-06
+citation_abstract_html_url: http://dspace.univ-bouira.dz:8080/jspui/handle/123456789/13381

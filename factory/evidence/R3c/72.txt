@@ -1,0 +1,36 @@
+R3c evidence, idea 72 (ideas.json @5b15925), checked 2026-11-30 by verif-liens-b
+site source: titre='Analyse des marques transcodiques dans l’interlangue des étudiants algériens apprenant le français dans un contexte plurilingue. Cas des universitaires de Batna'
+  auteur='Hynd Medjdoub' institution='Université Mohamed Lamine Debaghine Sétif 2' annee=2025 type=these
+  url=https://dspace.univ-setif2.dz/items/8013a259-2618-43c3-8135-39987336ea6a
+plain fetch (curl -sL, browser UA): 72 200 text/html 1113 https://dspace.univ-setif2.dz/items/8013a259-2618-43c3-8135-39987336ea6a  [code size final-url]
+--- what the page served (metadata extracted from HTML):
+<title>: DSpace
+--- DSpace 7 REST API: https://dspace.univ-setif2.dz/server/api/core/items/8013a259-2618-43c3-8135-39987336ea6a
+  dc.contributor.author: Medjdoub Hynd
+  dc.date.issued: 2025
+  dc.identifier.uri: https://dspace.univ-setif2.dz/handle/123456789/2965
+  dc.publisher: Université Mohamed Lamine debaghine Setif2
+  dc.title: Analyse des marques transcodiques dans l’interlangue des étudiants algériens apprenant le français dans un contexte plurilingue. Cas des universitaires de Batna
+  dc.type: Thesis
+--- page rendered in headless Chrome (factory/tools/shot.mjs --text), lines 9-24:
+  Faculté des lettres et langues
+  Département langue et littérature françaises
+  Théses doctorat
+  Analyse des marques transcodiques dans l’interlangue des étudiants algériens apprenant le français dans un contexte plurilingue. Cas des universitaires de Batna
+  Analyse des marques transcodiques dans l’interlangue des étudiants algériens apprenant le français dans un contexte plurilingue. Cas des universitaires de Batna
+  Files
+  medjdoub.pdf (31.94 MB)
+  Date
+  2025
+  Authors
+  Medjdoub Hynd
+  Publisher
+  Université Mohamed Lamine debaghine Setif2
+  Abstract
+  Cette recherche s’inscrit dans une démarche interdisciplinaire articulant les apports de la didactique des langues, de l’acquisition des langues, de la linguistique contrastive, de la sociolinguistique et des études sur le plurilinguisme. Elle vise à
+  ///////////////////////////////////////////////////////////////////////////////////////////////////
+--- site walk (instance liensb1 @5b15925, Chrome): catalogue /idees/index.html -> click card -> http://127.0.0.1:46357/idees/72/index.html
+  a.lien-source count=1 href=https://dspace.univ-setif2.dz/items/8013a259-2618-43c3-8135-39987336ea6a target=_blank text='Ouvrir le travail (nouvel onglet)'
+  source block on page: Travail existant sur lequel s’appuyer TITRE Analyse des marques transcodiques dans l’interlangue des étudiants algériens apprenant le français dans un contexte plurilingue. Cas des universitaires de Batna AUTEUR Hynd Medjdoub ÉTABLISSEMENT Université Mohamed Lamine Debaghine Sétif 2 (Algérie) ANNÉE 
+  click -> new tab https://dspace.univ-setif2.dz/items/8013a259-2618-43c3-8135-39987336ea6a | tab title: Analyse des marques transcodiques dans l’interlangue des étudiants algériens apprenant le français dans un contexte plurilingue. Cas des universitaires de Batna | idea page still open: True
+  screenshot: factory/evidence/R3c/site/72-idee.png

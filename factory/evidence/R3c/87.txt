@@ -1,0 +1,40 @@
+R3c evidence, idea 87 (ideas.json @5b15925), checked 2026-11-30 by verif-liens-b
+site source: titre="Progrès de prononciation d'un groupe d'arabophones débutants avec l'approche Silent Way"
+  auteur='Cécile de Vos' institution='Université Grenoble Alpes' annee=2017 type=memoire-master
+  url=https://dumas.ccsd.cnrs.fr/dumas-01647051v1
+plain fetch (curl -sL, browser UA): 87 200 text/html 12590 https://dumas.ccsd.cnrs.fr/dumas-01647051v1 (Anubis page "Making sure you're not a bot!")  [code size final-url]
+--- what the page served (metadata extracted from HTML):
+<title>: Making sure you're not a bot!
+--- HAL API: https://api.archives-ouvertes.fr/search/?q=halId_s:dumas-01647051
+  title_s: ["Progrès de prononciation d'un groupe d'arabophones débutants avec l'approche Silent Way"]
+  authFullName_s: ['Cécile de Vos']
+  structName_s: ['Université Grenoble Alpes - UFR Langage, lettres et arts du spectacle, information et communication - Dpt Sciences du langage et français langue étrangère', 'Université Grenoble Alpes [2016-2019]']
+  producedDateY_i: 2017
+  defenseDateY_i: 2017
+  docType_s: MEM
+  uri_s: https://dumas.ccsd.cnrs.fr/dumas-01647051v1
+--- opened in headless Chrome with a normal desktop Chrome user agent (Anubis challenge passed), 15 s wait; first lines:
+  url: https://dumas.ccsd.cnrs.fr/dumas-01647051v1
+  title: Progrès de prononciation d'un groupe d'arabophones débutants avec l'approche Silent Way - DUMAS - Dépôt Universitaire de Mémoires Après Soutenance
+  Recherche
+  Accéder directement au contenu
+  Pied de page
+  Documentation
+  FR
+  Se connecter
+  Portail HAL dumas
+  Recherche
+  Déposer
+  Accueil
+  Derniers dépôts
+  Collections
+  Consulter
+  Ressources
+  Mémoires Année : 2017
+  Progrès de prononciation d'un groupe d'arabophones débutants avec l'approche Silent Way
+  Cécile de Vos (1)
+  Afficher plus de détails
+  1 UGA UFR LLASIC SLFLE - Université Grenoble Alpes - UFR Langage, lettres et arts du spectacle, information et communication - Dpt Sciences du langage et français langue étrangère
+  Résumé
+  fr
+  Cette recherche se donne comme objet d’étudier dans quelle mesure l’approche Silent Way peut favoriser les progrès en prononciation du français d'un groupe d'arabophones débutants. L’expérimentation a été réalisée sur une durée de 3 m

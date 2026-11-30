@@ -1,0 +1,11 @@
+R3c evidence, idea 96 (ideas.json @5b15925), checked 2026-11-30 by verif-liens-b
+site source: titre='Ben fin, très drôle, vraiment cool : analyse variationniste de l’intensification d’adjectifs dans le cinéma québécois des années 2000 à 2020'
+  auteur='María José Vargas Alvarez' institution='Université de Montréal, Maîtrise (M.A.) en linguistique' annee=2024 type=memoire-master
+  url=https://umontreal.scholaris.ca/handle/1866/41229
+plain fetch (curl -sL, browser UA): 96 200 text/html 538552 https://umontreal.scholaris.ca/items/b8fb9aea-abaf-44f8-a735-d8bfb9a5885a  [code size final-url]
+--- what the page served (metadata extracted from HTML):
+<title>: Ben fin, très drôle, vraiment cool : analyse variationniste de l’intensification d’adjectifs dans le cinéma québécois des années 2000 à 2020
+citation_title: Ben fin, très drôle, vraiment cool : analyse variationniste de l’intensification d’adjectifs dans le cinéma québécois des années 2000 à 2020
+citation_author: Vargas Alvarez, María José
+citation_publication_date: 2024-12
+citation_abstract_html_url: https://hdl.handle.net/1866/41229

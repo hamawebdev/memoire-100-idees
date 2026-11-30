@@ -1,0 +1,12 @@
+R3c evidence, idea 71 (ideas.json @5b15925), checked 2026-11-30 by verif-liens-b
+site source: titre='Déjouer les détecteurs de textes générés par l’IA : approches et limites'
+  auteur='Pierre Charlier' institution='UCLouvain (Université catholique de Louvain), Master [60] en sciences informatiques' annee=2025 type=memoire-master
+  url=https://thesis.dial.uclouvain.be/handle/2078.2/45607
+plain fetch (curl -sL, browser UA): 71 200 text/html 860166 https://thesis.dial.uclouvain.be/entities/masterthesis/82eda88e-0e51-4c43-9e82-bfe7c505ca01  [code size final-url]
+--- what the page served (metadata extracted from HTML):
+<title>: Déjouer les détecteurs de textes générés par l’IA : approches et limites
+citation_title: Déjouer les détecteurs de textes générés par l’IA : approches et limites
+citation_author: Charlier, Pierre
+citation_publication_date: 2025
+citation_abstract_html_url: https://hdl.handle.net/2078.2/45607
+--- note: these repositories reject Chrome's default *HeadlessChrome* user agent (Laval: 'Request Rejected'; UCLouvain: 'The URL you requested has been blocked'); with a normal desktop Chrome UA the same link opens the record named above (title shown in tab). curl with browser UA: 200, same record.

@@ -1,0 +1,40 @@
+R3c evidence, idea 76 (ideas.json @5b15925), checked 2026-11-30 by verif-liens-b
+site source: titre='L’évaluation en FLE à l’école primaire publique en Algérie : formations, représentations et pratiques'
+  auteur='Mohamed Mehdi Aoudache' institution='Université Grenoble Alpes' annee=2014 type=memoire-master
+  url=https://dumas.ccsd.cnrs.fr/dumas-01078272v1
+plain fetch (curl -sL, browser UA): 76 200 text/html 12590 https://dumas.ccsd.cnrs.fr/dumas-01078272v1 (Anubis page "Making sure you're not a bot!")  [code size final-url]
+--- what the page served (metadata extracted from HTML):
+<title>: Making sure you're not a bot!
+--- HAL API: https://api.archives-ouvertes.fr/search/?q=halId_s:dumas-01078272
+  title_s: ['L’évaluation en FLE à l’école primaire publique en Algérie : formations, représentations et pratiques']
+  authFullName_s: ['Mohamed Mehdi Aoudache']
+  structName_s: ['Université Grenoble Alpes - UFR Langage, lettres et arts du spectacle, information et communication - Dpt Sciences du langage et français langue étrangère', 'Université Grenoble Alpes [2016-2019]', 'LInguistique et DIdactique des Langues Étrangères et Maternelles', 'Université Stendhal - Grenoble 3']
+  producedDateY_i: 2014
+  defenseDateY_i: 2014
+  docType_s: MEM
+  uri_s: https://dumas.ccsd.cnrs.fr/dumas-01078272v1
+--- opened in headless Chrome with a normal desktop Chrome user agent (Anubis challenge passed), 15 s wait; first lines:
+  url: https://dumas.ccsd.cnrs.fr/dumas-01078272v1
+  title: L’évaluation en FLE à l’école primaire publique en Algérie : formations, représentations et pratiques - DUMAS - Dépôt Universitaire de Mémoires Après Soutenance
+  Recherche
+  Accéder directement au contenu
+  Pied de page
+  Documentation
+  FR
+  Se connecter
+  Portail HAL dumas
+  Recherche
+  Déposer
+  Accueil
+  Derniers dépôts
+  Collections
+  Consulter
+  Ressources
+  Mémoires Année : 2014
+  L’évaluation en FLE à l’école primaire publique en Algérie : formations, représentations et pratiques
+  Mohamed Mehdi Aoudache (1, 2)
+  Afficher plus de détails
+  1 UGA UFR LLASIC SLFLE - Université Grenoble Alpes - UFR Langage, lettres et arts du spectacle, information et communication - Dpt Sciences du langage et français langue étrangère
+  2 LIDILEM - LInguistique et DIdactique des Langues Étrangères et Maternelles
+  Résumé
+  fr
