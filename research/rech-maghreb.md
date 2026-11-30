@@ -15,7 +15,7 @@ Fichier de candidats : `factory/work/candidates/rech-maghreb.json` (25 idées, t
 ## Pays et universités couverts
 
 - **Maroc** : Université Sidi Mohamed Ben Abdellah de Fès (FLSH Dhar El Mahraz, FLSH Saïs, Faculté des sciences), Université Mohammed V de Rabat (FLSH Agdal, Faculté des sciences), Université Sultan Moulay Slimane de Béni Mellal (FST). 16 travaux retenus, tous des thèses de doctorat (le type a été lu dans le PDF pour 14 d'entre eux ; pour les 2 notices sans PDF, il est déduit du catalogue des thèses).
-- **Tunisie** : Université de Sfax (thèse de TAL sur le dialecte tunisien), Université de Carthage et Université de Tunis El Manar (thèses en cotutelle avec Orléans), plus deux thèses françaises sur des terrains tunisiens (noms de rues de Tunis, emprunts au français en arabe tunisien, voyelles chez des enfants tunisiens). 6 travaux retenus.
+- **Tunisie** : Université de Sfax (thèse de TAL sur le dialecte tunisien), Université de Carthage et Université de Tunis El Manar (thèses en cotutelle avec Orléans), plus trois thèses françaises sur des terrains tunisiens (noms de rues de Tunis, emprunts au français en arabe tunisien, voyelles chez des enfants tunisiens). 6 travaux retenus.
 - **Liban** : Université de Balamand (cotutelle avec Grenoble Alpes) ; une thèse française sur la publicité électorale libanaise. 2 travaux retenus. D'autres thèses vues (français parlés au Liban, enseignement de l'oral au Liban, alternance codique franco-libanaise) n'ont pas été retenues, pour éviter les doublons de thèmes.
 - **Mauritanie** : une thèse française sur l'insécurité linguistique de jeunes Mauritaniens (Rouen, 2013). Aucun dépôt mauritanien en ligne trouvé.
 
