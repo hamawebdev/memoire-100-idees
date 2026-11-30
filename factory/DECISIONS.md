@@ -82,4 +82,5 @@ Ce travail a été mené sans pouvoir vous poser de questions. Chaque point lais
 - **« IA »** désigne un modèle d'intelligence artificielle : ChatGPT et les autres modèles de langue, la traduction automatique, la reconnaissance de la parole (Whisper).
 - Le rôle précise la place de la technologie dans le mémoire : objet étudié, outil d'analyse ou livrable remis avec le mémoire.
 
+**Corpus tiré d'une plateforme :** quand le corpus est recueilli sur une plateforme (publications Facebook, vidéos YouTube, commentaires TikTok…), l'idée porte aussi la marque de cette plateforme, avec le rôle « objet d'étude ». C'est le cas même si l'analyse porte surtout sur une IA.
 **Pourquoi :** une même plateforme doit recevoir la même étiquette partout, sinon les filtres du site trompent.
