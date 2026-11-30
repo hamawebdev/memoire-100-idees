@@ -99,3 +99,22 @@ Full suite on the fixed tree with the current 100 ideas: 4384 checks, 0 failures
 - Results: tamazight → 30 (all 29 tagged, plus one idea that names it). darija → 78/78. chaoui → 3 (n° 13, 48, 51). kabyle → 16. mozabite → 0. These now match only the ideas whose own text names them.
 - Test: « chaoui », « kabyle » and « mozabite » must give exactly the ideas whose own fields name them. The tagged-ideas check still covers darija, arabe algérien, tamazight, anglais and arabe standard.
 - On f93e03b the 3 new checks fail, over HTTP and over file:// (6 failures). After the fix: 4378 checks, 0 failures.
+
+### Publishing on GitHub Pages under /memoire-100-idees/ (lead's decision). Done (commit f24eb4a)
+- **Problem:** the 404 page used root-absolute links (`/idees/`…). On `hamawebdev.github.io/memoire-100-idees/` they would leave the site. Reproduced: I built the code of df2d823 with the prefix and served it under `/memoire-100-idees/`. From the 404 page, « Voir le catalogue des idées », « Accueil », « Méthode » and the others led to `http://…/idees/`, `http://…/` and so on, outside the prefix.
+- **Fix:**
+  - `astro.config.mjs` now reads `base: process.env.SITE_BASE ?? '/'`.
+  - `package.json` gains `build:pages` (`SITE_BASE=/memoire-100-idees/ astro build`) and `test:pages`.
+  - `src/lib/chemin.mjs` reads `import.meta.env.BASE_URL`. `lienAbsolu()` builds the 404 page's links (in `Base.astro` with `liensAbsolus`, and in `404.astro`) from that base.
+  - `racine()` strips the base from `Astro.url.pathname` before counting the depth. Without that, Astro's base-prefixed pathname would have added one `../` too many to every relative link.
+  - Relative links elsewhere are unchanged.
+- **Proof, base build:** `tests/pages-base.test.mjs` serves `dist/` under `/memoire-100-idees/` the way GitHub Pages does (an unknown address gets the project's 404.html) and runs in headless Chrome at 390 px. All of these held:
+  - the home page, the catalogue (100 cards), the search « darija » (78), the first fiche and « N° 2 → » all stayed under the prefix;
+  - a search from the home page (« TikTok », 11) stayed under the prefix;
+  - 3 unknown addresses (`/memoire-100-idees/nexiste-pas/`, `/idees/999/`, `/a/b/c/d`) gave status 404 and the French page. All 10 of its links were under the prefix, and clicking each of « Voir le catalogue des idées », Sous-domaines, Accueil, Méthode and Décisions led to a real page under the prefix;
+  - a crawl of 2010 internal links over 106 pages found 0 links outside the prefix and 0 pages in error;
+  - no request left the prefix, and there were 0 JS errors.
+
+  On the df2d823 build with the prefix, the 404 checks fail (links go to `/idees/`, `/` and so on).
+- **Proof, default build unchanged:** the default build (`npm run build`, as used by `npm start` and file://) on the working tree passes `tests/site.test.mjs`: 4378 checks, 0 failures, over HTTP and file://. Its `dist/` is byte-identical to the df2d823 build except `decisions/index.html`, which differs only because another agent has an uncommitted D18 in `factory/DECISIONS.md`.
+- **Note:** `build:pages` uses the POSIX `VAR=value cmd` syntax, so it runs on Linux/macOS or GitHub's runners, not in Windows cmd. The owner's own `npm start` does not use it.
