@@ -93,3 +93,11 @@ None. Every row was exercised in the running instance.
   - 72: « Application, outil d'analyse : Un tableur … ».
   - 67 types the TreeTagger tagger as « Application », while 94 types « un étiqueteur morphosyntaxique automatique » as « IA ».
 - **n° 92** (the parlers of the wilaya: /q/, interdentals, accent lexical) mostly describes the Arabic and Kabyle varieties. French enters only through the loanwords. It is acceptable in a French department, since its source is a Sétif 2 thesis in French, but it is the least « French » idea of 51–100.
+
+## Fixer (contenu), 30/11/2026
+
+- **R1c (n° 5 / n° 43): Fixed** (3d64faa). n° 43 is kept (D14, eastern Algerian source). n° 5 is replaced by idees-a#8 (Ouedkniss ads, sociolinguistique). n° 39, a near-duplicate of n° 38 found by contenu-a, is replaced by idees-a#29. See contenu-a-1.md.
+- **R1b (n° 75, n° 76): Fixed** (ce4131a). Both keep their source and get a linguistic object (D12). n° 75 is now the linguistic analysis of the grammar explanations ChatGPT generates for the cycle moyen: whether the rules are correct, the metalanguage against the textbook's, and the examples. n° 76 is now the language of written corrective feedback, from the LLM against the teachers: feedback types (Ellis; Lyster and Ranta), metalanguage, modalisation, and errors caught or missed. Comparing the marks is now secondary. n° 80 (minor e) names the linguistic analysis of the course materials in its question, résumé and method.
+- **R4b / REC3 (n° 88): Fixed** (ce4131a). The population is now 4e année primaire, where French starts from 2026-2027 (cadre §5), in the title, question, résumé, corpus and angle.
+- **R5 (n° 91 and typing): Fixed** (0845d57). See contenu-a-1.md.
+- **Minor: Fixed.** (a) RAPPORT §5 and curation.md now give the rules as D6/D12 state them (≥ 5 per sub-field, ≤ 12 didactique) and the counts as results (8 to 17, didactique 9) (3282bbe). (b) n° 94's angle now reads « interrogation, dislocation, ellipse ». (c) n° 61's résumé and angle now match its Kabyle corpus. (d) Startup marks: by D10, n° 53 is unmarked. Its archive is a research and heritage resource like n° 1's map and n° 92's atlas, and its rationale rested on a future product. 6 startup ideas remain: 54, 55, 58, 80, 81, 88 (ce4131a).
