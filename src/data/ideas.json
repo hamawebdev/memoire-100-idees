@@ -3203,10 +3203,10 @@
  {
   "num": 76,
   "slug": "retroaction-corrective-ia-enseignants-productions-ecrites-4am",
-  "titre": "La rétroaction corrective de l'IA et des enseignants : analyse linguistique des commentaires portés sur des productions écrites d'élèves de 4e année moyenne",
+  "titre": "La rétroaction corrective écrite produite par l'IA : analyse linguistique des commentaires d'un grand modèle de langage sur des productions d'élèves de 4e année moyenne, comparés à ceux des enseignants",
   "question": "Quelles formes de rétroaction corrective (correction directe, indication de l'erreur, explication métalinguistique, reformulation) et quel métalangage un grand modèle de langage emploie-t-il sur des productions écrites d'élèves de quatrième année moyenne, comparés aux commentaires des enseignants de français, et quelles erreurs relève-t-il ou laisse-t-il passer ?",
   "sousDomaine": "didactique",
-  "resume": "La correction des productions écrites pèse lourd sur les enseignants de français du cycle moyen, et l'IA générative leur est proposée comme aide. L'étudiant recueille, avec autorisation, des copies anonymes d'élèves de quatrième année moyenne, corrigées par des enseignants, puis les soumet à un grand modèle de langage avec la grille officielle. Il analyse la langue des deux séries de commentaires : types de rétroaction corrective, métalangage grammatical, modalisation et ménagement de l'élève, et les erreurs relevées ou manquées (orthographe, morphosyntaxe, lexique, interférences de l'arabe). Les notes sont comparées en complément. Le mémoire décrit ce que l'IA dit des erreurs des élèves, et comment elle le dit.",
+  "resume": "Ben Herira, Adjil et Benkhrefallah (BBA, 2025) ont observé les formes de rétroaction corrective écrite qu'emploient les enseignants de français de 3e année secondaire et leur efficacité. Depuis, l'IA générative est proposée aux enseignants comme correcteur. L'étudiant recueille, avec autorisation, des copies anonymes d'élèves de quatrième année moyenne, corrigées par des enseignants, puis les soumet à un grand modèle de langage avec la grille officielle. Il analyse la langue des commentaires de l'IA, comparés à ceux des enseignants : types de rétroaction, métalangage grammatical, modalisation et ménagement de l'élève, erreurs relevées ou manquées (orthographe, morphosyntaxe, lexique, interférences de l'arabe). Le mémoire décrit ce que l'IA dit des erreurs des élèves, et comment elle le dit.",
   "methode": "Typologie de la rétroaction corrective écrite (Ellis ; Lyster et Ranta) et analyse du métalangage et de la modalisation des commentaires ; analyse des erreurs relevées ou manquées ; comparaison complémentaire des notes (écarts, accord entre correcteurs).",
   "corpus": "60 productions écrites anonymes d'élèves de 4e année moyenne de deux collèges de Bordj Bou Arréridj, avec les corrections et commentaires de 4 enseignants et ceux d'un grand modèle de langage.",
   "faisabilite": "L'accès aux copies passe par un stage ou un enseignant partenaire ; la saisie de 60 copies et leur double notation tiennent en un mois ; le reste du semestre sert à l'analyse.",
@@ -3223,17 +3223,17 @@
   ],
   "statut": "existant",
   "source": {
-   "titre": "L’évaluation en FLE à l’école primaire publique en Algérie : formations, représentations et pratiques",
-   "auteur": "Mohamed Mehdi Aoudache",
-   "institution": "Université Grenoble Alpes",
-   "pays": "France",
-   "annee": 2014,
+   "titre": "La rétroaction corrective à l'écrit dans l'enseignement/apprentissage du FLE : cas des apprenants de 3e année secondaire",
+   "auteur": "Djamel Abdenacer Ben Herira, Sami Adjil, Abdelhalim Benkhrefallah",
+   "institution": "Université Mohamed El Bachir El Ibrahimi de Bordj Bou Arréridj",
+   "pays": "Algérie",
+   "annee": 2025,
    "type": "memoire-master",
-   "url": "https://dumas.ccsd.cnrs.fr/dumas-01078272v1",
+   "url": "https://dspace.univ-bba.dz/items/cd1ad11a-5dd7-483a-a554-396c81e7bc70",
    "verifie": "2026-11-30",
-   "preuve": "API HAL https://api.archives-ouvertes.fr/search/?q=halId_s:dumas-01078272 : title_s=« L’évaluation en FLE à l’école primaire publique en Algérie : formations, représentations et pratiques » ; authFullName_s=Mohamed Mehdi Aoudache ; institution=Université Grenoble Alpes [2016-2019], Université Stendhal - Grenoble 3 ; producedDateY_i=2014 ; docType_s=MEM (mémoire déposé sur DUMAS) ; director_s=Laura Abou Haidar ; uri_s=https://dumas.ccsd.cnrs.fr/dumas-01078272v1. La page DUMAS elle-même renvoie un contrôle anti-robot depuis la machine de recherche (curl : « Making sure you're not a bot! » ; Chrome headless : « Access Denied ») ; l'enregistrement a donc été lu dans l'API officielle de HAL/DUMAS, dont uri_s est l'URL donnée."
+   "preuve": "API DSpace de BBA https://dspace.univ-bba.dz/server/api/pid/find?id=hdl:123456789/786 (redirige vers /server/api/core/items/cd1ad11a-5dd7-483a-a554-396c81e7bc70) : dc.title « LARETROACTIONCORRECTIVEAL’ECRIT DANSL’ENSEIGNEMENT/APPRENTISSAGEDU FLE : CAS DES APPRENANTS DU 3ANNEE SECONDAIRE » ; dc.contributor.author « Ben herira Djamel Abdenacer Adjil Sami Benkhrefallah Abdelhalim » ; dc.date.issued 2025 ; dc.publisher Université Mohamed El Bachir El Ibrahimi de Bordj Bou Arréridj (en arabe) ; dc.type Thesis ; collection « mémoires de master » du département de lettres et langues étrangères. Page de notice rendue dans Chrome (même titre, mêmes auteurs, date 2025, résumé sur la rétroaction corrective des enseignants en 3e AS). Page de garde du PDF déposé : « Mémoire de fin d’études … diplôme de Master, Option : didactique des langues étrangères … La rétroaction corrective à l’écrit dans l’enseignement/apprentissage du FLE : cas des apprenants du 3 année secondaire », encadré par Dr Lahouassa Moustapha, année universitaire 2024-2025."
   },
-  "angleOuvert": "Le mémoire de 2014 analyse, par questionnaire auprès de 82 enseignants du primaire de la circonscription d'Azzaba, l'écart entre les pratiques d'évaluation en FLE et les recommandations officielles. Restent ouverts le cycle moyen, l'analyse des corrections réellement portées sur des copies plutôt que des déclarations, et l'arrivée de l'IA comme correcteur.",
+  "angleOuvert": "Le mémoire de 2025 observe les formes de rétroaction corrective écrite des enseignants de 3e année secondaire et leur effet sur les compétences rédactionnelles. Restent ouverts la rétroaction produite par une IA générative, son analyse proprement linguistique (métalangage, modalisation, erreurs relevées ou manquées) et le cycle moyen ; les commentaires des enseignants n'y servent que de point de comparaison.",
   "startup": null,
   "motsCles": [
    "rétroaction corrective",

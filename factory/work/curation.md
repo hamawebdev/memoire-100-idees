@@ -44,7 +44,7 @@ Les 69 liens des travaux existants retenus ont été rouverts le 30/11/2026 (`fa
 
 ## Écarts au plan
 
-- **67 travaux existants au lieu de 35 à 55** (69 à la curation, 67 après les corrections de doublons). Les recherches et les rédacteurs ont confirmé 131 travaux ; la règle première du plan est de garder « every confirmed one that is a good fit ». Après dédoublonnage, chaque existant retenu a une source proche du sujet et un angle ouvert réel. 44 des 67 sources sont algériennes. Les 33 idées nouvelles couvrent les objets qu'aucun travail trouvé ne traite.
+- **67 travaux existants au lieu de 35 à 55** (69 à la curation, 67 après les corrections de doublons). Les recherches et les rédacteurs ont confirmé 131 travaux ; la règle première du plan est de garder « every confirmed one that is a good fit ». Après dédoublonnage, chaque existant retenu a une source proche du sujet et un angle ouvert réel. 45 des 67 sources sont algériennes. Les 33 idées nouvelles couvrent les objets qu'aucun travail trouvé ne traite.
 
 ## Corrections après les tests (fixer contenu, 30/11/2026)
 
@@ -60,6 +60,8 @@ Constats : `factory/findings/contenu-a-1.md`, `contenu-b-1.md`, `liens-a-1.md`. 
 - **Start-up (D10).** Le badge exige un produit qui a de vrais utilisateurs. L'archive des contes (n° 53) est, comme la carte du n° 1 et l'atlas sonore du n° 92, une ressource de recherche et de patrimoine ; sa justification reposait sur un produit futur (application, livres audio). Le badge du n° 53 est retiré pour que les trois soient traités de la même façon : 6 idées « start-up » (n° 54, 55, 58, 80, 81, 88).
 
 - **D17 étendue (décision du chef, 2e tour ; contenu-a-2, contenu-b-2).** Une plateforme d'où le corpus est tiré porte sa marque, rôle « objet d'étude », même quand l'analyse porte sur une IA. Ajoutés : n° 8 (chaînes YouTube, site web), n° 25 (Facebook, site web ; Instagram, application), n° 64 et n° 66 (commentaires Facebook/YouTube, site web). n° 65 : l'entrée « site web » passe au rôle « objet » (commentaires Facebook et YouTube) et nomme la mise en ligne du corpus comme livrable dans sa phrase. n° 56 et n° 94 : une seule entrée « application » (règle d'une entrée par type) ; le rôle principal reste « objet » et l'outil (AntConc, étiqueteur) est nommé « outil d'analyse » dans la phrase. Non marqués : n° 7 (plateformes seulement déclarées par les élèves) et n° 90 (YouTube est le corpus de la source, pas celui du mémoire).
+
+- **n° 76 et l'originalité à BBA (contenu-b-2, R4).** Le sujet recentré (rétroaction corrective) recoupait un mémoire de master de BBA de 2025 (Ben Herira, Adjil, Benkhrefallah, « La rétroaction corrective à l'écrit … 3e année secondaire »). La notice a été ouverte (API DSpace et page rendue dans Chrome) et la page de garde du PDF lue. Selon D14, ce mémoire de BBA devient la source du n° 76 à la place du mémoire de Grenoble (2014). L'idée met désormais au centre la rétroaction produite par l'IA ; l'angle ouvert est écrit par rapport au mémoire de BBA. Le nombre de travaux existants ne change pas (67) : Algérie 45 (dont BBA 7), France 6.
 
 ## Correspondance n° → candidat
 
@@ -141,7 +143,7 @@ Constats : `factory/findings/contenu-a-1.md`, `contenu-b-1.md`, `liens-a-1.md`. 
 | 73 | idees-b#13 | nouveau |
 | 74 | rech-dz-est#0 | existant |
 | 75 | rech-francophonie#6 | existant |
-| 76 | rech-france#17 | existant |
+| 76 | rech-france#17 (source remplacée au 2e tour par un mémoire de BBA, voir « Corrections après les tests ») | existant |
 | 77 | rech-francophonie#12 | existant |
 | 78 | rech-dz-est#1 | existant |
 | 79 | idees-b#20 | nouveau |
