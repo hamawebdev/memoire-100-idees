@@ -29,6 +29,30 @@ Recherche menée le 30 novembre 2026. Chaque affirmation renvoie à la source qu
 - **Mémoire individuel ou en binôme** : l'arrêté 362 ne dit rien à ce sujet. C'est une pratique d'établissement (voir section 2).
 - **La longueur habituelle** : renvoyée à l'équipe de formation (arrêté 362, art. 6) ; voir section 2.
 
+## 3. Les règles d'originalité : l'arrêté n° 1082 du 27 décembre 2020
+
+**L'arrêté n° 933 du 28 juillet 2016 n'est plus en vigueur.** Il a été abrogé par l'**arrêté n° 1082 du 27 décembre 2020 fixant les règles relatives à la prévention et la lutte contre le plagiat**, art. 32 : « Sont abrogées les dispositions de l'arrêté n° 933 du 28 juillet 2016 susvisé. » Texte lu sur le PDF scanné en français, signé et daté, publié par l'UMC : <https://fac.umc.edu.dz/fse/uploads/arrete-1082.pdf>. La base WIPO Lex de l'OMPI enregistre aussi que l'arrêté 1082 abroge le n° 933 : <https://www.wipo.int/wipolex/en/legislation/details/20554>. C'est donc l'arrêté 1082 que le mémoire doit respecter.
+
+### Ce que dit l'arrêté 1082 (et qui touche un mémoire de master)
+
+- **Ce qui est un plagiat** (art. 3), notamment : reprendre ou **reformuler** tout ou partie d'idées, de textes, de paragraphes, d'un article, d'un ouvrage ou d'un **site internet** sans citer la source et l'auteur ; citer un extrait sans guillemets ; utiliser des données, un argument ou une référence sans en donner la source ; présenter comme personnel le travail d'une institution ; reprendre images, cartes, tableaux, graphiques ou schémas sans référence ; **traduire tout ou partie d'un texte d'une langue vers la langue du mémoire sans citer le traducteur et la source**.
+- **Le choix du thème doit se faire en vérifiant ce qui a déjà été soutenu** (art. 5) : les organes scientifiques doivent « choisir les thèmes de mémoires de fin d'études, de master et des thèses de doctorat, par référence à une base de données contenant les titres et thèmes de mémoires et thèses déjà soutenus afin de prévenir contre le copier-coller à partir de l'internet et le plagiat ».
+- **Contrôle** (art. 6) : chaque établissement doit mettre en ligne une base de données de tous les travaux soutenus (mémoires de fin d'études, de master, de magister, thèses…) et acquérir ou utiliser des **logiciels de détection du plagiat en arabe et en langues étrangères** (ou concevoir un logiciel algérien).
+- **Engagement écrit** (art. 7 et annexe) : à l'inscription du thème, l'étudiant signe une **déclaration sur l'honneur d'engagement aux règles d'intégrité scientifique**, déposée à la faculté.
+- **Sensibilisation** (art. 4) : un module de déontologie de la recherche dans tous les cycles, des guides sur la documentation et la prévention du plagiat.
+- **Sanction** (art. 27) : un plagiat dans un mémoire de master, constaté **avant ou après la soutenance**, expose son auteur « à l'annulation de la soutenance ou au retrait du titre acquis ». La procédure passe par le conseil d'éthique et de déontologie de l'établissement puis le conseil de discipline (art. 8 à 17).
+
+### La pratique des contrôles
+
+- Nous n'avons trouvé **aucun seuil national de similitude** ni de logiciel imposé à toutes les universités : l'arrêté 1082 laisse le choix de l'outil à chaque établissement (art. 6). Le seuil et la procédure (rapport de similitude joint au dépôt, visa de l'encadreur) relèvent du département ; à vérifier auprès du département de français de Bordj Bou Arréridj.
+- En pratique, les mémoires soutenus sont déposés dans les dépôts institutionnels (DSpace) des universités, ce qui les rend consultables et comparables : c'est ce qui permet au comité scientifique de vérifier qu'un sujet n'a pas déjà été traité (voir section 2 pour le dépôt de Bordj Bou Arréridj).
+
+### Ce que cela implique pour le choix d'un sujet
+
+1. **Ne pas reprendre un sujet déjà soutenu** : l'art. 5 demande expressément que les thèmes soient choisis en les comparant aux titres déjà soutenus. Un travail existant ne peut servir que de point d'appui : le nouveau mémoire doit changer au moins le **corpus** (autre terrain, autre période, autre public, autre langue en contact), l'**angle** (autre question de recherche) ou la **méthode** (par exemple, outil numérique ou IA à la place d'une analyse manuelle).
+2. **Citer tout ce qui est repris**, y compris les reformulations et les **traductions** : pour un sujet qui s'appuie sur des sources en arabe ou en anglais, chaque passage traduit doit indiquer sa source.
+3. **Pour les sujets qui utilisent l'IA** : l'arrêté de 2020 ne parle pas des outils d'IA générative, mais un texte produit par une IA et présenté comme personnel tombe sous la logique de l'art. 3 (présenter comme sien un texte qu'on n'a pas écrit). Un mémoire qui utilise l'IA doit donc dire clairement quel outil a servi, à quoi, et garder la rédaction et l'analyse personnelles. (Cette dernière phrase est notre lecture, pas une disposition du texte.)
+
 ## 4. Un projet d'entreprise (start-up) comme mémoire de fin d'études
 
 **Verdict : CONFIRMÉ.** Le mécanisme existe officiellement et vise les étudiants en fin de cycle de tous les établissements d'enseignement supérieur, y compris les facultés de lettres et de langues. Texte de référence : arrêté ministériel n° 008 du 23 février 2025 modifiant et complétant l'arrêté n° 1275 du 27 septembre 2022 (PDF officiel signé, en arabe) : <https://fac.umc.edu.dz/fse/uploads/arrete-008.pdf>. Application en lettres : annonce de la Faculté des lettres et des langues de l'Université de M'Sila (18 décembre 2023) : <https://www.univ-msila.dz/site/?p=38862>.
@@ -66,4 +90,4 @@ Oui, d'après ce que nous avons pu ouvrir :
 
 ### Ce que cela veut dire pour une idée « start-up »
 
-Une idée peut être marquée « start-up » si son livrable est une application, un site ou un outil d'IA **destiné à de vrais utilisateurs** (apprenants, enseignants, traducteurs, administrations…), qui peut donner lieu à un *business model*. Le mémoire garde alors une partie linguistique théorique (forme 1 de l'art. 3) : c'est elle qui fait de ce projet un mémoire de linguistique. L'étudiante doit, avant de choisir cette voie, faire valider le sujet par le comité scientifique du département (arrêté 362, art. 4) et s'inscrire auprès de l'incubateur ou du CDE de son université.
+Une idée peut être marquée « start-up » si son livrable est une application, un site ou un outil d'IA **destiné à de vrais utilisateurs** (apprenants, enseignants, traducteurs, administrations…), qui peut donner lieu à un *business model*. Le mémoire garde alors une partie linguistique théorique (forme 1 de l'art. 3) : c'est elle qui fait de ce projet un mémoire de linguistique. Avant de choisir cette voie, l'étudiant doit, faire valider le sujet par le comité scientifique du département (arrêté 362, art. 4) et s'inscrire auprès de l'incubateur ou du CDE de son université.
