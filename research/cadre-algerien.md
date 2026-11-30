@@ -26,7 +26,7 @@ Recherche menée le 30 novembre 2026. Chaque affirmation renvoie à la source qu
 ### Ce que nous n'avons pas pu confirmer par un texte national
 
 - **Le nombre de crédits et le coefficient du mémoire** : aucun texte national ne les fixe (décret 22-208, art. 18 et suivants) ; ils figurent dans l'offre de formation (« canevas ») de chaque master. Voir la section 2 pour ce qui a été trouvé sur les canevas des départements de français.
-- **Mémoire individuel ou en binôme** : l'arrêté 362 ne dit rien à ce sujet. C'est une pratique d'établissement ; à Bordj Bou Arréridj, les trois formules existent (voir section 2).
+- **Mémoire individuel ou en binôme** : l'arrêté 362 ne dit rien à ce sujet. C'est une pratique d'établissement ; à Bordj Bou Arréridj, on trouve des mémoires individuels, en binôme et à trois (voir section 2).
 - **La longueur habituelle** : renvoyée à l'équipe de formation (arrêté 362, art. 6) ; voir section 2.
 
 ## 2. Les départements de français : spécialités, mémoires, guides
