@@ -284,5 +284,284 @@
       "YouTube",
       "tours de parole"
     ]
+  },
+  {
+    "num": null,
+    "slug": "enseignes-commerciales-vitrine-physique-vitrine-instagram-bba",
+    "titre": "De la vitrine à la page Instagram : analyse socio-sémiotique comparée des enseignes physiques et numériques des commerces de Bordj Bou Arréridj",
+    "question": "Les commerces de Bordj Bou Arréridj choisissent-ils les mêmes langues, écritures, couleurs et images sur leur enseigne de rue et sur leur page Instagram ou Facebook, et que révèlent les écarts entre ces deux vitrines ?",
+    "sousDomaine": "semiotique",
+    "resume": "Beaucoup de boutiques ont aujourd'hui deux vitrines : l'enseigne dans la rue et la page sur les réseaux sociaux. L'étudiant photographie les enseignes d'une cinquantaine de commerces (vêtements, cosmétiques, téléphonie, restauration) dans les rues commerçantes de Bordj Bou Arréridj, puis relève le nom, la photo de profil et les publications de leurs pages Instagram ou Facebook. Il analyse dans les deux cas les langues et alphabets utilisés (arabe, français, anglais, tifinagh, arabizi), les signes visuels et les stratégies d'image. Le mémoire montre comment le paysage linguistique d'une ville se prolonge et se transforme en ligne.",
+    "methode": "Analyse socio-sémiotique (paysage linguistique, Landry et Bourhis ; sémiotique de l'image, Barthes) ; grille comparative enseigne/page ; entretiens courts avec quelques commerçants.",
+    "corpus": "Photographies d'environ 50 enseignes de Bordj Bou Arréridj et pages Instagram/Facebook publiques des mêmes commerces ; 8 à 10 entretiens avec des commerçants.",
+    "faisabilite": "Le terrain est dans la ville même de l'étudiante ou de l'étudiant ; photographies et captures se font en deux semaines ; la grille comparative s'applique facilement à 50 cas.",
+    "langues": [
+      "francais",
+      "arabe-standard",
+      "arabe-algerien",
+      "anglais",
+      "tamazight"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les pages Instagram et Facebook des commerces sont la seconde vitrine étudiée."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Analyse socio-sémiotique des enseignes commerciales : cas des boutiques de vêtements hommes/femmes de la ville de Bouira",
+      "auteur": "Selmi, Rania ; Ouadi Merabet, Zohra",
+      "institution": "Université Akli Mohand Oulhadj de Bouira",
+      "pays": "Algérie",
+      "annee": 2022,
+      "type": "memoire-master",
+      "url": "http://dspace.univ-bouira.dz:8080/jspui/handle/123456789/13382",
+      "verifie": "2026-11-30",
+      "preuve": "Notice DSpace (mode=full) ouverte : dc.title=Analyse socio-sémiotique des enseignes commerciales cas des boutiques de vêtements hommesfemmes de la ville de Bouira ; dc.contributor.author=Selmi, Rania ; Ouadi Merabet, Zohra ; dc.publisher=جامعة البويرة ; dc.date.issued=2022-06 ; dc.type=Thesis ; collection=Mémoires Master."
+    },
+    "angleOuvert": "Le mémoire de Bouira analyse les seules enseignes de rue des boutiques de vêtements de Bouira. Restent ouverts une autre ville (Bordj Bou Arréridj), d'autres secteurs, et la comparaison avec la vitrine numérique des mêmes commerces sur les réseaux sociaux.",
+    "startup": null,
+    "motsCles": [
+      "paysage linguistique",
+      "enseignes",
+      "socio-sémiotique",
+      "Instagram",
+      "Bordj Bou Arréridj"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "reception-caricatures-generees-par-ia-etudiants",
+    "titre": "Caricatures faites main et caricatures générées par l'IA : étude sémiotique de leur réception chez les étudiants algériens",
+    "question": "Les étudiants distinguent-ils une caricature de presse dessinée par un caricaturiste algérien d'une caricature générée par une IA d'image sur le même sujet, et comment interprètent-ils l'une et l'autre (humour, ironie, sens politique, rapport texte-image) ?",
+    "sousDomaine": "semiotique",
+    "resume": "Les générateurs d'images (DALL-E, Midjourney, Gemini) produisent désormais des « caricatures » en quelques secondes. L'étudiant réunit des caricatures publiées par des dessinateurs algériens sur des sujets d'actualité, puis fait générer par l'IA des caricatures sur les mêmes sujets. Il analyse les deux séries (signes plastiques, iconiques, linguistiques) et soumet un échantillon mélangé à des étudiants de Bordj Bou Arréridj : ils doivent dire qui en est l'auteur, expliquer le sens et juger l'humour. Le mémoire décrit ce qui fait la caricature humaine (allusion, culture partagée, jeu de mots en darija) et ce qui manque à l'image générée.",
+    "methode": "Sémiotique de l'image (Barthes, Groupe µ) ; analyse comparative de deux séries d'images ; questionnaire de réception et entretiens de groupe.",
+    "corpus": "15 caricatures de dessinateurs algériens publiées en ligne et 15 caricatures générées par IA sur les mêmes thèmes ; 60 à 100 étudiants de l'université de Bordj Bou Arréridj interrogés.",
+    "faisabilite": "Les images sont accessibles en ligne ou générées gratuitement ; le test de réception se fait en classe ou par formulaire en ligne en une semaine.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Des caricatures produites par un générateur d'images sont comparées aux caricatures humaines."
+      },
+      {
+        "type": "site-web",
+        "role": "outil",
+        "detail": "Le test de réception est diffusé par un formulaire en ligne."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Discours de réception des caricatures et bandes dessinées relatives à la COVID-19",
+      "auteur": "Belhadi, Sara ; Boucheneb, Siham",
+      "institution": "Université Akli Mohand Oulhadj de Bouira",
+      "pays": "Algérie",
+      "annee": 2021,
+      "type": "memoire-master",
+      "url": "http://dspace.univ-bouira.dz:8080/jspui/handle/123456789/12447",
+      "verifie": "2026-11-30",
+      "preuve": "Notice DSpace (mode=full) ouverte : dc.title=Discours de réception des caricatures et bandes dessinées relatives à la COVID-19 ; dc.contributor.author=BELHADI, SARA ; BOUCHENEB, SIHAM ; dc.publisher=univ-bouira ; dc.date.issued=2021-06 ; dc.type=Thesis ; collection=Mémoires Master."
+    },
+    "angleOuvert": "Le mémoire de Bouira étudie la réception de caricatures humaines sur la COVID-19. Restent ouverts d'autres sujets d'actualité et la comparaison avec des caricatures générées par l'intelligence artificielle, qui pose la question de ce que l'IA comprend de l'humour et du contexte algérien.",
+    "startup": null,
+    "motsCles": [
+      "caricature",
+      "réception",
+      "image générée par IA",
+      "sémiotique de l'image",
+      "humour"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "neologismes-presse-algerienne-en-ligne-detection-semi-automatique",
+    "titre": "Les néologismes de la presse algérienne d'expression française en ligne : repérage semi-automatique et description lexicologique",
+    "question": "Quels néologismes (formels, sémantiques, d'emprunt à l'arabe, à la darija ou à l'anglais) apparaissent dans les sites d'information algériens d'expression française, et un repérage semi-automatique par comparaison avec un dictionnaire permet-il de les trouver efficacement ?",
+    "sousDomaine": "lexicologie",
+    "resume": "La presse en ligne algérienne crée et accueille sans cesse des mots nouveaux (« harraga », « hirakiste », « trabendiste », formations sur des noms propres, anglicismes du numérique). L'étudiant constitue un corpus d'articles récents de deux ou trois sites d'information, en extrait automatiquement la liste des mots (avec un concordancier gratuit), écarte tout ce qui figure dans un dictionnaire de référence et examine les candidats restants. Il décrit ensuite chaque néologisme retenu : procédé de formation, langue source, domaine, sens en contexte. Le mémoire offre à la fois une description du français d'Algérie d'aujourd'hui et une méthode reproductible de veille néologique.",
+    "methode": "Lexicologie et néologie (Sablayrolles, typologie des procédés) ; linguistique de corpus outillée (concordancier AntConc ou Sketch Engine, liste de fréquences, filtrage par dictionnaire d'exclusion).",
+    "corpus": "300 à 500 articles publiés en 2025-2026 sur deux ou trois sites d'information algériens d'expression française (rubriques société et économie).",
+    "faisabilite": "Les articles sont accessibles gratuitement ; les outils de concordance sont gratuits ; le filtrage réduit le travail manuel à quelques centaines de candidats.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard",
+      "anglais"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Le corpus est tiré de sites d'information algériens en ligne."
+      },
+      {
+        "type": "application",
+        "role": "outil",
+        "detail": "Un concordancier (AntConc ou Sketch Engine) extrait et filtre les candidats néologismes."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "La néologie lexicale dans le journal « Le Quotidien d'Oran » : cas de la rubrique « Tranche de vie »",
+      "auteur": "Kheddachene, Farida ; Barr, Lamia",
+      "institution": "Université Akli Mohand Oulhadj de Bouira",
+      "pays": "Algérie",
+      "annee": 2018,
+      "type": "memoire-master",
+      "url": "http://dspace.univ-bouira.dz:8080/jspui/handle/123456789/6530",
+      "verifie": "2026-11-30",
+      "preuve": "Notice DSpace (mode=full) ouverte : dc.title=La néologie lexicale dans le journal « Le Quotidien d'Oran » :Cas de la rubrique « Tranche de vie » ; dc.contributor.author=KHEDDACHENE, Farida ; BARR, Lamia ; dc.publisher=Université de Bouira ; dc.date.issued=2018-06-30 ; dc.type=Thesis ; collection=Mémoires Master."
+    },
+    "angleOuvert": "Le mémoire de Bouira relève à la main les néologismes d'une seule rubrique d'un journal imprimé, en 2018. Restent ouverts la presse en ligne d'aujourd'hui, un corpus plus large et une méthode de repérage semi-automatique outillée, reproductible par d'autres étudiants.",
+    "startup": null,
+    "motsCles": [
+      "néologie",
+      "presse en ligne",
+      "français d'Algérie",
+      "concordancier",
+      "emprunt"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "medecins-influenceurs-tiktok-interactions-internautes",
+    "titre": "Les médecins algériens sur TikTok et Instagram : analyse pragmatique des interactions entre médecins vulgarisateurs et internautes",
+    "question": "Par quelles stratégies pragmatiques (questions, reformulations, ménagement des faces, humour, alternance de langues) les médecins algériens qui publient sur TikTok et Instagram vulgarisent-ils le savoir médical et répondent-ils aux questions des internautes ?",
+    "sousDomaine": "pragmatique",
+    "resume": "Des médecins algériens expliquent la santé en vidéos courtes et répondent aux questions en commentaires ou en direct. L'étudiant sélectionne quatre ou cinq comptes, transcrit une trentaine de vidéos et relève les échanges médecin–internautes sous ces vidéos. Il analyse les actes de langage (conseiller, mettre en garde, rassurer), le travail de figuration, les reformulations du vocabulaire médical français en darija et les marques de proximité. Il compare ces pratiques à la vulgarisation de l'émission télévisée classique. Le mémoire éclaire une forme nouvelle de communication médicale très suivie en Algérie.",
+    "methode": "Pragmatique interactionnelle (actes de langage, théorie des faces de Goffman et Brown et Levinson) ; analyse de la vulgarisation (reformulation, définition) ; transcription de vidéos et relevé de fils de commentaires.",
+    "corpus": "30 vidéos de 4 ou 5 médecins algériens actifs sur TikTok/Instagram (2025-2026) et 300 à 400 commentaires-réponses associés.",
+    "faisabilite": "Les vidéos et commentaires sont publics ; leur transcription et leur annotation tiennent en deux mois ; aucun accès hospitalier n'est nécessaire.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les vidéos et commentaires étudiés sont publiés sur TikTok et Instagram."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Analyse des interactions dans les émissions médicales télévisées : cas de Santé Mag sur Canal Algérie",
+      "auteur": "Elamouri, Hayet",
+      "institution": "Université Akli Mohand Oulhadj de Bouira",
+      "pays": "Algérie",
+      "annee": 2023,
+      "type": "memoire-master",
+      "url": "http://dspace.univ-bouira.dz:8080/jspui/handle/123456789/16811",
+      "verifie": "2026-11-30",
+      "preuve": "Notice DSpace (mode=full) ouverte : dc.title=Analyse des interactions dans les émissions médicales télévisées : cas de Santé Mag sur Canal Algérie ; dc.contributor.author=ELAMOURI, Hayet ; dc.publisher=Université de Bouira ; dc.date.issued=2023-07-01 ; dc.type=Thesis ; collection=Mémoires Master ; dc.description=Français(langue) - analyses; La pragmatique."
+    },
+    "angleOuvert": "Le mémoire de Bouira analyse les interactions d'une émission médicale de télévision. Restent ouverts la vulgarisation médicale sur les réseaux sociaux, où le médecin s'adresse directement au public et lui répond, et la place de la darija dans la reformulation du vocabulaire médical.",
+    "startup": null,
+    "motsCles": [
+      "vulgarisation médicale",
+      "pragmatique",
+      "TikTok",
+      "théorie des faces",
+      "interactions en ligne"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "publicites-generees-par-ia-vs-humaines-argumentation",
+    "titre": "Publicités algériennes rédigées par des humains et publicités générées par l'IA : étude comparative des stratégies argumentatives",
+    "question": "Les textes publicitaires générés par un modèle de langage pour des produits algériens mobilisent-ils les mêmes stratégies argumentatives (ethos, pathos, logos, références culturelles, alternance de langues) que les publicités conçues par des agences algériennes ?",
+    "sousDomaine": "analyse-du-discours",
+    "resume": "Des entreprises algériennes commencent à confier leurs slogans et textes publicitaires à l'IA. L'étudiant réunit un corpus de publicités réelles de marques algériennes (électroménager, alimentation, téléphonie) diffusées sur les réseaux sociaux, puis demande à deux modèles de langage de rédiger des publicités pour les mêmes produits, avec le même public cible. Il compare les deux séries : procédés argumentatifs, images du locuteur et du destinataire, références culturelles, choix des langues. Un petit questionnaire mesure aussi la préférence de consommateurs qui ignorent l'origine des textes. Le mémoire mesure l'apport et les limites de l'IA dans un discours très ancré culturellement.",
+    "methode": "Analyse du discours argumentatif (Amossy, rhétorique aristotélicienne) ; corpus comparable humain/IA avec consignes contrôlées ; questionnaire de préférence à l'aveugle.",
+    "corpus": "25 publicités de marques algériennes publiées sur Facebook et Instagram (2024-2026) et 25 textes générés par deux modèles de langage pour les mêmes produits ; 60 à 80 répondants.",
+    "faisabilite": "Les publicités sont publiques, la génération est gratuite, et le questionnaire se diffuse en ligne ; le travail tient dans un semestre.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Des publicités générées par modèles de langage forment l'un des deux corpus comparés."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Analyser des stratégies argumentatives dans le discours publicitaire : cas des publicités de produits électroménagers et alimentaires",
+      "auteur": "Bachir Bey, Kamelia",
+      "institution": "Université Akli Mohand Oulhadj de Bouira",
+      "pays": "Algérie",
+      "annee": 2022,
+      "type": "memoire-master",
+      "url": "http://dspace.univ-bouira.dz:8080/jspui/handle/123456789/13396",
+      "verifie": "2026-11-30",
+      "preuve": "Notice DSpace (mode=full) ouverte : dc.title=Analyser des stratégies argumentatives dans le discours publicitaire : cas des publicités de produits électroménagers et alimentaires. ; dc.contributor.author=Bachir Bey, Kamelia ; dc.publisher=Université de Bouira ; dc.date.issued=2022-07-30 ; dc.type=Thesis ; collection=Mémoires Master."
+    },
+    "angleOuvert": "Le mémoire de Bouira analyse l'argumentation de publicités conçues par des humains. Reste ouverte la comparaison avec des publicités produites par l'intelligence artificielle, et la question de la réception de ces textes par les consommateurs algériens.",
+    "startup": null,
+    "motsCles": [
+      "discours publicitaire",
+      "argumentation",
+      "texte généré par IA",
+      "ethos",
+      "pathos"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "parents-applications-apprentissage-langues-enfants-francais-anglais",
+    "titre": "Français ou anglais pour nos enfants ? Représentations des parents algériens et choix des applications d'apprentissage des langues pour les enfants",
+    "question": "Quelles représentations du français et de l'anglais orientent le choix, par les parents de Bordj Bou Arréridj, des applications et chaînes en ligne d'apprentissage des langues pour leurs jeunes enfants ?",
+    "sousDomaine": "sociolinguistique",
+    "resume": "Avec la promotion récente de l'anglais à l'école primaire, de nombreux parents installent des applications (Duolingo, Lingokids, chaînes YouTube éducatives) pour leurs enfants. L'étudiant interroge des parents d'enfants de 3 à 10 ans à Bordj Bou Arréridj par questionnaire et entretiens : quelles applications, en quelle langue, pourquoi, et quelle image ont-ils du français, de l'anglais, de l'arabe et du tamazight. Il décrit aussi la place que les applications les plus citées accordent à chaque langue. Le mémoire documente un changement en cours dans les représentations linguistiques familiales.",
+    "methode": "Enquête sociolinguistique sur les représentations et attitudes (questionnaire et entretiens semi-directifs) ; analyse de contenu des applications citées.",
+    "corpus": "80 à 120 questionnaires et 10 entretiens avec des parents d'enfants scolarisés en crèche ou au primaire à Bordj Bou Arréridj ; inventaire des applications citées.",
+    "faisabilite": "Les parents se rencontrent devant les écoles, dans les crèches ou par les groupes en ligne de parents ; le questionnaire se diffuse en ligne ; le terrain tient en un mois.",
+    "langues": [
+      "francais",
+      "anglais",
+      "arabe-standard",
+      "arabe-algerien",
+      "tamazight"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les applications d'apprentissage des langues pour enfants choisies par les parents sont au centre de l'enquête."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Le statut des langues étrangères et leurs représentations respectives chez les parents d'enfants de crèche à Bouira",
+      "auteur": "Demmouche, Katia ; Nessah, Zoulikha",
+      "institution": "Université Akli Mohand Oulhadj de Bouira",
+      "pays": "Algérie",
+      "annee": 2016,
+      "type": "memoire-master",
+      "url": "http://dspace.univ-bouira.dz:8080/jspui/handle/123456789/1171",
+      "verifie": "2026-11-30",
+      "preuve": "Notice DSpace (mode=full) ouverte : dc.title=Le statut des langues étrangères et leurs représentations respectives chez les parents d'enfants de crèche à BOUIRA ; dc.contributor.author=DEMMOUCHE, Katia ; NESSAH, Zoulikha ; dc.publisher=Université de Bouira ; dc.date.issued=2016-06-30 ; dc.type=Thesis ; collection=Mémoires Master."
+    },
+    "angleOuvert": "Le mémoire de Bouira date de 2016, avant l'introduction de l'anglais au primaire (2022), et ne traite pas des outils numériques. Restent ouverts la concurrence nouvelle entre français et anglais, un autre terrain, et le rôle des applications d'apprentissage dans les choix linguistiques des familles.",
+    "startup": null,
+    "motsCles": [
+      "représentations linguistiques",
+      "parents",
+      "anglais",
+      "applications éducatives",
+      "politique linguistique familiale"
+    ]
   }
 ]
