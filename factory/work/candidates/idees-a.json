@@ -1041,5 +1041,366 @@
       "réseaux sociaux",
       "réception"
     ]
+  },
+  {
+    "num": null,
+    "slug": "semiotique-multimodale-videos-reseaux-sociaux-condor",
+    "titre": "De l'affiche à la vidéo courte : sémiotique multimodale de la communication numérique de Condor sur Instagram, TikTok et YouTube",
+    "question": "Comment la marque Condor, née à Bordj Bou Arréridj, construit-elle son identité dans ses vidéos publicitaires sur les réseaux sociaux, par l'articulation de l'image, du son, du texte et des langues (français, arabe, darija) ?",
+    "sousDomaine": "semiotique",
+    "resume": "Condor, entreprise d'électronique fondée à Bordj Bou Arréridj, est une marque familière de tout étudiant de la wilaya. Ses affiches publicitaires ont déjà fait l'objet d'un mémoire de master. Mais l'essentiel de sa communication passe aujourd'hui par des vidéos courtes sur Instagram, TikTok et YouTube, où l'image animée, la musique, les sous-titres et la voix se combinent. Le mémoire analyse un corpus de ces vidéos selon la sémiotique multimodale : plans, couleurs, personnages, rythme, slogans, choix de langue à l'oral et à l'écrit, place de l'ancrage local et algérien face à l'image technologique internationale. L'étudiant compare ses résultats avec ceux de l'étude des affiches.",
+    "methode": "Sémiotique de l'image (Barthes, Joly) et analyse multimodale (Kress et van Leeuwen) ; grille de découpage des vidéos plan par plan ; comparaison avec l'étude antérieure des affiches.",
+    "corpus": "30 vidéos publicitaires de Condor publiées de 2023 à 2026 sur ses comptes officiels Instagram, TikTok et YouTube, relevées avec leur date et leur nombre de vues.",
+    "faisabilite": "Les vidéos sont publiques et courtes ; le découpage de 30 vidéos se fait en un mois. La marque étant locale, un entretien avec son service de communication est envisageable.",
+    "langues": [
+      "francais",
+      "arabe-standard",
+      "arabe-algerien",
+      "anglais"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les vidéos publicitaires diffusées sur Instagram, TikTok et YouTube sont l'objet de l'analyse sémiotique."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Analyse sémiotique des affiches publicitaires de la gamme Condor Electronics",
+      "auteur": "Mourad Benchikh et Elmahdi Belayali",
+      "institution": "Université Mohamed Boudiaf de M'Sila, département des lettres et langue française",
+      "pays": "Algérie",
+      "annee": 2025,
+      "type": "memoire-master",
+      "url": "https://depot.univ-msila.dz/items/78aa2ea3-d33f-44b3-8499-cf59e7bc6a37",
+      "verifie": "2026-11-30",
+      "preuve": "Notice DSpace ouverte le 2026-11-30 : citation_title « Analyse sémiotique des affiches publicitaires de la gamme Condor Electronics », citation_author Benchikh Mourad ; Belayali Elmahdi, date 2025-06-24, institution Université Mohamed Boudiaf - M'Sila. Page de garde du PDF : « Mémoire présenté pour l'obtention du diplôme de Master Académique », spécialité Sciences du langage, « Par : Benchikh Mourad et Belayali Elmahdi », année universitaire 2024/2025 (HADJAB Lamia y figure comme examinatrice)."
+    },
+    "angleOuvert": "Le mémoire de M'Sila analyse des affiches publicitaires fixes. Il ne traite ni des vidéos courtes diffusées sur les réseaux sociaux, ni du son, du mouvement et des sous-titres, ni des choix de langue à l'oral, ni de l'ancrage local de la marque à Bordj Bou Arréridj.",
+    "startup": null,
+    "motsCles": [
+      "sémiotique multimodale",
+      "publicité vidéo",
+      "Condor",
+      "réseaux sociaux",
+      "identité de marque"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "memes-facebook-algeriens-baccalaureat-darija-francais",
+    "titre": "Rire du baccalauréat : étude sémio-linguistique des mèmes algériens en darija et en français sur Facebook",
+    "question": "Comment les mèmes algériens consacrés au baccalauréat articulent-ils l'image et le texte en darija et en français pour produire l'humour, et quelles références culturelles partagées supposent-ils chez le lecteur ?",
+    "sousDomaine": "semiotique",
+    "resume": "Chaque mois de juin, les pages Facebook algériennes se remplissent de mèmes sur le baccalauréat : angoisse des candidats, sujets de philosophie, surveillance, coupures d'Internet, résultats. Ces images détournées, souvent légendées en darija écrite en caractères arabes ou latins et en français, constituent un corpus très algérien. Le mémoire les analyse selon une approche sémio-linguistique : relation entre l'image source (film, série, personnalité) et le texte ajouté, procédés de l'humour, alternance des langues, références à la culture scolaire algérienne. Il prolonge un mémoire soutenu à Bordj Bou Arréridj sur les mèmes de la pandémie sur Reddit, en déplaçant l'étude vers un contexte et des langues algériens.",
+    "methode": "Analyse sémio-linguistique (Barthes : ancrage et relais ; Groupe µ) et analyse de l'humour (incongruité, détournement) ; codage des langues et des sources d'images.",
+    "corpus": "100 mèmes sur le baccalauréat publiés sur 5 pages Facebook algériennes d'humour lors des sessions 2024 à 2026, relevés par captures datées.",
+    "faisabilite": "Les mèmes sont publics et datés autour des sessions de juin ; le corpus se réunit en une semaine, l'analyse occupe deux mois.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les mèmes publiés sur des pages Facebook algériennes forment le corpus."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Étude sémio-linguistique des mèmes Internet en temps de la pandémie du Covid-19 sur la plateforme Reddit",
+      "auteur": "Madjeda Semane et Mailys Bencherif",
+      "institution": "Université Mohamed El Bachir El Ibrahimi de Bordj Bou Arréridj, département de langue française",
+      "pays": "Algérie",
+      "annee": 2025,
+      "type": "memoire-master",
+      "url": "https://dspace.univ-bba.dz/items/501c53ad-3636-499b-8c8f-b2cbea7def36",
+      "verifie": "2026-11-30",
+      "preuve": "Notice lue via l'API DSpace de l'université de Bordj Bou Arréridj le 2026-11-30 (handle 123456789/804) : dc.title « Étude sémio-linguistique des mèmes Internet en temps de la pandémie du Covid-19 sur la plateforme Reddit », dc.contributor.author « Madjeda Semane Mailys Bencherif », dc.date.issued 2025. Page de garde du PDF : « Université Mohamed El-Bachir El-Ibrahimi Bordj-Bou-Arréridj, Faculté des lettres et des langues, Département de langue française, Mémoire de master », rapporteuse Dre Faïza Benabid."
+    },
+    "angleOuvert": "Le mémoire de Bordj Bou Arréridj porte sur des mèmes de la pandémie publiés sur Reddit, plateforme anglophone et internationale. Il ne traite ni de mèmes produits par des Algériens, ni de la darija et de l'alternance des langues dans les légendes, ni des références à la culture scolaire algérienne.",
+    "startup": null,
+    "motsCles": [
+      "mèmes",
+      "sémio-linguistique",
+      "humour",
+      "baccalauréat",
+      "darija"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "images-generees-ia-publicites-commerces-algeriens-stereotypes",
+    "titre": "La publicité générée par l'IA : stéréotypes visuels et ancrage local dans les images publicitaires des commerces algériens sur Facebook et Instagram",
+    "question": "Quelles représentations visuelles (personnes, lieux, objets, signes culturels) les images publicitaires générées par l'intelligence artificielle donnent-elles des produits et des clients algériens, et comment les commerçants y ancrent-ils une identité locale par le texte ?",
+    "sousDomaine": "semiotique",
+    "resume": "Depuis 2023, de nombreux commerces algériens (restaurants, boutiques, écoles privées, agences de voyage) publient des visuels publicitaires fabriqués avec des générateurs d'images. Ces images ont des traits reconnaissables : personnages lisses, décors génériques, lumière irréelle, parfois en décalage avec la réalité algérienne. Le mémoire étudie ce nouveau type d'image publicitaire : quels stéréotypes il véhicule, quels signes de l'algérianité il conserve ou efface, et comment le texte ajouté (en français, en arabe, en darija) ancre l'image dans le contexte local. L'étudiant compare un corpus de visuels générés par IA à un corpus témoin de visuels photographiques des mêmes types de commerces.",
+    "methode": "Sémiotique de l'image (Barthes, Joly) et analyse des stéréotypes visuels ; grille de lecture comparative entre images générées et photographies ; codage des langues du texte.",
+    "corpus": "60 visuels publicitaires générés par IA (identifiés par leurs indices visuels ou par la mention de l'outil) et 60 visuels photographiques, publiés par des commerces de Bordj Bou Arréridj et d'autres villes algériennes sur Facebook et Instagram.",
+    "faisabilite": "Les visuels se relèvent sur les pages publiques des commerces en un mois ; la grille d'analyse s'applique image par image.",
+    "langues": [
+      "francais",
+      "arabe-standard",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les images publicitaires produites par des générateurs d'images sont l'objet de l'analyse sémiotique."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "image générée par IA",
+      "sémiotique de l'image",
+      "stéréotypes",
+      "publicité numérique",
+      "ancrage"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "semiotique-interfaces-applications-algeriennes-baridimob-yassir",
+    "titre": "Sémiotique de l'interface : icônes, couleurs et langues dans les applications mobiles algériennes de services (BaridiMob, Yassir, applications d'opérateurs)",
+    "question": "Comment les applications mobiles algériennes de services construisent-elles le sens pour leurs usagers par leurs icônes, leurs couleurs, leur mise en page et leurs choix de langue, et ces choix rendent-ils l'interface lisible pour un public plurilingue ?",
+    "sousDomaine": "semiotique",
+    "resume": "Les Algériens paient, se déplacent et rechargent leur téléphone par des applications nationales : BaridiMob d'Algérie Poste, Yassir, les applications des opérateurs de téléphonie. Chaque écran est un texte multimodal fait d'icônes, de couleurs, de libellés et de messages, en arabe, en français ou en anglais. Le mémoire analyse ces interfaces comme des systèmes de signes : quels symboles sont empruntés aux standards internationaux, lesquels sont locaux, comment les langues se répartissent, où l'usager risque de se tromper. L'étudiant combine l'analyse sémiotique des écrans et un test de compréhension d'icônes auprès d'usagers, ce qui donne au travail une portée pratique.",
+    "methode": "Sémiotique visuelle (Groupe µ, Peirce : icône, indice, symbole) appliquée aux interfaces ; analyse de captures d'écran ; test de reconnaissance d'icônes auprès d'usagers.",
+    "corpus": "80 captures d'écran de 4 applications algériennes (parcours types : connexion, paiement, recharge, réclamation) et un test de reconnaissance de 20 icônes passé à 40 usagers de Bordj Bou Arréridj d'âges différents.",
+    "faisabilite": "Les applications sont gratuites ; les captures se font sur le téléphone de l'étudiant sans données personnelles. Le test prend dix minutes par personne.",
+    "langues": [
+      "francais",
+      "arabe-standard",
+      "anglais"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les interfaces de quatre applications mobiles algériennes sont l'objet de l'analyse."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "sémiotique de l'interface",
+      "icônes",
+      "applications mobiles",
+      "multimodalité",
+      "lisibilité"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "semiotique-miniatures-youtube-createurs-algeriens",
+    "titre": "Faire cliquer : sémiotique des miniatures YouTube de créateurs algériens",
+    "question": "Quels procédés visuels et verbaux (visage expressif, couleurs, flèches, texte en darija ou en français) les miniatures YouTube de créateurs algériens emploient-elles pour attirer le clic, et ces procédés varient-ils selon le genre de la chaîne ?",
+    "sousDomaine": "semiotique",
+    "resume": "La miniature est la première image qu'un internaute voit d'une vidéo YouTube : en un coup d'œil, elle doit promettre un contenu et provoquer le clic. Les créateurs algériens (humour, cuisine, technologie, voyages, religion) ont développé leurs propres codes. Le mémoire analyse un corpus de miniatures selon la sémiotique de l'image : cadrage et expression du visage, couleurs saturées, flèches et cercles, texte incrusté, langue et graphie de ce texte. L'étudiant compare les genres de chaînes et met les procédés en relation avec le nombre de vues. Aucune étude algérienne recensée ne porte sur ce petit genre visuel pourtant omniprésent.",
+    "methode": "Sémiotique de l'image (Barthes, Joly) et grammaire visuelle (Kress et van Leeuwen) ; grille de codage des procédés ; comparaison par genre et mise en relation avec les vues.",
+    "corpus": "150 miniatures de 10 chaînes YouTube algériennes de cinq genres (15 par chaîne), relevées avec titre, date et nombre de vues.",
+    "faisabilite": "Les miniatures sont publiques et téléchargeables ; le codage de 150 images se fait en un mois avec un tableur.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les miniatures des vidéos publiées sur YouTube constituent le corpus."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "miniature",
+      "YouTube",
+      "sémiotique de l'image",
+      "attention",
+      "créateurs algériens"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "stickers-whatsapp-algeriens-image-texte-darija",
+    "titre": "Les stickers WhatsApp algériens : image détournée, texte en darija et fonctions dans la conversation",
+    "question": "Quelles images et quels textes composent les stickers WhatsApp échangés par de jeunes Algériens, et quelles fonctions ces signes remplissent-ils dans les conversations où ils apparaissent ?",
+    "sousDomaine": "semiotique",
+    "resume": "Les stickers sont de petites images, souvent tirées de séries, de films ou de vidéos virales algériennes, accompagnées d'une phrase en darija ou en français, que l'on envoie à la place d'un message. Ils sont devenus un véritable répertoire de signes partagés. Le mémoire en décrit la composition (source de l'image, expression, texte, langue, graphie) et la fonction dans la conversation (réponse, moquerie, clôture, refus, réaction émotionnelle). L'étudiant réunit avec l'accord de participants les stickers qu'ils utilisent le plus et des extraits de conversations où ils apparaissent. Le sujet est neuf : les études existantes portent sur les émojis ou les mèmes, pas sur les stickers.",
+    "methode": "Sémiotique de l'image et du texte (Barthes, Peirce) et analyse de la fonction des signes en interaction ; typologie des sources et des fonctions.",
+    "corpus": "150 stickers collectés auprès de 20 jeunes de Bordj Bou Arréridj (leurs favoris) et 40 extraits de conversations anonymisés où ces stickers apparaissent, avec consentement.",
+    "faisabilite": "Les participants exportent leurs stickers favoris en quelques minutes ; le recueil prend deux semaines, l'analyse deux mois.",
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les stickers échangés dans l'application WhatsApp sont l'objet de l'étude."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "stickers",
+      "WhatsApp",
+      "signe visuel",
+      "darija",
+      "interaction numérique"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "tifos-ultras-algeriens-langues-circulation-numerique",
+    "titre": "Les tifos des ultras algériens, du stade aux réseaux sociaux : langues, images et réception en ligne",
+    "question": "Quelles langues et quels signes visuels composent les tifos des ultras algériens, notamment ceux de l'Entente de Sétif et du CA Bordj Bou Arréridj, et comment ces tifos sont-ils commentés lorsqu'ils circulent sur les pages Facebook et Instagram des groupes ?",
+    "sousDomaine": "semiotique",
+    "resume": "Les tifos, ces immenses compositions visuelles déployées dans les tribunes, sont des textes multimodaux soigneusement conçus : image, slogan, référence historique ou religieuse, défi à l'adversaire. Un mémoire soutenu en anglais à Tizi-Ouzou en a étudié trente-cinq selon la sémiotique sociale. Ce nouveau mémoire, mené en français, se concentre sur deux points qu'il a laissés de côté : la répartition des langues dans les slogans (arabe standard, darija, français, anglais, italien) et la seconde vie des tifos sur les réseaux sociaux, où les groupes les publient et où les internautes les interprètent. L'étudiant s'appuie sur les clubs de la région, dont l'Entente de Sétif et le CA Bordj Bou Arréridj.",
+    "methode": "Sémiotique de l'image (Barthes) et analyse multimodale ; codage des langues des slogans ; analyse thématique des commentaires.",
+    "corpus": "40 tifos de clubs algériens, dont ceux des supporters de l'ES Sétif et du CA Bordj Bou Arréridj, relevés sur les pages Facebook et Instagram des groupes de supporters, avec 20 commentaires par tifo.",
+    "faisabilite": "Les photos de tifos sont publiées par les groupes eux-mêmes ; le corpus se réunit en deux semaines, sans aller au stade.",
+    "langues": [
+      "francais",
+      "arabe-standard",
+      "arabe-algerien",
+      "anglais",
+      "autre"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les pages Facebook et Instagram des groupes de supporters, où les tifos circulent et sont commentés, forment le terrain."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "The Visual and Linguistic Representations of Football Tifos: The Case of Algerian Ultras",
+      "auteur": "Souha Namane et Kamar Moulai",
+      "institution": "Université Mouloud Mammeri de Tizi-Ouzou",
+      "pays": "Algérie",
+      "annee": 2023,
+      "type": "memoire-master",
+      "url": "https://dspace.ummto.dz/items/051fd22d-d6e8-4e85-881e-ecbf77b045e6",
+      "verifie": "2026-11-30",
+      "preuve": "Notice lue via l'API DSpace de l'UMMTO (server/api/core/items/051fd22d-…, handle ummto/26319) le 2026-11-30 : dc.title « The Visual and Linguistic Representations of Football Tifos: The Case of Algerian Ultras », dc.contributor.author Namane Souha ; Moulai Kamar, dc.date.issued 2023, dc.publisher Mouloud Mammeri University, dc.identifier.citation « Language and Communication », 85 p. ; résumé : « The present dissertation … Thirty-five Algerian football tifos … Multimodal Social Semiotics »."
+    },
+    "angleOuvert": "Le mémoire de Tizi-Ouzou analyse, en anglais et selon la sémiotique sociale, trente-cinq tifos comme images. Il ne mesure pas la répartition des langues dans les slogans, ne suit pas la circulation des tifos sur les réseaux sociaux et leur interprétation par les internautes, et ne porte pas sur les clubs de la région de Sétif et de Bordj Bou Arréridj.",
+    "startup": null,
+    "motsCles": [
+      "tifos",
+      "ultras",
+      "multimodalité",
+      "supporters",
+      "réseaux sociaux"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "affiches-prevention-routiere-algerie-peur-humour",
+    "titre": "Faire peur ou faire sourire ? Sémiotique des affiches de prévention routière en Algérie",
+    "question": "Par quels signes visuels et verbaux les affiches algériennes de prévention routière cherchent-elles à modifier le comportement des conducteurs, et privilégient-elles la peur, la culpabilité, l'humour ou la norme religieuse et familiale ?",
+    "sousDomaine": "semiotique",
+    "resume": "L'Algérie compte parmi les pays où les accidents de la route sont les plus meurtriers, et les institutions publient régulièrement des affiches de prévention : vitesse, téléphone au volant, ceinture, fatigue. Le mémoire analyse ces affiches comme des messages persuasifs : images choc ou scènes familiales, couleurs, slogans, langue employée (arabe standard, français, darija), appels à la responsabilité ou à la religion. L'étudiant constitue un corpus d'affiches récentes, les décrit selon la sémiotique de l'image et classe les stratégies persuasives. Il complète l'analyse par un court questionnaire de réception auprès de conducteurs. Le sujet, d'utilité publique, reste peu étudié en sémiotique.",
+    "methode": "Sémiotique de l'image (Barthes : dénotation, connotation, ancrage) et analyse des appels persuasifs (peur, humour, norme) ; questionnaire de réception.",
+    "corpus": "40 affiches de prévention routière diffusées en Algérie de 2020 à 2026 (photographiées à Bordj Bou Arréridj ou relevées sur les sites et pages des institutions de sécurité routière), et un questionnaire auprès de 50 conducteurs.",
+    "faisabilite": "Les affiches sont publiques ; le corpus se réunit en deux semaines et le questionnaire se passe en une semaine dans une auto-école ou sur le campus.",
+    "langues": [
+      "francais",
+      "arabe-standard",
+      "arabe-algerien"
+    ],
+    "technologie": [],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "sémiotique de l'image",
+      "prévention routière",
+      "persuasion",
+      "affiche",
+      "réception"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "langues-signes-emballages-produits-alimentaires-algeriens",
+    "titre": "Ce que dit l'emballage : langues, images et signes d'origine sur les emballages de produits alimentaires algériens",
+    "question": "Comment les emballages de produits alimentaires algériens combinent-ils les langues (arabe, français, tamazight, anglais) et les images pour construire l'origine, la qualité et la confiance, et ces choix diffèrent-ils entre produits de grande consommation et produits du terroir ?",
+    "sousDomaine": "semiotique",
+    "resume": "Le lait, l'eau minérale, les biscuits, l'huile d'olive ou le couscous vendus en Algérie portent des emballages qui sont autant de petits textes multimodaux : nom de marque, slogan, mentions obligatoires, images de paysages ou de familles, drapeau, parfois caractères tifinagh. Le mémoire analyse un corpus d'emballages achetés dans les commerces de Bordj Bou Arréridj : place et ordre des langues, langue des mentions réglementaires et des slogans, signes d'algérianité et de terroir, signes empruntés aux marques étrangères. L'étudiant compare produits industriels et produits du terroir. Le sujet relie paysage linguistique, sémiotique et économie locale sur un corpus accessible à tout étudiant.",
+    "methode": "Sémiotique de l'image et du packaging (Floch, Barthes) et analyse du paysage linguistique appliquée aux objets ; grille de codage des langues et des signes.",
+    "corpus": "70 emballages de produits alimentaires de marques algériennes (50 industriels, 20 du terroir) achetés ou photographiés dans les commerces de Bordj Bou Arréridj.",
+    "faisabilite": "Le corpus se constitue en une semaine dans les supérettes et marchés de la ville ; l'analyse se fait sur photographies.",
+    "langues": [
+      "francais",
+      "arabe-standard",
+      "tamazight",
+      "anglais"
+    ],
+    "technologie": [],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "emballage",
+      "sémiotique",
+      "paysage linguistique",
+      "terroir",
+      "marques algériennes"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "yennayer-publicites-marques-signes-amazighs-reseaux-sociaux",
+    "titre": "Yennayer dans la publicité : signes amazighs (tifinagh, motifs, bijoux, costumes) dans les publications des marques algériennes sur les réseaux sociaux",
+    "question": "Quels signes de l'amazighité les marques algériennes mobilisent-elles dans leurs publications de Yennayer sur les réseaux sociaux, et ces signes sont-ils employés comme marqueurs identitaires ou comme simple décor festif ?",
+    "sousDomaine": "semiotique",
+    "resume": "Depuis que Yennayer est devenu jour férié en Algérie (2018), les marques publient chaque 12 janvier des messages de vœux sur leurs pages : opérateurs de téléphonie, banques, agroalimentaire, électroménager. Ces visuels mobilisent des signes amazighs : lettres tifinagh, motifs des tapis et poteries, bijoux kabyles et chaouis, plats traditionnels, formule « Asseggas ameggaz ». Le mémoire analyse ce corpus selon la sémiotique de l'image et du texte : quels signes sont choisis, comment le tamazight écrit côtoie l'arabe et le français, si la diversité des aires amazighes est représentée. L'étudiant compare plusieurs années pour mesurer l'évolution depuis l'officialisation de la fête.",
+    "methode": "Sémiotique de l'image (Barthes, Joly) et sémiotique de la culture ; codage des signes amazighs et des langues ; comparaison diachronique.",
+    "corpus": "60 publications de vœux de Yennayer de 20 marques algériennes sur Facebook et Instagram, de 2019 à 2026, relevées par captures datées.",
+    "faisabilite": "Les publications sont publiques et datées du 12 janvier ; le relevé prend une à deux semaines.",
+    "langues": [
+      "francais",
+      "tamazight",
+      "arabe-standard"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les publications des marques sur leurs pages Facebook et Instagram constituent le corpus."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "Yennayer",
+      "amazighité",
+      "sémiotique",
+      "publicité",
+      "tifinagh"
+    ]
   }
 ]
