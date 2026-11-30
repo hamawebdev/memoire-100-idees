@@ -107,9 +107,9 @@
   ],
   "technologie": [
    {
-    "type": "site-web",
+    "type": "application",
     "role": "objet",
-    "detail": "La plateforme TikTok fournit le corpus de vidéos analysées."
+    "detail": "L'application TikTok fournit le corpus de vidéos analysées."
    },
    {
     "type": "ia",
@@ -234,9 +234,14 @@
   ],
   "technologie": [
    {
+    "type": "site-web",
+    "role": "objet",
+    "detail": "Les messages publics de groupes Facebook d'étudiants en informatique forment une partie du corpus."
+   },
+   {
     "type": "application",
     "role": "objet",
-    "detail": "Les échanges étudiés se tiennent sur Facebook, Discord et LinkedIn."
+    "detail": "Les échanges de serveurs Discord d'étudiants en informatique forment l'autre partie du corpus."
    }
   ],
   "statut": "existant",
@@ -276,13 +281,7 @@
    "anglais",
    "arabe-algerien"
   ],
-  "technologie": [
-   {
-    "type": "site-web",
-    "role": "objet",
-    "detail": "Les plateformes TikTok et YouTube sont étudiées comme lieux d'exposition à l'anglais et au français."
-   }
-  ],
+  "technologie": [],
   "statut": "existant",
   "source": {
    "titre": "L’usage de l’anglais, comme langue médiatrice dans les pratiques langagières des enseignants/apprenants en classe de FLE au cycle moyen. Cas de 2AM Etablissement Abdallah Abdeslam, BBA",
@@ -603,9 +602,14 @@
   ],
   "technologie": [
    {
+    "type": "site-web",
+    "role": "objet",
+    "detail": "Les épinglages de fautes publiés sur des pages Facebook, et leurs commentaires, forment une partie du corpus."
+   },
+   {
     "type": "application",
     "role": "objet",
-    "detail": "Les épinglages de fautes circulent et sont commentés dans Facebook et TikTok."
+    "detail": "Les vidéos TikTok qui épinglent des fautes, et leurs commentaires, forment l'autre partie du corpus."
    }
   ],
   "statut": "existant",
@@ -734,13 +738,7 @@
    "anglais",
    "arabe-standard"
   ],
-  "technologie": [
-   {
-    "type": "site-web",
-    "role": "objet",
-    "detail": "Les communiqués publiés sur les sites et pages officiels du ministère et des universités forment une part du corpus."
-   }
-  ],
+  "technologie": [],
   "statut": "existant",
   "source": {
    "titre": "La réception de la substitution du français par l'anglais à l'université dans la presse écrite algérienne arabophone et francophone",
@@ -1197,6 +1195,11 @@
     "type": "ia",
     "role": "objet",
     "detail": "Les images et vidéos générées par IA et leur réception par les internautes sont au centre de l'étude."
+   },
+   {
+    "type": "site-web",
+    "role": "objet",
+    "detail": "Les publications et les commentaires étudiés proviennent de pages Facebook algériennes publiques."
    }
   ],
   "statut": "nouveau",
@@ -1233,9 +1236,9 @@
     "detail": "L'IA générative et les détecteurs d'IA sont l'objet des discours étudiés."
    },
    {
-    "type": "application",
+    "type": "site-web",
     "role": "objet",
-    "detail": "Une partie du corpus provient de groupes Facebook d'étudiants."
+    "detail": "Une partie du corpus provient de groupes Facebook publics d'étudiants."
    }
   ],
   "statut": "existant",
@@ -1557,6 +1560,11 @@
     "type": "site-web",
     "role": "objet",
     "detail": "Les web-séries diffusées sur YouTube constituent le corpus."
+   },
+   {
+    "type": "ia",
+    "role": "outil",
+    "detail": "Une transcription automatique fournit un premier jet, corrigé ensuite à la main."
    }
   ],
   "statut": "existant",
@@ -1722,7 +1730,12 @@
    {
     "type": "application",
     "role": "objet",
-    "detail": "Les vidéos publicitaires diffusées sur Instagram, TikTok et YouTube sont l'objet de l'analyse sémiotique."
+    "detail": "Les vidéos publicitaires diffusées sur Instagram et TikTok sont l'objet de l'analyse sémiotique."
+   },
+   {
+    "type": "site-web",
+    "role": "objet",
+    "detail": "Les vidéos publicitaires publiées sur le compte YouTube officiel de Condor font aussi partie du corpus."
    }
   ],
   "statut": "existant",
@@ -1765,9 +1778,14 @@
   ],
   "technologie": [
    {
+    "type": "application",
+    "role": "objet",
+    "detail": "Les publicités publiées sur les comptes Instagram des opérateurs (visuels, vidéos courtes) sont l'objet d'étude."
+   },
+   {
     "type": "site-web",
     "role": "objet",
-    "detail": "Les publicités publiées sur Instagram et Facebook sont l'objet d'étude."
+    "detail": "Les publicités publiées sur les pages Facebook officielles des opérateurs complètent le corpus."
    }
   ],
   "statut": "existant",
@@ -1970,9 +1988,14 @@
   ],
   "technologie": [
    {
+    "type": "site-web",
+    "role": "objet",
+    "detail": "Les mèmes publiés sur des pages Facebook amazighes forment une partie du corpus."
+   },
+   {
     "type": "application",
     "role": "objet",
-    "detail": "Les mèmes étudiés circulent sur Facebook et Instagram."
+    "detail": "Les mèmes publiés sur des comptes Instagram amazighs forment l'autre partie du corpus."
    }
   ],
   "statut": "existant",
@@ -2061,7 +2084,12 @@
    {
     "type": "site-web",
     "role": "objet",
-    "detail": "Les pages Facebook et Instagram des groupes de supporters, où les tifos circulent et sont commentés, forment le terrain."
+    "detail": "Les pages Facebook des groupes de supporters, où les tifos circulent et sont commentés, forment une partie du terrain."
+   },
+   {
+    "type": "application",
+    "role": "objet",
+    "detail": "Les comptes Instagram des groupes de supporters complètent le terrain."
    }
   ],
   "statut": "existant",
@@ -2105,7 +2133,12 @@
    {
     "type": "site-web",
     "role": "objet",
-    "detail": "Les publications des marques sur leurs pages Facebook et Instagram constituent le corpus."
+    "detail": "Les publications des marques sur leurs pages Facebook constituent une partie du corpus."
+   },
+   {
+    "type": "application",
+    "role": "objet",
+    "detail": "Les publications des marques sur Instagram constituent l'autre partie du corpus."
    }
   ],
   "statut": "nouveau",
@@ -2307,12 +2340,12 @@
    {
     "type": "site-web",
     "role": "objet",
-    "detail": "Les publications Facebook et TikTok algériennes fournissent le corpus de néologismes hybrides."
+    "detail": "Les commentaires publics de pages Facebook algériennes fournissent une partie du corpus de mots hybrides."
    },
    {
     "type": "application",
-    "role": "outil",
-    "detail": "Le concordancier AntConc sert à extraire et compter les formes hybrides."
+    "role": "objet",
+    "detail": "Les commentaires de comptes TikTok algériens forment l'autre partie du corpus ; le concordancier AntConc sert en outre à extraire et compter les formes hybrides."
    }
   ],
   "statut": "existant",
@@ -2546,9 +2579,9 @@
   ],
   "technologie": [
    {
-    "type": "application",
+    "type": "site-web",
     "role": "objet",
-    "detail": "Les mèmes et publicités étudiés circulent sur Facebook."
+    "detail": "Les mèmes et publicités étudiés sont publiés sur des pages Facebook algériennes."
    }
   ],
   "statut": "existant",
@@ -2853,9 +2886,9 @@
     "detail": "Un grand modèle de langage annote les publications avec la grille de l'étudiant ; la fiabilité de cette annotation automatique, comparée à l'annotation humaine, est l'objet de l'évaluation."
    },
    {
-    "type": "application",
+    "type": "site-web",
     "role": "objet",
-    "detail": "Les publications proviennent de Facebook."
+    "detail": "Les publications étudiées proviennent de pages Facebook publiques."
    }
   ],
   "statut": "existant",
@@ -2991,11 +3024,6 @@
     "type": "ia",
     "role": "objet",
     "detail": "Les performances de trois correcteurs automatiques, dont un modèle de langage, sont évaluées."
-   },
-   {
-    "type": "application",
-    "role": "outil",
-    "detail": "Un tableur ou un outil d'annotation libre sert au codage du corpus d'apprenants."
    }
   ],
   "statut": "existant",
@@ -3044,6 +3072,11 @@
     "type": "ia",
     "role": "outil",
     "detail": "Une transcription automatique (Whisper) sert de premier jet, corrigé ensuite à la main."
+   },
+   {
+    "type": "application",
+    "role": "outil",
+    "detail": "Le logiciel ELAN sert à aligner la transcription sur l'enregistrement."
    }
   ],
   "statut": "nouveau",
@@ -3296,6 +3329,11 @@
     "type": "site-web",
     "role": "objet",
     "detail": "Les vidéos de révision publiées sur YouTube sont le corpus étudié."
+   },
+   {
+    "type": "ia",
+    "role": "outil",
+    "detail": "Les sous-titres automatiques de YouTube peuvent fournir un premier jet de transcription, corrigé à la main."
    }
   ],
   "statut": "nouveau",
@@ -3796,11 +3834,6 @@
     "type": "application",
     "role": "outil",
     "detail": "Le logiciel Praat sert à l'analyse acoustique des réalisations."
-   },
-   {
-    "type": "site-web",
-    "role": "objet",
-    "detail": "Le lexique étudié est celui des réseaux sociaux et du web."
    }
   ],
   "statut": "existant",
@@ -3926,12 +3959,7 @@
    {
     "type": "application",
     "role": "objet",
-    "detail": "Les commentaires étudiés sont publiés sur TikTok."
-   },
-   {
-    "type": "ia",
-    "role": "outil",
-    "detail": "Un étiqueteur morphosyntaxique automatique aide à repérer les constructions, vérifiées ensuite à la main."
+    "detail": "Les commentaires étudiés sont publiés sur TikTok ; un étiqueteur morphosyntaxique automatique aide en outre à repérer les constructions, vérifiées ensuite à la main."
    }
   ],
   "statut": "existant",
@@ -4021,7 +4049,12 @@
    {
     "type": "site-web",
     "role": "objet",
-    "detail": "Les vidéos des créateurs de contenu en ligne constituent le corpus oral."
+    "detail": "Les vidéos des créateurs publiées sur YouTube constituent une partie du corpus oral."
+   },
+   {
+    "type": "application",
+    "role": "objet",
+    "detail": "Les vidéos des créateurs publiées sur Instagram et TikTok constituent l'autre partie du corpus oral."
    },
    {
     "type": "ia",
