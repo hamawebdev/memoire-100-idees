@@ -38,3 +38,11 @@ Instance `contenu-a-2`, started with `factory/tools/instance.sh start --commit f
 
 ## Also noticed
 - Nothing else. The pages of 1–50 that the fix touched render correctly, and their badges match the data.
+
+## Fixer (contenu), round 2
+
+- **R5: Fixed** (3cec1dc). D17 is now extended by the lead: when the corpus is collected from a platform, the idea carries that platform's mark with role « objet ».
+  - Marks added: n° 8 (YouTube channels → site web), n° 25 (Facebook → site web; Instagram → application), n° 64 and n° 66 (Facebook/YouTube comments → site web).
+  - n° 65: its site-web entry is now « objet »; the online release of the corpus is named in the detail.
+  - Left unmarked: n° 7 (the platforms are only declared by the pupils) and n° 90 (YouTube was the source's corpus, not this idea's).
+  - `factory/tmp/fix-contenu/check.py` now reads the corpus, method, question and résumé, and requires an « objet » entry for any platform named in the corpus. It passes.

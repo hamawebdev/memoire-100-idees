@@ -60,3 +60,12 @@ None.
   - n° 94 folds the automatic POS tagger into its TikTok « Application, objet d'étude » line. In round 1 it was a separate « IA, outil d'analyse » entry.
 
   Both ideas still count in the type filters. But the tool now shows as « objet d'étude » on both pages, and the « outil d'analyse » count in `/methode/` §6 (29) leaves both out. This is a small marking inaccuracy, not a type error.
+
+## Fixer (contenu), round 2
+
+- **R4 (n° 76): Fixed** (2d096a4).
+  - I opened the BBA record myself, three ways: the DSpace API (`/server/api/pid/find?id=hdl:123456789/786` → item cd1ad11a-…), the page rendered in headless Chrome, and the cover of the deposited PDF. Ben Herira, Adjil and Benkhrefallah, Master « didactique des langues étrangères », BBA, 2024-2025.
+  - Following D14, it replaces the Grenoble 2014 mémoire as n° 76's source. The URL is the item page that opened, `https://dspace.univ-bba.dz/items/cd1ad11a-5dd7-483a-a554-396c81e7bc70`, the same pattern as the other BBA sources.
+  - The idea now centres on feedback produced by an AI. Its résumé names the BBA mémoire. Its angle is stated against it: AI feedback, a linguistic analysis (metalanguage, modalisation, errors), the cycle moyen, and the teachers' comments only as a comparison.
+  - The count of existing works stays at 67. RAPPORT and curation.md are updated (Algérie 45, of which BBA 7; France 6).
+- **Also noticed (n° 56, n° 94): Fixed** (3cec1dc). A separate « outil » entry is impossible, because the validator allows one entry per type and both the object and the tool are « application ». As the lead decided, the main role stays « objet », and the detail now says « Outil d'analyse : … » for AntConc (56) and for the tagger (94).
