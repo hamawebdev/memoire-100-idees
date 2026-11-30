@@ -9,9 +9,16 @@
     "methode": "Enquête sociolinguistique mixte : questionnaire quantitatif (100 jeunes) + 4 à 6 entretiens semi-directifs + relevé d'emprunts dans un corpus numérique",
     "corpus": "500 à 800 commentaires et légendes publics TikTok/Instagram de comptes de jeunes de la wilaya de BBA ; questionnaire diffusé à 100 étudiants de l'Université de Bordj Bou Arréridj",
     "faisabilite": "Le questionnaire se diffuse en ligne et sur le campus en deux semaines ; le relevé d'emprunts dans un corpus de quelques centaines de commentaires et les entretiens tiennent dans un semestre.",
-    "langues": ["francais", "arabe-algerien"],
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
     "technologie": [
-      { "type": "application", "role": "objet", "detail": "Les commentaires et vidéos de TikTok et Instagram constituent le terrain où les emprunts sont relevés." }
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les commentaires et vidéos de TikTok et Instagram constituent le terrain où les emprunts sont relevés."
+      }
     ],
     "statut": "existant",
     "source": {
@@ -27,7 +34,13 @@
     },
     "angleOuvert": "Le mémoire liégeois étudie des mots arabes dans le français de jeunes Belges, à partir d'un questionnaire déclaratif ; le sens inverse (français dans la darija), en contexte algérien et sur un corpus réel de réseaux sociaux, n'y est pas traité.",
     "startup": null,
-    "motsCles": ["emprunt lexical", "darija", "parler jeune", "représentations", "réseaux sociaux"]
+    "motsCles": [
+      "emprunt lexical",
+      "darija",
+      "parler jeune",
+      "représentations",
+      "réseaux sociaux"
+    ]
   },
   {
     "num": null,
@@ -39,9 +52,17 @@
     "methode": "Questionnaire d'insécurité linguistique (indice d'insécurité de Labov/Francard adapté) + entretiens semi-directifs + analyse thématique",
     "corpus": "80 à 120 étudiants du département de français de l'Université de Bordj Bou Arréridj (L1 à M2) ; 10 entretiens enregistrés",
     "faisabilite": "Le terrain est le département de l'étudiant lui-même ; questionnaire en ligne et entretiens se réalisent en un mois, l'analyse en deux mois.",
-    "langues": ["francais", "arabe-algerien", "tamazight"],
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "tamazight"
+    ],
     "technologie": [
-      { "type": "ia", "role": "objet", "detail": "Les usages déclarés de ChatGPT et des correcteurs automatiques comme stratégie face à l'insécurité linguistique sont étudiés." }
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les usages déclarés de ChatGPT et des correcteurs automatiques comme stratégie face à l'insécurité linguistique sont étudiés."
+      }
     ],
     "statut": "existant",
     "source": {
@@ -57,7 +78,13 @@
     },
     "angleOuvert": "Le mémoire source porte sur des migrants en Belgique et sur l'accent ; l'insécurité des étudiants algériens spécialistes du français, et le rôle nouveau de l'IA générative comme béquille normative, n'y sont pas abordés.",
     "startup": null,
-    "motsCles": ["insécurité linguistique", "norme", "étudiants de français", "IA générative", "représentations"]
+    "motsCles": [
+      "insécurité linguistique",
+      "norme",
+      "étudiants de français",
+      "IA générative",
+      "représentations"
+    ]
   },
   {
     "num": null,
@@ -69,10 +96,21 @@
     "methode": "Lexicologie de corpus : extraction semi-automatique (AntConc), typologie morphologique des procédés de néologie, analyse de fréquence et de dispersion",
     "corpus": "Corpus de 30 000 à 50 000 mots de commentaires publics sur des pages Facebook et comptes TikTok algériens (humour, sport, téléphonie), collectés manuellement ou par export",
     "faisabilite": "Le corpus se collecte en ligne depuis l'Algérie en trois à quatre semaines ; l'outil AntConc est gratuit et l'analyse d'un inventaire de quelques centaines de formes tient dans un semestre.",
-    "langues": ["francais", "arabe-algerien"],
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
     "technologie": [
-      { "type": "site-web", "role": "objet", "detail": "Les publications Facebook et TikTok algériennes fournissent le corpus de néologismes hybrides." },
-      { "type": "application", "role": "outil", "detail": "Le concordancier AntConc sert à extraire et compter les formes hybrides." }
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les publications Facebook et TikTok algériennes fournissent le corpus de néologismes hybrides."
+      },
+      {
+        "type": "application",
+        "role": "outil",
+        "detail": "Le concordancier AntConc sert à extraire et compter les formes hybrides."
+      }
     ],
     "statut": "existant",
     "source": {
@@ -88,7 +126,13 @@
     },
     "angleOuvert": "Le mémoire source traite l'hybridation lexicale dans un sociolecte francophone de Twitter ; l'hybridation entre deux langues en contact (français et darija), sur les plateformes réellement utilisées en Algérie, reste à décrire.",
     "startup": null,
-    "motsCles": ["néologie", "hybridation lexicale", "darija", "discours numérique", "morphologie"]
+    "motsCles": [
+      "néologie",
+      "hybridation lexicale",
+      "darija",
+      "discours numérique",
+      "morphologie"
+    ]
   },
   {
     "num": null,
@@ -100,9 +144,16 @@
     "methode": "Évaluation qualitative de traduction automatique : typologie d'erreurs (grille MQM simplifiée) + annotation des procédés humoristiques + comparaison à une traduction de référence",
     "corpus": "60 à 100 publications humoristiques algériennes publiques (pages Facebook d'humour, légendes de sketchs YouTube) en darija et arabizi, traduites par trois systèmes",
     "faisabilite": "Les outils sont gratuits et accessibles depuis l'Algérie ; un corpus d'une centaine d'énoncés courts s'analyse en un semestre, l'étudiant étant locuteur natif de la darija.",
-    "langues": ["arabe-algerien", "francais"],
+    "langues": [
+      "arabe-algerien",
+      "francais"
+    ],
     "technologie": [
-      { "type": "ia", "role": "objet", "detail": "Les traductions produites par Google Traduction, DeepL et ChatGPT sont l'objet évalué." }
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les traductions produites par Google Traduction, DeepL et ChatGPT sont l'objet évalué."
+      }
     ],
     "statut": "existant",
     "source": {
@@ -118,7 +169,13 @@
     },
     "angleOuvert": "Le mémoire source évalue la traduction d'un texte anglais publié ; une langue peu dotée et non standardisée comme la darija, avec alternance codique et écriture arabizi, n'est pas testée.",
     "startup": null,
-    "motsCles": ["traduction automatique", "humour", "darija", "ChatGPT", "évaluation"]
+    "motsCles": [
+      "traduction automatique",
+      "humour",
+      "darija",
+      "ChatGPT",
+      "évaluation"
+    ]
   },
   {
     "num": null,
@@ -130,10 +187,22 @@
     "methode": "Phonétique acoustique (Praat, mesure des formants F1/F2) + test de perception auprès de 10 auditeurs + test de transcription automatique",
     "corpus": "Lecture d'une liste de 40 mots et 10 phrases par 12 à 16 étudiants de L1-L2 français de l'Université de BBA (moitié arabophones, moitié kabylophones), enregistrés au smartphone en salle calme",
     "faisabilite": "L'enregistrement se fait en une semaine sur le campus ; Praat et les outils de reconnaissance vocale sont gratuits ; une centaine de voyelles par locuteur s'analysent en deux mois.",
-    "langues": ["francais", "arabe-algerien", "tamazight"],
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "tamazight"
+    ],
     "technologie": [
-      { "type": "ia", "role": "outil", "detail": "Un système de reconnaissance vocale (dictée Google ou Whisper) sert de « juge » d'intelligibilité comparé aux auditeurs humains." },
-      { "type": "application", "role": "outil", "detail": "Le logiciel Praat sert à mesurer les formants des voyelles." }
+      {
+        "type": "ia",
+        "role": "outil",
+        "detail": "Un système de reconnaissance vocale (dictée Google ou Whisper) sert de « juge » d'intelligibilité comparé aux auditeurs humains."
+      },
+      {
+        "type": "application",
+        "role": "outil",
+        "detail": "Le logiciel Praat sert à mesurer les formants des voyelles."
+      }
     ],
     "statut": "existant",
     "source": {
@@ -149,6 +218,468 @@
     },
     "angleOuvert": "Le mémoire source porte sur des slovacophones et sur un jugement purement acoustique ; des apprenants algériens arabophones et kabylophones, et la confrontation avec la reconnaissance vocale automatique, n'y figurent pas.",
     "startup": null,
-    "motsCles": ["phonétique acoustique", "voyelles arrondies", "Praat", "reconnaissance vocale", "kabyle"]
+    "motsCles": [
+      "phonétique acoustique",
+      "voyelles arrondies",
+      "Praat",
+      "reconnaissance vocale",
+      "kabyle"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "purisme-commentaires-pages-francais-facebook-algerie",
+    "titre": "Le purisme linguistique en ligne : discours normatifs dans les commentaires des pages algériennes d'apprentissage du français",
+    "question": "Comment les internautes algériens formulent-ils des jugements normatifs sur le français dans les commentaires de pages et chaînes d'apprentissage du français, et quelles stratégies discursives mobilisent-ils pour corriger, se justifier ou se moquer ?",
+    "sousDomaine": "analyse-du-discours",
+    "resume": "Un mémoire liégeois a analysé les commentaires « puristes » laissés par des lecteurs sur Wattpad. L'étudiant transpose la démarche aux pages Facebook et chaînes YouTube/TikTok algériennes qui enseignent le français (« fautes à ne plus faire », dictées, prononciation). Il relève les commentaires qui corrigent, évaluent ou contestent la norme, les classe (correction directe, ironie, appel à l'autorité du dictionnaire ou de l'enseignant, recours à l'arabe ou à la darija) et analyse les réponses des auteurs de pages. Le mémoire montre quel imaginaire de la « bonne langue » circule en ligne en Algérie.",
+    "methode": "Analyse du discours métalinguistique (imaginaire linguistique de Houdebine, discours épilinguistiques) + catégorisation des actes de correction",
+    "corpus": "200 à 300 commentaires normatifs extraits de 10 à 15 publications de pages/chaînes algériennes d'apprentissage du français (Facebook, YouTube, TikTok), 2022-2026",
+    "faisabilite": "Les commentaires sont publics et se relèvent manuellement en trois semaines ; une grille de catégorisation appliquée à quelques centaines d'énoncés tient dans un semestre.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les pages Facebook et chaînes YouTube/TikTok d'apprentissage du français sont le terrain d'observation."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Les variations du purisme en environnement numérique : étude des normes et des pratiques métalangagières sur la plateforme Wattpad",
+      "auteur": "Laura Lemoine",
+      "institution": "Université de Liège (ULiège), Master en linguistique à finalité approfondie",
+      "pays": "Belgique",
+      "annee": 2026,
+      "type": "memoire-master",
+      "url": "https://matheo.uliege.be/handle/2268.2/26050",
+      "verifie": "2026-11-30",
+      "preuve": "Notice MatheO (mode=full) : dc.title=Les variations du purisme en environnement numérique : étude des normes et des pratiques métalangagières sur la plateforme Wattpad ; dc.creator=Lemoine, Laura ; dc.publisher=Université de Liège, Liège, Belgique ; dc.date.issued=2026-06-14 ; collection Master en linguistique, à finalité approfondie. Résumé : 59 commentaires puristes de 15 romans francophones."
+    },
+    "angleOuvert": "Le mémoire source porte sur des lecteurs francophones natifs de fiction amateur ; le purisme exercé par des locuteurs pour qui le français est une langue étrangère ou seconde, sur des pages d'apprentissage et avec recours à l'arabe et à la darija, n'est pas étudié.",
+    "startup": null,
+    "motsCles": [
+      "purisme",
+      "norme",
+      "discours épilinguistique",
+      "commentaires en ligne",
+      "imaginaire linguistique"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "chatgpt-sequences-fle-cycle-moyen-algerien-enseignants",
+    "titre": "ChatGPT, assistant de l'enseignant de FLE ? Analyse de séquences générées pour le cycle moyen algérien et des usages déclarés des enseignants de Bordj Bou Arréridj",
+    "question": "Les séquences didactiques produites par ChatGPT sont-elles conformes au programme de français du cycle moyen algérien et exploitables en classe, et comment les enseignants de la wilaya de Bordj Bou Arréridj s'en servent-ils ?",
+    "sousDomaine": "didactique",
+    "resume": "Un mémoire liégeois a évalué la qualité de séquences didactiques produites par ChatGPT et interrogé 102 (futurs) enseignants de langues. L'étudiant transpose ce double dispositif au contexte algérien : il demande à ChatGPT des séquences pour des projets du programme de français du cycle moyen (1re à 4e AM), les évalue avec une grille (conformité au programme et au manuel, progression, adéquation au niveau, exactitude linguistique) puis interroge par questionnaire les enseignants de français de la wilaya sur leurs usages et leurs réserves.",
+    "methode": "Analyse de contenu de documents générés (grille d'évaluation didactique) + enquête par questionnaire auprès d'enseignants",
+    "corpus": "10 à 12 séquences générées par ChatGPT à partir du programme officiel du cycle moyen ; questionnaire en ligne auprès de 50 à 80 enseignants de français des CEM de la wilaya de BBA",
+    "faisabilite": "Les séquences se génèrent en quelques jours ; le questionnaire se diffuse par les groupes d'enseignants et l'inspection ; l'ensemble tient dans un semestre.",
+    "langues": [
+      "francais"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les séquences didactiques générées par ChatGPT et les usages qu'en font les enseignants sont étudiés."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "A critical study of ChatGPT's potential to support (novice) language teachers in the Wallonia-Brussels Federation",
+      "auteur": "Konstantina Kokkinis",
+      "institution": "Université de Liège (ULiège), Master en langues et lettres modernes, finalité didactique",
+      "pays": "Belgique",
+      "annee": 2025,
+      "type": "memoire-master",
+      "url": "https://matheo.uliege.be/handle/2268.2/23094",
+      "verifie": "2026-11-30",
+      "preuve": "Notice MatheO (mode=full) : dc.title=A critical study of ChatGPT's potential to support (novice) language teachers in the Wallonia-Brussels Federation ; dc.creator=Kokkinis, Konstantina ; dc.publisher=Université de Liège, Liège, Belgique ; dc.date.issued=2025-06-15 ; collection Master en langues et lettres modernes, finalité didactique. Résumé : analyse de séquences créées par ChatGPT + enquête auprès de 102 (futurs) enseignants."
+    },
+    "angleOuvert": "Le mémoire source concerne l'enseignement des langues modernes en Belgique ; la conformité de ChatGPT à un programme national précis (cycle moyen algérien) et les pratiques d'enseignants de français en Algérie n'ont pas été évaluées.",
+    "startup": null,
+    "motsCles": [
+      "ChatGPT",
+      "séquence didactique",
+      "cycle moyen",
+      "enseignants de FLE",
+      "IA générative"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "algerianismes-dictionnaires-en-ligne-traitement-lexicographique",
+    "titre": "Les algérianismes dans les dictionnaires en ligne : traitement lexicographique comparé dans le Dictionnaire des francophones, le Wiktionnaire et Le Robert en ligne",
+    "question": "Quels mots du français d'Algérie les dictionnaires en ligne enregistrent-ils, et comment les définissent-ils, les marquent-ils et les illustrent-ils ?",
+    "sousDomaine": "lexicologie",
+    "resume": "Un mémoire liégeois a étudié, par une analyse métalexicographique, l'intégration et le traitement des noms propres dans trois éditions du Petit Robert. L'étudiant applique la même démarche aux mots propres au français d'Algérie (« hittiste », « trabendo », « harraga », « chorba », « dégoûtage »…) : il établit une liste de référence à partir des travaux sur le français algérien, vérifie leur présence dans trois dictionnaires en ligne, puis compare définitions, marques d'usage (« Algérie », « Maghreb », « familier »), étymologies et exemples. Il peut proposer en fin de mémoire des fiches corrigées.",
+    "methode": "Analyse métalexicographique comparée (macrostructure et microstructure) sur une nomenclature de référence",
+    "corpus": "Liste de 80 à 120 algérianismes tirée des inventaires publiés du français d'Algérie, confrontée au Dictionnaire des francophones (dictionnairedesfrancophones.org), au Wiktionnaire et au Robert en ligne",
+    "faisabilite": "Les trois dictionnaires sont gratuits et consultables depuis l'Algérie ; le relevé et la comparaison d'une centaine d'entrées tiennent dans un semestre.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "tamazight"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Trois dictionnaires en ligne (Dictionnaire des francophones, Wiktionnaire, Le Robert en ligne) sont les objets comparés."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Les noms propres dans les dictionnaires Le Petit Robert : une analyse métalexicographique",
+      "auteur": "Clémence Piret",
+      "institution": "Université de Liège (ULiège), Master en langues et lettres françaises et romanes",
+      "pays": "Belgique",
+      "annee": 2022,
+      "type": "memoire-master",
+      "url": "https://matheo.uliege.be/handle/2268.2/15373",
+      "verifie": "2026-11-30",
+      "preuve": "Notice MatheO (mode=full) : dc.title=Les noms propres dans les dictionnaires Le Petit Robert : une analyse métalexicographique ; dc.creator=Piret, Clémence ; dc.publisher=Université de Liège, Liège, Belgique ; dc.date.issued=2022-08-28 ; collection Master en langues et lettres françaises et romanes, orientation générale."
+    },
+    "angleOuvert": "Le mémoire source compare des éditions imprimées d'un seul dictionnaire et porte sur les noms propres ; le traitement des régionalismes algériens dans les dictionnaires en ligne et collaboratifs n'y est pas abordé.",
+    "startup": null,
+    "motsCles": [
+      "métalexicographie",
+      "algérianismes",
+      "dictionnaire en ligne",
+      "français d'Algérie",
+      "variation diatopique"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "memes-algeriens-langue-francaise-semiotique",
+    "titre": "Les mèmes algériens sur la langue française : sémiotique texte-image et représentations du français sur les réseaux sociaux",
+    "question": "Comment les mèmes algériens qui mettent en scène le français (prononciation, « fautes », examen du BAC, francophones « snobs ») articulent-ils image et texte plurilingue, et quelles représentations de la langue construisent-ils ?",
+    "sousDomaine": "semiotique",
+    "resume": "Un mémoire liégeois a montré comment les mèmes littéraires réélaborent des références culturelles sur les réseaux sociaux. L'étudiant étudie ici les mèmes algériens qui prennent la langue française pour sujet. Il constitue un corpus de mèmes publiés sur des pages Facebook et Instagram algériennes, décrit leur structure (gabarit visuel, texte, langues et écritures utilisées : français, darija en lettres arabes ou latines) et dégage, avec les outils de la sémiotique visuelle, les figures et les stéréotypes associés au français et à ses locuteurs.",
+    "methode": "Sémiotique visuelle (Barthes, Groupe µ) + analyse du rapport texte-image + typologie des gabarits de mèmes",
+    "corpus": "100 à 150 mèmes publiés entre 2020 et 2026 sur 5 à 8 pages Facebook/Instagram algériennes d'humour et d'étudiants",
+    "faisabilite": "Les mèmes sont publics et se collectent par capture d'écran en deux à trois semaines ; l'analyse d'une centaine d'images tient dans un semestre.",
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les mèmes diffusés sur Facebook et Instagram constituent le corpus."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Les mèmes littéraires : approche de la circulation des références littéraires à l'ère des réseaux sociaux numériques",
+      "auteur": "Christina Haas",
+      "institution": "Université de Liège (ULiège), Master en langues et lettres françaises et romanes, finalité approfondie",
+      "pays": "Belgique",
+      "annee": 2024,
+      "type": "memoire-master",
+      "url": "https://matheo.uliege.be/handle/2268.2/21757",
+      "verifie": "2026-11-30",
+      "preuve": "Notice MatheO (mode=full) : dc.title=Les mèmes littéraires : approche de la circulation des références littéraires à l'ère des réseaux sociaux numériques ; dc.creator=Haas, Christina ; dc.publisher=Université de Liège, Liège, Belgique ; dc.date.issued=2024-08-29 ; collection Master en langues et lettres françaises et romanes, orientation générale, finalité approfondie."
+    },
+    "angleOuvert": "Le mémoire source traite les références littéraires dans des mèmes francophones européens ; les mèmes plurilingues algériens et les représentations de la langue française qu'ils diffusent restent à étudier.",
+    "startup": null,
+    "motsCles": [
+      "mème",
+      "sémiotique visuelle",
+      "représentations",
+      "réseaux sociaux",
+      "plurilinguisme"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "detecteurs-textes-ia-ecrits-etudiants-francais-algeriens",
+    "titre": "Les détecteurs de textes générés par l'IA face aux écrits d'étudiants algériens en français : fiabilité, faux positifs et indices linguistiques",
+    "question": "Les détecteurs de textes générés par l'IA distinguent-ils correctement les écrits authentiques d'étudiants algériens en français des textes produits ou reformulés par un modèle de langue, et sur quels indices linguistiques se trompent-ils ?",
+    "sousDomaine": "linguistique-de-corpus-tal",
+    "resume": "Un mémoire de l'UCLouvain a testé la robustesse de détecteurs de textes IA face à des textes générés puis modifiés. L'étudiant pose la question qui inquiète les départements de français : un détecteur peut-il accuser à tort un étudiant non natif ? Il réunit des paragraphes authentiques d'étudiants (avec leur accord), des textes générés par des modèles de langue sur les mêmes sujets et des textes « humanisés » ou paraphrasés, les soumet à plusieurs détecteurs gratuits, mesure les taux d'erreur et compare les traits linguistiques (diversité lexicale, longueur des phrases, connecteurs) des textes mal classés.",
+    "methode": "Protocole quasi-expérimental + mesures de linguistique de corpus (richesse lexicale, longueur des phrases, fréquence des connecteurs) + matrice de confusion",
+    "corpus": "60 paragraphes argumentatifs d'étudiants de L2-L3 français de l'Université de BBA (anonymisés, avec consentement) + 60 textes générés par 2 ou 3 modèles de langue + 30 textes paraphrasés",
+    "faisabilite": "La collecte se fait lors d'une séance de TD ; les détecteurs et les modèles ont des versions gratuites ; les mesures se calculent avec AntConc ou un tableur ; l'ensemble tient dans un semestre.",
+    "langues": [
+      "francais"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les détecteurs de textes IA et les modèles de langue générateurs sont évalués."
+      },
+      {
+        "type": "application",
+        "role": "outil",
+        "detail": "AntConc et un tableur servent aux mesures lexicométriques."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Déjouer les détecteurs de textes générés par l’IA : approches et limites",
+      "auteur": "Pierre Charlier",
+      "institution": "UCLouvain (Université catholique de Louvain), Master [60] en sciences informatiques",
+      "pays": "Belgique",
+      "annee": 2025,
+      "type": "memoire-master",
+      "url": "https://thesis.dial.uclouvain.be/handle/2078.2/45607",
+      "verifie": "2026-11-30",
+      "preuve": "DIAL.mem (API DSpace /server/api/pid/find + page) : dc.title=Déjouer les détecteurs de textes générés par l’IA : approches et limites ; dc.contributor.author=Charlier, Pierre ; dc.date.issued=2025 ; dc.type=master thesis ; masterthesis.degree.label=Master [60] en sciences informatiques (UCLouvain). Résumé : corpus de textes générés par Mistral, Gemini 1.5 et Gemini 2.0 soumis à quatre types d'attaques."
+    },
+    "angleOuvert": "Le mémoire source teste des textes générés et attaqués, sans écrits humains non natifs ; le risque de faux positifs sur les écrits d'apprenants algériens et l'analyse linguistique de ces erreurs ne sont pas traités.",
+    "startup": null,
+    "motsCles": [
+      "détection de texte IA",
+      "faux positifs",
+      "écrit universitaire",
+      "linguistique de corpus",
+      "intégrité académique"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "voix-de-synthese-comprehension-orale-apprenants-algeriens",
+    "titre": "Voix humaine ou voix de synthèse ? Effets sur la compréhension orale de documents en français chez des étudiants algériens",
+    "question": "Une vidéo éducative en français lue par une voix de synthèse est-elle aussi bien comprise et jugée aussi intelligible qu'une vidéo lue par une voix humaine par des étudiants algériens, et quels traits prosodiques expliquent les différences ?",
+    "sousDomaine": "phonetique",
+    "resume": "Un mémoire de l'UCLouvain a comparé, sur des vidéos YouTube éducatives, l'effet d'une voix de synthèse et d'une voix humaine sur la compréhension. L'étudiant reprend l'expérience avec des apprenants pour qui le français est une langue étrangère : deux versions d'une même capsule (voix humaine / voix de synthèse d'un outil grand public) sont présentées à deux groupes d'étudiants, suivies d'un test de compréhension et d'un questionnaire d'appréciation. Une analyse prosodique (débit, pauses, courbe mélodique sous Praat) des deux voix permet d'interpréter les écarts.",
+    "methode": "Expérimentation à deux groupes + test de compréhension + questionnaire + analyse prosodique (Praat)",
+    "corpus": "2 capsules de 3 à 5 minutes en deux versions ; 40 à 60 étudiants de L1 français de l'Université de BBA répartis en deux groupes",
+    "faisabilite": "Les voix de synthèse sont gratuites, la passation se fait en TD en une séance ; l'analyse prosodique de deux enregistrements et des résultats tient dans un semestre.",
+    "langues": [
+      "francais"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "La voix de synthèse produite par un outil de synthèse vocale est comparée à une voix humaine."
+      },
+      {
+        "type": "application",
+        "role": "outil",
+        "detail": "Praat sert à mesurer débit, pauses et intonation des deux voix."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Impact de la voix de synthèse sur la compréhension, l’interprétation et l’assimilation de l’information dans un contexte multimédia: Le cas des vidéos éducatives YouTube",
+      "auteur": "Anass Azzouz",
+      "institution": "UCLouvain (Université catholique de Louvain), Master en sciences et technologies de l'information et de la communication",
+      "pays": "Belgique",
+      "annee": 2024,
+      "type": "memoire-master",
+      "url": "https://thesis.dial.uclouvain.be/handle/2078.2/39780",
+      "verifie": "2026-11-30",
+      "preuve": "DIAL.mem (API DSpace + page) : dc.title=Impact de la voix de synthèse sur la compréhension, l’interprétation et l’assimilation de l’information dans un contexte multimédia: Le cas des vidéos éducatives YouTube ; dc.contributor.author=Azzouz, Anass ; dc.date.issued=2024 ; dc.type=master thesis ; degree=Master [120] en sciences et technologies de l'information et de la communication (UCLouvain)."
+    },
+    "angleOuvert": "Le mémoire source vise un public francophone et ne décrit pas la prosodie des voix ; l'effet de la synthèse vocale sur des apprenants de FLE algériens et l'explication phonétique (prosodie) des écarts ne sont pas étudiés.",
+    "startup": null,
+    "motsCles": [
+      "synthèse vocale",
+      "compréhension orale",
+      "prosodie",
+      "Praat",
+      "FLE"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "alternance-codique-enseignants-departement-francais-bba",
+    "titre": "L'alternance codique dans les interactions de classe au département de français de l'Université de Bordj Bou Arréridj : formes et fonctions",
+    "question": "Quand, sous quelles formes et à quelles fins les enseignants et les étudiants de première année de français passent-ils à l'arabe ou à la darija pendant les cours ?",
+    "sousDomaine": "pragmatique",
+    "resume": "Un mémoire de l'UCLouvain a décrit l'alternance codique des enseignants dans les cours de FLE de première année à l'Université de Hanoï. L'étudiant observe la même situation à Bordj Bou Arréridj, où le français côtoie l'arabe standard, la darija et parfois le kabyle. Il enregistre (avec accord) des séances de TD, transcrit les passages d'une langue à l'autre et les classe selon leur forme (intra- ou interphrastique) et leur fonction interactionnelle (expliquer, gérer la classe, plaisanter, rassurer, vérifier la compréhension), puis confronte ces données aux représentations des enseignants recueillies en entretien.",
+    "methode": "Analyse des interactions verbales en classe (transcription, typologie de Gumperz/Causa des fonctions de l'alternance) + entretiens semi-directifs",
+    "corpus": "6 à 8 heures de cours enregistrées en L1 français à l'Université de BBA ; 4 à 6 entretiens avec des enseignants",
+    "faisabilite": "Le terrain est l'université même de l'étudiant ; l'enregistrement se fait au smartphone, la transcription de 6 à 8 heures et l'analyse tiennent dans un semestre.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard",
+      "tamazight"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "outil",
+        "detail": "Un outil de transcription automatique (Whisper ou équivalent) produit un premier jet de transcription, corrigé ensuite à la main."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "L'usage de l'alternance codique par les enseignants lors des cours de français langue étrangère de première année à l'Université de Hanoi",
+      "auteur": "Thi Le Thi Dieu",
+      "institution": "UCLouvain (Université catholique de Louvain), Master en langues et lettres françaises et romanes, orientation FLE",
+      "pays": "Belgique",
+      "annee": 2025,
+      "type": "memoire-master",
+      "url": "https://thesis.dial.uclouvain.be/handle/2078.2/43593",
+      "verifie": "2026-11-30",
+      "preuve": "DIAL.mem (API DSpace + page) : dc.title=L'usage de l'alternance codique par les enseignants lors des cours de français langue étrangère de première année à l'Université de Hanoi ; dc.contributor.author=Le Thi Dieu, Thi ; dc.date.issued=2025 ; dc.type=master thesis ; degree=Master [120] en langues et lettres françaises et romanes, orientation français langue étrangère (UCLouvain)."
+    },
+    "angleOuvert": "Le mémoire source porte sur le vietnamien et sur les seuls enseignants ; une situation plurilingue (arabe standard, darija, tamazight), l'alternance pratiquée aussi par les étudiants et l'appui d'une transcription automatique ne sont pas abordés.",
+    "startup": null,
+    "motsCles": [
+      "alternance codique",
+      "interactions en classe",
+      "fonctions pragmatiques",
+      "département de français",
+      "plurilinguisme"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "simplification-textes-litteraires-chatgpt-manuel-algerien",
+    "titre": "Simplifier un texte littéraire pour la classe de français avec ChatGPT : comparaison avec les adaptations des manuels algériens",
+    "question": "Les versions simplifiées par ChatGPT d'extraits littéraires du programme algérien sont-elles plus lisibles, plus fidèles et mieux adaptées au niveau des élèves que les adaptations figurant dans les manuels ?",
+    "sousDomaine": "didactique",
+    "resume": "Un mémoire de l'UCLouvain a comparé une adaptation éditoriale de Zola (collection Français Facile) et des versions simplifiées produites par ChatGPT. L'étudiant transpose la comparaison à des extraits littéraires étudiés dans les manuels de français algériens (cycle moyen ou secondaire) : il fait simplifier ces textes par ChatGPT selon le niveau visé, mesure la lisibilité (longueur des phrases, fréquence du lexique, indices automatiques), évalue la fidélité au texte source et fait tester la compréhension des deux versions par une classe.",
+    "methode": "Analyse comparative de textes (indices de lisibilité, analyse lexicale et syntaxique) + test de compréhension auprès d'élèves",
+    "corpus": "6 à 8 extraits littéraires des manuels algériens et leurs versions générées par ChatGPT ; une ou deux classes de CEM ou de lycée de BBA (50 élèves environ)",
+    "faisabilite": "Les manuels sont disponibles et ChatGPT est gratuit ; les mesures de lisibilité se calculent avec des outils en ligne ; le test en classe se fait pendant un stage ; l'ensemble tient dans un semestre.",
+    "langues": [
+      "francais"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les simplifications de textes produites par ChatGPT sont évaluées."
+      },
+      {
+        "type": "site-web",
+        "role": "outil",
+        "detail": "Des calculateurs de lisibilité en ligne fournissent les indices de comparaison."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "La simplification des textes littéraires en FLE à l’ère de l’IA : de l’édition en Français Facile aux versions simplifiées générées par ChatGPT. Une étude comparative à propos de l’œuvre d’Émile Zola, Au Bonheur des Dames",
+      "auteur": "Hanh Nguyen",
+      "institution": "UCLouvain (Université catholique de Louvain), Master en langues et lettres françaises et romanes, orientation FLE",
+      "pays": "Belgique",
+      "annee": 2026,
+      "type": "memoire-master",
+      "url": "https://thesis.dial.uclouvain.be/handle/2078.2/50495",
+      "verifie": "2026-11-30",
+      "preuve": "DIAL.mem (API DSpace + page) : citation_title=LA SIMPLIFICATION DES TEXTES LITTÉRAIRES EN FLE À L’ÈRE DE L’IA : DE L’ÉDITION EN FRANÇAIS FACILE AUX VERSIONS SIMPLIFIÉES GÉNÉRÉES PAR CHATGPT. UNE ÉTUDE COMPARATIVE À PROPOS DE L’ŒUVRE D’ÉMILE ZOLA, AU BONHEUR DES DAMES ; dc.contributor.author=Nguyen, Hanh ; dc.date.issued=2026 ; dc.type=master thesis ; degree=Master [120] en langues et lettres françaises et romanes, orientation FLE (UCLouvain)."
+    },
+    "angleOuvert": "Le mémoire source compare des textes sans les faire lire à des apprenants et porte sur une œuvre de Zola ; les textes des manuels algériens et la vérification de la compréhension par de vrais élèves restent à étudier.",
+    "startup": null,
+    "motsCles": [
+      "simplification de texte",
+      "lisibilité",
+      "ChatGPT",
+      "texte littéraire",
+      "manuel scolaire"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "anglicismes-messageries-jeunes-algeriens",
+    "titre": "Les anglicismes dans les messages WhatsApp et Messenger des jeunes Algériens francophones : formes, fonctions et concurrence avec le français",
+    "question": "Quels anglicismes les étudiants algériens emploient-ils dans leurs messages instantanés, comment les intègrent-ils à des énoncés en français et en darija, et que révèle cet usage de la place montante de l'anglais face au français ?",
+    "sousDomaine": "lexicologie",
+    "resume": "Un mémoire de l'Université de Montréal a comparé l'emploi des anglicismes dans les SMS d'adolescents québécois et suisses à partir du corpus sms4science. L'étudiant constitue un corpus comparable en Algérie, où l'anglais gagne du terrain dans l'école et l'université : des conversations WhatsApp et Messenger données volontairement par des étudiants. Il relève les anglicismes, les classe (emprunts intégraux, hybrides, calques, abréviations comme « bro », « ok », « lol »), mesure leur fréquence selon le sexe et la filière, et interroge leurs fonctions (expressivité, appartenance, modernité).",
+    "methode": "Lexicologie de corpus : relevé et typologie des anglicismes + analyse quantitative par variables sociales + court questionnaire",
+    "corpus": "Corpus de 15 000 à 25 000 mots de messages instantanés anonymisés, donnés par 30 à 40 étudiants de l'Université de BBA (français, anglais, autres filières)",
+    "faisabilite": "Les messages sont recueillis par don volontaire et anonymisés ; le relevé se fait avec un concordancier ; l'analyse tient dans un semestre.",
+    "langues": [
+      "francais",
+      "anglais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les messageries WhatsApp et Messenger sont le lieu de production du corpus."
+      },
+      {
+        "type": "application",
+        "role": "outil",
+        "detail": "Un concordancier (AntConc) sert à repérer et compter les anglicismes."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Emploi des anglicismes par les adolescents et les jeunes adultes dans les SMS : comparaison entre le Québec et la Suisse",
+      "auteur": "Carolyne Forest",
+      "institution": "Université de Montréal, Maîtrise (M.A.) en traduction",
+      "pays": "Canada (Québec)",
+      "annee": 2019,
+      "type": "memoire-master",
+      "url": "https://umontreal.scholaris.ca/handle/1866/22538",
+      "verifie": "2026-11-30",
+      "preuve": "Papyrus (API DSpace /server/api/pid/find + page) : dc.title=Emploi des anglicismes par les adolescents et les jeunes adultes dans les SMS : comparaison entre le Québec et la Suisse ; dc.contributor.author=Forest, Carolyne ; dc.date.issued=2019-03 ; etd.degree.grantor=Université de Montréal ; etd.degree.level=Maîtrise / Master's ; etd.degree.discipline=Traduction."
+    },
+    "angleOuvert": "Le mémoire source compare deux variétés de français natives dans des SMS anciens (sms4science) ; une situation où l'anglais concurrence le français comme langue étrangère, sur des messageries actuelles et avec la darija, n'est pas traitée.",
+    "startup": null,
+    "motsCles": [
+      "anglicismes",
+      "messagerie instantanée",
+      "emprunt",
+      "jeunes",
+      "anglais en Algérie"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "discours-coaching-masculinite-tiktok-algerien",
+    "titre": "Le discours des influenceurs algériens de « coaching » sur TikTok : figures de la masculinité et stratégies de viralité",
+    "question": "Quelles représentations de l'homme et de la femme les créateurs algériens de contenus de « coaching » et de « développement personnel » diffusent-ils sur TikTok, et par quels procédés discursifs et techniques (formats, hashtags, alternance français-darija) cherchent-ils la viralité ?",
+    "sousDomaine": "analyse-du-discours",
+    "resume": "Un mémoire de l'Université de Genève a analysé 100 vidéos TikTok de discours masculiniste francophone et la manière dont les créateurs exploitent les fonctions de la plateforme. L'étudiant transpose l'étude aux créateurs algériens qui parlent de couple, de réussite et de « valeurs » en mêlant français et darija. Il constitue un corpus de vidéos, transcrit les discours, analyse l'éthos, les stéréotypes de genre et l'argumentation, puis relève les procédés de viralité (formats, sous-titres, musiques, hashtags) et le rôle de l'alternance codique.",
+    "methode": "Analyse du discours numérique (éthos, argumentation, stéréotypes) + ethnographie en ligne + transcription assistée",
+    "corpus": "60 à 100 vidéos TikTok publiques de 8 à 10 créateurs algériens (2023-2026), transcrites, avec leurs légendes et hashtags",
+    "faisabilite": "Les vidéos sont publiques ; la transcription automatique corrigée à la main accélère le travail ; l'analyse qualitative tient dans un semestre.",
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "TikTok et ses fonctions (formats, hashtags, sous-titres) sont étudiés comme dispositif de diffusion."
+      },
+      {
+        "type": "ia",
+        "role": "outil",
+        "detail": "La transcription automatique des vidéos (Whisper ou sous-titres automatiques) fournit un premier jet corrigé manuellement."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Unmasking French-language masculinist discourse and content creators’ labor to go viral on TikTok",
+      "auteur": "Nora Thaçi",
+      "institution": "Université de Genève",
+      "pays": "Suisse",
+      "annee": 2025,
+      "type": "memoire-master",
+      "url": "https://archive-ouverte.unige.ch/unige:187496",
+      "verifie": "2026-11-30",
+      "preuve": "Archive ouverte UNIGE (balises citation_* de la page) : citation_title=Unmasking French-language masculinist discourse and content creators’ labor to go viral on TikTok ; citation_author=Thaçi, Nora ; citation_publisher=Université de Genève ; citation_type=Master ; citation_publication_date=2025/09/04. Résumé : 100 vidéos TikTok et leurs métadonnées, ethnographie en ligne."
+    },
+    "angleOuvert": "Le mémoire source porte sur le masculinisme francophone européen ; les créateurs algériens, leur discours plurilingue (français-darija) et les normes de genre propres au contexte algérien ne sont pas étudiés.",
+    "startup": null,
+    "motsCles": [
+      "TikTok",
+      "discours numérique",
+      "masculinité",
+      "éthos",
+      "viralité"
+    ]
   }
 ]
