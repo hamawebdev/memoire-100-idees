@@ -68,7 +68,7 @@ Ce travail a été mené sans pouvoir vous poser de questions. Chaque point lais
 **Pourquoi :** une source proche de vous est plus facile à consulter et plus parlante pour votre jury. L'écart d'un sujet déjà soutenu sur place respecte les règles d'originalité (D11).
 
 ## D15. 6 idées « startup » seulement
-**Décision :** le badge Startup n'est attribué qu'aux 7 idées dont le livrable est un produit qui a de vrais utilisateurs (n° 53, 54, 55, 58, 80, 81, 88).
+**Décision :** le badge Startup n'est attribué qu'aux 6 idées dont le livrable est un produit qui a de vrais utilisateurs (n° 54, 55, 58, 80, 81, 88). La carte ou l'archive en ligne d'un corpus (n° 1, 53, 92) n'en fait pas partie : c'est un livrable de recherche, pas un produit à commercialiser.
 **Écarté :** gonfler ce nombre. Voir D10.
 
 ## D16. Terrain accessible depuis Bordj Bou Arréridj
