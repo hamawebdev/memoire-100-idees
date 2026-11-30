@@ -32,8 +32,8 @@
   "kind": "requirement",
   "part": "research",
   "owner": null,
-  "status": "open",
-  "evidence": null
+  "status": "built",
+  "evidence": "research/rech-{dz-est,dz-ouest,maghreb,france,francophonie}.md + factory/work/candidates/*.json (5 regional research agents, 123 confirmed existing works) + research/cadre-algerien.md"
  },
  {
   "id": "R2c",
@@ -95,8 +95,8 @@
   "kind": "requirement",
   "part": "site",
   "owner": "site",
-  "status": "built",
-  "evidence": "factory/reports/site.md (builder, seed data, fd29d1a)"
+  "status": "verified",
+  "evidence": "factory/findings/site-1.md (test-site r1, fd29d1a, seed data; re-walk on final data in last pass)"
  },
  {
   "id": "R6a",
@@ -104,8 +104,8 @@
   "kind": "requirement",
   "part": "site",
   "owner": "site",
-  "status": "built",
-  "evidence": "factory/reports/site.md (builder, seed data, fd29d1a)"
+  "status": "verified",
+  "evidence": "factory/findings/site-1.md (test-site r1, fd29d1a, seed data; re-walk on final data in last pass)"
  },
  {
   "id": "R6b",
@@ -113,8 +113,8 @@
   "kind": "requirement",
   "part": "site",
   "owner": "site",
-  "status": "built",
-  "evidence": "factory/reports/site.md (builder, seed data, fd29d1a)"
+  "status": "verified",
+  "evidence": "factory/findings/site-1.md (test-site r1, fd29d1a, seed data; re-walk on final data in last pass)"
  },
  {
   "id": "R6c",
@@ -122,8 +122,8 @@
   "kind": "requirement",
   "part": "site",
   "owner": "site",
-  "status": "built",
-  "evidence": "factory/reports/site.md (builder, seed data, fd29d1a)"
+  "status": "verified",
+  "evidence": "factory/findings/site-1.md (test-site r1, fd29d1a, seed data; re-walk on final data in last pass)"
  },
  {
   "id": "R6d",
@@ -131,8 +131,8 @@
   "kind": "requirement",
   "part": "site",
   "owner": "site",
-  "status": "built",
-  "evidence": "factory/reports/site.md (builder, seed data, fd29d1a)"
+  "status": "failed",
+  "evidence": "factory/findings/site-1.md: « IA » matches substrings"
  },
  {
   "id": "R6e",
@@ -140,8 +140,8 @@
   "kind": "requirement",
   "part": "site",
   "owner": "site",
-  "status": "built",
-  "evidence": "factory/reports/site.md (builder, seed data, fd29d1a)"
+  "status": "verified",
+  "evidence": "factory/findings/site-1.md (test-site r1, fd29d1a, seed data; re-walk on final data in last pass)"
  },
  {
   "id": "R6f",
@@ -149,8 +149,8 @@
   "kind": "limit",
   "part": "site",
   "owner": "site",
-  "status": "built",
-  "evidence": "factory/reports/site.md (builder, seed data, fd29d1a)"
+  "status": "verified",
+  "evidence": "factory/findings/site-1.md (test-site r1, fd29d1a, seed data; re-walk on final data in last pass)"
  },
  {
   "id": "R6g",
@@ -203,8 +203,8 @@
   "kind": "recommendation",
   "part": "site",
   "owner": "site",
-  "status": "built",
-  "evidence": "factory/reports/site.md (builder, seed data, fd29d1a)"
+  "status": "verified",
+  "evidence": "factory/findings/site-1.md (test-site r1, fd29d1a, seed data; re-walk on final data in last pass)"
  },
  {
   "id": "REC4",
@@ -239,8 +239,8 @@
   "kind": "limit",
   "part": "lead+site",
   "owner": "site",
-  "status": "built",
-  "evidence": "factory/reports/site.md (builder, seed data, fd29d1a)"
+  "status": "verified",
+  "evidence": "factory/findings/site-1.md (test-site r1, fd29d1a, seed data; re-walk on final data in last pass)"
  },
  {
   "id": "LIM2",

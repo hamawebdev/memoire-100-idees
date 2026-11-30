@@ -9,7 +9,7 @@ Agents: have WebSearch, WebFetch, SendMessage, Agent. WebFetch refused by DUMAS 
 |---|---|---|---|
 | site | site | built fd29d1a; testing (test-site r1 on seed) | final rebuild after curation |
 | run | run | finished 336fea1 | — |
-| rech-dz-est | rech-dz-est | researching | factory/parts/research.md |
+| rech-dz-est | rech-dz-est | finished 6927cec (25 cand.) | — |
 | rech-dz-ouest | rech-dz-ouest | finished d76cdea (25 cand.) | — |
 | rech-maghreb | rech-maghreb | finished e262a68 (25 cand.) | — |
 | rech-france | rech-france | finished e3902f1 (23 cand.) | — |
