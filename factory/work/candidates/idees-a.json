@@ -341,5 +341,366 @@
       "représentations",
       "plurilinguisme"
     ]
+  },
+  {
+    "num": null,
+    "slug": "representations-algerie-reponses-assistants-ia-chatgpt-gemini",
+    "titre": "Ce que l'intelligence artificielle dit de l'Algérie : représentations discursives de l'histoire, des langues et de l'identité algériennes dans les réponses de ChatGPT et de Gemini",
+    "question": "Quelles représentations de l'Algérie, de son histoire et de ses langues les réponses en français de deux assistants d'intelligence artificielle construisent-elles, et par quels procédés discursifs (désignation, modalisation, discours rapporté) ?",
+    "sousDomaine": "analyse-du-discours",
+    "resume": "Les assistants d'IA deviennent une source d'information de premier recours pour les étudiants. Le mémoire examine le discours qu'ils tiennent sur l'Algérie. L'étudiant pose en français une série de questions identiques et standardisées à ChatGPT et à Gemini (guerre de libération, statut du français et du tamazight, darija, identité, Yennayer), à deux reprises, et rassemble les réponses. Il analyse les désignations, les stéréotypes, la modalisation (prudence, neutralité affichée) et les sources invoquées, puis compare les deux systèmes avec un logiciel de lexicométrie. Le travail montre comment un discours génératif, présenté comme neutre, reconduit ou corrige des représentations de l'Algérie.",
+    "methode": "Analyse du discours (représentations, désignation, modalisation, discours rapporté) et lexicométrie comparative avec IRaMuTeQ (classification descendante, spécificités).",
+    "corpus": "60 questions standardisées posées en français à ChatGPT et à Gemini, deux fois chacune à une semaine d'intervalle, soit 240 réponses enregistrées avec date et version.",
+    "faisabilite": "Le corpus se constitue en une semaine avec des comptes gratuits ; l'analyse lexicométrique et qualitative occupe deux mois.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "tamazight"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les réponses générées par ChatGPT et Gemini sont le discours analysé."
+      },
+      {
+        "type": "application",
+        "role": "outil",
+        "detail": "Le logiciel IRaMuTeQ sert à l'analyse lexicométrique comparative."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "intelligence artificielle",
+      "représentations",
+      "discours généré",
+      "Algérie",
+      "lexicométrie"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "intelligence-artificielle-presse-algerienne-francophone",
+    "titre": "L'intelligence artificielle dans la presse algérienne d'expression française (2023–2026) : promesse, menace ou enjeu de souveraineté ?",
+    "question": "Comment la presse algérienne d'expression française construit-elle discursivement l'intelligence artificielle depuis l'arrivée de ChatGPT, et quelles métaphores et quels cadrages dominent ce discours ?",
+    "sousDomaine": "analyse-du-discours",
+    "resume": "Depuis 2023, l'intelligence artificielle est devenue un thème régulier de la presse algérienne : annonces gouvernementales, start-up, école, fraude aux examens, emploi. Le mémoire étudie la manière dont les quotidiens et sites d'information d'expression française la nomment et la cadrent. L'étudiant réunit un corpus d'articles de plusieurs titres, en fait une analyse lexicométrique (mondes lexicaux, cooccurrences) puis une analyse qualitative des métaphores (révolution, vague, danger, train à ne pas rater) et des voix citées (experts, ministres, étudiants). Le mémoire montre si la presse algérienne reprend le discours international ou construit un cadrage propre, centré sur la souveraineté numérique et la formation.",
+    "methode": "Analyse du discours médiatique (cadrage, métaphores conceptuelles, discours rapporté) et lexicométrie avec IRaMuTeQ.",
+    "corpus": "80 articles de 2023 à 2026 tirés des sites d'El Watan, TSA, Le Soir d'Algérie et L'Expression, relevés par recherche par mot-clé et archivés en PDF.",
+    "faisabilite": "Les articles sont en accès libre en ligne ; la constitution du corpus prend deux semaines, l'analyse logicielle deux semaines et l'analyse qualitative un mois.",
+    "langues": [
+      "francais"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Le discours de presse sur l'intelligence artificielle est l'objet de l'étude."
+      },
+      {
+        "type": "application",
+        "role": "outil",
+        "detail": "Le logiciel IRaMuTeQ sert à repérer les mondes lexicaux du corpus."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "discours médiatique",
+      "intelligence artificielle",
+      "presse francophone",
+      "métaphores",
+      "cadrage"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "coupure-internet-baccalaureat-discours-presse-internautes",
+    "titre": "Couper Internet pour sauver le baccalauréat ? Légitimation et contestation dans le discours de la presse et des internautes algériens",
+    "question": "Par quels arguments et quelles désignations la presse algérienne et les internautes justifient-ils ou contestent-ils les coupures et restrictions d'Internet pendant le baccalauréat ?",
+    "sousDomaine": "analyse-du-discours",
+    "resume": "Depuis 2016, l'Algérie a coupé ou restreint l'accès à Internet pendant les épreuves du baccalauréat afin de lutter contre la fraude, avant d'annoncer en 2026 un examen sans coupure générale. Cette pratique a suscité chaque année un débat public. Le mémoire compare deux discours : celui des articles de presse (déclarations ministérielles, éditoriaux, articles économiques sur le coût des coupures) et celui des commentaires d'internautes sous ces articles et sur Facebook. L'étudiant analyse les arguments (pragmatique, sécurité, ridicule, coût), les désignations de la mesure (coupure, perturbation, protection) et la place de l'humour. Le sujet est daté, documenté et clos, ce qui permet une analyse complète sur dix ans.",
+    "methode": "Analyse argumentative (Amossy, typologie de Perelman) et analyse des désignations ; comparaison presse / commentaires.",
+    "corpus": "40 articles de presse algérienne en français (2016–2026) sur les coupures pendant le bac et 400 commentaires publics d'internautes relevés sous ces articles et sur les pages Facebook des journaux.",
+    "faisabilite": "Les articles sont archivés en ligne et datés par session du bac ; le corpus se réunit en deux semaines et l'analyse occupe le reste du semestre.",
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les articles en ligne et les commentaires publiés sur les sites et pages Facebook des journaux forment le corpus."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "argumentation",
+      "baccalauréat",
+      "coupure d'Internet",
+      "discours médiatique",
+      "commentaires"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "ethos-numerique-page-facebook-universite-bordj-bou-arreridj",
+    "titre": "L'ethos numérique de l'université algérienne : discours et langues de la page Facebook officielle de l'université de Bordj Bou Arréridj",
+    "question": "Quelle image d'elle-même l'université de Bordj Bou Arréridj construit-elle dans les publications de sa page Facebook officielle, et quelle place y donne-t-elle à l'arabe, au français et à l'anglais ?",
+    "sousDomaine": "analyse-du-discours",
+    "resume": "Les universités algériennes communiquent désormais d'abord par Facebook : annonces, cérémonies, conventions, classements, conseils aux étudiants. Le mémoire analyse l'ethos institutionnel (Amossy, Maingueneau) construit par la page officielle de l'université de Bordj Bou Arréridj, comparée à celle d'une université voisine. L'étudiant code les publications d'une année universitaire par genre (annonce, valorisation, rappel à l'ordre), par langue et par type d'image, puis analyse les marques énonciatives et les réactions des étudiants en commentaire. Les mémoires existants portent sur l'ethos des influenceurs ou les pages des collectivités ; l'ethos numérique d'une université, qui touche directement l'étudiant, n'a pas été étudié.",
+    "methode": "Analyse du discours numérique (Paveau) et de l'ethos (Amossy) ; codage des publications et analyse énonciative ; comparaison entre deux pages.",
+    "corpus": "200 publications d'une année universitaire (2025–2026) des pages Facebook officielles de l'université de Bordj Bou Arréridj et d'une université voisine (Sétif 1 ou M'Sila), avec leurs commentaires, relevées par captures datées.",
+    "faisabilite": "Les pages sont publiques ; le relevé prend deux semaines. Le terrain est familier à l'étudiant, qui peut au besoin interroger le service de communication.",
+    "langues": [
+      "francais",
+      "arabe-standard",
+      "anglais"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les pages Facebook officielles des universités sont le terrain du discours institutionnel analysé."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "ethos",
+      "discours institutionnel",
+      "université",
+      "Facebook",
+      "discours numérique"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "anglais-universite-algerienne-discours-officiel-mise-en-oeuvre",
+    "titre": "De l'annonce à la mise en œuvre : le discours institutionnel et médiatique sur l'enseignement en anglais à l'université algérienne (2023–2026)",
+    "question": "Comment le discours du ministère, des universités et de la presse présente-t-il, depuis 2023, la mise en œuvre de l'enseignement en anglais, et en quoi ce discours de mise en œuvre diffère-t-il du débat de 2019 ?",
+    "sousDomaine": "analyse-du-discours",
+    "resume": "En 2019, l'annonce du remplacement du français par l'anglais à l'université a donné lieu à une vive polémique de presse, déjà étudiée. Depuis la rentrée 2023, la mesure est passée à l'application : formation des enseignants en anglais, cours et soutenances en anglais, plateformes et circulaires. Le mémoire étudie ce nouveau discours, non plus d'annonce mais de mise en œuvre : communiqués et pages du ministère, publications des universités, articles de presse en français. L'étudiant analyse les arguments, la place laissée au français et les modalités (obligation, encouragement, bilan chiffré), et compare ses résultats avec ceux du mémoire de 2020 consacré à la réception de l'annonce.",
+    "methode": "Analyse argumentative et énonciative (Amossy, Charaudeau), analyse comparative avec les résultats d'un mémoire antérieur.",
+    "corpus": "30 communiqués et publications officielles (site du ministère de l'Enseignement supérieur, pages des universités) et 40 articles de presse en français parus de 2023 à 2026, archivés en PDF.",
+    "faisabilite": "Toutes les sources sont publiques et datées ; le corpus est de taille modeste et l'analyse qualitative tient dans le semestre.",
+    "langues": [
+      "francais",
+      "anglais",
+      "arabe-standard"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les communiqués publiés sur les sites et pages officiels du ministère et des universités forment une part du corpus."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "La réception de la substitution du français par l'anglais à l'université dans la presse écrite algérienne arabophone et francophone",
+      "auteur": "Laila Becheneb",
+      "institution": "Université Kasdi Merbah Ouargla, département de français",
+      "pays": "Algérie",
+      "annee": 2020,
+      "type": "memoire-master",
+      "url": "https://dspace.univ-ouargla.dz/jspui/handle/123456789/25967",
+      "verifie": "2026-11-30",
+      "preuve": "Notice DSpace ouverte le 2026-11-30 : dc.title « La réception de la substitution du français par l'anglais à l'université dans la presse écrite algérienne arabophone et francophone », dc.contributor.author BECHENEB, Laila, dc.contributor.advisor DRIDI, Mohamed, dc.date.issued 2020, dc.publisher Université Kasdi merbak ouargla, collection « Département de Français - Master »."
+    },
+    "angleOuvert": "Le mémoire de 2020 étudie l'argumentation de la presse au moment de l'annonce (2019), dans les deux presses. Il n'étudie ni le discours des institutions elles-mêmes (ministère, universités) ni la phase de mise en œuvre depuis 2023, ni le devenir du français dans ce discours.",
+    "startup": null,
+    "motsCles": [
+      "argumentation",
+      "politique linguistique",
+      "anglais",
+      "université",
+      "discours institutionnel"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "discours-evaluatif-avis-google-maps-restaurants-bordj-bou-arreridj",
+    "titre": "Évaluer en ligne : subjectivité et axiologie dans les avis Google Maps sur les restaurants de Bordj Bou Arréridj",
+    "question": "Par quels marqueurs linguistiques de la subjectivité les clients expriment-ils leur évaluation des restaurants de Bordj Bou Arréridj sur Google Maps, et comment les propriétaires y répondent-ils ?",
+    "sousDomaine": "analyse-du-discours",
+    "resume": "Les avis en ligne sont devenus un genre discursif ordinaire, et les restaurants de Bordj Bou Arréridj en reçoivent des centaines sur Google Maps. Le mémoire décrit ce genre dans un contexte plurilingue : comment on loue et on critique, en quelle langue, avec quels adjectifs axiologiques, quelles intensifications, quels emojis, et comment les propriétaires répondent aux critiques. L'étudiant constitue un corpus d'avis positifs et négatifs et de réponses, et l'analyse selon la théorie de la subjectivité dans le langage (Kerbrat-Orecchioni). Aucun mémoire algérien recensé n'a étudié le discours des avis clients en ligne ; le sujet est neuf et le terrain immédiatement accessible.",
+    "methode": "Analyse énonciative de la subjectivité (Kerbrat-Orecchioni) et de l'axiologie ; analyse de genre discursif ; codage quantitatif des langues et des marqueurs.",
+    "corpus": "300 avis publics (150 positifs, 150 négatifs) et leurs réponses, pris sur les fiches Google Maps de 20 restaurants de Bordj Bou Arréridj, relevés par captures datées.",
+    "faisabilite": "Les avis sont publics et triables ; le relevé se fait en une semaine et l'analyse en deux mois.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard",
+      "anglais"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les avis publiés sur Google Maps constituent le genre discursif étudié."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "subjectivité",
+      "axiologie",
+      "avis en ligne",
+      "Google Maps",
+      "genre discursif"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "rhetorique-reussite-publicites-instagram-formations-en-ligne-algerie",
+    "titre": "La rhétorique de la réussite : promesses et preuves dans les publicités Instagram des formations en ligne en Algérie",
+    "question": "Par quels procédés rhétoriques (ethos, pathos, logos) les publicités Instagram de formations en ligne destinées aux Algériens (langues, marketing digital, intelligence artificielle) construisent-elles la promesse de réussite ?",
+    "sousDomaine": "analyse-du-discours",
+    "resume": "Instagram regorge de publicités pour des formations en ligne vendues aux jeunes Algériens : anglais en trois mois, e-commerce, montage vidéo, « métiers de l'IA ». Ces annonces mêlent darija, français et anglais, témoignages, chiffres et captures de gains. Le mémoire analyse leur rhétorique : l'ethos du formateur (réussite personnelle, proximité), le pathos (peur du chômage, rêve de liberté) et le logos (chiffres, preuves, garanties). L'étudiant constitue un corpus de publicités, transcrit le texte et les sous-titres, et analyse la construction de la promesse. Les travaux existants portent sur les influenceurs ou les opérateurs ; ce genre en pleine expansion n'a pas été étudié.",
+    "methode": "Analyse rhétorique et argumentative (Aristote, Amossy) d'un discours multimodal ; codage des procédés de persuasion et des langues.",
+    "corpus": "120 publicités et publications sponsorisées Instagram de formations en ligne visant l'Algérie, relevées sur deux mois (captures et transcriptions), complétées par la bibliothèque publicitaire publique de Meta.",
+    "faisabilite": "Les publicités se relèvent depuis un compte personnel et depuis la bibliothèque publicitaire de Meta, consultable librement ; le corpus est prêt en un mois.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "anglais"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les publicités diffusées dans l'application Instagram constituent le corpus."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "rhétorique",
+      "publicité numérique",
+      "Instagram",
+      "formation en ligne",
+      "persuasion"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "images-generees-ia-pages-facebook-algeriennes-commentaires",
+    "titre": "Vrai ou généré ? Discours de croyance et de dévoilement face aux images produites par l'intelligence artificielle dans les commentaires Facebook algériens",
+    "question": "Comment les internautes algériens réagissent-ils, dans leurs commentaires, à des images ou vidéos générées par l'intelligence artificielle publiées comme vraies, et par quels marqueurs discursifs expriment-ils la croyance, le doute ou le dévoilement ?",
+    "sousDomaine": "analyse-du-discours",
+    "resume": "Des images et vidéos générées par l'intelligence artificielle circulent sur les pages Facebook algériennes : paysages, enfants, faits divers, scènes religieuses, souvent présentés comme réels. Le mémoire étudie non les images mais les discours qu'elles suscitent. L'étudiant sélectionne des publications virales dont le caractère artificiel est établi (signalement par des sites de vérification ou repérage d'indices visuels), relève leurs commentaires et les classe : adhésion, émotion, doute, dévoilement, moquerie. Il analyse les marqueurs de modalité épistémique, l'argumentation du dévoilement et le choix des langues. Le travail documente l'émergence d'une compétence critique populaire face à l'IA générative.",
+    "methode": "Analyse du discours numérique (Paveau) ; analyse de la modalisation épistémique et de l'argumentation ; codage des positions énonciatives.",
+    "corpus": "15 publications virales de pages Facebook algériennes contenant des images ou vidéos générées par IA, et 600 commentaires publics relevés par captures datées.",
+    "faisabilite": "Les publications se repèrent par une veille de deux semaines ; l'analyse des commentaires se mène sur deux mois.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les images et vidéos générées par IA et leur réception par les internautes sont au centre de l'étude."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "IA générative",
+      "désinformation",
+      "modalisation",
+      "commentaires",
+      "discours numérique"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "ethos-youtubeurs-algeriens-vulgarisation-transcription-automatique",
+    "titre": "L'ethos du vulgarisateur : discours des youtubeurs algériens de vulgarisation scientifique, transcrit avec l'aide de la reconnaissance automatique de la parole",
+    "question": "Comment les youtubeurs algériens de vulgarisation scientifique construisent-ils leur crédibilité et leur proximité avec le public, et quel rôle joue l'alternance entre le français, l'arabe standard et la darija dans cet ethos ?",
+    "sousDomaine": "analyse-du-discours",
+    "resume": "Des chaînes YouTube algériennes expliquent la science, la santé, l'histoire ou les langues à un large public. Leurs auteurs doivent paraître à la fois savants et proches. Le mémoire analyse cet ethos discursif dans un corpus de vidéos de trois chaînes. L'étudiant transcrit les vidéos à l'aide d'un outil de reconnaissance automatique de la parole (Whisper), corrige la transcription à la main, puis repère les marques de l'autorité (termes techniques, citations, chiffres), de la proximité (darija, humour, adresse directe) et les passages d'une langue à l'autre. Le mémoire évalue aussi brièvement la qualité de la transcription automatique sur de la parole plurilingue algérienne.",
+    "methode": "Analyse de l'ethos (Amossy, Maingueneau) et de la vulgarisation (Jacobi, Moirand) ; transcription semi-automatique et analyse de l'alternance codique.",
+    "corpus": "12 vidéos (environ 3 heures) de trois chaînes YouTube algériennes de vulgarisation, transcrites avec Whisper puis corrigées.",
+    "faisabilite": "Whisper s'utilise gratuitement ; la transcription corrigée de 3 heures prend trois semaines, l'analyse deux mois.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les vidéos publiées sur YouTube constituent le corpus."
+      },
+      {
+        "type": "ia",
+        "role": "outil",
+        "detail": "Le modèle de reconnaissance de la parole Whisper produit une première transcription, corrigée par l'étudiant."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "ethos",
+      "vulgarisation scientifique",
+      "YouTube",
+      "transcription automatique",
+      "alternance codique"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "nomination-evenement-incendies-forets-presse-algerienne-txm",
+    "titre": "Nommer la catastrophe : les incendies de forêt de 2021 à 2023 dans la presse algérienne d'expression française",
+    "question": "Comment la presse algérienne d'expression française a-t-elle nommé les incendies de forêt de 2021 à 2023 et désigné leurs causes et leurs responsables, et ces désignations ont-elles évolué d'un été à l'autre ?",
+    "sousDomaine": "analyse-du-discours",
+    "resume": "Les incendies de forêt qui ont frappé la Kabylie en 2021, puis l'est du pays en 2022 et 2023, ont été un événement médiatique majeur. Le mémoire étudie leur mise en mots : comment la presse nomme l'événement (incendies, feux, catastrophe, drame), comment elle désigne les causes (canicule, criminels, négligence, changement climatique) et les acteurs (victimes, bénévoles, État, pompiers). L'étudiant réunit les articles de trois étés et les traite avec le logiciel TXM (concordances, cooccurrences, spécificités par année), puis analyse les désignations selon la sémantique discursive. Le travail montre comment se fixe, d'un été à l'autre, une manière de dire la catastrophe en Algérie.",
+    "methode": "Analyse du discours médiatique (nomination de l'événement, Moirand, Calabrese) et textométrie avec TXM.",
+    "corpus": "150 articles en ligne de trois quotidiens d'expression française (El Watan, Le Soir d'Algérie, L'Expression), étés 2021, 2022 et 2023, archivés et convertis en texte.",
+    "faisabilite": "Les archives en ligne des journaux sont accessibles ; le corpus se monte en trois semaines, l'apprentissage de TXM prend une semaine.",
+    "langues": [
+      "francais"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "outil",
+        "detail": "Le logiciel de textométrie TXM sert aux concordances et aux comparaisons par année."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "nomination",
+      "événement médiatique",
+      "incendies",
+      "presse francophone",
+      "textométrie"
+    ]
   }
 ]
