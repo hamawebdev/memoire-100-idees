@@ -1,0 +1,22 @@
+# Part spec: regional research (rech-dz-est, rech-dz-ouest, rech-maghreb, rech-france, rech-francophonie)
+
+You are a researcher-builder: what you build is data. builder.md applies (commit tool, notes file, stay in your paths); "run the product" for you means: fetch every link yourself.
+
+## Goal
+Find REAL final-year works (mémoires de master / licence, thèses) in French linguistics / sciences du langage / didactique du FLE defended in your zone, preferably 2015–2026, and turn the best ones into candidate mémoire ideas for a Master 2 student of French linguistics at Univ. Bordj Bou Arréridj (Algeria), in the C1 shape of factory/PLAN.md.
+
+## Your zone
+- rech-dz-est: Algerian universities of the East and Hauts-Plateaux: Bordj Bou Arréridj (dspace.univ-bba.dz), Sétif 2 (dspace.univ-setif2.dz), Béjaïa (univ-bejaia.dz/dspace), Jijel (dspace.univ-jijel.dz), Constantine 1 (bu.umc.edu.dz), Batna 2, Biskra (dspace.univ-biskra.dz / archives.univ-biskra.dz), Oum El Bouaghi, Guelma (dspace.univ-guelma.dz), Annaba, Skikda, Khenchela, M'sila (dspace.univ-msila.dz), Mila.
+- rech-dz-ouest: Algerian universities of the Centre, West and South: Tizi Ouzou UMMTO (dl.ummto.dz), Bouira (dspace.univ-bouira.dz), Alger 2, Blida 2, Médéa, Tlemcen (dspace.univ-tlemcen.dz), Oran 2, Mostaganem (e-biblio.univ-mosta.dz), Sidi Bel Abbès, Tiaret, Chlef, Mascara, Saïda, Ouargla (dspace.univ-ouargla.dz), Laghouat, Djelfa, Ghardaïa, Adrar, Béchar, El Oued. Tamazight/French contact (Tizi Ouzou, Béjaïa, Bouira) is especially wanted.
+- rech-maghreb: Tunisia (Manouba, Sousse, Sfax, Tunis), Morocco (theses.ma, toubkal.imist.ma, univ repositories, Rabat, Fès, Meknès, Kénitra, Agadir…), Lebanon (USJ, LU), Mauritania if anything exists. Contact with darija/tamazight/Arabic is the closest to Algeria.
+- rech-france: DUMAS (dumas.ccsd.cnrs.fr, Master mémoires), HAL / HAL-SHS, theses.fr, university repositories (Grenoble Alpes, Lyon 2, Paris 3/Sorbonne Nouvelle, Rennes 2, Montpellier 3, Aix-Marseille…). Favour works on Maghrebi contact, Algerian French, digital discourse, AI/TAL, FLE in Maghreb.
+- rech-francophonie: Belgium (DIAL/UCLouvain mémoires, MatheO Liège, ULB), Switzerland (Genève, Neuchâtel, Lausanne Serval), Québec/Canada (Papyrus Montréal, Corpus UL Laval, UQAM Archipel, Erudit theses), sub-Saharan Africa (Sénégal UCAD, Côte d'Ivoire, Cameroun, Bénin), and anything else francophone that helps.
+
+## What counts as confirmed
+You open the record page or the PDF yourself (WebFetch, or curl with a browser user agent as PLAN.md says) and see the title, the author, the institution and the year. Record in `source.preuve` exactly what you saw (e.g. "dc.title=…; dc.contributor.author=…; Université …; dc.date.issued=2021"). The `url` must be the stable record URL (handle) or the PDF URL that opened. Never write a URL you did not open. If a repository will not load from here, say so in your report and move on; do not guess.
+
+## Output
+1. `factory/work/candidates/<your name>.json`: a JSON array of 15–25 candidate ideas in C1 shape (`num: null`), `statut: "existant"`, each with confirmed `source` and a substantive `angleOuvert` (what the defended work left open: another corpus, another language in contact, a digital/AI dimension, another population, a comparison, a tool). The idea itself (titre, question, methode, corpus, faisabilite) must be feasible for ONE student in Bordj Bou Arréridj in about a semester: corpus or field reachable from Algeria (online data, local schools/university, local speakers, Algerian media, social networks). Favour modern angles: AI (ChatGPT, machine translation, speech recognition, LLM-generated text), apps, websites, social networks; mark `technologie` honestly (type + role). Spread over the C2 sub-fields; involve the Algerian contact languages (C3) where natural. Validate your file is valid JSON (`node -e 'JSON.parse(require("fs").readFileSync(process.argv[1]))' <file>`).
+2. `research/<your name>.md` (in French): which repositories/sources you searched (name + URL), which countries/universities, how many works seen, what themes students actually treat there (trends, 10–20 bullets), which repositories failed to load. This feeds the research report the owner reads.
+
+Commit both with the commit tool. Aim to finish within about 60 minutes of work; quality of confirmation beats quantity. Report to the lead: count of candidates, count of links confirmed, path.

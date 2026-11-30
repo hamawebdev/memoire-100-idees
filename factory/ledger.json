@@ -1,0 +1,317 @@
+[
+ {
+  "id": "R1",
+  "text": "Exactly 100, no duplicates or near-duplicates",
+  "kind": "requirement",
+  "part": "curation",
+  "owner": null,
+  "status": "open",
+  "evidence": null
+ },
+ {
+  "id": "R1b",
+  "text": "every one a topic a Master 2 student of French linguistics could take as a mémoire, so that all 100 relate to my studies",
+  "kind": "requirement",
+  "part": "curation",
+  "owner": null,
+  "status": "open",
+  "evidence": null
+ },
+ {
+  "id": "R1c",
+  "text": "Check: the site shows 100 distinct ideas, each with its subfield.",
+  "kind": "requirement",
+  "part": "site",
+  "owner": null,
+  "status": "open",
+  "evidence": null
+ },
+ {
+  "id": "R2",
+  "text": "Set research agents to research around the universities here in Algeria and in related countries (Tunisia, Morocco, France and other French-speaking university systems; widen it if useful) for final year projects in this field.",
+  "kind": "requirement",
+  "part": "research",
+  "owner": null,
+  "status": "open",
+  "evidence": null
+ },
+ {
+  "id": "R2c",
+  "text": "Check: the report says which kinds of sources and which countries were covered.",
+  "kind": "requirement",
+  "part": "research-report",
+  "owner": null,
+  "status": "open",
+  "evidence": null
+ },
+ {
+  "id": "R3",
+  "text": "An idea may be a work already done, in which case it references the link of that work, or just a new idea with no source. Each is clearly labelled as one or the other.",
+  "kind": "requirement",
+  "part": "curation+site",
+  "owner": null,
+  "status": "open",
+  "evidence": null
+ },
+ {
+  "id": "R3c",
+  "text": "Check: every existing work on the site has a link that opens the work named.",
+  "kind": "requirement",
+  "part": "link-verification",
+  "owner": null,
+  "status": "open",
+  "evidence": null
+ },
+ {
+  "id": "R4",
+  "text": "Each idea fits the LMD master's framework and what a French department in Algeria accepts as a mémoire, including its originality rules",
+  "kind": "requirement",
+  "part": "cadre+curation",
+  "owner": null,
+  "status": "open",
+  "evidence": null
+ },
+ {
+  "id": "R4b",
+  "text": "is realistic in Algeria (corpora and fieldwork a student here can reach, the languages actually in contact here)",
+  "kind": "requirement",
+  "part": "curation",
+  "owner": null,
+  "status": "open",
+  "evidence": null
+ },
+ {
+  "id": "R5",
+  "text": "Modern ideas, involving AI, an app or a website (studied, tool used, or delivered) for a clear majority of the 100, each marked with which of the three it involves.",
+  "kind": "requirement",
+  "part": "curation+site",
+  "owner": null,
+  "status": "open",
+  "evidence": null
+ },
+ {
+  "id": "R6",
+  "text": "A website built using Astro that organises the 100 ideas.",
+  "kind": "requirement",
+  "part": "site",
+  "owner": null,
+  "status": "open",
+  "evidence": null
+ },
+ {
+  "id": "R6a",
+  "text": "browse them by subfield",
+  "kind": "requirement",
+  "part": "site",
+  "owner": null,
+  "status": "open",
+  "evidence": null
+ },
+ {
+  "id": "R6b",
+  "text": "browse by existing work versus new idea",
+  "kind": "requirement",
+  "part": "site",
+  "owner": null,
+  "status": "open",
+  "evidence": null
+ },
+ {
+  "id": "R6c",
+  "text": "browse by AI / app / website involvement",
+  "kind": "requirement",
+  "part": "site",
+  "owner": null,
+  "status": "open",
+  "evidence": null
+ },
+ {
+  "id": "R6d",
+  "text": "search them",
+  "kind": "requirement",
+  "part": "site",
+  "owner": null,
+  "status": "open",
+  "evidence": null
+ },
+ {
+  "id": "R6e",
+  "text": "read each idea in full",
+  "kind": "requirement",
+  "part": "site",
+  "owner": null,
+  "status": "open",
+  "evidence": null
+ },
+ {
+  "id": "R6f",
+  "text": "one small site for one reader: nothing to log in to and nothing to administer",
+  "kind": "limit",
+  "part": "site",
+  "owner": null,
+  "status": "open",
+  "evidence": null
+ },
+ {
+  "id": "R6g",
+  "text": "Check: these paths walked in the running site.",
+  "kind": "requirement",
+  "part": "site-test",
+  "owner": null,
+  "status": "open",
+  "evidence": null
+ },
+ {
+  "id": "REC1",
+  "text": "No invented references: every link is confirmed to lead to the work named (title, author, institution, year), and an idea whose source cannot be confirmed is shown as a new idea.",
+  "kind": "recommendation",
+  "part": "link-verification",
+  "owner": null,
+  "status": "open",
+  "evidence": null
+ },
+ {
+  "id": "REC2",
+  "text": "For each existing work, say what angle remains open",
+  "kind": "recommendation",
+  "part": "curation+site",
+  "owner": null,
+  "status": "open",
+  "evidence": null
+ },
+ {
+  "id": "REC3",
+  "text": "Each idea is a defensible mémoire: doable by one student in about a semester, with a named method and a reachable corpus or field",
+  "kind": "recommendation",
+  "part": "curation",
+  "owner": null,
+  "status": "open",
+  "evidence": null
+ },
+ {
+  "id": "REC3b",
+  "text": "title and research question worded in French as they would appear on a cover page",
+  "kind": "recommendation",
+  "part": "curation",
+  "owner": null,
+  "status": "open",
+  "evidence": null
+ },
+ {
+  "id": "REC3c",
+  "text": "The site itself is in French",
+  "kind": "recommendation",
+  "part": "site",
+  "owner": null,
+  "status": "open",
+  "evidence": null
+ },
+ {
+  "id": "REC4",
+  "text": "A real spread across the discipline (sociolinguistics, discourse analysis, pragmatics, semiotics, lexicology, corpus and computational linguistics, didactics where the department accepts it)",
+  "kind": "recommendation",
+  "part": "curation",
+  "owner": null,
+  "status": "open",
+  "evidence": null
+ },
+ {
+  "id": "REC4b",
+  "text": "and across the French / Arabic / darija / Tamazight contact situation",
+  "kind": "recommendation",
+  "part": "curation",
+  "owner": null,
+  "status": "open",
+  "evidence": null
+ },
+ {
+  "id": "REC5",
+  "text": "If the research confirms that an Algerian final year project may officially take the form of a startup or product, mark the ideas that would qualify.",
+  "kind": "recommendation",
+  "part": "cadre+curation+site",
+  "owner": null,
+  "status": "open",
+  "evidence": null
+ },
+ {
+  "id": "LIM1",
+  "text": "Any open point is yours to settle; write each decision down with its reason where I can read it later.",
+  "kind": "limit",
+  "part": "lead+site",
+  "owner": null,
+  "status": "open",
+  "evidence": null
+ },
+ {
+  "id": "LIM2",
+  "text": "Nobody will answer questions while you work, so work from what is publicly findable and carry on.",
+  "kind": "limit",
+  "part": "lead",
+  "owner": null,
+  "status": "open",
+  "evidence": null
+ },
+ {
+  "id": "D1",
+  "text": "I can open the site, browse and search exactly 100 ideas, tell existing works from new ideas, follow working links, and pick one.",
+  "kind": "done",
+  "part": "final-pass",
+  "owner": null,
+  "status": "open",
+  "evidence": null
+ },
+ {
+  "id": "D2",
+  "text": "Report: each requirement with the evidence it is met",
+  "kind": "done",
+  "part": "report",
+  "owner": null,
+  "status": "open",
+  "evidence": null
+ },
+ {
+  "id": "D3",
+  "text": "Report: the count of existing works and of new ideas",
+  "kind": "done",
+  "part": "report",
+  "owner": null,
+  "status": "open",
+  "evidence": null
+ },
+ {
+  "id": "D4",
+  "text": "Report: how many links were confirmed and any that could not be",
+  "kind": "done",
+  "part": "report",
+  "owner": null,
+  "status": "open",
+  "evidence": null
+ },
+ {
+  "id": "D5",
+  "text": "Report: what you walked through in the running site and what you could not",
+  "kind": "done",
+  "part": "report",
+  "owner": null,
+  "status": "open",
+  "evidence": null
+ },
+ {
+  "id": "D6",
+  "text": "Report: the decisions you made and what each was chosen over",
+  "kind": "done",
+  "part": "report",
+  "owner": null,
+  "status": "open",
+  "evidence": null
+ },
+ {
+  "id": "D7",
+  "text": "Report: anything not done and why",
+  "kind": "done",
+  "part": "report",
+  "owner": null,
+  "status": "open",
+  "evidence": null
+ }
+]
