@@ -702,5 +702,344 @@
       "presse francophone",
       "textométrie"
     ]
+  },
+  {
+    "num": null,
+    "slug": "emojis-adoucisseurs-requetes-etudiants-enseignants-messenger",
+    "titre": "Les émojis comme adoucisseurs : valeur pragmatique des émojis dans les messages de requête que les étudiants de français adressent à leurs enseignants",
+    "question": "Quels émojis les étudiants de français emploient-ils lorsqu'ils adressent une requête à un enseignant par messagerie ou par courriel, et ces émojis fonctionnent-ils comme des adoucisseurs de la menace pour la face selon le modèle de Brown et Levinson ?",
+    "sousDomaine": "pragmatique",
+    "resume": "Les étudiants écrivent de plus en plus à leurs enseignants par Messenger, WhatsApp ou courriel pour demander un délai, une note, un document ou un rendez-vous. Ces requêtes, actes menaçants pour la face de l'enseignant, sont souvent accompagnées d'émojis. Le mémoire étudie leur fonction pragmatique dans cette relation hiérarchique : atténuation de la requête, excuse, remerciement anticipé, connivence. L'étudiant réunit, avec l'accord des enseignants et des étudiants, des messages réels anonymisés, code la stratégie de requête (Blum-Kulka) et la position de chaque émoji, puis recueille par questionnaire la perception des enseignants. Il prolonge ainsi une étude existante sur les émojis entre étudiants pairs, en anglais.",
+    "methode": "Pragmatique de la politesse (Brown et Levinson, Kerbrat-Orecchioni) ; codage des stratégies de requête (projet CCSARP de Blum-Kulka) et des émojis ; questionnaire de perception auprès des enseignants.",
+    "corpus": "200 messages de requête réels et anonymisés, transmis avec accord par une dizaine d'enseignants du département de français de l'université de Bordj Bou Arréridj, et un questionnaire auprès de 25 enseignants.",
+    "faisabilite": "Les enseignants du département sont accessibles directement ; le recueil et l'anonymisation prennent trois semaines, l'analyse deux mois.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les messages envoyés par Messenger, WhatsApp ou courriel constituent le corpus."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "A Social Semiotic Multimodal Analysis Of The Emojis Used In Students' Facebook Interactions",
+      "auteur": "Lisa Terras et Souhila Touat",
+      "institution": "Université Mouloud Mammeri de Tizi-Ouzou",
+      "pays": "Algérie",
+      "annee": 2021,
+      "type": "memoire-master",
+      "url": "https://dspace.ummto.dz/items/9b921f71-aaef-463c-b5e9-568bc0d86b24",
+      "verifie": "2026-11-30",
+      "preuve": "Notice lue via l'API DSpace de l'UMMTO (server/api/core/items/9b921f71-…, handle ummto/16960) le 2026-11-30 : dc.title « A Social Semiotic Multimodal Analysis Of The Emojis Used In Students' Facebook Interactions », dc.contributor.author Terras, Lisa ; Touat, Souhila, dc.date.issued 2021, dc.publisher Université Mouloud Mammeri Tizi Ouzou, dc.identifier.citation « Didactics of Foreign Languages », 76 p., résumé : étude des émojis dans les interactions Facebook d'étudiants de Master 1 du département d'anglais. Type master déduit de la spécialité et du format (76 p.)."
+    },
+    "angleOuvert": "Le mémoire de Tizi-Ouzou étudie, en anglais et selon la sémiotique sociale, les émojis échangés entre étudiants pairs d'anglais. Il ne traite ni de la relation hiérarchique étudiant / enseignant, ni des requêtes, ni de l'émoji comme adoucisseur de politesse, ni d'échanges écrits en français.",
+    "startup": null,
+    "motsCles": [
+      "politesse",
+      "émojis",
+      "requête",
+      "face",
+      "communication numérique"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "politesse-requetes-etudiants-envers-chatgpt",
+    "titre": "Dire merci à une machine : formules de politesse et stratégies de requête des étudiants dans leurs échanges avec ChatGPT",
+    "question": "Les étudiants emploient-ils, dans leurs requêtes en français à ChatGPT, les mêmes stratégies de requête et les mêmes formules de politesse qu'avec un interlocuteur humain, et qu'est-ce qui explique leurs choix ?",
+    "sousDomaine": "pragmatique",
+    "resume": "Beaucoup d'utilisateurs disent « s'il te plaît » et « merci » à ChatGPT, d'autres lui donnent des ordres secs. Le mémoire étudie ce comportement pragmatique nouveau. L'étudiant fait accomplir à des étudiants volontaires cinq tâches identiques avec ChatGPT (résumer un texte, corriger une lettre, expliquer une notion, traduire, rédiger un message) et recueille leurs requêtes, puis leur demande de formuler les mêmes demandes à un enseignant ou à un camarade. Il compare les stratégies (impératif, question indirecte, formule de politesse, remerciement) entre les deux destinataires et interroge les participants sur leurs raisons. Le sujet touche au statut d'interlocuteur accordé à l'IA.",
+    "methode": "Pragmatique des actes de requête (CCSARP de Blum-Kulka) et de la politesse (Brown et Levinson) ; tâches contrôlées et comparaison entre destinataires ; entretiens courts.",
+    "corpus": "40 étudiants de l'université de Bordj Bou Arréridj réalisant cinq tâches identiques, soit 200 requêtes à ChatGPT et 200 requêtes équivalentes adressées à un humain, plus 10 entretiens.",
+    "faisabilite": "Les tâches se passent en salle informatique ou sur téléphone en une séance de 30 minutes par participant ; trois semaines suffisent pour le recueil.",
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les échanges des étudiants avec ChatGPT, considéré comme un destinataire, sont l'objet de l'étude."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "actes de requête",
+      "politesse",
+      "ChatGPT",
+      "interaction humain-machine",
+      "face"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "ironie-commentaires-facebook-algeriens-detection-modele-de-langue",
+    "titre": "L'ironie dans les commentaires Facebook algériens sur l'actualité : repérage par des lecteurs humains et par un modèle de langue",
+    "question": "Quels indices linguistiques et contextuels permettent de reconnaître l'ironie dans les commentaires Facebook algériens sur l'actualité, et un modèle de langue parvient-il à la repérer aussi bien que des lecteurs humains ?",
+    "sousDomaine": "pragmatique",
+    "resume": "L'ironie est omniprésente dans les commentaires d'internautes algériens sur l'actualité (prix, examens, administration, football). Elle repose sur l'implicite : antiphrase, exagération, emojis, références partagées, alternance de langues. Le mémoire constitue un corpus de commentaires, le fait annoter par trois lecteurs humains (ironique ou non, et sur quels indices), puis soumet le même corpus à un modèle de langue invité à repérer l'ironie et à justifier sa réponse. L'étudiant compare les deux annotations et analyse les cas d'échec de la machine, qui révèlent la part du contexte culturel algérien dans l'interprétation. Le cadre est celui de l'ironie comme mention échoïque (Sperber et Wilson).",
+    "methode": "Pragmatique de l'implicite et de l'ironie (Sperber et Wilson, Kerbrat-Orecchioni) ; annotation par trois juges humains avec calcul d'accord ; annotation par un modèle de langue et analyse des divergences.",
+    "corpus": "400 commentaires publics en français ou mêlant français et darija, relevés sous 20 publications d'actualité des pages Facebook de journaux algériens, captures datées.",
+    "faisabilite": "Le relevé prend une semaine ; les trois annotateurs sont des camarades de promotion ; le test avec le modèle de langue se fait avec un compte gratuit.",
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "outil",
+        "detail": "Un modèle de langue sert d'annotateur automatique de l'ironie, dont les réponses sont comparées à celles des lecteurs humains."
+      },
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les commentaires des pages Facebook de journaux forment le corpus."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "ironie",
+      "implicite",
+      "commentaires en ligne",
+      "modèle de langue",
+      "pertinence"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "ouverture-cloture-messages-vocaux-whatsapp-etudiants",
+    "titre": "Ouvrir et clore un message vocal : l'organisation des messages vocaux WhatsApp entre étudiants algériens",
+    "question": "Comment les étudiants organisent-ils l'ouverture, le développement et la clôture de leurs messages vocaux WhatsApp, et en quoi cette organisation diffère-t-elle de celle de la conversation téléphonique ?",
+    "sousDomaine": "pragmatique",
+    "resume": "Le message vocal est devenu un mode de communication majeur chez les jeunes Algériens, entre l'écrit de la messagerie et l'oral du téléphone. Il est un monologue destiné à un absent, qui doit pourtant s'ouvrir, se justifier et se clore. Le mémoire décrit cette organisation : salutations, formules d'excuse pour la longueur, reformulations, autocorrections, formules de clôture, et choix des langues. L'étudiant recueille avec consentement des messages vocaux échangés entre étudiants, les transcrit selon les conventions de l'analyse conversationnelle et les compare à des appels téléphoniques enregistrés entre les mêmes personnes. Les études existantes sur WhatsApp portent sur l'écrit ; le vocal reste inexploré.",
+    "methode": "Analyse conversationnelle (Sacks, Schegloff ; Kerbrat-Orecchioni) ; transcription selon les conventions ICOR ; comparaison message vocal / appel.",
+    "corpus": "80 messages vocaux WhatsApp (environ 90 minutes) et 10 appels téléphoniques entre étudiants volontaires de l'université de Bordj Bou Arréridj, avec consentement écrit, anonymisés.",
+    "faisabilite": "Les participants transfèrent eux-mêmes les vocaux choisis ; la transcription de 90 minutes prend trois à quatre semaines.",
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les messages vocaux de l'application WhatsApp sont l'objet de l'analyse."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "analyse conversationnelle",
+      "message vocal",
+      "WhatsApp",
+      "ouverture et clôture",
+      "oral numérique"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "interactions-lives-tiktok-createurs-algeriens-requetes-remerciements",
+    "titre": "Interagir en direct : adresse, requêtes et remerciements dans les lives TikTok de créateurs algériens",
+    "question": "Comment les créateurs algériens gèrent-ils, dans leurs lives TikTok, l'interaction simultanée avec des centaines de spectateurs, et quels actes (adresse nominale, requête de cadeaux, remerciement) structurent cet échange ?",
+    "sousDomaine": "pragmatique",
+    "resume": "Le live TikTok est une forme d'interaction nouvelle : un créateur parle en direct et répond à un flux de messages écrits et de cadeaux virtuels envoyés par ses spectateurs. Le mémoire étudie cet échange polylogal et hybride (oral du créateur, écrit du public). L'étudiant enregistre et transcrit des extraits de lives de créateurs algériens, relève les messages du public, puis analyse les actes dominants : salutations nominales, requêtes de partage ou de cadeaux, remerciements ritualisés, gestion des messages hostiles, alternance entre darija, français et anglais. Le sujet décrit une économie de l'attention qui repose sur des routines pragmatiques, peu étudiée dans le contexte algérien.",
+    "methode": "Analyse des interactions polylogales (Kerbrat-Orecchioni) et des actes de langage ; transcription multimodale ; quantification des actes par type.",
+    "corpus": "6 heures de lives publics de 6 créateurs algériens, enregistrées par capture d'écran et transcrites par extraits (oral et messages du public).",
+    "faisabilite": "Les lives sont publics ; l'enregistrement se fait sur un mois, la transcription par extraits ciblés reste maîtrisable pour une personne.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "anglais"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les lives de l'application TikTok sont le terrain d'interaction étudié."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "interaction polylogale",
+      "TikTok",
+      "live",
+      "actes de langage",
+      "remerciement"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "tours-de-parole-emission-radio-locale-bordj-bou-arreridj",
+    "titre": "Prendre la parole à l'antenne : tours de parole et alternance des langues dans une émission interactive de la radio locale de Bordj Bou Arréridj",
+    "question": "Comment l'animateur d'une émission interactive de la radio locale de Bordj Bou Arréridj distribue-t-il la parole aux auditeurs, et quel rôle jouent l'arabe algérien, l'arabe standard et le français dans la gestion de ces échanges ?",
+    "sousDomaine": "pragmatique",
+    "resume": "Les radios locales algériennes diffusent des émissions où les auditeurs appellent en direct pour une dédicace, une question de santé ou une plainte sur un service public. Ces échanges, encadrés par un animateur, obéissent à une organisation précise. Le mémoire analyse la prise de parole à l'antenne : ouverture de l'appel, présentation de l'auditeur, gestion des chevauchements et des silences, recadrage, clôture, et passage d'une langue à l'autre selon le thème ou l'interlocuteur. L'étudiant enregistre plusieurs émissions de la radio locale de Bordj Bou Arréridj, les transcrit et les analyse selon l'analyse conversationnelle. Le terrain est local, accessible et peu étudié.",
+    "methode": "Analyse conversationnelle (système des tours de parole de Sacks, Schegloff et Jefferson) et analyse de l'alternance codique en interaction (Gumperz, Auer).",
+    "corpus": "5 émissions interactives de la radio locale de Bordj Bou Arréridj (environ 5 heures), enregistrées lors de leur diffusion, dont 2 heures transcrites intégralement.",
+    "faisabilite": "Les émissions s'écoutent et s'enregistrent librement ; un entretien avec l'animateur est possible sur place. La transcription de 2 heures prend un mois.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard"
+    ],
+    "technologie": [],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "analyse conversationnelle",
+      "tours de parole",
+      "radio locale",
+      "alternance codique",
+      "interaction médiatique"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "formules-religieuses-conversations-francais-etudiants-pragmatique",
+    "titre": "Inchallah, el hamdoulillah, saha : valeurs pragmatiques des formules d'origine religieuse dans les conversations en français d'étudiants de Bordj Bou Arréridj",
+    "question": "Quelles fonctions pragmatiques (promesse atténuée, clôture, remerciement, refus poli) les formules d'origine religieuse insérées dans les conversations en français des étudiants remplissent-elles, et ces fonctions sont-elles reconnues par les locuteurs eux-mêmes ?",
+    "sousDomaine": "pragmatique",
+    "resume": "Dans les conversations en français des étudiants algériens, des formules comme inchallah, el hamdoulillah, bismillah, saha ou rabbi yesser apparaissent sans cesse. Leur sens premier est religieux, mais leur usage est surtout pragmatique : promettre sans s'engager, clore un échange, féliciter, refuser poliment. Le mémoire relève ces formules dans des conversations enregistrées entre étudiants, classe leurs fonctions selon le contexte de l'échange, puis vérifie cette classification par un test d'interprétation auprès d'autres étudiants. L'étudiant montre comment ces pragmatèmes empruntés structurent l'interaction en français algérien et ce qu'ils disent de la politesse locale.",
+    "methode": "Pragmatique interactionnelle et étude des pragmatèmes (Mel'čuk, Kerbrat-Orecchioni) ; analyse des occurrences en contexte ; test d'interprétation par questionnaire.",
+    "corpus": "6 heures de conversations libres enregistrées avec consentement entre étudiants du département de français de l'université de Bordj Bou Arréridj, et un questionnaire d'interprétation auprès de 60 étudiants.",
+    "faisabilite": "Les enregistrements se font sur le campus en deux semaines ; le relevé des formules se fait sur transcription partielle des passages concernés.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard"
+    ],
+    "technologie": [],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "pragmatèmes",
+      "formules religieuses",
+      "politesse",
+      "français d'Algérie",
+      "interaction"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "strategies-refus-etudiants-francais-comparees-chatgpt",
+    "titre": "Refuser en français : stratégies de refus d'étudiants algériens de français comparées à celles produites par ChatGPT",
+    "question": "Quelles stratégies de refus les étudiants algériens de français emploient-ils face à une invitation, une offre ou une demande, et en quoi diffèrent-elles des refus que ChatGPT produit pour les mêmes situations ?",
+    "sousDomaine": "pragmatique",
+    "resume": "Refuser sans blesser est un acte délicat, dont les formes varient d'une culture à l'autre : excuse, justification, promesse future, invocation religieuse, refus direct. Le mémoire compare les refus produits en français par des étudiants algériens et ceux générés par ChatGPT, souvent pris comme modèle de « bon français ». L'étudiant construit un questionnaire de complétion de discours (huit situations : invitation d'un ami, demande d'un enseignant, offre d'un commerçant), le fait remplir en ligne, soumet les mêmes situations à ChatGPT, puis code les stratégies selon la taxonomie de Beebe et al. Il montre ce que le modèle de langue gomme des normes pragmatiques algériennes.",
+    "methode": "Pragmatique interculturelle : questionnaire de complétion de discours (DCT), codage des stratégies de refus (Beebe, Takahashi et Uliss-Weltz), comparaison quantitative et qualitative.",
+    "corpus": "Questionnaire en ligne rempli par 60 étudiants de licence et de master de français de l'université de Bordj Bou Arréridj (480 refus) et 80 refus générés par ChatGPT pour les mêmes situations.",
+    "faisabilite": "Le questionnaire se diffuse par les groupes de promotion en une semaine ; les réponses de ChatGPT se recueillent en une séance.",
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les refus générés par ChatGPT sont analysés et comparés à ceux des étudiants."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "acte de refus",
+      "pragmatique interculturelle",
+      "DCT",
+      "ChatGPT",
+      "politesse"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "reclamations-clients-reponses-pages-facebook-algerie-telecom-sonelgaz",
+    "titre": "Se plaindre en ligne : actes de réclamation des clients et réponses des gestionnaires de pages Facebook d'Algérie Télécom et de Sonelgaz",
+    "question": "Comment les clients formulent-ils leurs réclamations sous les publications Facebook d'Algérie Télécom et de Sonelgaz, et par quelles stratégies de politesse et de réparation les gestionnaires de ces pages y répondent-ils ?",
+    "sousDomaine": "pragmatique",
+    "resume": "Coupures d'Internet, factures contestées, coupures d'électricité : les clients des grandes entreprises publiques se plaignent désormais en commentaire sous leurs publications Facebook, et les gestionnaires des pages y répondent publiquement. Le mémoire étudie ces échanges comme des paires d'actes : réclamation (reproche, menace, ironie, demande) et réponse (excuse, justification, renvoi vers un service, silence). L'étudiant relève des réclamations et leurs réponses sur les pages des deux entreprises, les code selon la théorie des actes de langage et de la politesse, et compare les deux entreprises. Le sujet décrit une relation de service public numérique encore inexplorée en linguistique algérienne.",
+    "methode": "Théorie des actes de langage (Searle) et de la politesse (Brown et Levinson, Kerbrat-Orecchioni) ; codage des paires réclamation / réponse ; comparaison entre deux entreprises.",
+    "corpus": "300 réclamations publiques et leurs réponses relevées sous les publications des pages Facebook officielles d'Algérie Télécom et de Sonelgaz sur six mois, captures datées et anonymisées.",
+    "faisabilite": "Les pages sont publiques et très commentées ; le relevé se fait en deux semaines et le codage en un mois.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les commentaires et réponses publiés sur les pages Facebook des entreprises constituent le corpus."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "réclamation",
+      "actes de langage",
+      "politesse",
+      "relation client",
+      "Facebook"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "excuses-publiques-influenceurs-algeriens-menagement-des-faces",
+    "titre": "S'excuser devant ses abonnés : l'acte d'excuse publique dans les vidéos d'influenceurs algériens après une polémique",
+    "question": "Comment les influenceurs algériens construisent-ils leurs excuses publiques après une polémique, quelles composantes de l'excuse retiennent-ils ou évitent-ils, et comment leurs abonnés évaluent-ils ces excuses en commentaire ?",
+    "sousDomaine": "pragmatique",
+    "resume": "Après une vidéo jugée offensante, un propos maladroit ou une arnaque dénoncée, de nombreux influenceurs algériens publient une vidéo d'excuses. Ce genre obéit à des contraintes fortes : reconnaître la faute sans perdre la face, s'adresser à une communauté entière, parfois invoquer Dieu ou la famille. Le mémoire analyse un corpus de ces vidéos selon la structure de l'acte d'excuse (reconnaissance, responsabilité, explication, réparation, promesse) et la théorie du ménagement des faces, puis étudie la réception dans les commentaires (acceptation, rejet, ironie). Le sujet relie la pragmatique classique de l'excuse à un genre numérique très algérien et peu étudié.",
+    "methode": "Pragmatique de l'excuse (Olshtain et Cohen ; Kerbrat-Orecchioni) et du ménagement des faces (Goffman) ; transcription ; codage des composantes de l'excuse et des réactions.",
+    "corpus": "15 vidéos d'excuses publiques d'influenceurs algériens (Instagram, TikTok, YouTube), transcrites, et 450 commentaires (30 par vidéo) relevés par captures datées.",
+    "faisabilite": "Les vidéos se repèrent par la presse en ligne et les recherches par mot-clé ; la transcription de courtes vidéos et le codage tiennent en deux mois.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les vidéos et commentaires publiés sur Instagram, TikTok et YouTube constituent le corpus."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "excuse",
+      "face",
+      "influenceurs",
+      "réseaux sociaux",
+      "réception"
+    ]
   }
 ]
