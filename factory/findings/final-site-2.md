@@ -67,3 +67,15 @@ Prev/next: both cards now end a cut title with « … » at 390 and 1280 (`fiche
 ## Also noticed
 - « kabyle » does not find n° 86, whose « Angle resté ouvert » says « (arabe algérien ou kabyle) ». The angle text is not among the searched fields. This is minor, since n° 86 is found by « tamazight ».
 - « mème » still finds the « même » ideas (30), a side effect of accent-insensitivity, as in round 1. Minor.
+
+## Fixer (site), on final-site-2
+
+### R6d: « kabyle » did not find n° 86. Fixed (commit 4897003)
+- **Cause:** the search index left out several texts that the fiche shows: « Faisabilité », « Angle resté ouvert », the technology details, the startup paragraph, and the source's établissement and pays. The angle of n° 86 says « (arabe algérien ou kabyle) ».
+- **Fix:** `indexRecherche()` in `src/lib/labels.mjs` now indexes every written text on the fiche, together with the labels as before.
+- **Test:** `tests/site.test.mjs` builds its reference matcher from the same full visible text (`texteVisible`). « chaoui », « kabyle » and « mozabite » must find exactly the ideas whose visible text names them.
+  - On the 3f69930 build, « kabyle » misses n° 86, and 13 other checks fail too, for example « linguistique » 47 instead of 49 and « tamazight » 30 instead of 31.
+- **After the fix:** « kabyle » → 17 (n° 86 included), « chaoui » → 3, « mozabite » → 0.
+- **Suites:**
+  - Default build: `tests/site.test.mjs` gives 4378 checks, 0 failures, over HTTP and file://.
+  - `npm run build:pages` then `tests/pages-base.test.mjs`: everything under `/memoire-100-idees/`, 0 failures.
