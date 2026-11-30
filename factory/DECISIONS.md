@@ -84,3 +84,9 @@ Ce travail a été mené sans pouvoir vous poser de questions. Chaque point lais
 
 **Corpus tiré d'une plateforme :** quand le corpus est recueilli sur une plateforme (publications Facebook, vidéos YouTube, commentaires TikTok…), l'idée porte aussi la marque de cette plateforme, avec le rôle « objet d'étude ». C'est le cas même si l'analyse porte surtout sur une IA.
 **Pourquoi :** une même plateforme doit recevoir la même étiquette partout, sinon les filtres du site trompent.
+
+## D18. Publication sur GitHub Pages
+**Décision :** comme vous l'avez demandé, le site est publié avec GitHub CLI dans un dépôt public `hamawebdev/memoire-100-idees`, et servi par GitHub Pages à l'adresse https://hamawebdev.github.io/memoire-100-idees/. La version publiée est le site construit et testé, déposé sur la branche `gh-pages`.
+**Pourquoi :** GitHub Pages est gratuit pour un dépôt public. Publier le site déjà construit garantit que la version en ligne est exactement celle qui a été testée, sans dépendre d'une compilation sur les serveurs de GitHub.
+**Écarté :** un dépôt privé (Pages n'y est pas gratuit) ; une compilation par GitHub Actions (une étape de plus qui pourrait échouer sans que personne ne la surveille).
+**À savoir :** le dépôt public contient aussi les fichiers de travail de l'équipe (`factory/`, `research/`), dont votre demande initiale (université et spécialité). Aucune adresse e-mail n'y figure : les commits utilisent l'adresse anonyme de GitHub.
