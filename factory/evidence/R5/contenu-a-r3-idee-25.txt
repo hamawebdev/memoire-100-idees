@@ -1,0 +1,74 @@
+Aller au contenu
+100
+idées de mémoire
+Master 2 · Sciences du langage · Français
+Accueil
+Les 100 idées
+Sous-domaines
+Méthode
+Décisions
+
+← Les 100 idées
+
+IDÉE N° 25
+
+Travail existant
+Analyse du discours
+IA
+Site web
+Application
+Publicités algériennes rédigées par des humains et publicités générées par l'IA : étude comparative des stratégies argumentatives
+
+PROBLÉMATIQUE
+
+Les textes publicitaires générés par un modèle de langage pour des produits algériens mobilisent-ils les mêmes stratégies argumentatives (ethos, pathos, logos, références culturelles, alternance de langues) que les publicités conçues par des agences algériennes ?
+
+SOUS-DOMAINE
+Analyse du discours
+RÉSUMÉ
+Des entreprises algériennes commencent à confier leurs slogans et textes publicitaires à l'IA. L'étudiant réunit un corpus de publicités réelles de marques algériennes (électroménager, alimentation, téléphonie) diffusées sur les réseaux sociaux, puis demande à deux modèles de langage de rédiger des publicités pour les mêmes produits, avec le même public cible. Il compare les deux séries : procédés argumentatifs, images du locuteur et du destinataire, références culturelles, choix des langues. Un petit questionnaire mesure aussi la préférence de consommateurs qui ignorent l'origine des textes. Le mémoire mesure l'apport et les limites de l'IA dans un discours très ancré culturellement.
+MÉTHODE
+Analyse du discours argumentatif (Amossy, rhétorique aristotélicienne) ; corpus comparable humain/IA avec consignes contrôlées ; questionnaire de préférence à l'aveugle.
+CORPUS OU TERRAIN
+25 publicités de marques algériennes publiées sur Facebook et Instagram (2024-2026) et 25 textes générés par deux modèles de langage pour les mêmes produits ; 60 à 80 répondants.
+FAISABILITÉ EN UN SEMESTRE
+Les publicités sont publiques, la génération est gratuite, et le questionnaire se diffuse en ligne ; le travail tient dans un semestre.
+LANGUES EN JEU
+Français · Arabe algérien (darija) · Arabe standard
+IA, APPLICATION OU SITE WEB
+IA, objet d'étude : Des publicités générées par modèles de langage forment l'un des deux corpus comparés.
+Site web, objet d'étude : Une partie des publicités réelles du corpus est publiée sur des pages Facebook de marques algériennes.
+Application, objet d'étude : L'autre partie des publicités réelles du corpus est publiée sur Instagram.
+MOTS-CLÉS
+discours publicitaire
+argumentation
+texte généré par IA
+ethos
+pathos
+Travail existant sur lequel s’appuyer
+TITRE
+Analyser des stratégies argumentatives dans le discours publicitaire : cas des publicités de produits électroménagers et alimentaires
+AUTEUR
+Bachir Bey, Kamelia
+ÉTABLISSEMENT
+Université Akli Mohand Oulhadj de Bouira (Algérie)
+ANNÉE
+2022
+TYPE DE TRAVAIL
+Mémoire de master
+LIEN
+Ouvrir le travail (nouvel onglet)
+http://dspace.univ-bouira.dz:8080/jspui/handle/123456789/13396
+Lien ouvert et vérifié le 30 novembre 2026.
+Angle resté ouvert
+
+Le mémoire de Bouira analyse l'argumentation de publicités conçues par des humains. Reste ouverte la comparaison avec des publicités produites par l'intelligence artificielle, et la question de la réception de ces textes par les consommateurs algériens.
+
+← N° 24
+La rhétorique de la réussite : promesses et preuves dans les publicités Instagram des formations en ligne en Algérie
+N° 26 →
+L'ethos du vulgarisateur : discours des youtubeurs algériens de vulgarisation scientifique, transcrit avec l'aide de la reconnaissance automatique de la parole
+
+Retour au catalogue
+
+Site personnel de consultation, sans compte ni administration. Les titres et problématiques sont rédigés pour une page de garde de mémoire.

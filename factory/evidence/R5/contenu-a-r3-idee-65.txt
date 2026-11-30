@@ -1,0 +1,72 @@
+Aller au contenu
+100
+idées de mémoire
+Master 2 · Sciences du langage · Français
+Accueil
+Les 100 idées
+Sous-domaines
+Méthode
+Décisions
+
+← Les 100 idées
+
+IDÉE N° 65
+
+Travail existant
+Linguistique de corpus et TAL
+IA
+Site web
+Construire un petit corpus annoté de commentaires algériens plurilingues : identification de la langue mot à mot et évaluation d'un modèle de langage
+
+PROBLÉMATIQUE
+
+Comment annoter mot à mot la langue (français, darija en latin ou en arabe, arabe standard, tamazight, anglais) dans des commentaires algériens en ligne, et un modèle de langage peut-il reproduire cette annotation de manière fiable ?
+
+SOUS-DOMAINE
+Linguistique de corpus et TAL
+RÉSUMÉ
+Les outils de traitement automatique des langues échouent sur les textes algériens parce qu'il manque des corpus annotés. L'étudiant constitue un corpus de commentaires publics (Facebook, YouTube), rédige un guide d'annotation qui règle les cas difficiles (emprunts intégrés, arabizi, noms propres, mots mixtes), annote lui-même chaque mot avec sa langue, et fait annoter une partie par un second annotateur pour mesurer l'accord. Il demande ensuite à un modèle de langage la même annotation et calcule ses performances par langue. Le livrable est un corpus annoté et son guide, réutilisables par d'autres chercheurs.
+MÉTHODE
+Linguistique de corpus et TAL : constitution de corpus, guide d'annotation, annotation manuelle, accord inter-annotateurs (kappa), évaluation d'un modèle (précision, rappel par langue).
+CORPUS OU TERRAIN
+1 500 à 2 000 commentaires publics (environ 20 000 mots) relevés sous des publications algériennes sur Facebook et YouTube (2025-2026).
+FAISABILITÉ EN UN SEMESTRE
+Le corpus est public ; l'annotation peut se faire dans un tableur ; l'évaluation du modèle se fait par lots ; le volume reste à la mesure d'un semestre.
+LANGUES EN JEU
+Français · Arabe algérien (darija) · Arabe standard · Tamazight (kabyle, chaoui, mozabite…) · Anglais
+IA, APPLICATION OU SITE WEB
+IA, objet d'étude : Un modèle de langage est évalué sur l'identification de la langue mot à mot.
+Site web, objet d'étude : Les commentaires annotés sont relevés sous des publications Facebook et YouTube ; le corpus annoté et son guide d'annotation sont aussi mis en ligne avec le mémoire (livrable).
+MOTS-CLÉS
+corpus annoté
+identification de la langue
+darija
+arabizi
+TAL
+Travail existant sur lequel s’appuyer
+TITRE
+Prétraitement automatique des textes écrits dialecte algérien
+AUTEUR
+Khazene, Mabrouka ; Smahi, Hadje
+ÉTABLISSEMENT
+Université Kasdi Merbah de Ouargla (Algérie)
+ANNÉE
+2024
+TYPE DE TRAVAIL
+Mémoire de master
+LIEN
+Ouvrir le travail (nouvel onglet)
+https://dspace.univ-ouargla.dz/jspui/handle/123456789/36804
+Lien ouvert et vérifié le 30 novembre 2026.
+Angle resté ouvert
+
+Le mémoire de Ouargla, en informatique, construit une chaîne de prétraitement automatique de textes en darija. Restent ouverts le point de vue linguistique : les choix d'annotation des langues mêlées (emprunts, arabizi, mots mixtes), un corpus annoté et documenté, et l'évaluation des modèles de langage actuels sur ce mélange de langues.
+
+← N° 64
+La traduction automatique de l'arabe algérien vers le français par Google Traduction, DeepL et ChatGPT : typologie linguistique des erreurs
+N° 66 →
+Du message numérique algérien à l'écrit normé : normalisation automatique d'un corpus français-arabizi par un modèle de langue
+
+Retour au catalogue
+
+Site personnel de consultation, sans compte ni administration. Les titres et problématiques sont rédigés pour une page de garde de mémoire.

@@ -1,0 +1,176 @@
+Aller au contenu
+100
+idées de mémoire
+Master 2 · Sciences du langage · Français
+Accueil
+Les 100 idées
+Sous-domaines
+Méthode
+Décisions
+Les 100 idées
+
+Filtrez par sous-domaine, par statut (travail existant ou idée nouvelle) et par technologie, ou cherchez un mot. Cliquez sur un titre pour lire la fiche complète.
+
+Rechercher
+Sous-domaine
+Tous les sous-domaines
+Sociolinguistique (17)
+Analyse du discours (14)
+Pragmatique et interactions (10)
+Sémiotique (12)
+Lexicologie, terminologie et néologie (10)
+Linguistique de corpus et TAL (10)
+Didactique du FLE (9)
+Phonétique et phonologie (10)
+Syntaxe et sémantique (8)
+Statut
+Tous
+Travail existant (67)
+Idée nouvelle (33)
+Technologie
+Toutes
+IA (42)
+Application (46)
+Site web (55)
+Sans technologie (7)
+Projet startup seulement (6)
+Filtrer
+Tout afficher
+
+12 idée(s) sur 100
+
+N° 8
+
+Français ou anglais pour nos enfants ? Représentations des parents algériens et choix des applications d'apprentissage des langues pour les enfants
+
+Quelles représentations du français et de l'anglais orientent le choix, par les parents de Bordj Bou Arréridj, des applications et chaînes en ligne d'apprentissage des langues pour leurs jeunes enfants ?
+
+Travail existant
+Sociolinguistique
+Application
+Site web
+
+N° 26
+
+L'ethos du vulgarisateur : discours des youtubeurs algériens de vulgarisation scientifique, transcrit avec l'aide de la reconnaissance automatique de la parole
+
+Comment les youtubeurs algériens de vulgarisation scientifique construisent-ils leur crédibilité et leur proximité avec le public, et quel rôle joue l'alternance entre le français, l'arabe standard et la darija dans cet ethos ?
+
+Idée nouvelle
+Analyse du discours
+Site web
+IA
+
+N° 36
+
+Chevauchements et interruptions dans les podcasts algériens diffusés sur YouTube : analyse conversationnelle d'échanges en français et en darija
+
+Comment les participants des podcasts algériens gèrent-ils les tours de parole, et que révèlent leurs chevauchements et interruptions sur la relation entre animateurs et invités et sur le passage d'une langue à l'autre ?
+
+Travail existant
+Pragmatique et interactions
+IA
+Site web
+
+N° 38
+
+L'implicite et l'humour dans les web-séries algériennes sur YouTube : analyse pragmatique de l'alternance darija/français dans les sketchs de créateurs en ligne
+
+Comment l'alternance entre l'arabe algérien et le français sert-elle la construction de l'implicite et de l'effet humoristique dans les web-séries et sketchs algériens diffusés sur YouTube, et le public en saisit-il les sous-entendus ?
+
+Travail existant
+Pragmatique et interactions
+Site web
+IA
+
+N° 39
+
+S'excuser devant ses abonnés : l'acte d'excuse publique dans les vidéos d'influenceurs algériens après une polémique
+
+Comment les influenceurs algériens construisent-ils leurs excuses publiques après une polémique, quelles composantes de l'excuse retiennent-ils ou évitent-ils, et comment leurs abonnés évaluent-ils ces excuses en commentaire ?
+
+Idée nouvelle
+Pragmatique et interactions
+Application
+Site web
+
+N° 42
+
+De l'affiche à la vidéo courte : sémiotique multimodale de la communication numérique de Condor sur Instagram, TikTok et YouTube
+
+Comment la marque Condor, née à Bordj Bou Arréridj, construit-elle son identité dans ses vidéos publicitaires sur les réseaux sociaux, par l'articulation de l'image, du son, du texte et des langues (français, arabe, darija) ?
+
+Travail existant
+Sémiotique
+Application
+Site web
+
+N° 45
+
+Faire cliquer : sémiotique des miniatures YouTube de créateurs algériens
+
+Quels procédés visuels et verbaux (visage expressif, couleurs, flèches, texte en darija ou en français) les miniatures YouTube de créateurs algériens emploient-elles pour attirer le clic, et ces procédés varient-ils selon le genre de la chaîne ?
+
+Idée nouvelle
+Sémiotique
+Site web
+
+N° 65
+
+Construire un petit corpus annoté de commentaires algériens plurilingues : identification de la langue mot à mot et évaluation d'un modèle de langage
+
+Comment annoter mot à mot la langue (français, darija en latin ou en arabe, arabe standard, tamazight, anglais) dans des commentaires algériens en ligne, et un modèle de langage peut-il reproduire cette annotation de manière fiable ?
+
+Travail existant
+Linguistique de corpus et TAL
+IA
+Site web
+
+N° 66
+
+Du message numérique algérien à l'écrit normé : normalisation automatique d'un corpus français-arabizi par un modèle de langue
+
+Un modèle de langue comme ChatGPT peut-il normaliser des messages numériques algériens mêlant français abrégé et darija en arabizi, et quels phénomènes (abréviations, graphies phonétiques, chiffres-lettres, alternance codique) lui résistent ?
+
+Travail existant
+Linguistique de corpus et TAL
+IA
+Site web
+
+N° 79
+
+Les chaînes YouTube algériennes de préparation à l'épreuve de français du BEM : discours didactique et place de l'arabe dans les explications
+
+Comment les enseignants algériens qui préparent au BEM sur YouTube expliquent-ils la langue française, quelle place laissent-ils à l'arabe algérien et à l'arabe standard dans leurs explications, et comment les collégiens jugent-ils ces vidéos ?
+
+Idée nouvelle
+Didactique du FLE
+Site web
+IA
+
+N° 95
+
+La particule « ne » dans la négation en français parlé algérien : variation selon les locuteurs et les situations, d'après un corpus de vidéos en ligne
+
+Les locuteurs algériens qui parlent français dans des vidéos en ligne (vlogs, podcasts, interviews) conservent-ils ou omettent-ils le « ne » de négation, et quels facteurs linguistiques et sociaux expliquent cette variation ?
+
+Travail existant
+Syntaxe et sémantique
+Site web
+IA
+
+N° 96
+
+« Trop bien », « grave », « bezzaf » : l'intensification des adjectifs dans le français des créateurs de contenu algériens
+
+Quels intensifieurs (très, trop, vraiment, grave, super, emprunts à la darija) les créateurs de contenu algériens francophones emploient-ils devant les adjectifs, et leur choix varie-t-il selon l'âge, le sexe, le thème et l'alternance avec la darija ?
+
+Travail existant
+Syntaxe et sémantique
+Site web
+Application
+IA
+
+Parcourir par sous-domaine
+
+Site personnel de consultation, sans compte ni administration. Les titres et problématiques sont rédigés pour une page de garde de mémoire.
