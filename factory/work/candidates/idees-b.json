@@ -1,0 +1,276 @@
+[
+  {
+    "num": null,
+    "slug": "neologie-intelligence-artificielle-presse-algerienne",
+    "titre": "La néologie du domaine de l'intelligence artificielle dans la presse algérienne d'expression française (2022-2025) : emprunts à l'anglais et équivalents recommandés",
+    "question": "Comment la presse algérienne francophone dénomme-t-elle les réalités de l'intelligence artificielle générative, et dans quelle mesure préfère-t-elle l'emprunt à l'anglais (prompt, chatbot, deepfake) aux équivalents français recommandés (robot conversationnel, hypertrucage) ?",
+    "sousDomaine": "lexicologie",
+    "resume": "Depuis l'arrivée de ChatGPT fin 2022, les journaux algériens d'expression française parlent chaque semaine d'intelligence artificielle. L'étudiant constitue un corpus d'articles en ligne consacrés à l'IA, en extrait les unités néologiques à l'aide d'un concordancier, puis les classe selon la typologie des procédés néologiques de Sablayrolles (emprunt, calque, composition, siglaison, troncation). Il confronte ensuite chaque terme relevé aux recommandations officielles françaises (FranceTerme) et observe les marques d'hésitation du journaliste (guillemets, italique, glose). Le mémoire décrit ainsi comment un français périphérique absorbe une terminologie mondiale récente, et si l'Algérie suit la norme hexagonale, l'usage anglo-américain ou ses propres créations.",
+    "methode": "Repérage semi-automatique des néologismes avec AntConc (listes de fréquence, concordances) + typologie des matrices néologiques de Sablayrolles + comparaison avec la base FranceTerme",
+    "corpus": "120 à 150 articles sur l'intelligence artificielle publiés entre 2022 et 2025 par El Watan, TSA et Le Soir d'Algérie, collectés sur leurs sites (moteur de recherche interne, mot-clé « intelligence artificielle ») et convertis en texte brut",
+    "faisabilite": "La collecte se fait en deux à trois semaines depuis les sites des journaux, librement accessibles. AntConc est gratuit ; l'analyse porte sur quelques centaines d'occurrences, ce qui tient dans un semestre.",
+    "langues": [
+      "francais",
+      "anglais"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Le vocabulaire étudié est celui par lequel la presse nomme l'IA générative (ChatGPT, modèles de langage, hypertrucages)."
+      },
+      {
+        "type": "application",
+        "role": "outil",
+        "detail": "Le concordancier AntConc sert à extraire et à contextualiser les candidats néologismes."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "néologie",
+      "emprunt à l'anglais",
+      "intelligence artificielle",
+      "presse algérienne",
+      "terminologie"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "glossaire-en-ligne-lexique-universitaire-lmd-etudiants",
+    "titre": "Le lexique de l'université LMD dans le parler des étudiants de Bordj Bou Arréridj : description et élaboration d'un glossaire en ligne",
+    "question": "Quels termes de l'organisation LMD (crédit, dette, rattrapage, unité d'enseignement, soutenance) les étudiants emploient-ils en arabe algérien, sous quelle forme les empruntent-ils au français, et comment les définir dans un glossaire en ligne utile aux nouveaux bacheliers ?",
+    "sousDomaine": "lexicologie",
+    "resume": "Les étudiants algériens parlent de leur scolarité dans une langue mêlée : « 3andi dette », « rattrapit », « el moyenne », « el crédit ». Ce vocabulaire institutionnel, né des textes réglementaires du LMD rédigés en arabe et en français, se transforme dans l'usage. L'étudiant relève les termes officiels dans les documents de l'université, puis enregistre et interroge des étudiants pour décrire leurs formes orales, leur intégration morphologique en arabe algérien et leurs glissements de sens. Il livre avec le mémoire un petit glossaire en ligne bilingue (forme officielle française et arabe, forme usuelle, définition, exemple) dont il évalue la lisibilité auprès d'étudiants de première année.",
+    "methode": "Terminologie textuelle (extraction des termes dans les textes officiels) + enquête par questionnaire et entretiens semi-directifs + analyse de l'intégration morphologique des emprunts",
+    "corpus": "Textes officiels (guide de l'étudiant, arrêtés LMD, affichages du département de français de l'université Mohamed El Bachir El Ibrahimi) ; questionnaire auprès de 80 étudiants et 10 entretiens enregistrés",
+    "faisabilite": "Tous les documents et les informateurs se trouvent dans la faculté même. Le glossaire peut être publié gratuitement (Google Sites ou page statique) en quelques jours.",
+    "langues": [
+      "francais",
+      "arabe-standard",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "livrable",
+        "detail": "Un glossaire en ligne du vocabulaire LMD (forme officielle, forme usuelle, définition, exemple) est remis avec le mémoire."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "terminologie",
+      "système LMD",
+      "emprunt",
+      "arabe algérien",
+      "glossaire en ligne"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "emprunts-francais-annonces-ouedkniss-electromenager",
+    "titre": "Les emprunts au français dans les annonces de vente d'électroménager sur Ouedkniss : intégration graphique, morphologique et sémantique",
+    "question": "Comment les vendeurs algériens qui rédigent leurs annonces en arabe algérien intègrent-ils le vocabulaire technique français de l'électroménager et de l'électronique (climatiseur, frigo, démodulateur, garantie) sur les plans graphique, morphologique et sémantique ?",
+    "sousDomaine": "lexicologie",
+    "resume": "Bordj Bou Arréridj est la capitale algérienne de l'électronique et de l'électroménager, et une grande part de ce commerce passe par le site d'annonces Ouedkniss. Les annonces y sont écrites en arabe algérien, en graphie arabe ou latine, truffées de termes français : « klimatizour », « frijidaire », « démo », « garantie 2 ans ». L'étudiant constitue un corpus d'annonces, relève les emprunts et décrit leur degré d'intégration : adaptation graphique, ajout de l'article et du pluriel arabes, dérivation, glissement de sens. Il montre quelle part du lexique technique reste française, laquelle est arabisée, et ce que cela dit du rôle du français dans l'économie locale.",
+    "methode": "Analyse lexicologique des emprunts (typologie d'intégration de Poplack et de Haugen) + comptage des formes et des graphies sur tableur",
+    "corpus": "400 annonces d'électroménager et d'électronique publiées sur Ouedkniss par des vendeurs de la wilaya de Bordj Bou Arréridj, copiées manuellement avec leur date",
+    "faisabilite": "Les annonces sont publiques et nombreuses ; une collecte d'un mois suffit. L'analyse ne demande qu'un tableur et une grille d'intégration.",
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Le site d'annonces Ouedkniss est le terrain : ses annonces forment le corpus étudié."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "emprunt",
+      "intégration morphologique",
+      "Ouedkniss",
+      "lexique technique",
+      "arabe algérien"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "verbes-numeriques-hybrides-darija-tiktok",
+    "titre": "Créativité verbale numérique en arabe algérien : les verbes formés sur des bases françaises et anglaises (partagi, likit, bloquitou) dans les commentaires TikTok",
+    "question": "Selon quels schèmes morphologiques les jeunes internautes algériens forment-ils des verbes à partir de bases françaises et anglaises liées au numérique, et ces formations obéissent-elles à des régularités stables ?",
+    "sousDomaine": "lexicologie",
+    "resume": "Les jeunes Algériens conjuguent en arabe algérien des verbes venus du numérique : « partagi », « likit », « bloquitou », « storiti », « commentit ». Ces formes hybrides associent une base française ou anglaise à la flexion arabe (préfixes et suffixes de personne, d'aspect, pronoms clitiques). L'étudiant relève ces verbes dans des commentaires TikTok, les classe par base d'origine et par schème, et vérifie s'il existe des régularités (choix du schème, traitement des voyelles, conjugaison complète ou partielle). Le mémoire apporte une description de la néologie verbale d'un parler en contact, à partir d'un terrain que chacun peut consulter.",
+    "methode": "Morphologie dérivationnelle et flexionnelle (analyse en racine et schème) + classement des néologismes selon leur base d'origine + comptages",
+    "corpus": "3 000 commentaires collectés sous 30 vidéos TikTok de créateurs algériens populaires (humour, technologie, mode), sélection des 300 occurrences verbales hybrides",
+    "faisabilite": "Les commentaires sont publics ; leur copie et leur tri se font en un mois. L'analyse morphologique porte sur quelques centaines de formes.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "anglais"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "L'application TikTok est le lieu où les néologismes verbaux sont produits et relevés."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "néologie verbale",
+      "morphologie",
+      "arabe algérien",
+      "TikTok",
+      "contact de langues"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "algerianismes-dictionnaire-des-francophones-en-ligne",
+    "titre": "Les algérianismes dans le Dictionnaire des francophones en ligne : inventaire, traitement lexicographique et propositions d'articles",
+    "question": "Quels algérianismes attestés dans la presse algérienne francophone le Dictionnaire des francophones enregistre-t-il, comment les définit-il et les marque-t-il, et quels mots courants y manquent encore ?",
+    "sousDomaine": "lexicologie",
+    "resume": "Le Dictionnaire des francophones, dictionnaire collaboratif en ligne lancé en 2021, veut décrire le français de tous les pays francophones. L'étudiant dresse une liste d'algérianismes fréquents dans la presse (hittiste, trabendo, harraga, chahid, dégoûtage, tchipa, khobziste…), vérifie leur fréquence réelle dans un corpus de presse récent, puis examine leur présence et leur traitement dans le dictionnaire : définition, marque géographique, exemples, étymologie. Il rédige enfin, selon les règles du dictionnaire, des propositions d'articles pour les mots absents. Le mémoire évalue la place du français d'Algérie dans la lexicographie francophone numérique.",
+    "methode": "Lexicographie comparée (grille d'analyse des articles : définition, marquage, exemples, étymologie) + attestation en corpus de presse avec un concordancier",
+    "corpus": "Liste de 60 algérianismes ; corpus d'attestation de 200 articles d'El Watan, de Liberté (archives) et de TSA ; articles correspondants du Dictionnaire des francophones et du Wiktionnaire",
+    "faisabilite": "Le dictionnaire et les journaux sont en libre accès. L'inventaire et l'analyse de 60 entrées se font dans un semestre.",
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Le dictionnaire collaboratif en ligne Dictionnaire des francophones est l'objet de l'analyse lexicographique."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "algérianismes",
+      "lexicographie",
+      "dictionnaire en ligne",
+      "français d'Algérie",
+      "particularités lexicales"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "noms-applications-startups-algeriennes-onomastique",
+    "titre": "Les noms des applications et des start-up algériennes (Yassir, Temtem, Ouedkniss…) : procédés de formation et choix des langues",
+    "question": "Par quels procédés de formation (emprunt, mot-valise, troncation, dérivation, graphie latinisée de l'arabe) sont construits les noms des applications et start-up algériennes, et quelles langues mobilisent-ils pour séduire leurs utilisateurs ?",
+    "sousDomaine": "lexicologie",
+    "resume": "Les start-up algériennes se sont multipliées depuis la création du label « Startup » en 2020, et leurs applications portent des noms construits avec soin : mots arabes ou darija transcrits en lettres latines, mots-valises franco-anglais, onomatopées. L'étudiant réunit les noms d'applications et de start-up algériennes, analyse leur formation selon les procédés de la néologie et de l'onomastique commerciale, et recense les langues mobilisées. Il complète l'analyse par un questionnaire auprès d'étudiants sur la compréhension et l'image de ces noms. Le mémoire éclaire la façon dont l'économie numérique algérienne joue du plurilinguisme.",
+    "methode": "Onomastique commerciale et typologie des procédés néologiques + questionnaire de perception (échelles d'attitude)",
+    "corpus": "150 noms d'applications et de start-up algériennes relevés sur Google Play (filtre éditeur algérien) et sur le portail officiel des start-up ; questionnaire auprès de 80 étudiants",
+    "faisabilite": "Les noms se relèvent en ligne en deux semaines ; le questionnaire se diffuse par Google Forms. L'ensemble tient dans un semestre.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "anglais",
+      "tamazight"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les noms des applications mobiles algériennes publiées sur Google Play forment le corpus."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "onomastique commerciale",
+      "néologie",
+      "start-up",
+      "applications mobiles",
+      "plurilinguisme"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "neologismes-kabyles-informatique-wikipedia-reception",
+    "titre": "Les néologismes kabyles du domaine informatique dans Wikipédia en kabyle : formation et réception par des étudiants berbérophones",
+    "question": "Comment sont formés les termes informatiques employés dans la Wikipédia en kabyle (aselkim, azeṭṭa…) face aux termes français correspondants, et les étudiants kabylophones de Bordj Bou Arréridj les comprennent-ils et les acceptent-ils ?",
+    "sousDomaine": "lexicologie",
+    "resume": "Depuis l'Amawal de Mammeri, la néologie amazighe crée des termes pour les domaines modernes, et l'informatique en est un des plus actifs. Ces termes circulent aujourd'hui dans la Wikipédia en kabyle et les interfaces traduites, alors que les locuteurs emploient au quotidien les mots français (ordinateur, clavier, réseau). L'étudiant relève une centaine de termes informatiques kabyles, analyse leurs procédés de formation (dérivation, composition, réactivation de racines anciennes, emprunt) en regard des termes français, puis mesure par un test de compréhension et un questionnaire d'attitude leur réception chez des étudiants kabylophones des communes du nord de la wilaya. Le mémoire confronte la néologie planifiée à l'usage réel.",
+    "methode": "Analyse morphosémantique des néologismes (procédés de formation) + test de compréhension et questionnaire d'acceptabilité",
+    "corpus": "100 termes informatiques relevés dans la Wikipédia en kabyle et dans des lexiques du Haut Commissariat à l'Amazighité ; 50 étudiants kabylophones de l'université de Bordj Bou Arréridj (communes de Djaafra, El Main et voisines)",
+    "faisabilite": "Les sources sont en ligne et gratuites. Le test se passe en une séance de 30 minutes auprès d'étudiants volontaires.",
+    "langues": [
+      "francais",
+      "tamazight"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "La Wikipédia en kabyle est la source des néologismes informatiques étudiés."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "néologie amazighe",
+      "kabyle",
+      "terminologie informatique",
+      "Wikipédia",
+      "réception"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "xenismes-culinaires-blogs-recettes-algeriennes",
+    "titre": "Les xénismes culinaires dans les blogs de recettes algériennes en français : marquage, glose et intégration",
+    "question": "Comment les blogueuses algériennes qui écrivent leurs recettes en français introduisent-elles les noms de plats, d'ingrédients et d'ustensiles venus de l'arabe et du tamazight (chorba, rechta, mhadjeb, guesaa), et quels procédés de marquage et de glose emploient-elles ?",
+    "sousDomaine": "lexicologie",
+    "resume": "Les blogs et sites de cuisine algérienne en français sont lus en Algérie comme dans la diaspora. Leurs autrices doivent nommer des réalités sans équivalent français : plats (chorba, rechta, chakhchoukha), ingrédients (smen, frik), ustensiles (guesaa, keskes). L'étudiant relève ces xénismes et décrit comment ils sont introduits : italique, guillemets, glose explicative, traduction approximative, ou emploi sans aucune marque, signe d'intégration. Il compare les variantes graphiques d'un même mot d'un blog à l'autre. Le mémoire montre comment le français d'Algérie fixe, ou non, un vocabulaire culturel propre à l'écrit numérique.",
+    "methode": "Analyse lexicologique des xénismes et des emprunts (degrés d'intégration) + analyse des procédés métalinguistiques de glose + relevé des variantes graphiques",
+    "corpus": "80 recettes publiées sur 6 blogs et sites culinaires algériens rédigés en français, copiées et indexées par plat",
+    "faisabilite": "Les recettes sont en libre accès et courtes ; le relevé se fait en trois semaines. L'analyse qualitative et les comptages tiennent dans le semestre.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "tamazight"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les blogs culinaires algériens en ligne constituent le corpus."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "xénisme",
+      "emprunt",
+      "glose",
+      "lexique culinaire",
+      "blogs"
+    ]
+  }
+]
