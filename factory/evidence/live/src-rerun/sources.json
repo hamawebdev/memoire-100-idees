@@ -1,0 +1,96 @@
+[
+ {
+  "num": 65,
+  "url": "https://dspace.univ-ouargla.dz/jspui/handle/123456789/36804",
+  "titre": "Prétraitement automatique des textes écrits dialecte algérien",
+  "auteur": "Khazene, Mabrouka ; Smahi, Hadje",
+  "href": "https://dspace.univ-ouargla.dz/jspui/handle/123456789/36804",
+  "final": "https://dspace.univ-ouargla.dz/jspui/handle/123456789/36804",
+  "status": null,
+  "pageTitle": "DSpace at Kasdi Merbah University Ouargla: Prétraitement automatique des textes écrits dialecte Algérien",
+  "titleWords": "6/6",
+  "authorFound": true,
+  "snippet": "skip navigation home browse sign on to dspace jspui dspace preserves and enables easy and open access to all types of digital content including text images moving images mpegs and data sets learn more dspace at kasdi merbah university ouargla 3 memoires de master 2 faculte des nouvelles technologies",
+  "blocked": false,
+  "opensWork": true
+ },
+ {
+  "num": 89,
+  "url": "http://dspace.univ-bouira.dz:8080/jspui/handle/123456789/19069",
+  "titre": "Code-Switching Tamazight- Arabe- Français en Reconnaissance Vocale",
+  "auteur": "Titouh, Hillal",
+  "href": "http://dspace.univ-bouira.dz:8080/jspui/handle/123456789/19069",
+  "final": "http://dspace.univ-bouira.dz:8080/jspui/handle/123456789/19069",
+  "status": null,
+  "pageTitle": "Bouira University Digital Space: Code-Switching Tamazight- Arabe- Français en Reconnaissance Vocale",
+  "titleWords": "6/6",
+  "authorFound": true,
+  "snippet": "skip navigation accueil parcourir le depot par aide langue services personnalises bouira university digital space faculte des sciences exactes departement d informatique memoires master veuillez utiliser cette adresse pour citer ce document http dspace univ bouira dz 8080 jspui handle 123456789 1906",
+  "blocked": false,
+  "opensWork": true
+ },
+ {
+  "num": 90,
+  "url": "https://thesis.dial.uclouvain.be/handle/2078.2/39780",
+  "titre": "Impact de la voix de synthèse sur la compréhension, l’interprétation et l’assimilation de l’information dans un contexte multimédia: Le cas des vidéos éducatives YouTube",
+  "auteur": "Anass Azzouz",
+  "error": "page.goto: Timeout 30000ms exceeded.",
+  "opensWork": false
+ },
+ {
+  "num": 91,
+  "url": "https://archives.univ-biskra.dz/handle/123456789/23378",
+  "titre": "Intégration phonologique et morphologique des emprunts au français en arabe dialectal algérien (région des Ziban)",
+  "auteur": "Yaâkoub Moumni",
+  "error": "page.goto: net::ERR_NETWORK_CHANGED at https://hamawebdev.github.io/memoire-100-idees/idees/91/",
+  "opensWork": false
+ },
+ {
+  "num": 92,
+  "url": "https://dspace.univ-setif2.dz/items/0885833a-ad95-48de-b929-93ba737b5ac0",
+  "titre": "Le parler de Jijel. Approche lexico-morphophonétique",
+  "auteur": "Abdelkader Kimouche",
+  "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://hamawebdev.github.io/memoire-100-idees/idees/92/",
+  "opensWork": false
+ },
+ {
+  "num": 94,
+  "url": "https://dspace.univ-tlemcen.dz/handle/112/21504",
+  "titre": "L'émergence de l'oralité dans les commentaires publiés sur TikTok. Étude quantitative et qualitative",
+  "auteur": "Djerdi, Nour El Kouloub ; Chenika, Inesse",
+  "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://hamawebdev.github.io/memoire-100-idees/idees/94/",
+  "opensWork": false
+ },
+ {
+  "num": 95,
+  "url": "https://umontreal.scholaris.ca/handle/1866/42033",
+  "titre": "La réalisation de la particule négative NE en français montréalais : analyses comparatives des corpus oraux de 1971 à 2012",
+  "auteur": "Yisheng Zhi",
+  "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://hamawebdev.github.io/memoire-100-idees/idees/95/",
+  "opensWork": false
+ },
+ {
+  "num": 96,
+  "url": "https://umontreal.scholaris.ca/handle/1866/41229",
+  "titre": "Ben fin, très drôle, vraiment cool : analyse variationniste de l’intensification d’adjectifs dans le cinéma québécois des années 2000 à 2020",
+  "auteur": "María José Vargas Alvarez",
+  "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://hamawebdev.github.io/memoire-100-idees/idees/96/",
+  "opensWork": false
+ },
+ {
+  "num": 98,
+  "url": "https://dspace.univ-ouargla.dz/jspui/handle/123456789/32465",
+  "titre": "Syntaxe des titres journalistiques. Cas du quotidien algérien francophone « Liberté » (2021-2022)",
+  "auteur": "Leyla Boukadir, Aicha Baba",
+  "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://hamawebdev.github.io/memoire-100-idees/idees/98/",
+  "opensWork": false
+ },
+ {
+  "num": 100,
+  "url": "https://dspace.univ-setif2.dz/items/8154ca99-3008-4342-b634-98be4c9e962f",
+  "titre": "La féminisation linguistique. Étude contrastive de l’arabe et du français",
+  "auteur": "Oumaima Bendaamouche",
+  "error": "page.goto: net::ERR_INTERNET_DISCONNECTED at https://hamawebdev.github.io/memoire-100-idees/idees/100/",
+  "opensWork": false
+ }
+]

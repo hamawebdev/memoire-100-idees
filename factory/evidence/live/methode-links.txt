@@ -1,0 +1,28 @@
+200 text/html;charset=UTF-8 http://dspace.univ-bouira.dz:8080/jspui
+200 text/html; charset=UTF-8 https://api.archives-ouvertes.fr
+200 text/html; charset=utf-8 https://archive-ouverte.unige.ch
+200 text/html;charset=UTF-8 https://archives.univ-biskra.dz
+200 text/html https://corpus.ulaval.ca
+200 text/html; charset=utf-8 https://depot.univ-msila.dz
+200 text/html;charset=UTF-8 https://dicames.online/jspui
+200 text/html;charset=UTF-8 https://di.univ-blida.dz/jspui
+200 text/html; charset=utf-8 https://dspace.ummto.dz
+200 text/html; charset=utf-8 https://dspace.univ-batna2.dz
+200 text/html; charset=utf-8 https://dspace.univ-bba.dz
+200 text/html https://dspace.univ-chlef.dz
+000  https://dspace.univ-ouargla.dz/jspui
+200 text/html; charset=utf-8 https://dspace.univ-setif2.dz
+200 text/html; charset=utf-8 https://dspace.univ-tiaret.dz
+200 text/html; charset=utf-8 https://dspace.univ-tlemcen.dz
+200 text/html; charset=utf-8 https://dumas.ccsd.cnrs.fr
+200 application/pdf https://fac.umc.edu.dz/fse/uploads/arrete-008.pdf
+200 application/pdf https://fac.umc.edu.dz/fse/uploads/arrete-1082.pdf
+200 application/pdf https://fac.umc.edu.dz/fse/uploads/arrete-362.pdf
+200 application/pdf https://fac.umc.edu.dz/fse/uploads/decret-22-208.pdf
+200 text/html;charset=UTF-8 https://matheo.uliege.be
+200 text/html;charset=utf-8 https://theses.fr
+200 text/html; charset=utf-8 https://theses.hal.science
+200 text/html; charset=utf-8 https://thesis.dial.uclouvain.be
+200 text/html; charset=utf-8 https://toubkal.imist.ma
+200 text/html; charset=utf-8 https://umontreal.scholaris.ca
+200 text/html; charset=UTF-8 https://www.univ-msila.dz/site/?p=38862

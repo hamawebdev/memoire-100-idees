@@ -1,0 +1,4719 @@
+{
+ "width": 390,
+ "problems": [
+  "http 404: https://hamawebdev.github.io/memoire-100-idees/idees/101/",
+  "https://hamawebdev.github.io/memoire-100-idees/idees/101/ console.error: Failed to load resource: the server responded with a status of 404 ()",
+  "http 404: https://hamawebdev.github.io/memoire-100-idees/id%C3%A9e/",
+  "https://hamawebdev.github.io/memoire-100-idees/id%C3%A9e/ console.error: Failed to load resource: the server responded with a status of 404 ()",
+  "http 404: https://hamawebdev.github.io/memoire-100-idees/methodes/",
+  "https://hamawebdev.github.io/memoire-100-idees/methodes/ console.error: Failed to load resource: the server responded with a status of 404 ()",
+  "http 404: https://hamawebdev.github.io/memoire-100-idees/idees/0",
+  "https://hamawebdev.github.io/memoire-100-idees/idees/0 console.error: Failed to load resource: the server responded with a status of 404 ()",
+  "http 404: https://hamawebdev.github.io/memoire-100-idees/sous-domaine",
+  "https://hamawebdev.github.io/memoire-100-idees/sous-domaine console.error: Failed to load resource: the server responded with a status of 404 ()",
+  "http 404: https://hamawebdev.github.io/memoire-100-idees/idees/101/",
+  "https://hamawebdev.github.io/memoire-100-idees/idees/101/ console.error: Failed to load resource: the server responded with a status of 404 ()",
+  "http 404: https://hamawebdev.github.io/memoire-100-idees/idees/101/",
+  "https://hamawebdev.github.io/memoire-100-idees/idees/101/ console.error: Failed to load resource: the server responded with a status of 404 ()",
+  "http 404: https://hamawebdev.github.io/memoire-100-idees/idees/101/",
+  "https://hamawebdev.github.io/memoire-100-idees/idees/101/ console.error: Failed to load resource: the server responded with a status of 404 ()",
+  "http 404: https://hamawebdev.github.io/memoire-100-idees/idees/101/",
+  "https://hamawebdev.github.io/memoire-100-idees/idees/101/ console.error: Failed to load resource: the server responded with a status of 404 ()",
+  "http 404: https://hamawebdev.github.io/memoire-100-idees/idees/101/",
+  "https://hamawebdev.github.io/memoire-100-idees/idees/101/ console.error: Failed to load resource: the server responded with a status of 404 ()",
+  "http 404: https://hamawebdev.github.io/memoire-100-idees/idees/101/",
+  "https://hamawebdev.github.io/memoire-100-idees/idees/101/ console.error: Failed to load resource: the server responded with a status of 404 ()",
+  "http 404: https://hamawebdev.github.io/memoire-100-idees/idees/101/",
+  "https://hamawebdev.github.io/memoire-100-idees/idees/101/ console.error: Failed to load resource: the server responded with a status of 404 ()",
+  "http 404: https://hamawebdev.github.io/memoire-100-idees/idees/101/",
+  "https://hamawebdev.github.io/memoire-100-idees/idees/101/ console.error: Failed to load resource: the server responded with a status of 404 ()",
+  "http 404: https://hamawebdev.github.io/memoire-100-idees/idees/101/",
+  "https://hamawebdev.github.io/memoire-100-idees/idees/101/ console.error: Failed to load resource: the server responded with a status of 404 ()"
+ ],
+ "steps": [
+  "home Accueil · 100 idées de mémoire overflow false",
+  "catalogue {\"url\":\"https://hamawebdev.github.io/memoire-100-idees/idees/index.html\",\"overflow\":false,\"visible\":100,\"compte\":\"100 idée(s)\",\"total\":100,\"distinct\":100,\"titlesDistinct\":100,\"cardsWithoutSd\":0}",
+  "filter sd sociolinguistique Sociolinguistique (17) -> 17 17 idée(s) sur 100 expected 17 OK https://hamawebdev.github.io/memoire-100-idees/idees/?sd=sociolinguistique",
+  "filter sd analyse-du-discours Analyse du discours (14) -> 14 14 idée(s) sur 100 expected 14 OK https://hamawebdev.github.io/memoire-100-idees/idees/?sd=analyse-du-discours",
+  "filter sd pragmatique Pragmatique et interactions (10) -> 10 10 idée(s) sur 100 expected 10 OK https://hamawebdev.github.io/memoire-100-idees/idees/?sd=pragmatique",
+  "filter sd semiotique Sémiotique (12) -> 12 12 idée(s) sur 100 expected 12 OK https://hamawebdev.github.io/memoire-100-idees/idees/?sd=semiotique",
+  "filter sd lexicologie Lexicologie, terminologie et néologie (10) -> 10 10 idée(s) sur 100 expected 10 OK https://hamawebdev.github.io/memoire-100-idees/idees/?sd=lexicologie",
+  "filter sd linguistique-de-corpus-tal Linguistique de corpus et TAL (10) -> 10 10 idée(s) sur 100 expected 10 OK https://hamawebdev.github.io/memoire-100-idees/idees/?sd=linguistique-de-corpus-tal",
+  "filter sd didactique Didactique du FLE (9) -> 9 9 idée(s) sur 100 expected 9 OK https://hamawebdev.github.io/memoire-100-idees/idees/?sd=didactique",
+  "filter sd phonetique Phonétique et phonologie (10) -> 10 10 idée(s) sur 100 expected 10 OK https://hamawebdev.github.io/memoire-100-idees/idees/?sd=phonetique",
+  "filter sd syntaxe-semantique Syntaxe et sémantique (8) -> 8 8 idée(s) sur 100 expected 8 OK https://hamawebdev.github.io/memoire-100-idees/idees/?sd=syntaxe-semantique",
+  "filter statut existant Travail existant (67) -> 67 67 idée(s) sur 100 expected 67 OK https://hamawebdev.github.io/memoire-100-idees/idees/?statut=existant",
+  "filter statut nouveau Idée nouvelle (33) -> 33 33 idée(s) sur 100 expected 33 OK https://hamawebdev.github.io/memoire-100-idees/idees/?statut=nouveau",
+  "filter tech ia IA (42) -> 42 42 idée(s) sur 100 expected 42 OK https://hamawebdev.github.io/memoire-100-idees/idees/?tech=ia",
+  "filter tech application Application (46) -> 46 46 idée(s) sur 100 expected 46 OK https://hamawebdev.github.io/memoire-100-idees/idees/?tech=application",
+  "filter tech site-web Site web (55) -> 55 55 idée(s) sur 100 expected 55 OK https://hamawebdev.github.io/memoire-100-idees/idees/?tech=site-web",
+  "filter tech aucune Sans technologie (7) -> 7 7 idée(s) sur 100 expected 7 OK https://hamawebdev.github.io/memoire-100-idees/idees/?tech=aucune",
+  "startup {\"nums\":[54,55,58,80,81,88],\"compte\":\"6 idée(s) sur 100\",\"url\":\"https://hamawebdev.github.io/memoire-100-idees/idees/?startup=1\"}",
+  "combo {\"nums\":[],\"compte\":\"0 idée(s) sur 100\",\"url\":\"https://hamawebdev.github.io/memoire-100-idees/idees/?sd=sociolinguistique&statut=nouveau&tech=ia\",\"expected\":[]}",
+  "tout afficher {\"n\":100,\"url\":\"https://hamawebdev.github.io/memoire-100-idees/idees/\"}",
+  "search \"darija\" -> 78 78 idée(s) sur 100 ",
+  "search \"Darija\" -> 78 78 idée(s) sur 100 ",
+  "search \"DARIJA\" -> 78 78 idée(s) sur 100 ",
+  "search \"tamazight\" -> 31 31 idée(s) sur 100 ",
+  "search \"Tamazight\" -> 31 31 idée(s) sur 100 ",
+  "search \"kabyle\" -> 17 17 idée(s) sur 100 ",
+  "search \"ChatGPT\" -> 20 20 idée(s) sur 100 ",
+  "search \"chatgpt\" -> 20 20 idée(s) sur 100 ",
+  "search \"publicité\" -> 7 7 idée(s) sur 100 ",
+  "search \"publicite\" -> 7 7 idée(s) sur 100 ",
+  "search \"PUBLICITE\" -> 7 7 idée(s) sur 100 ",
+  "search \"Praat\" -> 10 10 idée(s) sur 100 ",
+  "search \"praat\" -> 10 10 idée(s) sur 100 ",
+  "search \"Bordj Bou Arréridj\" -> 49 49 idée(s) sur 100 ",
+  "search \"bordj bou arreridj\" -> 49 49 idée(s) sur 100 ",
+  "search \"BBA\" -> 22 22 idée(s) sur 100 ",
+  "search \"alternance codique\" -> 14 14 idée(s) sur 100 ",
+  "search \"Alternance Codique\" -> 14 14 idée(s) sur 100 ",
+  "search \"alternance\" -> 23 23 idée(s) sur 100 ",
+  "search \"codique\" -> 15 15 idée(s) sur 100 ",
+  "search \"néologie\" -> 11 11 idée(s) sur 100 ",
+  "search \"neologie\" -> 11 11 idée(s) sur 100 ",
+  "search \"Sétif\" -> 12 12 idée(s) sur 100 ",
+  "search \"setif\" -> 12 12 idée(s) sur 100 ",
+  "search \"TikTok\" -> 11 11 idée(s) sur 100 ",
+  "search \"IA\" -> 44 44 idée(s) sur 100 ",
+  "search \"intelligence artificielle\" -> 44 44 idée(s) sur 100 ",
+  "search \"Aissaoui\" -> 1 1 idée(s) sur 100 ",
+  "search \"Mostaganem\" -> 0 0 idée(s) sur 100 (message vide)",
+  "search \"zzzxqw\" -> 0 0 idée(s) sur 100 (message vide)",
+  "search \"   \" -> 100 100 idée(s) ",
+  "search \"é\" -> 5 5 idée(s) sur 100 ",
+  "search \"darija tamazight\" -> 25 25 idée(s) sur 100 ",
+  "search \"l'alternance\" -> 23 23 idée(s) sur 100 ",
+  "search \"code-switching\" -> 1 1 idée(s) sur 100 ",
+  "search darija + nouveau {\"nums\":[5,11,21,24,26,29,33,34,35,39,41,45,57,58,59,67,68,73,79,82,83,93,97,99],\"compte\":\"24 idée(s) sur 100\",\"url\":\"https://hamawebdev.github.io/memoire-100-idees/idees/?statut=nouveau&q=darija\"}",
+  "after reload {\"nums\":24,\"q\":\"darija\",\"statut\":\"nouveau\"}",
+  "home search {\"url\":\"https://hamawebdev.github.io/memoire-100-idees/idees/index.html?q=tamazight\",\"n\":31,\"compte\":\"31 idée(s) sur 100\",\"field\":\"tamazight\"}",
+  "home empty search {\"url\":\"https://hamawebdev.github.io/memoire-100-idees/idees/index.html?q=\",\"n\":100}",
+  "home link 100 idées au total nb 100 -> https://hamawebdev.github.io/memoire-100-idees/idees/index.html 100",
+  "home link 67 travaux existants, avec leur lien nb 67 -> https://hamawebdev.github.io/memoire-100-idees/idees/index.html?statut=existant 67",
+  "home link 33 idées nouvelles nb 33 -> https://hamawebdev.github.io/memoire-100-idees/idees/index.html?statut=nouveau 33",
+  "home link Travail existant nb 67 -> https://hamawebdev.github.io/memoire-100-idees/idees/index.html?statut=existant 67",
+  "home link Idée nouvelle nb 33 -> https://hamawebdev.github.io/memoire-100-idees/idees/index.html?statut=nouveau 33",
+  "home link Intelligence artificielle nb 42 -> https://hamawebdev.github.io/memoire-100-idees/idees/index.html?tech=ia 42",
+  "home link Application nb 46 -> https://hamawebdev.github.io/memoire-100-idees/idees/index.html?tech=application 46",
+  "home link Site web nb 55 -> https://hamawebdev.github.io/memoire-100-idees/idees/index.html?tech=site-web 55",
+  "home link Sans technologie nb 7 -> https://hamawebdev.github.io/memoire-100-idees/idees/index.html?tech=aucune 7",
+  "home link Projets startup nb 6 -> https://hamawebdev.github.io/memoire-100-idees/idees/index.html?startup=1 6",
+  "home link Sociolinguistique nb 17 -> https://hamawebdev.github.io/memoire-100-idees/idees/index.html?sd=sociolinguistique 17",
+  "home link Analyse du discours nb 14 -> https://hamawebdev.github.io/memoire-100-idees/idees/index.html?sd=analyse-du-discours 14",
+  "home link Pragmatique et interactions nb 10 -> https://hamawebdev.github.io/memoire-100-idees/idees/index.html?sd=pragmatique 10",
+  "home link Sémiotique nb 12 -> https://hamawebdev.github.io/memoire-100-idees/idees/index.html?sd=semiotique 12",
+  "home link Lexicologie, terminologie et néologie nb 10 -> https://hamawebdev.github.io/memoire-100-idees/idees/index.html?sd=lexicologie 10",
+  "home link Linguistique de corpus et TAL nb 10 -> https://hamawebdev.github.io/memoire-100-idees/idees/index.html?sd=linguistique-de-corpus-tal 10",
+  "home link Didactique du FLE nb 9 -> https://hamawebdev.github.io/memoire-100-idees/idees/index.html?sd=didactique 9",
+  "home link Phonétique et phonologie nb 10 -> https://hamawebdev.github.io/memoire-100-idees/idees/index.html?sd=phonetique 10",
+  "home link Syntaxe et sémantique nb 8 -> https://hamawebdev.github.io/memoire-100-idees/idees/index.html?sd=syntaxe-semantique 8",
+  "home link Voir toutes les idées par sous-domaine nb  -> https://hamawebdev.github.io/memoire-100-idees/sous-domaines/index.html ",
+  "sous-domaines [\"Sociolinguistique 17 idée(s)\",\"Analyse du discours 14 idée(s)\",\"Pragmatique et interactions 10 idée(s)\",\"Sémiotique 12 idée(s)\",\"Lexicologie, terminologie et néologie 10 idée(s)\",\"Linguistique de corpus et TAL 10 idée(s)\",\"Didactique du FLE 9 idée(s)\",\"Phonétique et phonologie 10 idée(s)\",\"Syntaxe et sémantique 8 idée(s)\"] links 109",
+  "sd link Ouvrir dans le catalogue -> https://hamawebdev.github.io/memoire-100-idees/idees/index.html?sd=sociolinguistique 17",
+  "sd link Ouvrir dans le catalogue -> https://hamawebdev.github.io/memoire-100-idees/idees/index.html?sd=analyse-du-discours 14",
+  "sd link Ouvrir dans le catalogue -> https://hamawebdev.github.io/memoire-100-idees/idees/index.html?sd=pragmatique 10",
+  "sd link Ouvrir dans le catalogue -> https://hamawebdev.github.io/memoire-100-idees/idees/index.html?sd=semiotique 12",
+  "sd link Ouvrir dans le catalogue -> https://hamawebdev.github.io/memoire-100-idees/idees/index.html?sd=lexicologie 10",
+  "sd link Ouvrir dans le catalogue -> https://hamawebdev.github.io/memoire-100-idees/idees/index.html?sd=linguistique-de-corpus-tal 10",
+  "sd link Ouvrir dans le catalogue -> https://hamawebdev.github.io/memoire-100-idees/idees/index.html?sd=didactique 9",
+  "sd link Ouvrir dans le catalogue -> https://hamawebdev.github.io/memoire-100-idees/idees/index.html?sd=phonetique 10",
+  "sd link Ouvrir dans le catalogue -> https://hamawebdev.github.io/memoire-100-idees/idees/index.html?sd=syntaxe-semantique 8",
+  "methode https://hamawebdev.github.io/memoire-100-idees/methode/index.html Méthode et sources · 100 idées de mémoire overflow false chars 17183",
+  "decisions https://hamawebdev.github.io/memoire-100-idees/decisions/index.html Décisions prises · 100 idées de mémoire overflow false chars 11593",
+  "404 idees/101/ 404 Page introuvable · 100 idées de mémoire Page introuvable links outside base: 0",
+  "404 idée/ 404 Page introuvable · 100 idées de mémoire Page introuvable links outside base: 0",
+  "404 methodes/ 404 Page introuvable · 100 idées de mémoire Page introuvable links outside base: 0",
+  "404 idees/0 404 Page introuvable · 100 idées de mémoire Page introuvable links outside base: 0",
+  "404 sous-domaine 404 Page introuvable · 100 idées de mémoire Page introuvable links outside base: 0",
+  "404 click 100\nidées de mémoire\nMaster 2 · Sciences du langage · Français -> https://hamawebdev.github.io/memoire-100-idees/ 200",
+  "404 click Accueil -> https://hamawebdev.github.io/memoire-100-idees/ 200",
+  "404 click Les 100 idées -> https://hamawebdev.github.io/memoire-100-idees/idees/ 200",
+  "404 click Sous-domaines -> https://hamawebdev.github.io/memoire-100-idees/sous-domaines/ 200",
+  "404 click Méthode -> https://hamawebdev.github.io/memoire-100-idees/methode/ 200",
+  "404 click Décisions -> https://hamawebdev.github.io/memoire-100-idees/decisions/ 200",
+  "404 click Voir le catalogue des idées -> https://hamawebdev.github.io/memoire-100-idees/idees/ 200",
+  "404 click Parcourir par sous-domaine -> https://hamawebdev.github.io/memoire-100-idees/sous-domaines/ 200",
+  "404 click Revenir à l’accueil -> https://hamawebdev.github.io/memoire-100-idees/ 200",
+  "fiche 5 ISSUES nouveau shows a source",
+  "fiche 10 ISSUES nouveau shows a source",
+  "fiche 11 ISSUES nouveau shows a source",
+  "fiche 13 ISSUES nouveau shows a source",
+  "fiche 20 ISSUES nouveau shows a source",
+  "fiche 21 ISSUES nouveau shows a source",
+  "fiche 23 ISSUES nouveau shows a source",
+  "fiche 24 ISSUES nouveau shows a source",
+  "fiche 26 ISSUES nouveau shows a source",
+  "fiche 29 ISSUES nouveau shows a source",
+  "fiche 33 ISSUES nouveau shows a source",
+  "fiche 34 ISSUES nouveau shows a source",
+  "fiche 35 ISSUES nouveau shows a source",
+  "fiche 39 ISSUES nouveau shows a source",
+  "fiche 41 ISSUES nouveau shows a source",
+  "fiche 44 ISSUES nouveau shows a source",
+  "fiche 45 ISSUES nouveau shows a source",
+  "fiche 51 ISSUES nouveau shows a source",
+  "fiche 52 ISSUES nouveau shows a source",
+  "fiche 57 ISSUES nouveau shows a source",
+  "fiche 58 ISSUES nouveau shows a source",
+  "fiche 59 ISSUES nouveau shows a source",
+  "fiche 67 ISSUES nouveau shows a source",
+  "fiche 68 ISSUES nouveau shows a source",
+  "fiche 73 ISSUES nouveau shows a source",
+  "fiche 79 ISSUES nouveau shows a source",
+  "fiche 81 ISSUES nouveau shows a source",
+  "fiche 82 ISSUES nouveau shows a source",
+  "fiche 83 ISSUES nouveau shows a source",
+  "fiche 84 ISSUES nouveau shows a source",
+  "fiche 93 ISSUES nouveau shows a source",
+  "fiche 97 ISSUES nouveau shows a source",
+  "fiche 99 ISSUES nouveau shows a source",
+  "fiches checked 100 with issues 33",
+  "clicked fiches 24",
+  "next/prev/back https://hamawebdev.github.io/memoire-100-idees/idees/51/index.html https://hamawebdev.github.io/memoire-100-idees/idees/50/index.html {\"url\":\"https://hamawebdev.github.io/memoire-100-idees/idees/index.html\",\"n\":100}",
+  "external links 95 non-source 28"
+ ],
+ "home": {
+  "url": "https://hamawebdev.github.io/memoire-100-idees/",
+  "title": "Accueil · 100 idées de mémoire",
+  "overflow": false,
+  "text": "100 idées de mémoire de Master 2 en sciences du langage\n\nDes sujets pour le mémoire de fin d’études en linguistique française, pensés pour une université algérienne (LMD), tirés de travaux réellement soutenus en Algérie, au Maghreb, en France et dans la francophonie, ou proposés comme idées nouvelles.\n\nChercher une idée\nChercher\n\nPar exemple : darija, publicité, IA, Praat, tamazight, ou le nom d’un auteur.\n\n100\nidées au total\n67\ntravaux existants, avec leur lien\n33\nidées nouvelles\n93\nmobilisent l’IA, une application ou un site web\nPar statut\nTravail existant 67\nUn mémoire ou une thèse déjà soutenu, avec son lien, et l’angle qui reste à traiter.\nIdée nouvelle 33\nUn sujet proposé sans travail source.\nPar technologie\nIntelligence artificielle 42\nApplication 46\nSite web 55\nSans technologie 7\nProjets startup 6\n\nUne idée peut combiner plusieurs technologies ; chaque fiche dit si elle est objet d’étude, outil d’analyse ou livrable.\n\nPar sous-domaine\nSociolinguistique 17\nAnalyse du discours 14\nPragmatique et interactions 10\nSémiotique 12\nLexicologie, terminologie et néologie 10\nLinguistique de corpus et TAL 10\nDidactique du FLE 9\nPhonétique et phonologie 10\nSyntaxe et sémantique 8\n\nVoir toutes les idées par sous-domaine\n\nComment choisir\nParcourez les 100 idées ou filtrez-les par sous-domaine, statut et technologie.\nOuvrez une fiche : titre et problématique tels qu’ils figureraient sur la page de garde, méthode, corpus, faisabilité en un semestre.\nPour un travail existant, ouvrez le lien de la source et lisez l’« angle resté ouvert » : c’est lui qui rend votre mémoire original.\nLes sources consultées et le cadre algérien sont décrits dans Méthode ; les choix faits pour vous sont dans Décisions.",
+  "chiffres": [
+   "100 idées au total",
+   "67 travaux existants, avec leur lien",
+   "33 idées nouvelles",
+   "93 mobilisent l’IA, une application ou un site web"
+  ],
+  "entrees": [
+   "Travail existant 67 Un mémoire ou une thèse déjà soutenu, avec son lien, et l’angle qui reste à traiter.",
+   "Idée nouvelle 33 Un sujet proposé sans travail source.",
+   "Intelligence artificielle 42",
+   "Application 46",
+   "Site web 55",
+   "Sans technologie 7",
+   "Projets startup 6",
+   "Sociolinguistique 17",
+   "Analyse du discours 14",
+   "Pragmatique et interactions 10",
+   "Sémiotique 12",
+   "Lexicologie, terminologie et néologie 10",
+   "Linguistique de corpus et TAL 10",
+   "Didactique du FLE 9",
+   "Phonétique et phonologie 10",
+   "Syntaxe et sémantique 8"
+  ]
+ },
+ "cat": {
+  "url": "https://hamawebdev.github.io/memoire-100-idees/idees/index.html",
+  "overflow": false,
+  "visible": 100,
+  "compte": "100 idée(s)",
+  "total": 100,
+  "distinct": 100,
+  "titlesDistinct": 100,
+  "cardsWithoutSd": 0
+ },
+ "filters": {
+  "sd": [
+   {
+    "val": "sociolinguistique",
+    "n": 17,
+    "compte": "17 idée(s) sur 100",
+    "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?sd=sociolinguistique",
+    "label": "Sociolinguistique (17)",
+    "expected": 17,
+    "match": true
+   },
+   {
+    "val": "analyse-du-discours",
+    "n": 14,
+    "compte": "14 idée(s) sur 100",
+    "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?sd=analyse-du-discours",
+    "label": "Analyse du discours (14)",
+    "expected": 14,
+    "match": true
+   },
+   {
+    "val": "pragmatique",
+    "n": 10,
+    "compte": "10 idée(s) sur 100",
+    "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?sd=pragmatique",
+    "label": "Pragmatique et interactions (10)",
+    "expected": 10,
+    "match": true
+   },
+   {
+    "val": "semiotique",
+    "n": 12,
+    "compte": "12 idée(s) sur 100",
+    "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?sd=semiotique",
+    "label": "Sémiotique (12)",
+    "expected": 12,
+    "match": true
+   },
+   {
+    "val": "lexicologie",
+    "n": 10,
+    "compte": "10 idée(s) sur 100",
+    "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?sd=lexicologie",
+    "label": "Lexicologie, terminologie et néologie (10)",
+    "expected": 10,
+    "match": true
+   },
+   {
+    "val": "linguistique-de-corpus-tal",
+    "n": 10,
+    "compte": "10 idée(s) sur 100",
+    "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?sd=linguistique-de-corpus-tal",
+    "label": "Linguistique de corpus et TAL (10)",
+    "expected": 10,
+    "match": true
+   },
+   {
+    "val": "didactique",
+    "n": 9,
+    "compte": "9 idée(s) sur 100",
+    "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?sd=didactique",
+    "label": "Didactique du FLE (9)",
+    "expected": 9,
+    "match": true
+   },
+   {
+    "val": "phonetique",
+    "n": 10,
+    "compte": "10 idée(s) sur 100",
+    "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?sd=phonetique",
+    "label": "Phonétique et phonologie (10)",
+    "expected": 10,
+    "match": true
+   },
+   {
+    "val": "syntaxe-semantique",
+    "n": 8,
+    "compte": "8 idée(s) sur 100",
+    "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?sd=syntaxe-semantique",
+    "label": "Syntaxe et sémantique (8)",
+    "expected": 8,
+    "match": true
+   }
+  ],
+  "statut": [
+   {
+    "val": "existant",
+    "n": 67,
+    "compte": "67 idée(s) sur 100",
+    "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?statut=existant",
+    "label": "Travail existant (67)",
+    "expected": 67,
+    "match": true
+   },
+   {
+    "val": "nouveau",
+    "n": 33,
+    "compte": "33 idée(s) sur 100",
+    "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?statut=nouveau",
+    "label": "Idée nouvelle (33)",
+    "expected": 33,
+    "match": true
+   }
+  ],
+  "tech": [
+   {
+    "val": "ia",
+    "n": 42,
+    "compte": "42 idée(s) sur 100",
+    "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?tech=ia",
+    "label": "IA (42)",
+    "expected": 42,
+    "match": true
+   },
+   {
+    "val": "application",
+    "n": 46,
+    "compte": "46 idée(s) sur 100",
+    "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?tech=application",
+    "label": "Application (46)",
+    "expected": 46,
+    "match": true
+   },
+   {
+    "val": "site-web",
+    "n": 55,
+    "compte": "55 idée(s) sur 100",
+    "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?tech=site-web",
+    "label": "Site web (55)",
+    "expected": 55,
+    "match": true
+   },
+   {
+    "val": "aucune",
+    "n": 7,
+    "compte": "7 idée(s) sur 100",
+    "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?tech=aucune",
+    "label": "Sans technologie (7)",
+    "expected": 7,
+    "match": true
+   }
+  ],
+  "startup": {
+   "nums": [
+    54,
+    55,
+    58,
+    80,
+    81,
+    88
+   ],
+   "compte": "6 idée(s) sur 100",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?startup=1"
+  }
+ },
+ "combo": {
+  "nums": [],
+  "compte": "0 idée(s) sur 100",
+  "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?sd=sociolinguistique&statut=nouveau&tech=ia",
+  "expected": []
+ },
+ "toutAfficher": {
+  "n": 100,
+  "url": "https://hamawebdev.github.io/memoire-100-idees/idees/"
+ },
+ "search": [
+  {
+   "q": "darija",
+   "n": 78,
+   "compte": "78 idée(s) sur 100",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?q=darija",
+   "nums": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16,
+    17,
+    19,
+    21,
+    22,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    72,
+    73,
+    76,
+    79,
+    82,
+    83,
+    85,
+    86,
+    87,
+    88,
+    89,
+    91,
+    92,
+    93,
+    94,
+    96,
+    97,
+    99
+   ],
+   "vide": false
+  },
+  {
+   "q": "Darija",
+   "n": 78,
+   "compte": "78 idée(s) sur 100",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?q=Darija",
+   "nums": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16,
+    17,
+    19,
+    21,
+    22,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    72,
+    73,
+    76,
+    79,
+    82,
+    83,
+    85,
+    86,
+    87,
+    88,
+    89,
+    91,
+    92,
+    93,
+    94,
+    96,
+    97,
+    99
+   ],
+   "vide": false
+  },
+  {
+   "q": "DARIJA",
+   "n": 78,
+   "compte": "78 idée(s) sur 100",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?q=DARIJA",
+   "nums": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    14,
+    15,
+    16,
+    17,
+    19,
+    21,
+    22,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    72,
+    73,
+    76,
+    79,
+    82,
+    83,
+    85,
+    86,
+    87,
+    88,
+    89,
+    91,
+    92,
+    93,
+    94,
+    96,
+    97,
+    99
+   ],
+   "vide": false
+  },
+  {
+   "q": "tamazight",
+   "n": 31,
+   "compte": "31 idée(s) sur 100",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?q=tamazight",
+   "nums": [
+    1,
+    2,
+    4,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    19,
+    43,
+    48,
+    51,
+    52,
+    53,
+    57,
+    59,
+    60,
+    61,
+    65,
+    82,
+    83,
+    85,
+    86,
+    87,
+    88,
+    89,
+    92,
+    93,
+    95,
+    97
+   ],
+   "vide": false
+  },
+  {
+   "q": "Tamazight",
+   "n": 31,
+   "compte": "31 idée(s) sur 100",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?q=Tamazight",
+   "nums": [
+    1,
+    2,
+    4,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    19,
+    43,
+    48,
+    51,
+    52,
+    53,
+    57,
+    59,
+    60,
+    61,
+    65,
+    82,
+    83,
+    85,
+    86,
+    87,
+    88,
+    89,
+    92,
+    93,
+    95,
+    97
+   ],
+   "vide": false
+  },
+  {
+   "q": "kabyle",
+   "n": 17,
+   "compte": "17 idée(s) sur 100",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?q=kabyle",
+   "nums": [
+    2,
+    4,
+    11,
+    12,
+    13,
+    48,
+    51,
+    53,
+    61,
+    82,
+    83,
+    86,
+    87,
+    89,
+    92,
+    93,
+    97
+   ],
+   "vide": false
+  },
+  {
+   "q": "ChatGPT",
+   "n": 20,
+   "compte": "20 idée(s) sur 100",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?q=ChatGPT",
+   "nums": [
+    14,
+    16,
+    17,
+    20,
+    28,
+    30,
+    31,
+    33,
+    40,
+    55,
+    63,
+    64,
+    66,
+    68,
+    70,
+    72,
+    74,
+    75,
+    77,
+    100
+   ],
+   "vide": false
+  },
+  {
+   "q": "chatgpt",
+   "n": 20,
+   "compte": "20 idée(s) sur 100",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?q=chatgpt",
+   "nums": [
+    14,
+    16,
+    17,
+    20,
+    28,
+    30,
+    31,
+    33,
+    40,
+    55,
+    63,
+    64,
+    66,
+    68,
+    70,
+    72,
+    74,
+    75,
+    77,
+    100
+   ],
+   "vide": false
+  },
+  {
+   "q": "publicité",
+   "n": 7,
+   "compte": "7 idée(s) sur 100",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?q=publicit%C3%A9",
+   "nums": [
+    19,
+    24,
+    25,
+    42,
+    43,
+    51,
+    62
+   ],
+   "vide": false
+  },
+  {
+   "q": "publicite",
+   "n": 7,
+   "compte": "7 idée(s) sur 100",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?q=publicite",
+   "nums": [
+    19,
+    24,
+    25,
+    42,
+    43,
+    51,
+    62
+   ],
+   "vide": false
+  },
+  {
+   "q": "PUBLICITE",
+   "n": 7,
+   "compte": "7 idée(s) sur 100",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?q=PUBLICITE",
+   "nums": [
+    19,
+    24,
+    25,
+    42,
+    43,
+    51,
+    62
+   ],
+   "vide": false
+  },
+  {
+   "q": "Praat",
+   "n": 10,
+   "compte": "10 idée(s) sur 100",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?q=Praat",
+   "nums": [
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92
+   ],
+   "vide": false
+  },
+  {
+   "q": "praat",
+   "n": 10,
+   "compte": "10 idée(s) sur 100",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?q=praat",
+   "nums": [
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92
+   ],
+   "vide": false
+  },
+  {
+   "q": "Bordj Bou Arréridj",
+   "n": 49,
+   "compte": "49 idée(s) sur 100",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?q=Bordj+Bou+Arr%C3%A9ridj",
+   "nums": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    15,
+    16,
+    17,
+    23,
+    30,
+    33,
+    35,
+    42,
+    44,
+    46,
+    48,
+    50,
+    52,
+    53,
+    58,
+    60,
+    61,
+    64,
+    73,
+    74,
+    75,
+    76,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    91,
+    92,
+    93,
+    97
+   ],
+   "vide": false
+  },
+  {
+   "q": "bordj bou arreridj",
+   "n": 49,
+   "compte": "49 idée(s) sur 100",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?q=bordj+bou+arreridj",
+   "nums": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    15,
+    16,
+    17,
+    23,
+    30,
+    33,
+    35,
+    42,
+    44,
+    46,
+    48,
+    50,
+    52,
+    53,
+    58,
+    60,
+    61,
+    64,
+    73,
+    74,
+    75,
+    76,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    91,
+    92,
+    93,
+    97
+   ],
+   "vide": false
+  },
+  {
+   "q": "BBA",
+   "n": 22,
+   "compte": "22 idée(s) sur 100",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?q=BBA",
+   "nums": [
+    1,
+    2,
+    3,
+    7,
+    12,
+    14,
+    31,
+    32,
+    38,
+    40,
+    49,
+    63,
+    71,
+    72,
+    74,
+    75,
+    76,
+    77,
+    78,
+    90,
+    91,
+    92
+   ],
+   "vide": false
+  },
+  {
+   "q": "alternance codique",
+   "n": 14,
+   "compte": "14 idée(s) sur 100",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?q=alternance+codique",
+   "nums": [
+    2,
+    3,
+    4,
+    26,
+    27,
+    28,
+    36,
+    38,
+    66,
+    68,
+    70,
+    79,
+    89,
+    93
+   ],
+   "vide": false
+  },
+  {
+   "q": "Alternance Codique",
+   "n": 14,
+   "compte": "14 idée(s) sur 100",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?q=Alternance+Codique",
+   "nums": [
+    2,
+    3,
+    4,
+    26,
+    27,
+    28,
+    36,
+    38,
+    66,
+    68,
+    70,
+    79,
+    89,
+    93
+   ],
+   "vide": false
+  },
+  {
+   "q": "alternance",
+   "n": 23,
+   "compte": "23 idée(s) sur 100",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?q=alternance",
+   "nums": [
+    2,
+    3,
+    4,
+    6,
+    12,
+    25,
+    26,
+    27,
+    28,
+    36,
+    37,
+    38,
+    41,
+    46,
+    48,
+    66,
+    67,
+    68,
+    70,
+    79,
+    89,
+    93,
+    96
+   ],
+   "vide": false
+  },
+  {
+   "q": "codique",
+   "n": 15,
+   "compte": "15 idée(s) sur 100",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?q=codique",
+   "nums": [
+    2,
+    3,
+    4,
+    26,
+    27,
+    28,
+    36,
+    38,
+    66,
+    68,
+    70,
+    72,
+    79,
+    89,
+    93
+   ],
+   "vide": false
+  },
+  {
+   "q": "néologie",
+   "n": 11,
+   "compte": "11 idée(s) sur 100",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?q=n%C3%A9ologie",
+   "nums": [
+    3,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63
+   ],
+   "vide": false
+  },
+  {
+   "q": "neologie",
+   "n": 11,
+   "compte": "11 idée(s) sur 100",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?q=neologie",
+   "nums": [
+    3,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63
+   ],
+   "vide": false
+  },
+  {
+   "q": "Sétif",
+   "n": 12,
+   "compte": "12 idée(s) sur 100",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?q=S%C3%A9tif",
+   "nums": [
+    1,
+    3,
+    23,
+    31,
+    32,
+    40,
+    50,
+    63,
+    72,
+    80,
+    92,
+    100
+   ],
+   "vide": false
+  },
+  {
+   "q": "setif",
+   "n": 12,
+   "compte": "12 idée(s) sur 100",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?q=setif",
+   "nums": [
+    1,
+    3,
+    23,
+    31,
+    32,
+    40,
+    50,
+    63,
+    72,
+    80,
+    92,
+    100
+   ],
+   "vide": false
+  },
+  {
+   "q": "TikTok",
+   "n": 11,
+   "compte": "11 idée(s) sur 100",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?q=TikTok",
+   "nums": [
+    3,
+    4,
+    7,
+    15,
+    27,
+    37,
+    39,
+    42,
+    56,
+    94,
+    96
+   ],
+   "vide": false
+  },
+  {
+   "q": "IA",
+   "n": 44,
+   "compte": "44 idée(s) sur 100",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?q=IA",
+   "nums": [
+    3,
+    6,
+    14,
+    16,
+    17,
+    20,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    33,
+    36,
+    38,
+    40,
+    41,
+    47,
+    55,
+    63,
+    64,
+    65,
+    66,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    79,
+    80,
+    86,
+    87,
+    89,
+    90,
+    95,
+    96,
+    100
+   ],
+   "vide": false
+  },
+  {
+   "q": "intelligence artificielle",
+   "n": 44,
+   "compte": "44 idée(s) sur 100",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?q=intelligence+artificielle",
+   "nums": [
+    3,
+    6,
+    14,
+    16,
+    17,
+    20,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    33,
+    36,
+    38,
+    40,
+    41,
+    47,
+    55,
+    63,
+    64,
+    65,
+    66,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    79,
+    80,
+    86,
+    87,
+    89,
+    90,
+    95,
+    96,
+    100
+   ],
+   "vide": false
+  },
+  {
+   "q": "Aissaoui",
+   "n": 1,
+   "compte": "1 idée(s) sur 100",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?q=Aissaoui",
+   "nums": [
+    1
+   ],
+   "vide": false
+  },
+  {
+   "q": "Mostaganem",
+   "n": 0,
+   "compte": "0 idée(s) sur 100",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?q=Mostaganem",
+   "nums": [],
+   "vide": true
+  },
+  {
+   "q": "zzzxqw",
+   "n": 0,
+   "compte": "0 idée(s) sur 100",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?q=zzzxqw",
+   "nums": [],
+   "vide": true
+  },
+  {
+   "q": "   ",
+   "n": 100,
+   "compte": "100 idée(s)",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/",
+   "nums": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100
+   ],
+   "vide": false
+  },
+  {
+   "q": "é",
+   "n": 5,
+   "compte": "5 idée(s) sur 100",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?q=%C3%A9",
+   "nums": [
+    24,
+    50,
+    80,
+    85,
+    88
+   ],
+   "vide": false
+  },
+  {
+   "q": "darija tamazight",
+   "n": 25,
+   "compte": "25 idée(s) sur 100",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?q=darija+tamazight",
+   "nums": [
+    1,
+    2,
+    4,
+    8,
+    9,
+    11,
+    12,
+    19,
+    43,
+    48,
+    53,
+    57,
+    59,
+    60,
+    65,
+    82,
+    83,
+    85,
+    86,
+    87,
+    88,
+    89,
+    92,
+    93,
+    97
+   ],
+   "vide": false
+  },
+  {
+   "q": "l'alternance",
+   "n": 23,
+   "compte": "23 idée(s) sur 100",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?q=l%27alternance",
+   "nums": [
+    2,
+    3,
+    4,
+    6,
+    12,
+    25,
+    26,
+    27,
+    28,
+    36,
+    37,
+    38,
+    41,
+    46,
+    48,
+    66,
+    67,
+    68,
+    70,
+    79,
+    89,
+    93,
+    96
+   ],
+   "vide": false
+  },
+  {
+   "q": "code-switching",
+   "n": 1,
+   "compte": "1 idée(s) sur 100",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?q=code-switching",
+   "nums": [
+    89
+   ],
+   "vide": false
+  }
+ ],
+ "searchCombo": {
+  "nums": [
+   5,
+   11,
+   21,
+   24,
+   26,
+   29,
+   33,
+   34,
+   35,
+   39,
+   41,
+   45,
+   57,
+   58,
+   59,
+   67,
+   68,
+   73,
+   79,
+   82,
+   83,
+   93,
+   97,
+   99
+  ],
+  "compte": "24 idée(s) sur 100",
+  "url": "https://hamawebdev.github.io/memoire-100-idees/idees/?statut=nouveau&q=darija",
+  "afterReload": {
+   "nums": 24,
+   "q": "darija",
+   "statut": "nouveau"
+  }
+ },
+ "homeSearch": {
+  "url": "https://hamawebdev.github.io/memoire-100-idees/idees/index.html?q=tamazight",
+  "n": 31,
+  "compte": "31 idée(s) sur 100",
+  "field": "tamazight"
+ },
+ "homeEmptySearch": {
+  "url": "https://hamawebdev.github.io/memoire-100-idees/idees/index.html?q=",
+  "n": 100
+ },
+ "homeLinks": [
+  {
+   "href": "./idees/index.html",
+   "text": "100 idées au total",
+   "nb": "100",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/index.html",
+   "n": 100
+  },
+  {
+   "href": "./idees/index.html?statut=existant",
+   "text": "67 travaux existants, avec leur lien",
+   "nb": "67",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/index.html?statut=existant",
+   "n": 67
+  },
+  {
+   "href": "./idees/index.html?statut=nouveau",
+   "text": "33 idées nouvelles",
+   "nb": "33",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/index.html?statut=nouveau",
+   "n": 33
+  },
+  {
+   "href": "./idees/index.html?statut=existant",
+   "text": "Travail existant",
+   "nb": "67",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/index.html?statut=existant",
+   "n": 67
+  },
+  {
+   "href": "./idees/index.html?statut=nouveau",
+   "text": "Idée nouvelle",
+   "nb": "33",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/index.html?statut=nouveau",
+   "n": 33
+  },
+  {
+   "href": "./idees/index.html?tech=ia",
+   "text": "Intelligence artificielle",
+   "nb": "42",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/index.html?tech=ia",
+   "n": 42
+  },
+  {
+   "href": "./idees/index.html?tech=application",
+   "text": "Application",
+   "nb": "46",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/index.html?tech=application",
+   "n": 46
+  },
+  {
+   "href": "./idees/index.html?tech=site-web",
+   "text": "Site web",
+   "nb": "55",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/index.html?tech=site-web",
+   "n": 55
+  },
+  {
+   "href": "./idees/index.html?tech=aucune",
+   "text": "Sans technologie",
+   "nb": "7",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/index.html?tech=aucune",
+   "n": 7
+  },
+  {
+   "href": "./idees/index.html?startup=1",
+   "text": "Projets startup",
+   "nb": "6",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/index.html?startup=1",
+   "n": 6
+  },
+  {
+   "href": "./idees/index.html?sd=sociolinguistique",
+   "text": "Sociolinguistique",
+   "nb": "17",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/index.html?sd=sociolinguistique",
+   "n": 17
+  },
+  {
+   "href": "./idees/index.html?sd=analyse-du-discours",
+   "text": "Analyse du discours",
+   "nb": "14",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/index.html?sd=analyse-du-discours",
+   "n": 14
+  },
+  {
+   "href": "./idees/index.html?sd=pragmatique",
+   "text": "Pragmatique et interactions",
+   "nb": "10",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/index.html?sd=pragmatique",
+   "n": 10
+  },
+  {
+   "href": "./idees/index.html?sd=semiotique",
+   "text": "Sémiotique",
+   "nb": "12",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/index.html?sd=semiotique",
+   "n": 12
+  },
+  {
+   "href": "./idees/index.html?sd=lexicologie",
+   "text": "Lexicologie, terminologie et néologie",
+   "nb": "10",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/index.html?sd=lexicologie",
+   "n": 10
+  },
+  {
+   "href": "./idees/index.html?sd=linguistique-de-corpus-tal",
+   "text": "Linguistique de corpus et TAL",
+   "nb": "10",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/index.html?sd=linguistique-de-corpus-tal",
+   "n": 10
+  },
+  {
+   "href": "./idees/index.html?sd=didactique",
+   "text": "Didactique du FLE",
+   "nb": "9",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/index.html?sd=didactique",
+   "n": 9
+  },
+  {
+   "href": "./idees/index.html?sd=phonetique",
+   "text": "Phonétique et phonologie",
+   "nb": "10",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/index.html?sd=phonetique",
+   "n": 10
+  },
+  {
+   "href": "./idees/index.html?sd=syntaxe-semantique",
+   "text": "Syntaxe et sémantique",
+   "nb": "8",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/index.html?sd=syntaxe-semantique",
+   "n": 8
+  },
+  {
+   "href": "./sous-domaines/index.html",
+   "text": "Voir toutes les idées par sous-domaine",
+   "nb": "",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/sous-domaines/index.html",
+   "n": null
+  }
+ ],
+ "sd": {
+  "url": "https://hamawebdev.github.io/memoire-100-idees/sous-domaines/index.html",
+  "overflow": false,
+  "title": "Sous-domaines · 100 idées de mémoire",
+  "h2": [
+   "Sociolinguistique 17 idée(s)",
+   "Analyse du discours 14 idée(s)",
+   "Pragmatique et interactions 10 idée(s)",
+   "Sémiotique 12 idée(s)",
+   "Lexicologie, terminologie et néologie 10 idée(s)",
+   "Linguistique de corpus et TAL 10 idée(s)",
+   "Didactique du FLE 9 idée(s)",
+   "Phonétique et phonologie 10 idée(s)",
+   "Syntaxe et sémantique 8 idée(s)"
+  ],
+  "ficheLinks": [
+   "../idees/index.html?sd=sociolinguistique",
+   "../idees/1/index.html",
+   "../idees/2/index.html",
+   "../idees/3/index.html",
+   "../idees/4/index.html",
+   "../idees/5/index.html",
+   "../idees/6/index.html",
+   "../idees/7/index.html",
+   "../idees/8/index.html",
+   "../idees/9/index.html",
+   "../idees/10/index.html",
+   "../idees/11/index.html",
+   "../idees/12/index.html",
+   "../idees/13/index.html",
+   "../idees/14/index.html",
+   "../idees/15/index.html",
+   "../idees/16/index.html",
+   "../idees/17/index.html",
+   "../idees/index.html?sd=analyse-du-discours",
+   "../idees/18/index.html",
+   "../idees/19/index.html",
+   "../idees/20/index.html",
+   "../idees/21/index.html",
+   "../idees/22/index.html",
+   "../idees/23/index.html",
+   "../idees/24/index.html",
+   "../idees/25/index.html",
+   "../idees/26/index.html",
+   "../idees/27/index.html",
+   "../idees/28/index.html",
+   "../idees/29/index.html",
+   "../idees/30/index.html",
+   "../idees/31/index.html",
+   "../idees/index.html?sd=pragmatique",
+   "../idees/32/index.html",
+   "../idees/33/index.html",
+   "../idees/34/index.html",
+   "../idees/35/index.html",
+   "../idees/36/index.html",
+   "../idees/37/index.html",
+   "../idees/38/index.html",
+   "../idees/39/index.html",
+   "../idees/40/index.html",
+   "../idees/41/index.html",
+   "../idees/index.html?sd=semiotique",
+   "../idees/42/index.html",
+   "../idees/43/index.html",
+   "../idees/44/index.html",
+   "../idees/45/index.html",
+   "../idees/46/index.html",
+   "../idees/47/index.html",
+   "../idees/48/index.html",
+   "../idees/49/index.html",
+   "../idees/50/index.html",
+   "../idees/51/index.html",
+   "../idees/52/index.html",
+   "../idees/53/index.html",
+   "../idees/index.html?sd=lexicologie",
+   "../idees/54/index.html",
+   "../idees/55/index.html",
+   "../idees/56/index.html",
+   "../idees/57/index.html",
+   "../idees/58/index.html",
+   "../idees/59/index.html",
+   "../idees/60/index.html",
+   "../idees/61/index.html",
+   "../idees/62/index.html",
+   "../idees/63/index.html",
+   "../idees/index.html?sd=linguistique-de-corpus-tal",
+   "../idees/64/index.html",
+   "../idees/65/index.html",
+   "../idees/66/index.html",
+   "../idees/67/index.html",
+   "../idees/68/index.html",
+   "../idees/69/index.html",
+   "../idees/70/index.html",
+   "../idees/71/index.html",
+   "../idees/72/index.html",
+   "../idees/73/index.html",
+   "../idees/index.html?sd=didactique",
+   "../idees/74/index.html",
+   "../idees/75/index.html",
+   "../idees/76/index.html",
+   "../idees/77/index.html",
+   "../idees/78/index.html",
+   "../idees/79/index.html",
+   "../idees/80/index.html",
+   "../idees/81/index.html",
+   "../idees/82/index.html",
+   "../idees/index.html?sd=phonetique",
+   "../idees/83/index.html",
+   "../idees/84/index.html",
+   "../idees/85/index.html",
+   "../idees/86/index.html",
+   "../idees/87/index.html",
+   "../idees/88/index.html",
+   "../idees/89/index.html",
+   "../idees/90/index.html",
+   "../idees/91/index.html",
+   "../idees/92/index.html",
+   "../idees/index.html?sd=syntaxe-semantique",
+   "../idees/93/index.html",
+   "../idees/94/index.html",
+   "../idees/95/index.html",
+   "../idees/96/index.html",
+   "../idees/97/index.html",
+   "../idees/98/index.html",
+   "../idees/99/index.html",
+   "../idees/100/index.html"
+  ],
+  "filterLinks": [
+   {
+    "href": "../idees/index.html?sd=sociolinguistique",
+    "text": "Ouvrir dans le catalogue",
+    "url": "https://hamawebdev.github.io/memoire-100-idees/idees/index.html?sd=sociolinguistique",
+    "n": 17,
+    "sel": "sociolinguistique"
+   },
+   {
+    "href": "../idees/index.html?sd=analyse-du-discours",
+    "text": "Ouvrir dans le catalogue",
+    "url": "https://hamawebdev.github.io/memoire-100-idees/idees/index.html?sd=analyse-du-discours",
+    "n": 14,
+    "sel": "analyse-du-discours"
+   },
+   {
+    "href": "../idees/index.html?sd=pragmatique",
+    "text": "Ouvrir dans le catalogue",
+    "url": "https://hamawebdev.github.io/memoire-100-idees/idees/index.html?sd=pragmatique",
+    "n": 10,
+    "sel": "pragmatique"
+   },
+   {
+    "href": "../idees/index.html?sd=semiotique",
+    "text": "Ouvrir dans le catalogue",
+    "url": "https://hamawebdev.github.io/memoire-100-idees/idees/index.html?sd=semiotique",
+    "n": 12,
+    "sel": "semiotique"
+   },
+   {
+    "href": "../idees/index.html?sd=lexicologie",
+    "text": "Ouvrir dans le catalogue",
+    "url": "https://hamawebdev.github.io/memoire-100-idees/idees/index.html?sd=lexicologie",
+    "n": 10,
+    "sel": "lexicologie"
+   },
+   {
+    "href": "../idees/index.html?sd=linguistique-de-corpus-tal",
+    "text": "Ouvrir dans le catalogue",
+    "url": "https://hamawebdev.github.io/memoire-100-idees/idees/index.html?sd=linguistique-de-corpus-tal",
+    "n": 10,
+    "sel": "linguistique-de-corpus-tal"
+   },
+   {
+    "href": "../idees/index.html?sd=didactique",
+    "text": "Ouvrir dans le catalogue",
+    "url": "https://hamawebdev.github.io/memoire-100-idees/idees/index.html?sd=didactique",
+    "n": 9,
+    "sel": "didactique"
+   },
+   {
+    "href": "../idees/index.html?sd=phonetique",
+    "text": "Ouvrir dans le catalogue",
+    "url": "https://hamawebdev.github.io/memoire-100-idees/idees/index.html?sd=phonetique",
+    "n": 10,
+    "sel": "phonetique"
+   },
+   {
+    "href": "../idees/index.html?sd=syntaxe-semantique",
+    "text": "Ouvrir dans le catalogue",
+    "url": "https://hamawebdev.github.io/memoire-100-idees/idees/index.html?sd=syntaxe-semantique",
+    "n": 8,
+    "sel": "syntaxe-semantique"
+   }
+  ]
+ },
+ "methode": {
+  "url": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+  "title": "Méthode et sources · 100 idées de mémoire",
+  "overflow": false,
+  "text": "Rapport de recherche : d'où viennent les 100 idées\n\nRecherche menée le 30 novembre 2026, pour un mémoire de Master 2 de langue française, spécialité Linguistique, à l'Université Mohamed El Bachir El Ibrahimi de Bordj Bou Arréridj (BBA).\n\nEn bref\nEnviron 2 800 notices de mémoires et de thèses parcourues dans une vingtaine de dépôts portant sur dix pays : Algérie, Maroc, Tunisie, Liban, Mauritanie (par une thèse française), France, Belgique, Suisse, Canada (Québec) et Cameroun (avec un mémoire sur le Tchad).\n200 idées candidates : 131 appuyées sur un travail de fin d'études réel, dont le lien a été ouvert et comparé au travail annoncé (titre, auteur, établissement, année), et 69 idées nouvelles, rédigées après une recherche d'originalité.\n100 idées retenues : 67 travaux existants (avec leur lien et l'angle resté ouvert) et 33 idées nouvelles. 93 idées sur 100 mobilisent l'IA, une application ou un site web. 6 idées sont marquées « start-up » (projet d'entreprise), le mécanisme étant confirmé par les textes.\n1. Comment la recherche a été menée\n\nLe travail a été partagé entre plusieurs agents, chacun sur une zone :\n\nAlgérie, Est et Hauts-Plateaux (dont BBA, Sétif 2, Biskra, Batna 2) ;\nAlgérie, Centre, Ouest et Sud (Bouira, Tlemcen, Tiaret, Ouargla, Chlef…) ;\nMaghreb et Liban (Maroc, Tunisie, Liban, Mauritanie) ;\nFrance ;\nautres pays francophones (Belgique, Suisse, Québec, Afrique subsaharienne) ;\nle cadre réglementaire algérien (textes officiels, guides de département, mécanisme « diplôme – start-up ») ;\ndeux rédacteurs d'idées nouvelles, qui ont vérifié par des recherches en ligne que leurs sujets n'étaient pas déjà soutenus.\n\nDans chaque dépôt, les agents ont interrogé le moteur de recherche (ou l'interface de programmation du dépôt) avec les mots-clés du domaine : sociolinguistique, alternance codique, discours, pragmatique, sémiotique, emprunt, néologie, toponymie, kabyle, darija, Facebook, TikTok, YouTube, intelligence artificielle, ChatGPT, traduction automatique, reconnaissance de la parole, publicité, paysage linguistique, etc. Pour chaque travail retenu, la notice a été ouverte, et le titre, l'auteur, l'établissement et l'année ont été relevés ; le plus souvent, la page de garde du PDF a aussi été lue. Ce qui a été vu est consigné avec chaque source.\n\nSeuls des travaux de fin d'études servent de « travail existant » : mémoires de master, de licence ou de magister, et thèses de doctorat. Les articles de revue ont été écartés.\n\nLes liens ont ensuite été rouverts une seconde fois par le curateur, puis par un vérificateur indépendant qui n'a pas fait la recherche.\n\n2. Pays et sources couverts\nPays\tType de source\tDépôts interrogés\tRésultat\nAlgérie (Est, Hauts-Plateaux)\tdépôts institutionnels (mémoires de master, magister, thèses)\tBordj Bou Arréridj : https://dspace.univ-bba.dz ; Sétif 2 : https://dspace.univ-setif2.dz ; Biskra : https://archives.univ-biskra.dz ; Batna 2 : https://dspace.univ-batna2.dz\tenviron 560 notices vues ; 25 travaux confirmés (BBA 4, Sétif 2 7, Biskra 6, Batna 2 8)\nAlgérie (Centre, Ouest, Sud)\tdépôts institutionnels\tBouira : http://dspace.univ-bouira.dz:8080/jspui ; Tlemcen : https://dspace.univ-tlemcen.dz ; Tiaret : https://dspace.univ-tiaret.dz ; Ouargla : https://dspace.univ-ouargla.dz/jspui ; Chlef : https://dspace.univ-chlef.dz ; Blida 2 : https://di.univ-blida.dz/jspui\tenviron 170 notices de français et de sciences du langage vues ; 25 travaux confirmés\nAlgérie (vérifications des rédacteurs d'idées)\tdépôts institutionnels\tTizi-Ouzou : https://dspace.ummto.dz ; M'Sila : https://depot.univ-msila.dz ; Ouargla et BBA (ci-dessus)\t8 travaux confirmés (BBA 2, Ouargla 3, Tizi-Ouzou 2, M'Sila 1)\nMaroc\tcatalogue national des thèses\tToubkal (IMIST/CNRST) : https://toubkal.imist.ma\t165 notices parcourues ; 16 thèses confirmées (Fès, Rabat, Béni Mellal)\nTunisie, Liban, Mauritanie\tthèses en ligne, cotutelles\tHAL / TEL : https://theses.hal.science, API https://api.archives-ouvertes.fr\tenviron 175 notices parcourues ; 9 thèses confirmées (Sfax, Carthage, Tunis El Manar, Balamand, thèses françaises sur ces terrains)\nFrance\tmémoires de master ; thèses\tDUMAS : https://dumas.ccsd.cnrs.fr (interrogé par l'API de HAL) ; theses.fr : https://theses.fr\tenviron 450 notices listées ; 23 travaux confirmés (19 mémoires, 4 thèses)\nBelgique\tdépôts de mémoires\tMatheO (Liège) : https://matheo.uliege.be ; DIAL.mem (Louvain) : https://thesis.dial.uclouvain.be\t13 mémoires confirmés\nCanada (Québec)\tdépôts de mémoires de maîtrise\tPapyrus (Montréal) : https://umontreal.scholaris.ca ; CorpusUL (Laval) : https://corpus.ulaval.ca\t7 mémoires confirmés\nSuisse\tarchive ouverte\tArchive ouverte UNIGE : https://archive-ouverte.unige.ch\t1 mémoire confirmé\nCameroun (et Tchad)\tdépôt régional du CAMES\tDICAMES : https://dicames.online/jspui\t4 mémoires confirmés (Yaoundé I)\n\nAu Maroc et en Tunisie, seules les thèses de doctorat sont en ligne : les mémoires de master n'y sont pas déposés dans des archives ouvertes. Les idées tirées de ces thèses les ramènent à l'échelle d'un mémoire de Master 2 (un corpus réduit, un semestre, un terrain algérien).\n\nCe qui n'a pas pu être consulté\nAlgérie : Béjaïa, Jijel, Constantine 1, Guelma, M'Sila (DSpace), Oum El Bouaghi, Annaba, Skikda, Khenchela, Mila, Tizi-Ouzou (ancien dépôt dl.ummto.dz), Mostaganem, Oran 2, Djelfa, Médéa, Adrar, El Oued, Ghardaïa, Sidi Bel Abbès : dépôts qui ne répondaient pas le 30 novembre 2026. Mascara : la recherche ne renvoie rien.\nTunisie : aucun dépôt ouvert de mémoires de mastère trouvé (Manouba, Sousse, Sfax, Tunis). Liban : site de l'Université libanaise injoignable ; à l'USJ, aucun mémoire en texte intégral. Mauritanie : aucun dépôt en ligne trouvé. Maroc : theses.ma ne répond pas.\nSuisse : Neuchâtel (LIBRA) et Lausanne (Serval) ne répondent pas. Sénégal : la bibliothèque numérique de l'UCAD ne répond pas. Québec : la recherche d'Archipel (UQAM) ne fonctionne pas.\nDUMAS et HAL opposent une vérification anti-robot aux programmes. Un navigateur ordinaire les ouvre normalement. Les liens ont donc été confirmés par l'API officielle de HAL, qui renvoie la notice exacte de l'adresse citée (voir la page Décisions).\n3. Ce que les étudiants traitent réellement\nÀ Bordj Bou Arréridj, la didactique du FLE domine : plus de 80 % des mémoires de master du département portent sur l'enseignement au primaire, au moyen et au secondaire (production écrite, oral, erreurs, manuels, activités ludiques). Les premiers mémoires sur l'IA générative et sur les applications (Duolingo, Babbel) y apparaissent en 2025, avec une première conception de plateforme d'apprentissage.\nL'alternance codique français / arabe algérien est le sujet sociolinguistique le plus fréquent partout en Algérie : en classe, à l'université, à la télévision, dans le rap, la publicité, la presse et chez les créateurs de contenu TikTok.\nLe paysage linguistique (enseignes, affichage) et l'onomastique (noms de rues, de villages, pseudonymes) reviennent souvent, surtout à Bouira, Tiaret et Batna.\nLes représentations et l'insécurité linguistique : statut du français face à l'anglais, « français cassé », darija ; la concurrence du français et de l'anglais est un thème qui monte depuis 2022.\nLe parler jeune et l'écrit numérique sont très présents depuis 2020 : SMS, commentaires, mèmes, émojis, Messenger.\nL'IA arrive en 2025-2026, surtout à Tiaret, à BBA et dans les pays francophones du Nord : écriture avec ChatGPT, correcteurs, traduction automatique, détecteurs de textes générés.\nLe TAL (traitement automatique des langues) de la darija et du tamazight se trouve presque uniquement dans les départements d'informatique ; le point de vue linguistique sur ces outils reste à prendre. C'est l'un des principaux angles ouverts repris par les idées.\nLa phonétique instrumentale et la syntaxe sont rares en master en Algérie ; on les trouve surtout en magister et en doctorat.\nLe tamazight apparaît surtout dans les départements de langue amazighe ; dans les départements de français, il est étudié à travers le contact des langues et la transmission.\nEn France, en Belgique et au Québec, les mémoires récents portent beaucoup sur l'IA générative en didactique, le TAL appliqué à l'écrit non standard, l'analyse du discours numérique, la variation du français parlé sur corpus oraux. Le Maghreb y est peu présent, ce qui laisse de nombreux angles ouverts à un étudiant algérien : appliquer une méthode éprouvée à un terrain, une langue en contact ou un outil algérien.\nAu Maroc et en Tunisie, les thèses portent sur la darija comme objet de discours, les emprunts au français, la phraséologie, l'amazighe, le TAL des dialectes et la didactique du FLE.\n4. Le cadre algérien\n\nLe détail, avec toutes les sources, figure dans le document de recherche sur le cadre algérien. L'essentiel :\n\nLe mémoire de master. Le master LMD dure quatre semestres (120 crédits) ; la dernière année comporte une unité consacrée au mémoire (décret exécutif n° 22-208 du 5 juin 2022 : https://fac.umc.edu.dz/fse/uploads/decret-22-208.pdf). L'arrêté n° 362 du 9 juin 2014 fixe l'élaboration et la soutenance (https://fac.umc.edu.dz/fse/uploads/arrete-362.pdf) : le comité scientifique du département valide les thèmes (art. 4) ; la forme, la longueur et les délais sont fixés par l'équipe de formation (art. 6) ; la soutenance est publique (art. 7) ; le jury compte 3 à 5 membres, dont l'encadreur (art. 11).\nLe semestre 4 est entièrement consacré au mémoire dans les offres de formation de « Sciences du langage » lues (M'Sila, Saïda) : 30 crédits, coefficient 17. Le département de français de BBA propose deux masters, « didactique des langues étrangères » et « linguistique » ; son dépôt montre des mémoires individuels, en binôme ou en trinôme, de 52 à 104 pages.\nLes règles d'originalité sont celles de l'arrêté n° 1082 du 27 décembre 2020 relatif à la prévention et à la lutte contre le plagiat, qui a abrogé l'arrêté n° 933 de 2016 (https://fac.umc.edu.dz/fse/uploads/arrete-1082.pdf). Le thème doit être choisi en le comparant aux titres déjà soutenus (art. 5) ; l'étudiant signe une déclaration sur l'honneur (art. 7) ; un plagiat constaté, même après la soutenance, peut entraîner l'annulation de la soutenance ou le retrait du diplôme (art. 27). Reformuler ou traduire sans citer est un plagiat (art. 3).\nLe mémoire « diplôme – start-up » : CONFIRMÉ. L'arrêté n° 1275 du 27 septembre 2022, modifié par l'arrêté n° 008 du 23 février 2025 (https://fac.umc.edu.dz/fse/uploads/arrete-008.pdf), permet de préparer le mémoire de fin d'études sous la forme d'un « diplôme universitaire – projet d'entreprise économique » : un mémoire en deux chapitres, l'un théorique, l'autre appliqué (business model ou fiche technique et économique), soutenu devant un jury qui comprend un représentant de l'incubateur. Le mécanisme est ouvert aux facultés de lettres et de langues (annonce de l'Université de M'Sila : https://www.univ-msila.dz/site/?p=38862). À BBA, un mémoire de didactique du FLE de 2024-2025 (plateforme d'apprentissage) a été soutenu devant un jury comprenant une représentante de l'incubateur. Nous n'avons pas trouvé de mémoire de linguistique soutenu sous cette forme.\n\nCe que cela impose aux idées, et qui a été appliqué : une question précise, un corpus limité et une méthode nommée pour un semestre ; rester en linguistique, la didactique gardant un angle linguistique et restant minoritaire ; ne jamais reprendre un sujet déjà soutenu (chaque idée appuyée sur un travail existant change le corpus, le terrain, la période, la langue ou la méthode, et le dit) ; présenter l'IA comme objet d'étude ou outil d'analyse déclaré, jamais comme rédacteur du mémoire ; des terrains accessibles depuis BBA ; les langues réellement en contact (français, darija, arabe standard, kabyle au nord de la wilaya, anglais). Toute idée reste une proposition à soumettre à l'encadreur et au comité scientifique du département.\n\n5. Comment les 100 idées ont été choisies\nMise en commun des 200 candidats des huit fichiers (5 zones de recherche, 2 rédacteurs d'idées nouvelles).\nDoublons. Deux idées qui portent sur le même objet avec le même corpus, ou qu'un jury considérerait comme le même sujet, ont été fusionnées. On a gardé, dans l'ordre de préférence : une source de Bordj Bou Arréridj, puis de l'Est algérien, puis d'une autre université algérienne, puis la source étrangère la plus proche du sujet, puis l'idée nouvelle. Aucune adresse de source n'apparaissait deux fois.\nOriginalité à BBA. La liste complète des mémoires de master du dépôt de BBA (369 notices) a été téléchargée et comparée aux idées. Un sujet a été écarté parce qu'un mémoire très proche y a été soutenu en 2023 (alternance codique en classe de français à l'université de BBA).\nÉquilibre entre les sous-domaines et entre les langues en contact. Les règles sont celles des décisions D6 et D12 : au moins 5 idées par sous-domaine, au plus 12 en didactique (la spécialité étant la linguistique). Résultat obtenu : de 8 à 17 idées par sous-domaine, dont 9 en didactique, chacune avec un angle linguistique.\nRelecture de chaque fiche : titre de page de garde, question de recherche, méthode nommée, corpus chiffré et accessible depuis BBA, faisabilité en un semestre, technologie déclarée honnêtement (type et rôle), langues en jeu. Deux fiches ont été recentrées pour ne plus recouper une voisine.\nCorrections après les tests indépendants. Deux paires d'idées trop proches ont été défaites : on a gardé la source de l'Est algérien (publicités des opérateurs : Biskra ; humour des sketchs en ligne : Batna 2) et remplacé l'autre idée par un candidat du même sous-domaine (langues des annonces d'Ouedkniss ; excuses publiques des influenceurs). Une seule règle classe désormais les plateformes (décision D17) : les marques « application » et « site web » ont été harmonisées sur les 100 idées, et quatre marques qui ne correspondaient à rien d'étudié ont été retirées. Trois idées de didactique ont reçu un angle linguistique explicite ; pour l'une d'elles (la rétroaction corrective), un mémoire de master soutenu à BBA en 2025 a été trouvé et sert désormais de travail existant, l'angle ouvert étant formulé par rapport à lui. L'idée sur les voyelles au primaire vise la 4e année, où le français commence depuis 2026-2027.\nSources jamais modifiées : aucun titre, auteur, établissement, année ou lien n'a été changé. Chaque lien a été rouvert et comparé à la notice.\nStart-up : seules les idées dont le livrable est un produit destiné à de vrais utilisateurs sont marquées. Les ressources de recherche mises en ligne (carte du paysage linguistique, atlas sonore, archive des contes) ne le sont pas.\n\nPourquoi 67 travaux existants : 131 travaux ont été confirmés, et la règle était de garder tous ceux qui conviennent. Après fusion des doublons, ceux qui restent ont une source proche du sujet et un angle ouvert réel. 45 d'entre eux viennent d'universités algériennes, dont 7 de Bordj Bou Arréridj.\n\n6. Statistiques finales\n\nPar sous-domaine\n\nSous-domaine\tIdées\tTravaux existants\tIdées nouvelles\tAvec IA, application ou site web\nSociolinguistique\t17\t13\t4\t15\nAnalyse du discours\t14\t8\t6\t13\nPragmatique et interactions\t10\t5\t5\t9\nSémiotique\t12\t8\t4\t11\nLexicologie, terminologie et néologie\t10\t7\t3\t10\nLinguistique de corpus et TAL\t10\t7\t3\t10\nDidactique du FLE\t9\t6\t3\t8\nPhonétique et phonologie\t10\t8\t2\t10\nSyntaxe et sémantique\t8\t5\t3\t7\nTotal\t100\t67\t33\t93\n\nTravaux existants par pays : Algérie 45 ; France 6 ; Maroc 6 ; Belgique 5 ; Canada (Québec) 3 ; France et Tunisie (cotutelle) 1 ; Suisse 1. Par type : 40 mémoires de master, 22 thèses de doctorat, 5 mémoires de magister ou équivalents.\n\nTechnologie (une idée peut en combiner plusieurs) : IA dans 42 idées, application dans 46, site web dans 55 ; 93 idées sur 100 en mobilisent au moins une. Par rôle : objet d'étude dans 77 idées, outil d'analyse dans 29, livrable remis avec le mémoire dans 10. Règle de classement (D17) : TikTok, Instagram, WhatsApp, Messenger et les logiciels sont des « applications » ; les pages et groupes Facebook, YouTube et la presse en ligne sont des « sites web » ; les modèles de langue, la traduction et la transcription automatiques relèvent de l'« IA ». Une plateforme d'où le corpus est tiré porte toujours sa marque, avec le rôle « objet d'étude ». Les 7 idées sans technologie sont des sujets classiques gardés parce qu'ils sont solides et proches du terrain.\n\nLangues en jeu : français 100 ; arabe algérien (darija) 78 ; arabe standard 49 ; tamazight 29 ; anglais 19 ; autre 1.\n\nStart-up : 6 idées (n° 54, 55, 58, 80, 81, 88).\n\n7. Limites\nLes « angles restés ouverts » reposent sur la notice, le résumé et, le plus souvent, la page de garde ou le sommaire des travaux ; le texte intégral n'a pas été lu en entier.\nPlusieurs dépôts algériens importants (Béjaïa, Tizi-Ouzou ancien dépôt, Constantine, Mostaganem, Oran 2) n'ont pas répondu : un sujet proche d'une idée « nouvelle » peut y avoir été soutenu. Avant de déposer le thème, vérifier aussi le dépôt de BBA et demander à l'encadreur.\nLe nombre de crédits, la longueur et le seuil de similitude exigés à BBA n'ont pas été trouvés en ligne : ils sont fixés par l'équipe de formation."
+ },
+ "decisions": {
+  "url": "https://hamawebdev.github.io/memoire-100-idees/decisions/index.html",
+  "title": "Décisions prises · 100 idées de mémoire",
+  "overflow": false,
+  "text": "Décisions prises\n\nCe travail a été mené sans pouvoir vous poser de questions. Chaque point laissé ouvert a été tranché ici, avec sa raison et ce qui a été écarté. Les décisions sont numérotées dans l'ordre où elles ont été prises.\n\nD1. Le site est en français, le pilotage du projet en anglais\n\nDécision : tout ce que vous lisez (site, titres, problématiques, cette page, le rapport de recherche) est en français. Les fichiers internes de l'équipe (factory/PLAN.md, STATE.md) restent en anglais.\nPourquoi : les titres et problématiques doivent pouvoir être repris tels quels sur une page de garde ; le reste ne vous est pas destiné.\nÉcarté : un site bilingue (inutile pour un seul lecteur).\n\nD2. Un site statique Astro, sans serveur, sans compte\n\nDécision : Astro génère des pages HTML fixes ; la recherche et les filtres fonctionnent dans le navigateur, sur les 100 idées intégrées à la page. Le site s'ouvre avec npm start, et aussi en ouvrant directement dist/index.html depuis le disque.\nPourquoi : un seul lecteur, rien à administrer, aucune connexion : c'est ce que vous avez demandé, et cela fonctionne même hors ligne.\nÉcarté : une base de données ou un CMS (inutiles pour 100 fiches figées) ; un moteur de recherche externe (dépendance et connexion inutiles).\n\nD3. Pour une idée « travail existant », le titre est celui du nouveau mémoire\n\nDécision : la fiche donne le titre et la problématique du mémoire que vous pourriez écrire, en reprenant l'angle laissé ouvert ; le travail déjà soutenu apparaît à part, avec son titre, son auteur, son établissement, son année et son lien.\nPourquoi : reprendre un sujet déjà soutenu tel quel ne serait pas accepté (règles d'originalité) ; le travail existant sert de point d'appui et de référence.\nÉcarté : recopier le titre du travail existant comme titre de l'idée.\n\nD4. Seuls des travaux de fin d'études servent de « travail existant »\n\nDécision : une source est un mémoire (master, licence, ou équivalent) ou une thèse, dans un dépôt institutionnel ou une archive ouverte. Les articles de revue ne comptent pas comme « travail existant ».\nPourquoi : vous avez demandé des idées tirées de ce que les étudiants font réellement en fin d'études.\nÉcarté : les articles de revues (ASJP, etc.), utiles comme bibliographie mais pas comme mémoires.\n\nD5. Une référence non confirmée devient une idée nouvelle\n\nDécision : un lien n'est retenu que si un agent l'a ouvert et y a trouvé le titre, l'auteur, l'établissement et l'année annoncés. Un second agent, qui n'a pas fait la recherche, ouvre à nouveau chaque lien. Toute source non confirmée est retirée et l'idée est présentée comme « idée nouvelle ».\nPourquoi : vous protéger d'une référence inventée.\n\nD6. Les sous-domaines retenus\n\nDécision : neuf sous-domaines : sociolinguistique ; analyse du discours ; pragmatique et interactions ; sémiotique ; lexicologie, terminologie et néologie ; linguistique de corpus et TAL ; didactique du FLE ; phonétique et phonologie ; syntaxe et sémantique. Chacun compte au moins 5 idées. La didactique est plafonnée à 12, puisque votre spécialité est la linguistique.\nPourquoi : cela couvre la liste recommandée, plus trois domaines classiques des sciences du langage qu'un département de français accepte.\nÉcarté : la traductologie et la littérature, qui relèvent d'autres spécialités.\n\nD7. « Clairement majoritaire » pour l'IA, l'application ou le site web = au moins 70 sur 100\n\nDécision : au moins 70 idées mobilisent l'IA, une application ou un site web. Chaque fiche indique lequel, et son rôle : objet d'étude, outil d'analyse ou livrable remis avec le mémoire.\nPourquoi : 51 serait une majorité de justesse ; 70 laisse la place à une trentaine de sujets classiques mais solides, pour le cas où vous préféreriez un mémoire sans technologie.\n\nD8. Organisation du travail\n\nDécision : cinq agents de recherche par zone géographique, un agent pour le cadre réglementaire algérien, deux rédacteurs d'idées nouvelles, puis un curateur qui retient les 100 idées. Un vérificateur de liens et des testeurs indépendants passent ensuite.\nPourquoi : les zones sont indépendantes et peuvent être explorées en parallèle. Le curateur garantit l'absence de doublons et l'équilibre entre domaines et langues.\nÉcarté : un intégrateur de code séparé. Seules deux parties écrivent du code, sur des fichiers distincts.\n\nD9. Liens DUMAS / HAL confirmés par l'API officielle de HAL\n\nConstat : les pages DUMAS et hal.science opposent désormais une vérification anti-robot aux programmes : un navigateur ordinaire, comme le vôtre, les ouvre normalement, mais nos agents automatiques sont refusés.\nDécision : pour ces dépôts, la correspondance entre le lien et le travail (titre, auteur, établissement, année) est confirmée par l'API publique de HAL (api.archives-ouvertes.fr), qui renvoie la notice exacte de l'adresse citée. Chaque fiche porte la date à laquelle son lien a été ouvert et vérifié. La méthode utilisée pour chaque lien est consignée dans les fichiers de vérification du projet (dossier factory/evidence/R3c/).\nÉcarté : retirer tous les mémoires français de DUMAS (on perdrait la principale archive de mémoires de master en France) ; considérer ces liens comme confirmés sans aucune vérification.\n\nD10. Les idées « startup » sont signalées\n\nConstat : l'arrêté ministériel n° 1275 du 27 septembre 2022, modifié par l'arrêté n° 008 du 23 février 2025, permet de soutenir un mémoire de fin d'études sous la forme d'un projet d'entreprise. Il ne réserve ce dispositif à aucune filière, et des facultés de lettres l'appliquent déjà. Le département de français de Bordj Bou Arréridj a même accueilli en 2024-2025 un mémoire de didactique soutenu devant un jury comprenant une représentante de l'incubateur. Le détail et les liens figurent dans la page Méthode.\nDécision : une idée porte le badge « Startup » lorsque son livrable est un produit utilisable (application, site, outil d'IA) qui a de vrais utilisateurs. Le mémoire reste alors un travail de linguistique, complété par un volet appliqué (modèle d'affaires).\nÉcarté : signaler toutes les idées comportant une technologie. Une simple analyse de tweets, par exemple, n'est pas un projet d'entreprise.\n\nD11. Les règles d'originalité appliquées sont celles de l'arrêté 1082 (2020)\n\nConstat : l'arrêté 933 de 2016 a été abrogé par l'arrêté n° 1082 du 27 décembre 2020. Celui-ci prévoit que tout sujet de mémoire soit vérifié par rapport aux titres déjà soutenus (art. 5), et que le plagiat puisse entraîner l'annulation de la soutenance (art. 27).\nDécision : chaque idée tirée d'un travail existant précise l'angle qui reste ouvert (nouveau corpus, nouvelle langue en contact, dimension numérique, autre terrain), afin de ne pas reprendre un sujet déjà soutenu.\n\nD12. La didactique reste minoritaire\n\nConstat : le département de français de Bordj Bou Arréridj propose deux masters distincts : « linguistique » et « didactique des langues étrangères ».\nDécision : au plus 12 idées sur 100 relèvent de la didactique, et toujours avec un angle linguistique (erreurs, interlangue, discours de classe). Les autres relèvent des sciences du langage.\n\nD13. 67 travaux existants et 33 idées nouvelles\n\nDécision : toute idée appuyée sur un travail réel et confirmé, et adaptée à votre mémoire, a été retenue de préférence à une idée sans source. On arrive ainsi à 67 travaux existants, au-delà de la fourchette de 35 à 55 prévue au départ. Au départ, 69 avaient été retenus ; deux ont été remplacés par des idées nouvelles lors de la vérification, parce qu'ils doublonnaient une autre idée.\nPourquoi : vous avez demandé des idées tirées de ce que les étudiants font réellement. Une idée adossée à un mémoire soutenu vous donne aussi une première référence bibliographique et un angle à défendre devant le jury. Les 33 idées nouvelles couvrent ce que les dépôts ne couvrent pas.\nÉcarté : plafonner les travaux existants à 55 et remplacer les autres par des idées sans source.\n\nD14. Ordre de préférence entre deux sujets proches\n\nDécision : quand deux candidats traitaient le même sujet, on a gardé en priorité celui de Bordj Bou Arréridj, puis celui de l'Est algérien, puis celui du reste de l'Algérie, puis la source étrangère la plus proche, et en dernier une idée nouvelle. La liste complète des 369 titres de master de Bordj Bou Arréridj a aussi été consultée. Un sujet déjà soutenu localement en 2023 (l'alternance codique en classe de français) a été écarté pour cette raison.\nPourquoi : une source proche de vous est plus facile à consulter et plus parlante pour votre jury. L'écart d'un sujet déjà soutenu sur place respecte les règles d'originalité (D11).\n\nD15. 6 idées « startup » seulement\n\nDécision : le badge Startup n'est attribué qu'aux 6 idées dont le livrable est un produit qui a de vrais utilisateurs (n° 54, 55, 58, 80, 81, 88). La carte ou l'archive en ligne d'un corpus (n° 1, 53, 92) n'en fait pas partie : c'est un livrable de recherche, pas un produit à commercialiser.\nÉcarté : gonfler ce nombre. Voir D10.\n\nD16. Terrain accessible depuis Bordj Bou Arréridj\n\nDécision : les idées qui exigeaient un terrain trop éloigné de Bordj Bou Arréridj ont été écartées ; c'est le cas d'une enquête auprès de locuteurs mozabites du M'zab. Les sources étrangères sont toujours transposées sur un terrain algérien : la région, les réseaux sociaux ou la presse algérienne, les écoles de la wilaya.\nPourquoi : les données doivent pouvoir être recueillies en un semestre.\n\nD17. Une règle unique pour classer les plateformes : « application » ou « site web »\n\nDécision :\n\n« Application » désigne un logiciel ou une application mobile : TikTok, Instagram, WhatsApp, Snapchat, Telegram, Duolingo, Praat, AntConc, TXM, IRaMuTeQ, une application que l'étudiant développe.\n« Site web » désigne ce que l'on consulte dans un navigateur : pages et groupes Facebook, YouTube, journaux en ligne, forums, Ouedkniss, Wikipédia, dépôts universitaires, un site que l'étudiant met en ligne.\n« IA » désigne un modèle d'intelligence artificielle : ChatGPT et les autres modèles de langue, la traduction automatique, la reconnaissance de la parole (Whisper).\nLe rôle précise la place de la technologie dans le mémoire : objet étudié, outil d'analyse ou livrable remis avec le mémoire.\n\nCorpus tiré d'une plateforme : quand le corpus est recueilli sur une plateforme (publications Facebook, vidéos YouTube, commentaires TikTok…), l'idée porte aussi la marque de cette plateforme, avec le rôle « objet d'étude ». C'est le cas même si l'analyse porte surtout sur une IA.\nPourquoi : une même plateforme doit recevoir la même étiquette partout, sinon les filtres du site trompent.\n\nD18. Publication sur GitHub Pages\n\nDécision : comme vous l'avez demandé, le site est publié avec GitHub CLI dans un dépôt public hamawebdev/memoire-100-idees, et servi par GitHub Pages à l'adresse https://hamawebdev.github.io/memoire-100-idees/. La version publiée est le site construit et testé, déposé sur la branche gh-pages.\nPourquoi : GitHub Pages est gratuit pour un dépôt public. Publier le site déjà construit garantit que la version en ligne est exactement celle qui a été testée, sans dépendre d'une compilation sur les serveurs de GitHub.\nÉcarté : un dépôt privé (Pages n'y est pas gratuit) ; une compilation par GitHub Actions (une étape de plus qui pourrait échouer sans que personne ne la surveille).\nÀ savoir : le dépôt public contient aussi les fichiers de travail de l'équipe (factory/, research/), dont votre demande initiale (université et spécialité). Aucune adresse e-mail n'y figure : les commits utilisent l'adresse anonyme de GitHub."
+ },
+ "e404": [
+  {
+   "bad": "idees/101/",
+   "status": 404,
+   "title": "Page introuvable · 100 idées de mémoire",
+   "h1": "Page introuvable",
+   "lang": "fr",
+   "overflow": false,
+   "links": [
+    {
+     "href": "#contenu",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/idees/101/#contenu",
+     "text": "Aller au contenu"
+    },
+    {
+     "href": "/memoire-100-idees/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/",
+     "text": "100\nidées de mémoire\nMaster 2 · Sciences du langage · Français"
+    },
+    {
+     "href": "/memoire-100-idees/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/",
+     "text": "Accueil"
+    },
+    {
+     "href": "/memoire-100-idees/idees/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/idees/",
+     "text": "Les 100 idées"
+    },
+    {
+     "href": "/memoire-100-idees/sous-domaines/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/sous-domaines/",
+     "text": "Sous-domaines"
+    },
+    {
+     "href": "/memoire-100-idees/methode/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/methode/",
+     "text": "Méthode"
+    },
+    {
+     "href": "/memoire-100-idees/decisions/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/decisions/",
+     "text": "Décisions"
+    },
+    {
+     "href": "/memoire-100-idees/idees/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/idees/",
+     "text": "Voir le catalogue des idées"
+    },
+    {
+     "href": "/memoire-100-idees/sous-domaines/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/sous-domaines/",
+     "text": "Parcourir par sous-domaine"
+    },
+    {
+     "href": "/memoire-100-idees/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/",
+     "text": "Revenir à l’accueil"
+    }
+   ]
+  },
+  {
+   "bad": "idée/",
+   "status": 404,
+   "title": "Page introuvable · 100 idées de mémoire",
+   "h1": "Page introuvable",
+   "lang": "fr",
+   "overflow": false,
+   "links": [
+    {
+     "href": "#contenu",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/id%C3%A9e/#contenu",
+     "text": "Aller au contenu"
+    },
+    {
+     "href": "/memoire-100-idees/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/",
+     "text": "100\nidées de mémoire\nMaster 2 · Sciences du langage · Français"
+    },
+    {
+     "href": "/memoire-100-idees/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/",
+     "text": "Accueil"
+    },
+    {
+     "href": "/memoire-100-idees/idees/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/idees/",
+     "text": "Les 100 idées"
+    },
+    {
+     "href": "/memoire-100-idees/sous-domaines/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/sous-domaines/",
+     "text": "Sous-domaines"
+    },
+    {
+     "href": "/memoire-100-idees/methode/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/methode/",
+     "text": "Méthode"
+    },
+    {
+     "href": "/memoire-100-idees/decisions/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/decisions/",
+     "text": "Décisions"
+    },
+    {
+     "href": "/memoire-100-idees/idees/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/idees/",
+     "text": "Voir le catalogue des idées"
+    },
+    {
+     "href": "/memoire-100-idees/sous-domaines/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/sous-domaines/",
+     "text": "Parcourir par sous-domaine"
+    },
+    {
+     "href": "/memoire-100-idees/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/",
+     "text": "Revenir à l’accueil"
+    }
+   ]
+  },
+  {
+   "bad": "methodes/",
+   "status": 404,
+   "title": "Page introuvable · 100 idées de mémoire",
+   "h1": "Page introuvable",
+   "lang": "fr",
+   "overflow": false,
+   "links": [
+    {
+     "href": "#contenu",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/methodes/#contenu",
+     "text": "Aller au contenu"
+    },
+    {
+     "href": "/memoire-100-idees/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/",
+     "text": "100\nidées de mémoire\nMaster 2 · Sciences du langage · Français"
+    },
+    {
+     "href": "/memoire-100-idees/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/",
+     "text": "Accueil"
+    },
+    {
+     "href": "/memoire-100-idees/idees/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/idees/",
+     "text": "Les 100 idées"
+    },
+    {
+     "href": "/memoire-100-idees/sous-domaines/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/sous-domaines/",
+     "text": "Sous-domaines"
+    },
+    {
+     "href": "/memoire-100-idees/methode/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/methode/",
+     "text": "Méthode"
+    },
+    {
+     "href": "/memoire-100-idees/decisions/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/decisions/",
+     "text": "Décisions"
+    },
+    {
+     "href": "/memoire-100-idees/idees/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/idees/",
+     "text": "Voir le catalogue des idées"
+    },
+    {
+     "href": "/memoire-100-idees/sous-domaines/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/sous-domaines/",
+     "text": "Parcourir par sous-domaine"
+    },
+    {
+     "href": "/memoire-100-idees/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/",
+     "text": "Revenir à l’accueil"
+    }
+   ]
+  },
+  {
+   "bad": "idees/0",
+   "status": 404,
+   "title": "Page introuvable · 100 idées de mémoire",
+   "h1": "Page introuvable",
+   "lang": "fr",
+   "overflow": false,
+   "links": [
+    {
+     "href": "#contenu",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/idees/0#contenu",
+     "text": "Aller au contenu"
+    },
+    {
+     "href": "/memoire-100-idees/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/",
+     "text": "100\nidées de mémoire\nMaster 2 · Sciences du langage · Français"
+    },
+    {
+     "href": "/memoire-100-idees/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/",
+     "text": "Accueil"
+    },
+    {
+     "href": "/memoire-100-idees/idees/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/idees/",
+     "text": "Les 100 idées"
+    },
+    {
+     "href": "/memoire-100-idees/sous-domaines/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/sous-domaines/",
+     "text": "Sous-domaines"
+    },
+    {
+     "href": "/memoire-100-idees/methode/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/methode/",
+     "text": "Méthode"
+    },
+    {
+     "href": "/memoire-100-idees/decisions/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/decisions/",
+     "text": "Décisions"
+    },
+    {
+     "href": "/memoire-100-idees/idees/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/idees/",
+     "text": "Voir le catalogue des idées"
+    },
+    {
+     "href": "/memoire-100-idees/sous-domaines/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/sous-domaines/",
+     "text": "Parcourir par sous-domaine"
+    },
+    {
+     "href": "/memoire-100-idees/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/",
+     "text": "Revenir à l’accueil"
+    }
+   ]
+  },
+  {
+   "bad": "sous-domaine",
+   "status": 404,
+   "title": "Page introuvable · 100 idées de mémoire",
+   "h1": "Page introuvable",
+   "lang": "fr",
+   "overflow": false,
+   "links": [
+    {
+     "href": "#contenu",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/sous-domaine#contenu",
+     "text": "Aller au contenu"
+    },
+    {
+     "href": "/memoire-100-idees/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/",
+     "text": "100\nidées de mémoire\nMaster 2 · Sciences du langage · Français"
+    },
+    {
+     "href": "/memoire-100-idees/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/",
+     "text": "Accueil"
+    },
+    {
+     "href": "/memoire-100-idees/idees/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/idees/",
+     "text": "Les 100 idées"
+    },
+    {
+     "href": "/memoire-100-idees/sous-domaines/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/sous-domaines/",
+     "text": "Sous-domaines"
+    },
+    {
+     "href": "/memoire-100-idees/methode/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/methode/",
+     "text": "Méthode"
+    },
+    {
+     "href": "/memoire-100-idees/decisions/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/decisions/",
+     "text": "Décisions"
+    },
+    {
+     "href": "/memoire-100-idees/idees/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/idees/",
+     "text": "Voir le catalogue des idées"
+    },
+    {
+     "href": "/memoire-100-idees/sous-domaines/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/sous-domaines/",
+     "text": "Parcourir par sous-domaine"
+    },
+    {
+     "href": "/memoire-100-idees/",
+     "abs": "https://hamawebdev.github.io/memoire-100-idees/",
+     "text": "Revenir à l’accueil"
+    }
+   ]
+  }
+ ],
+ "e404clicks": [
+  {
+   "text": "Aller au contenu",
+   "href": "#contenu",
+   "skipLink": true
+  },
+  {
+   "text": "100\nidées de mémoire\nMaster 2 · Sciences du langage · Français",
+   "href": "/memoire-100-idees/",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/",
+   "status": 200,
+   "title": "Accueil · 100 idées de mémoire"
+  },
+  {
+   "text": "Accueil",
+   "href": "/memoire-100-idees/",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/",
+   "status": 200,
+   "title": "Accueil · 100 idées de mémoire"
+  },
+  {
+   "text": "Les 100 idées",
+   "href": "/memoire-100-idees/idees/",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/",
+   "status": 200,
+   "title": "Les 100 idées · 100 idées de mémoire"
+  },
+  {
+   "text": "Sous-domaines",
+   "href": "/memoire-100-idees/sous-domaines/",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/sous-domaines/",
+   "status": 200,
+   "title": "Sous-domaines · 100 idées de mémoire"
+  },
+  {
+   "text": "Méthode",
+   "href": "/memoire-100-idees/methode/",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/methode/",
+   "status": 200,
+   "title": "Méthode et sources · 100 idées de mémoire"
+  },
+  {
+   "text": "Décisions",
+   "href": "/memoire-100-idees/decisions/",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/decisions/",
+   "status": 200,
+   "title": "Décisions prises · 100 idées de mémoire"
+  },
+  {
+   "text": "Voir le catalogue des idées",
+   "href": "/memoire-100-idees/idees/",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/",
+   "status": 200,
+   "title": "Les 100 idées · 100 idées de mémoire"
+  },
+  {
+   "text": "Parcourir par sous-domaine",
+   "href": "/memoire-100-idees/sous-domaines/",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/sous-domaines/",
+   "status": 200,
+   "title": "Sous-domaines · 100 idées de mémoire"
+  },
+  {
+   "text": "Revenir à l’accueil",
+   "href": "/memoire-100-idees/",
+   "url": "https://hamawebdev.github.io/memoire-100-idees/",
+   "status": 200,
+   "title": "Accueil · 100 idées de mémoire"
+  }
+ ],
+ "fiches": [
+  {
+   "num": 1,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Sociolinguistique",
+    "Site web"
+   ],
+   "src": {
+    "href": "https://dspace.univ-batna2.dz/items/b45e43e2-993d-4871-9f9f-4e3797ab60aa",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 2,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Sociolinguistique",
+    "Application"
+   ],
+   "src": {
+    "href": "https://dspace.univ-bba.dz/items/94f1e432-bf3c-4c29-aabc-38b85a55aeaf",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 3,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Sociolinguistique",
+    "Application",
+    "IA"
+   ],
+   "src": {
+    "href": "https://dspace.univ-setif2.dz/items/fd100035-fe7a-43c4-816d-d09752246807",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 4,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Sociolinguistique",
+    "Application"
+   ],
+   "src": {
+    "href": "https://dspace.univ-tlemcen.dz/handle/112/24040",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 5,
+   "issues": [
+    "nouveau shows a source"
+   ],
+   "badges": [
+    "Idée nouvelle",
+    "Sociolinguistique",
+    "Site web"
+   ],
+   "src": null
+  },
+  {
+   "num": 6,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Sociolinguistique",
+    "Site web",
+    "Application"
+   ],
+   "src": {
+    "href": "https://theses.hal.science/tel-05567124v1",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 7,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Sociolinguistique"
+   ],
+   "src": {
+    "href": "https://dspace.univ-bba.dz/items/7dfb85ff-28b8-44a5-b67f-b5edbb95594b",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 8,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Sociolinguistique",
+    "Application",
+    "Site web"
+   ],
+   "src": {
+    "href": "http://dspace.univ-bouira.dz:8080/jspui/handle/123456789/1171",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 9,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Sociolinguistique",
+    "Application"
+   ],
+   "src": {
+    "href": "https://dspace.univ-tlemcen.dz/handle/112/24403",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 10,
+   "issues": [
+    "nouveau shows a source"
+   ],
+   "badges": [
+    "Idée nouvelle",
+    "Sociolinguistique",
+    "Site web"
+   ],
+   "src": null
+  },
+  {
+   "num": 11,
+   "issues": [
+    "nouveau shows a source"
+   ],
+   "badges": [
+    "Idée nouvelle",
+    "Sociolinguistique"
+   ],
+   "src": null
+  },
+  {
+   "num": 12,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Sociolinguistique",
+    "Application"
+   ],
+   "src": {
+    "href": "https://dspace.univ-batna2.dz/items/4a4e71f4-ee59-4d05-9571-2814d63824e7",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 13,
+   "issues": [
+    "nouveau shows a source"
+   ],
+   "badges": [
+    "Idée nouvelle",
+    "Sociolinguistique",
+    "Site web"
+   ],
+   "src": null
+  },
+  {
+   "num": 14,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Sociolinguistique",
+    "Application",
+    "IA"
+   ],
+   "src": {
+    "href": "https://archives.univ-biskra.dz/handle/123456789/20681",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 15,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Sociolinguistique",
+    "Site web",
+    "Application"
+   ],
+   "src": {
+    "href": "https://dumas.ccsd.cnrs.fr/dumas-03516634v1",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 16,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Sociolinguistique",
+    "IA"
+   ],
+   "src": {
+    "href": "https://dspace.univ-tiaret.dz/handle/123456789/18484",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 17,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Sociolinguistique",
+    "IA"
+   ],
+   "src": {
+    "href": "https://toubkal.imist.ma/handle/123456789/34252",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 18,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Analyse du discours"
+   ],
+   "src": {
+    "href": "https://dspace.univ-ouargla.dz/jspui/handle/123456789/25967",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 19,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Analyse du discours",
+    "Site web",
+    "Application"
+   ],
+   "src": {
+    "href": "https://toubkal.imist.ma/handle/123456789/37876",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 20,
+   "issues": [
+    "nouveau shows a source"
+   ],
+   "badges": [
+    "Idée nouvelle",
+    "Analyse du discours",
+    "IA",
+    "Application"
+   ],
+   "src": null
+  },
+  {
+   "num": 21,
+   "issues": [
+    "nouveau shows a source"
+   ],
+   "badges": [
+    "Idée nouvelle",
+    "Analyse du discours",
+    "Site web"
+   ],
+   "src": null
+  },
+  {
+   "num": 22,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Analyse du discours",
+    "Site web"
+   ],
+   "src": {
+    "href": "https://dspace.univ-chlef.dz/handle/123456789/2093",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 23,
+   "issues": [
+    "nouveau shows a source"
+   ],
+   "badges": [
+    "Idée nouvelle",
+    "Analyse du discours",
+    "Site web"
+   ],
+   "src": null
+  },
+  {
+   "num": 24,
+   "issues": [
+    "nouveau shows a source"
+   ],
+   "badges": [
+    "Idée nouvelle",
+    "Analyse du discours",
+    "Application"
+   ],
+   "src": null
+  },
+  {
+   "num": 25,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Analyse du discours",
+    "IA",
+    "Site web",
+    "Application"
+   ],
+   "src": {
+    "href": "http://dspace.univ-bouira.dz:8080/jspui/handle/123456789/13396",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 26,
+   "issues": [
+    "nouveau shows a source"
+   ],
+   "badges": [
+    "Idée nouvelle",
+    "Analyse du discours",
+    "Site web",
+    "IA"
+   ],
+   "src": null
+  },
+  {
+   "num": 27,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Analyse du discours",
+    "Application",
+    "IA"
+   ],
+   "src": {
+    "href": "https://archive-ouverte.unige.ch/unige:187496",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 28,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Analyse du discours",
+    "IA",
+    "Site web"
+   ],
+   "src": {
+    "href": "http://dspace.univ-bouira.dz:8080/jspui/handle/123456789/16814",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 29,
+   "issues": [
+    "nouveau shows a source"
+   ],
+   "badges": [
+    "Idée nouvelle",
+    "Analyse du discours",
+    "IA",
+    "Site web"
+   ],
+   "src": null
+  },
+  {
+   "num": 30,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Analyse du discours",
+    "IA",
+    "Site web"
+   ],
+   "src": {
+    "href": "https://dumas.ccsd.cnrs.fr/dumas-05748724v1",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 31,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Analyse du discours",
+    "IA",
+    "Application"
+   ],
+   "src": {
+    "href": "https://archives.univ-biskra.dz/handle/123456789/24895",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 32,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Pragmatique et interactions",
+    "Application"
+   ],
+   "src": {
+    "href": "https://dspace.univ-setif2.dz/items/30c101db-3723-40d4-bb7b-5b0e69613b0a",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 33,
+   "issues": [
+    "nouveau shows a source"
+   ],
+   "badges": [
+    "Idée nouvelle",
+    "Pragmatique et interactions",
+    "IA"
+   ],
+   "src": null
+  },
+  {
+   "num": 34,
+   "issues": [
+    "nouveau shows a source"
+   ],
+   "badges": [
+    "Idée nouvelle",
+    "Pragmatique et interactions",
+    "Site web"
+   ],
+   "src": null
+  },
+  {
+   "num": 35,
+   "issues": [
+    "nouveau shows a source"
+   ],
+   "badges": [
+    "Idée nouvelle",
+    "Pragmatique et interactions"
+   ],
+   "src": null
+  },
+  {
+   "num": 36,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Pragmatique et interactions",
+    "IA",
+    "Site web"
+   ],
+   "src": {
+    "href": "http://dspace.univ-bouira.dz:8080/jspui/handle/123456789/13384",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 37,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Pragmatique et interactions",
+    "Application"
+   ],
+   "src": {
+    "href": "http://dspace.univ-bouira.dz:8080/jspui/handle/123456789/16811",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 38,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Pragmatique et interactions",
+    "Site web",
+    "IA"
+   ],
+   "src": {
+    "href": "https://dspace.univ-batna2.dz/items/92579685-e3f0-45d7-88ca-a550aef06513",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 39,
+   "issues": [
+    "nouveau shows a source"
+   ],
+   "badges": [
+    "Idée nouvelle",
+    "Pragmatique et interactions",
+    "Application",
+    "Site web"
+   ],
+   "src": null
+  },
+  {
+   "num": 40,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Pragmatique et interactions",
+    "IA"
+   ],
+   "src": {
+    "href": "https://dspace.univ-setif2.dz/items/2c6ab123-222b-49ec-be61-19113ec736a0",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 41,
+   "issues": [
+    "nouveau shows a source"
+   ],
+   "badges": [
+    "Idée nouvelle",
+    "Pragmatique et interactions",
+    "IA",
+    "Site web"
+   ],
+   "src": null
+  },
+  {
+   "num": 42,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Sémiotique",
+    "Application",
+    "Site web"
+   ],
+   "src": {
+    "href": "https://depot.univ-msila.dz/items/78aa2ea3-d33f-44b3-8499-cf59e7bc6a37",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 43,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Sémiotique",
+    "Application",
+    "Site web"
+   ],
+   "src": {
+    "href": "https://archives.univ-biskra.dz/handle/123456789/24870",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 44,
+   "issues": [
+    "nouveau shows a source"
+   ],
+   "badges": [
+    "Idée nouvelle",
+    "Sémiotique",
+    "Application"
+   ],
+   "src": null
+  },
+  {
+   "num": 45,
+   "issues": [
+    "nouveau shows a source"
+   ],
+   "badges": [
+    "Idée nouvelle",
+    "Sémiotique",
+    "Site web"
+   ],
+   "src": null
+  },
+  {
+   "num": 46,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Sémiotique",
+    "Site web"
+   ],
+   "src": {
+    "href": "https://dspace.univ-bba.dz/items/501c53ad-3636-499b-8c8f-b2cbea7def36",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 47,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Sémiotique",
+    "IA",
+    "Site web"
+   ],
+   "src": {
+    "href": "https://archives.univ-biskra.dz/handle/123456789/20708",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 48,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Sémiotique",
+    "Site web",
+    "Application"
+   ],
+   "src": {
+    "href": "https://dspace.univ-tiaret.dz/handle/123456789/14615",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 49,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Sémiotique",
+    "Application"
+   ],
+   "src": {
+    "href": "https://dspace.univ-batna2.dz/items/d4bb2a1b-fbde-42e5-bc84-7d65bd155577",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 50,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Sémiotique",
+    "Site web",
+    "Application"
+   ],
+   "src": {
+    "href": "https://dspace.ummto.dz/items/051fd22d-d6e8-4e85-881e-ecbf77b045e6",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 51,
+   "issues": [
+    "nouveau shows a source"
+   ],
+   "badges": [
+    "Idée nouvelle",
+    "Sémiotique",
+    "Site web",
+    "Application"
+   ],
+   "src": null
+  },
+  {
+   "num": 52,
+   "issues": [
+    "nouveau shows a source"
+   ],
+   "badges": [
+    "Idée nouvelle",
+    "Sémiotique"
+   ],
+   "src": null
+  },
+  {
+   "num": 53,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Sémiotique",
+    "Site web"
+   ],
+   "src": {
+    "href": "https://toubkal.imist.ma/handle/123456789/37848",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 54,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Lexicologie, terminologie et néologie",
+    "Site web",
+    "Application",
+    "Projet startup"
+   ],
+   "src": {
+    "href": "https://archives.univ-biskra.dz/handle/123456789/29172",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 55,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Lexicologie, terminologie et néologie",
+    "IA",
+    "Site web",
+    "Projet startup"
+   ],
+   "src": {
+    "href": "https://dspace.univ-batna2.dz/items/0a1c188b-72c5-4559-ade4-758011ff62f9",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 56,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Lexicologie, terminologie et néologie",
+    "Site web",
+    "Application"
+   ],
+   "src": {
+    "href": "https://matheo.uliege.be/handle/2268.2/13895",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 57,
+   "issues": [
+    "nouveau shows a source"
+   ],
+   "badges": [
+    "Idée nouvelle",
+    "Lexicologie, terminologie et néologie",
+    "Application"
+   ],
+   "src": null
+  },
+  {
+   "num": 58,
+   "issues": [
+    "nouveau shows a source"
+   ],
+   "badges": [
+    "Idée nouvelle",
+    "Lexicologie, terminologie et néologie",
+    "Site web",
+    "Projet startup"
+   ],
+   "src": null
+  },
+  {
+   "num": 59,
+   "issues": [
+    "nouveau shows a source"
+   ],
+   "badges": [
+    "Idée nouvelle",
+    "Lexicologie, terminologie et néologie",
+    "Site web"
+   ],
+   "src": null
+  },
+  {
+   "num": 60,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Lexicologie, terminologie et néologie",
+    "Site web"
+   ],
+   "src": {
+    "href": "https://dspace.univ-tiaret.dz/handle/123456789/18486",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 61,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Lexicologie, terminologie et néologie",
+    "Site web"
+   ],
+   "src": {
+    "href": "https://toubkal.imist.ma/handle/123456789/38031",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 62,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Lexicologie, terminologie et néologie",
+    "Site web"
+   ],
+   "src": {
+    "href": "https://toubkal.imist.ma/handle/123456789/37864",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 63,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Lexicologie, terminologie et néologie",
+    "IA"
+   ],
+   "src": {
+    "href": "https://dspace.univ-setif2.dz/items/66b6225d-edb7-4a77-98a9-a313b0a3491a",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 64,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Linguistique de corpus et TAL",
+    "IA",
+    "Site web"
+   ],
+   "src": {
+    "href": "https://dspace.univ-bba.dz/items/06404c4e-b244-4487-92cc-fe4b352a54c6",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 65,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Linguistique de corpus et TAL",
+    "IA",
+    "Site web"
+   ],
+   "src": {
+    "href": "https://dspace.univ-ouargla.dz/jspui/handle/123456789/36804",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 66,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Linguistique de corpus et TAL",
+    "IA",
+    "Site web"
+   ],
+   "src": {
+    "href": "https://corpus.ulaval.ca/handle/20.500.11794/71032",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 67,
+   "issues": [
+    "nouveau shows a source"
+   ],
+   "badges": [
+    "Idée nouvelle",
+    "Linguistique de corpus et TAL",
+    "Application",
+    "Site web"
+   ],
+   "src": null
+  },
+  {
+   "num": 68,
+   "issues": [
+    "nouveau shows a source"
+   ],
+   "badges": [
+    "Idée nouvelle",
+    "Linguistique de corpus et TAL",
+    "IA",
+    "Site web"
+   ],
+   "src": null
+  },
+  {
+   "num": 69,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Linguistique de corpus et TAL",
+    "IA",
+    "Site web"
+   ],
+   "src": {
+    "href": "https://dumas.ccsd.cnrs.fr/dumas-05176574v1",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 70,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Linguistique de corpus et TAL",
+    "IA"
+   ],
+   "src": {
+    "href": "http://dspace.univ-bouira.dz:8080/jspui/handle/123456789/13381",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 71,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Linguistique de corpus et TAL",
+    "IA",
+    "Application"
+   ],
+   "src": {
+    "href": "https://thesis.dial.uclouvain.be/handle/2078.2/45607",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 72,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Linguistique de corpus et TAL",
+    "IA"
+   ],
+   "src": {
+    "href": "https://dspace.univ-setif2.dz/items/8013a259-2618-43c3-8135-39987336ea6a",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 73,
+   "issues": [
+    "nouveau shows a source"
+   ],
+   "badges": [
+    "Idée nouvelle",
+    "Linguistique de corpus et TAL",
+    "Site web",
+    "IA",
+    "Application"
+   ],
+   "src": null
+  },
+  {
+   "num": 74,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Didactique du FLE",
+    "IA"
+   ],
+   "src": {
+    "href": "https://dspace.univ-bba.dz/items/f4403f45-39dc-4a8b-bd0a-452ed4ad07cc",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 75,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Didactique du FLE",
+    "IA"
+   ],
+   "src": {
+    "href": "https://matheo.uliege.be/handle/2268.2/23094",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 76,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Didactique du FLE",
+    "IA"
+   ],
+   "src": {
+    "href": "https://dspace.univ-bba.dz/items/cd1ad11a-5dd7-483a-a554-396c81e7bc70",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 77,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Didactique du FLE",
+    "IA",
+    "Site web"
+   ],
+   "src": {
+    "href": "https://thesis.dial.uclouvain.be/handle/2078.2/50495",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 78,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Didactique du FLE",
+    "Application"
+   ],
+   "src": {
+    "href": "https://dspace.univ-bba.dz/items/cd904b3f-771d-450d-a0cb-b93a3ea8c1d8",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 79,
+   "issues": [
+    "nouveau shows a source"
+   ],
+   "badges": [
+    "Idée nouvelle",
+    "Didactique du FLE",
+    "Site web",
+    "IA"
+   ],
+   "src": null
+  },
+  {
+   "num": 80,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Didactique du FLE",
+    "Site web",
+    "IA",
+    "Projet startup"
+   ],
+   "src": {
+    "href": "https://toubkal.imist.ma/handle/123456789/15008",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 81,
+   "issues": [
+    "nouveau shows a source"
+   ],
+   "badges": [
+    "Idée nouvelle",
+    "Didactique du FLE",
+    "Application",
+    "Projet startup"
+   ],
+   "src": null
+  },
+  {
+   "num": 82,
+   "issues": [
+    "nouveau shows a source"
+   ],
+   "badges": [
+    "Idée nouvelle",
+    "Didactique du FLE"
+   ],
+   "src": null
+  },
+  {
+   "num": 83,
+   "issues": [
+    "nouveau shows a source"
+   ],
+   "badges": [
+    "Idée nouvelle",
+    "Phonétique et phonologie",
+    "Application"
+   ],
+   "src": null
+  },
+  {
+   "num": 84,
+   "issues": [
+    "nouveau shows a source"
+   ],
+   "badges": [
+    "Idée nouvelle",
+    "Phonétique et phonologie",
+    "Application"
+   ],
+   "src": null
+  },
+  {
+   "num": 85,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Phonétique et phonologie",
+    "Site web",
+    "Application"
+   ],
+   "src": {
+    "href": "https://dspace.univ-tlemcen.dz/handle/112/25750",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 86,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Phonétique et phonologie",
+    "Site web",
+    "IA"
+   ],
+   "src": {
+    "href": "https://dumas.ccsd.cnrs.fr/dumas-03170291v1",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 87,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Phonétique et phonologie",
+    "Application",
+    "IA"
+   ],
+   "src": {
+    "href": "https://dumas.ccsd.cnrs.fr/dumas-01647051v1",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 88,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Phonétique et phonologie",
+    "Application",
+    "Site web",
+    "Projet startup"
+   ],
+   "src": {
+    "href": "https://theses.hal.science/tel-02149376v1",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 89,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Phonétique et phonologie",
+    "IA",
+    "Application"
+   ],
+   "src": {
+    "href": "http://dspace.univ-bouira.dz:8080/jspui/handle/123456789/19069",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 90,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Phonétique et phonologie",
+    "IA",
+    "Application"
+   ],
+   "src": {
+    "href": "https://thesis.dial.uclouvain.be/handle/2078.2/39780",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 91,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Phonétique et phonologie",
+    "Application"
+   ],
+   "src": {
+    "href": "https://archives.univ-biskra.dz/handle/123456789/23378",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 92,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Phonétique et phonologie",
+    "Site web",
+    "Application"
+   ],
+   "src": {
+    "href": "https://dspace.univ-setif2.dz/items/0885833a-ad95-48de-b929-93ba737b5ac0",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 93,
+   "issues": [
+    "nouveau shows a source"
+   ],
+   "badges": [
+    "Idée nouvelle",
+    "Syntaxe et sémantique",
+    "Application"
+   ],
+   "src": null
+  },
+  {
+   "num": 94,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Syntaxe et sémantique",
+    "Application"
+   ],
+   "src": {
+    "href": "https://dspace.univ-tlemcen.dz/handle/112/21504",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 95,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Syntaxe et sémantique",
+    "Site web",
+    "IA"
+   ],
+   "src": {
+    "href": "https://umontreal.scholaris.ca/handle/1866/42033",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 96,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Syntaxe et sémantique",
+    "Site web",
+    "Application",
+    "IA"
+   ],
+   "src": {
+    "href": "https://umontreal.scholaris.ca/handle/1866/41229",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 97,
+   "issues": [
+    "nouveau shows a source"
+   ],
+   "badges": [
+    "Idée nouvelle",
+    "Syntaxe et sémantique"
+   ],
+   "src": null
+  },
+  {
+   "num": 98,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Syntaxe et sémantique",
+    "Site web"
+   ],
+   "src": {
+    "href": "https://dspace.univ-ouargla.dz/jspui/handle/123456789/32465",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  },
+  {
+   "num": 99,
+   "issues": [
+    "nouveau shows a source"
+   ],
+   "badges": [
+    "Idée nouvelle",
+    "Syntaxe et sémantique",
+    "Application"
+   ],
+   "src": null
+  },
+  {
+   "num": 100,
+   "issues": [],
+   "badges": [
+    "Travail existant",
+    "Syntaxe et sémantique",
+    "IA"
+   ],
+   "src": {
+    "href": "https://dspace.univ-setif2.dz/items/8154ca99-3008-4342-b634-98be4c9e962f",
+    "target": "_blank",
+    "rel": "noopener"
+   }
+  }
+ ],
+ "clicked": [
+  {
+   "n": 1,
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/1/index.html",
+   "h1": "Le paysage linguistique de Bordj Bou Arréridj : langues et écritures des enseignes commerciales, et carte interactive en ligne"
+  },
+  {
+   "n": 5,
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/5/index.html",
+   "h1": "Les langues du commerce en ligne algérien : français, darija et arabe standard dans les petites annonces d'Ouedkniss"
+  },
+  {
+   "n": 11,
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/11/index.html",
+   "h1": "Vitalité du kabyle dans le nord de la wilaya de Bordj Bou Arréridj : pratiques déclarées et transmission chez les jeunes"
+  },
+  {
+   "n": 20,
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/20/index.html",
+   "h1": "L'intelligence artificielle dans la presse algérienne d'expression française (2023–2026) : promesse, menace ou enjeu de souveraineté ?"
+  },
+  {
+   "n": 24,
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/24/index.html",
+   "h1": "La rhétorique de la réussite : promesses et preuves dans les publicités Instagram des formations en ligne en Algérie"
+  },
+  {
+   "n": 33,
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/33/index.html",
+   "h1": "Dire merci à une machine : formules de politesse et stratégies de requête des étudiants dans leurs échanges avec ChatGPT"
+  },
+  {
+   "n": 39,
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/39/index.html",
+   "h1": "S'excuser devant ses abonnés : l'acte d'excuse publique dans les vidéos d'influenceurs algériens après une polémique"
+  },
+  {
+   "n": 45,
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/45/index.html",
+   "h1": "Faire cliquer : sémiotique des miniatures YouTube de créateurs algériens"
+  },
+  {
+   "n": 52,
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/52/index.html",
+   "h1": "Ce que dit l'emballage : langues, images et signes d'origine sur les emballages de produits alimentaires algériens"
+  },
+  {
+   "n": 57,
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/57/index.html",
+   "h1": "Les noms des applications et des start-up algériennes (Yassir, Temtem, Ouedkniss…) : procédés de formation et choix des langues"
+  },
+  {
+   "n": 63,
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/63/index.html",
+   "h1": "Expressions figées de l'arabe algérien et du français à l'épreuve de la traduction automatique : littéralité, équivalence et perte de sens"
+  },
+  {
+   "n": 68,
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/68/index.html",
+   "h1": "Annoter l'opinion dans les commentaires algériens : accord entre annotateurs humains et ChatGPT et sources linguistiques des désaccords"
+  },
+  {
+   "n": 74,
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/74/index.html",
+   "h1": "Écrire avec ou contre l'IA générative : analyse comparée des brouillons et des versions révisées par ChatGPT chez les étudiants de licence de français de l'Université de Bordj Bou Arréridj"
+  },
+  {
+   "n": 79,
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/79/index.html",
+   "h1": "Les chaînes YouTube algériennes de préparation à l'épreuve de français du BEM : discours didactique et place de l'arabe dans les explications"
+  },
+  {
+   "n": 86,
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/86/index.html",
+   "h1": "Le rythme du français parlé par des étudiants algériens : mesures automatiques de durée et comparaison avec des locuteurs natifs"
+  },
+  {
+   "n": 93,
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/93/index.html",
+   "h1": "Où peut-on changer de langue dans une phrase ? Contraintes syntaxiques de l'alternance intraphrastique dans les messages WhatsApp d'étudiants arabophones et kabylophones"
+  },
+  {
+   "n": 97,
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/97/index.html",
+   "h1": "Passé composé et imparfait dans les récits oraux d'étudiants algériens : l'aspect verbal entre le français, l'arabe et le kabyle"
+  },
+  {
+   "n": 100,
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/100/index.html",
+   "h1": "Le genre en traduction automatique : la féminisation des noms de métiers et de fonctions entre l'arabe et le français dans Google Traduction, DeepL et ChatGPT"
+  },
+  {
+   "n": 54,
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/54/index.html",
+   "h1": "Repérer les néologismes de la presse algérienne en ligne : extraction semi-automatique et observatoire numérique des créations lexicales (TSA, El Watan, Liberté)"
+  },
+  {
+   "n": 55,
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/55/index.html",
+   "h1": "Les particularités lexicales du français d'Algérie connues des modèles de langage ? Évaluation de ChatGPT sur un inventaire d'algérianismes et glossaire en ligne"
+  },
+  {
+   "n": 58,
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/58/index.html",
+   "h1": "Le lexique de l'université LMD dans le parler des étudiants de Bordj Bou Arréridj : description et élaboration d'un glossaire en ligne"
+  },
+  {
+   "n": 80,
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/80/index.html",
+   "h1": "Concevoir un module de français médical en ligne pour les étudiants de première année de médecine : analyse des besoins et apport de l'IA générative"
+  },
+  {
+   "n": 81,
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/81/index.html",
+   "h1": "Conception et expérimentation d'une application mobile d'entraînement aux homophones grammaticaux (a/à, et/est, son/sont, ces/ses) auprès d'élèves de quatrième année moyenne"
+  },
+  {
+   "n": 88,
+   "url": "https://hamawebdev.github.io/memoire-100-idees/idees/88/index.html",
+   "h1": "Perception et production des voyelles orales du français par des élèves algériens de quatrième année primaire : étude acoustique et pistes de remédiation numérique"
+  }
+ ],
+ "nextFrom50": "https://hamawebdev.github.io/memoire-100-idees/idees/51/index.html",
+ "prevBack": "https://hamawebdev.github.io/memoire-100-idees/idees/50/index.html",
+ "backToCat": {
+  "url": "https://hamawebdev.github.io/memoire-100-idees/idees/index.html",
+  "n": 100
+ },
+ "external": [
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://dspace.univ-bba.dz/",
+   "text": "https://dspace.univ-bba.dz",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://dspace.univ-setif2.dz/",
+   "text": "https://dspace.univ-setif2.dz",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://archives.univ-biskra.dz/",
+   "text": "https://archives.univ-biskra.dz",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://dspace.univ-batna2.dz/",
+   "text": "https://dspace.univ-batna2.dz",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "http://dspace.univ-bouira.dz:8080/jspui",
+   "text": "http://dspace.univ-bouira.dz:8080/jspui",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://dspace.univ-tlemcen.dz/",
+   "text": "https://dspace.univ-tlemcen.dz",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://dspace.univ-tiaret.dz/",
+   "text": "https://dspace.univ-tiaret.dz",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://dspace.univ-ouargla.dz/jspui",
+   "text": "https://dspace.univ-ouargla.dz/jspui",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://dspace.univ-chlef.dz/",
+   "text": "https://dspace.univ-chlef.dz",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://di.univ-blida.dz/jspui",
+   "text": "https://di.univ-blida.dz/jspui",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://dspace.ummto.dz/",
+   "text": "https://dspace.ummto.dz",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://depot.univ-msila.dz/",
+   "text": "https://depot.univ-msila.dz",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://toubkal.imist.ma/",
+   "text": "https://toubkal.imist.ma",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://theses.hal.science/",
+   "text": "https://theses.hal.science",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://api.archives-ouvertes.fr/",
+   "text": "https://api.archives-ouvertes.fr",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://dumas.ccsd.cnrs.fr/",
+   "text": "https://dumas.ccsd.cnrs.fr",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://theses.fr/",
+   "text": "https://theses.fr",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://matheo.uliege.be/",
+   "text": "https://matheo.uliege.be",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://thesis.dial.uclouvain.be/",
+   "text": "https://thesis.dial.uclouvain.be",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://umontreal.scholaris.ca/",
+   "text": "https://umontreal.scholaris.ca",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://corpus.ulaval.ca/",
+   "text": "https://corpus.ulaval.ca",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://archive-ouverte.unige.ch/",
+   "text": "https://archive-ouverte.unige.ch",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://dicames.online/jspui",
+   "text": "https://dicames.online/jspui",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://fac.umc.edu.dz/fse/uploads/decret-22-208.pdf",
+   "text": "https://fac.umc.edu.dz/fse/uploads/decret-22-208.pdf",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://fac.umc.edu.dz/fse/uploads/arrete-362.pdf",
+   "text": "https://fac.umc.edu.dz/fse/uploads/arrete-362.pdf",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://fac.umc.edu.dz/fse/uploads/arrete-1082.pdf",
+   "text": "https://fac.umc.edu.dz/fse/uploads/arrete-1082.pdf",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://fac.umc.edu.dz/fse/uploads/arrete-008.pdf",
+   "text": "https://fac.umc.edu.dz/fse/uploads/arrete-008.pdf",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://www.univ-msila.dz/site/?p=38862",
+   "text": "https://www.univ-msila.dz/site/?p=38862",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/1/",
+   "href": "https://dspace.univ-batna2.dz/items/b45e43e2-993d-4871-9f9f-4e3797ab60aa",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/2/",
+   "href": "https://dspace.univ-bba.dz/items/94f1e432-bf3c-4c29-aabc-38b85a55aeaf",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/3/",
+   "href": "https://dspace.univ-setif2.dz/items/fd100035-fe7a-43c4-816d-d09752246807",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/4/",
+   "href": "https://dspace.univ-tlemcen.dz/handle/112/24040",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/6/",
+   "href": "https://theses.hal.science/tel-05567124v1",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/7/",
+   "href": "https://dspace.univ-bba.dz/items/7dfb85ff-28b8-44a5-b67f-b5edbb95594b",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/8/",
+   "href": "http://dspace.univ-bouira.dz:8080/jspui/handle/123456789/1171",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/9/",
+   "href": "https://dspace.univ-tlemcen.dz/handle/112/24403",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/12/",
+   "href": "https://dspace.univ-batna2.dz/items/4a4e71f4-ee59-4d05-9571-2814d63824e7",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/14/",
+   "href": "https://archives.univ-biskra.dz/handle/123456789/20681",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/15/",
+   "href": "https://dumas.ccsd.cnrs.fr/dumas-03516634v1",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/16/",
+   "href": "https://dspace.univ-tiaret.dz/handle/123456789/18484",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/17/",
+   "href": "https://toubkal.imist.ma/handle/123456789/34252",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/18/",
+   "href": "https://dspace.univ-ouargla.dz/jspui/handle/123456789/25967",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/19/",
+   "href": "https://toubkal.imist.ma/handle/123456789/37876",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/22/",
+   "href": "https://dspace.univ-chlef.dz/handle/123456789/2093",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/25/",
+   "href": "http://dspace.univ-bouira.dz:8080/jspui/handle/123456789/13396",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/27/",
+   "href": "https://archive-ouverte.unige.ch/unige:187496",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/28/",
+   "href": "http://dspace.univ-bouira.dz:8080/jspui/handle/123456789/16814",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/30/",
+   "href": "https://dumas.ccsd.cnrs.fr/dumas-05748724v1",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/31/",
+   "href": "https://archives.univ-biskra.dz/handle/123456789/24895",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/32/",
+   "href": "https://dspace.univ-setif2.dz/items/30c101db-3723-40d4-bb7b-5b0e69613b0a",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/36/",
+   "href": "http://dspace.univ-bouira.dz:8080/jspui/handle/123456789/13384",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/37/",
+   "href": "http://dspace.univ-bouira.dz:8080/jspui/handle/123456789/16811",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/38/",
+   "href": "https://dspace.univ-batna2.dz/items/92579685-e3f0-45d7-88ca-a550aef06513",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/40/",
+   "href": "https://dspace.univ-setif2.dz/items/2c6ab123-222b-49ec-be61-19113ec736a0",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/42/",
+   "href": "https://depot.univ-msila.dz/items/78aa2ea3-d33f-44b3-8499-cf59e7bc6a37",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/43/",
+   "href": "https://archives.univ-biskra.dz/handle/123456789/24870",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/46/",
+   "href": "https://dspace.univ-bba.dz/items/501c53ad-3636-499b-8c8f-b2cbea7def36",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/47/",
+   "href": "https://archives.univ-biskra.dz/handle/123456789/20708",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/48/",
+   "href": "https://dspace.univ-tiaret.dz/handle/123456789/14615",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/49/",
+   "href": "https://dspace.univ-batna2.dz/items/d4bb2a1b-fbde-42e5-bc84-7d65bd155577",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/50/",
+   "href": "https://dspace.ummto.dz/items/051fd22d-d6e8-4e85-881e-ecbf77b045e6",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/53/",
+   "href": "https://toubkal.imist.ma/handle/123456789/37848",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/54/",
+   "href": "https://archives.univ-biskra.dz/handle/123456789/29172",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/55/",
+   "href": "https://dspace.univ-batna2.dz/items/0a1c188b-72c5-4559-ade4-758011ff62f9",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/56/",
+   "href": "https://matheo.uliege.be/handle/2268.2/13895",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/60/",
+   "href": "https://dspace.univ-tiaret.dz/handle/123456789/18486",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/61/",
+   "href": "https://toubkal.imist.ma/handle/123456789/38031",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/62/",
+   "href": "https://toubkal.imist.ma/handle/123456789/37864",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/63/",
+   "href": "https://dspace.univ-setif2.dz/items/66b6225d-edb7-4a77-98a9-a313b0a3491a",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/64/",
+   "href": "https://dspace.univ-bba.dz/items/06404c4e-b244-4487-92cc-fe4b352a54c6",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/65/",
+   "href": "https://dspace.univ-ouargla.dz/jspui/handle/123456789/36804",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/66/",
+   "href": "https://corpus.ulaval.ca/handle/20.500.11794/71032",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/69/",
+   "href": "https://dumas.ccsd.cnrs.fr/dumas-05176574v1",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/70/",
+   "href": "http://dspace.univ-bouira.dz:8080/jspui/handle/123456789/13381",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/71/",
+   "href": "https://thesis.dial.uclouvain.be/handle/2078.2/45607",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/72/",
+   "href": "https://dspace.univ-setif2.dz/items/8013a259-2618-43c3-8135-39987336ea6a",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/74/",
+   "href": "https://dspace.univ-bba.dz/items/f4403f45-39dc-4a8b-bd0a-452ed4ad07cc",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/75/",
+   "href": "https://matheo.uliege.be/handle/2268.2/23094",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/76/",
+   "href": "https://dspace.univ-bba.dz/items/cd1ad11a-5dd7-483a-a554-396c81e7bc70",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/77/",
+   "href": "https://thesis.dial.uclouvain.be/handle/2078.2/50495",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/78/",
+   "href": "https://dspace.univ-bba.dz/items/cd904b3f-771d-450d-a0cb-b93a3ea8c1d8",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/80/",
+   "href": "https://toubkal.imist.ma/handle/123456789/15008",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/85/",
+   "href": "https://dspace.univ-tlemcen.dz/handle/112/25750",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/86/",
+   "href": "https://dumas.ccsd.cnrs.fr/dumas-03170291v1",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/87/",
+   "href": "https://dumas.ccsd.cnrs.fr/dumas-01647051v1",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/88/",
+   "href": "https://theses.hal.science/tel-02149376v1",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/89/",
+   "href": "http://dspace.univ-bouira.dz:8080/jspui/handle/123456789/19069",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/90/",
+   "href": "https://thesis.dial.uclouvain.be/handle/2078.2/39780",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/91/",
+   "href": "https://archives.univ-biskra.dz/handle/123456789/23378",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/92/",
+   "href": "https://dspace.univ-setif2.dz/items/0885833a-ad95-48de-b929-93ba737b5ac0",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/94/",
+   "href": "https://dspace.univ-tlemcen.dz/handle/112/21504",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/95/",
+   "href": "https://umontreal.scholaris.ca/handle/1866/42033",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/96/",
+   "href": "https://umontreal.scholaris.ca/handle/1866/41229",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/98/",
+   "href": "https://dspace.univ-ouargla.dz/jspui/handle/123456789/32465",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/idees/100/",
+   "href": "https://dspace.univ-setif2.dz/items/8154ca99-3008-4342-b634-98be4c9e962f",
+   "text": "Ouvrir le travail (nouvel onglet)",
+   "target": "_blank",
+   "isSource": true
+  }
+ ],
+ "externalNonSource": [
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://dspace.univ-bba.dz/",
+   "text": "https://dspace.univ-bba.dz",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://dspace.univ-setif2.dz/",
+   "text": "https://dspace.univ-setif2.dz",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://archives.univ-biskra.dz/",
+   "text": "https://archives.univ-biskra.dz",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://dspace.univ-batna2.dz/",
+   "text": "https://dspace.univ-batna2.dz",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "http://dspace.univ-bouira.dz:8080/jspui",
+   "text": "http://dspace.univ-bouira.dz:8080/jspui",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://dspace.univ-tlemcen.dz/",
+   "text": "https://dspace.univ-tlemcen.dz",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://dspace.univ-tiaret.dz/",
+   "text": "https://dspace.univ-tiaret.dz",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://dspace.univ-ouargla.dz/jspui",
+   "text": "https://dspace.univ-ouargla.dz/jspui",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://dspace.univ-chlef.dz/",
+   "text": "https://dspace.univ-chlef.dz",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://di.univ-blida.dz/jspui",
+   "text": "https://di.univ-blida.dz/jspui",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://dspace.ummto.dz/",
+   "text": "https://dspace.ummto.dz",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://depot.univ-msila.dz/",
+   "text": "https://depot.univ-msila.dz",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://toubkal.imist.ma/",
+   "text": "https://toubkal.imist.ma",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://theses.hal.science/",
+   "text": "https://theses.hal.science",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://api.archives-ouvertes.fr/",
+   "text": "https://api.archives-ouvertes.fr",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://dumas.ccsd.cnrs.fr/",
+   "text": "https://dumas.ccsd.cnrs.fr",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://theses.fr/",
+   "text": "https://theses.fr",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://matheo.uliege.be/",
+   "text": "https://matheo.uliege.be",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://thesis.dial.uclouvain.be/",
+   "text": "https://thesis.dial.uclouvain.be",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://umontreal.scholaris.ca/",
+   "text": "https://umontreal.scholaris.ca",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://corpus.ulaval.ca/",
+   "text": "https://corpus.ulaval.ca",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://archive-ouverte.unige.ch/",
+   "text": "https://archive-ouverte.unige.ch",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://dicames.online/jspui",
+   "text": "https://dicames.online/jspui",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://fac.umc.edu.dz/fse/uploads/decret-22-208.pdf",
+   "text": "https://fac.umc.edu.dz/fse/uploads/decret-22-208.pdf",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://fac.umc.edu.dz/fse/uploads/arrete-362.pdf",
+   "text": "https://fac.umc.edu.dz/fse/uploads/arrete-362.pdf",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://fac.umc.edu.dz/fse/uploads/arrete-1082.pdf",
+   "text": "https://fac.umc.edu.dz/fse/uploads/arrete-1082.pdf",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://fac.umc.edu.dz/fse/uploads/arrete-008.pdf",
+   "text": "https://fac.umc.edu.dz/fse/uploads/arrete-008.pdf",
+   "target": "_blank",
+   "isSource": false
+  },
+  {
+   "page": "https://hamawebdev.github.io/memoire-100-idees/methode/index.html",
+   "href": "https://www.univ-msila.dz/site/?p=38862",
+   "text": "https://www.univ-msila.dz/site/?p=38862",
+   "target": "_blank",
+   "isSource": false
+  }
+ ],
+ "pagesAudited": 106
+}

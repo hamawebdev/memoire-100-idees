@@ -1,0 +1,19 @@
+200 https://thesis.dial.uclouvain.be/entities/masterthesis/82eda88e-0e51-4c43-9e82-bfe7c505ca01
+<title>Déjouer les détecteurs de textes générés par l’IA : approches et limites
+citation_title" content="Déjouer les détecteurs de textes générés par l’IA : approches et limites
+citation_author" content="Charlier, Pierre
+200 https://thesis.dial.uclouvain.be/entities/masterthesis/6866431e-ce54-4360-a5fc-1fb1151b3f41
+<title>LA SIMPLIFICATION DES TEXTES LITTÉRAIRES EN FLE À L’ÈRE DE L’IA : DE L’ÉDITION EN FRANÇAIS FACILE AUX VERSIONS SIMPLIFIÉES GÉNÉRÉES PAR CHATGPT. UNE ÉTUDE COMPARATIVE À PROPOS DE L’ŒUVRE D’ÉMILE ZOLA, AU BONHEUR DES DAMES
+citation_title" content="LA SIMPLIFICATION DES TEXTES LITTÉRAIRES EN FLE À L’ÈRE DE L’IA : DE L’ÉDITION EN FRANÇAIS FACILE AUX VERSIONS SIMPLIFIÉES GÉNÉRÉES PAR CHATGPT. UNE ÉTUDE COMPARATIVE À PROPOS DE L’ŒUVRE D’ÉMILE ZOLA, AU BONHEUR DES DAMES
+citation_author" content="Nguyen, Hanh
+200 https://thesis.dial.uclouvain.be/entities/masterthesis/d71900b3-e710-45a7-bc47-08922a8831c4
+<title>Impact des initiatives RSE sur la perception des employés : Analyse des pratiques et des enjeux organisationnels
+citation_title" content="Impact des initiatives RSE sur la perception des employés : Analyse des pratiques et des enjeux organisationnels
+citation_author" content="Zone, Julien
+200 https://corpus.ulaval.ca/entities/publication/ee886418-c28e-40ed-8862-dff8c6239090
+<title>Du texto vers la norme : traduire automatiquement le langage SMS
+citation_title" content="Du texto vers la norme : traduire automatiquement le langage SMS
+citation_author" content="Munger, Jessy
+200 https://thesis.dial.uclouvain.be/entities/masterthesis/1f847a7b-26e0-4ebc-8a01-7428b19b5a69
+citation_title" content="Impact de la voix de synthèse sur la compréhension, l’interprétation et l’assimilation de l’information dans un contexte multimédia: Le cas des vidéos éducatives YouTube
+citation_author" content="Azzouz, Anass
