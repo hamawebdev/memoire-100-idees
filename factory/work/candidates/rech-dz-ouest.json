@@ -1,0 +1,288 @@
+[
+  {
+    "num": null,
+    "slug": "violence-verbale-facebook-detection-ia-annotation-humaine",
+    "titre": "La violence verbale envers les femmes dans les commentaires Facebook algériens : annotation humaine et détection automatique par l'intelligence artificielle",
+    "question": "Dans quelle mesure un outil d'intelligence artificielle repère-t-il les formes de violence verbale (insulte, mépris, menace, ironie) que l'analyse du discours identifie dans des commentaires plurilingues algériens, et quelles formes lui échappent ?",
+    "sousDomaine": "analyse-du-discours",
+    "resume": "L'étudiant constitue un corpus de commentaires publiés sous des publications Facebook algériennes consacrées aux femmes (pages de presse, pages militantes, pages d'humour), en français, en darija écrite en caractères latins ou arabes et en mélange de langues. Il élabore une grille d'analyse de la violence verbale (actes menaçants, disqualification, ironie, stéréotypes) et annote lui-même le corpus. Il soumet ensuite les mêmes commentaires à un modèle de langage (ChatGPT ou équivalent) et à un détecteur de toxicité en ligne, puis compare les deux annotations. Le mémoire montre ce que la machine reconnaît, ce qu'elle manque (ironie, darija, alternance codique) et ce que cela dit de la modération automatique des réseaux sociaux en Algérie.",
+    "methode": "Analyse du discours (violence verbale, actes de langage menaçants) ; annotation manuelle selon une grille ; comparaison quantitative et qualitative avec l'étiquetage produit par un modèle de langage et un détecteur de toxicité (accord inter-annotateurs).",
+    "corpus": "300 à 500 commentaires publics relevés sous une dizaine de publications Facebook algériennes (2024-2026) traitant des femmes, anonymisés et classés par langue.",
+    "faisabilite": "Le corpus est public et se recueille en deux semaines ; l'annotation manuelle et le passage par l'outil d'IA tiennent en un mois ; le reste du semestre sert à l'analyse et à la rédaction.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "outil",
+        "detail": "Un modèle de langage et un détecteur de toxicité étiquettent les commentaires, et leurs choix sont comparés à l'annotation de l'étudiant."
+      },
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les commentaires étudiés proviennent de pages Facebook publiques."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Analyse du discours verbal violent dans les groupes facebook algériens : cas de la page « féministes algériennes »",
+      "auteur": "Kebbar, Fazia ; Ziar, Maissa",
+      "institution": "Université Akli Mohand Oulhadj de Bouira",
+      "pays": "Algérie",
+      "annee": 2023,
+      "type": "memoire-master",
+      "url": "http://dspace.univ-bouira.dz:8080/jspui/handle/123456789/16814",
+      "verifie": "2026-11-30",
+      "preuve": "Notice DSpace (mode=full) ouverte : dc.title=Analyse du discours verbal violent dans les groupes facebook algériens : cas de la page « féministes algériennes » ; dc.contributor.author=Kebbar, Fazia ; Ziar, Maissa ; dc.publisher=Université de Bouira ; dc.date.issued=2023-07-31 ; dc.type=Thesis ; collection=Mémoires Master ; PDF joint."
+    },
+    "angleOuvert": "Le mémoire de Bouira analyse la violence verbale sur une seule page féministe, sans outil automatique. Restent ouverts : un corpus de plusieurs pages, la part de la darija et de l'alternance codique, et surtout la confrontation entre l'analyse humaine et la détection par l'IA qui sert aujourd'hui à modérer ces commentaires.",
+    "startup": null,
+    "motsCles": [
+      "violence verbale",
+      "Facebook",
+      "modération automatique",
+      "intelligence artificielle",
+      "darija",
+      "analyse du discours"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "glossaire-en-ligne-parler-jeune-algerien-tiktok-instagram",
+    "titre": "Les créations lexicales du parler jeune algérien sur TikTok et Instagram : description lexicologique et élaboration d'un glossaire en ligne",
+    "question": "Quels procédés de formation (emprunt, troncation, hybridation français/darija/tamazight/anglais, siglaison) produisent les mots nouveaux du parler jeune algérien diffusés sur TikTok et Instagram, et comment les décrire dans un glossaire numérique consultable ?",
+    "sousDomaine": "lexicologie",
+    "resume": "Des mots comme « chouffing » ou « Ramadanation » circulent chez les adolescents algériens à travers les vidéos courtes. L'étudiant relève ces créations dans des vidéos et commentaires TikTok et Instagram, vérifie leur usage par un questionnaire auprès de lycéens et d'étudiants de Bordj Bou Arréridj, puis décrit chaque mot : forme, procédé de formation, langue(s) d'origine, sens, exemple attesté. Le livrable est un petit glossaire en ligne (site statique) où chaque entrée suit une microstructure lexicographique. Le mémoire apporte une description raisonnée d'un lexique très mouvant et un outil réutilisable par les enseignants et les chercheurs.",
+    "methode": "Lexicologie descriptive (procédés de formation, néologie) ; relevé de corpus ; questionnaire de reconnaissance et d'usage ; rédaction lexicographique (microstructure).",
+    "corpus": "80 à 150 créations lexicales relevées dans des vidéos et commentaires publics TikTok/Instagram d'influenceurs algériens (2025-2026), et questionnaire auprès d'environ 100 jeunes de Bordj Bou Arréridj.",
+    "faisabilite": "Le relevé se fait en ligne ; le questionnaire se diffuse au lycée et à l'université ; le glossaire se construit avec un générateur de site gratuit sans compétence de programmation avancée.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "tamazight",
+      "anglais"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "livrable",
+        "detail": "Un glossaire en ligne du parler jeune, avec définition, procédé de formation et exemple pour chaque mot, est remis avec le mémoire."
+      },
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les mots sont relevés dans TikTok et Instagram, où ils naissent et circulent."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "La Dynamique sociolinguistique du parler jeune à l'ère du numérique (Cas des Adolescents de la ville de Bouira)",
+      "auteur": "Almas, Zahra ; Ouhocine, Tassadit",
+      "institution": "Université Akli Mohand Oulhadj de Bouira",
+      "pays": "Algérie",
+      "annee": 2025,
+      "type": "memoire-master",
+      "url": "http://dspace.univ-bouira.dz:8080/jspui/handle/123456789/18638",
+      "verifie": "2026-11-30",
+      "preuve": "Notice DSpace (mode=full) ouverte : dc.title=La Dynamique sociolinguistique du parler jeune à l'ère du numérique.(Cas des Adolescents de la ville de Bouira) ; dc.contributor.author=ALMAS, ZAHRA ; OUHOCINE, TASSADIT ; dc.publisher=جامعة آكلي محند اولحاج بالبويرة ; dc.date.issued=2025-06 ; dc.type=Thesis ; collection=Mémoires Master ; résumé citant « chouffing » sur TikTok ou Instagram."
+    },
+    "angleOuvert": "Le mémoire de Bouira étudie le parler jeune sous l'angle sociolinguistique (usages et attitudes des adolescents de Bouira). Restent ouverts la description lexicologique systématique des mots eux-mêmes (procédés de formation, sens, langues d'origine), un autre terrain (Bordj Bou Arréridj) et la production d'un glossaire numérique.",
+    "startup": null,
+    "motsCles": [
+      "parler jeune",
+      "néologie",
+      "TikTok",
+      "glossaire en ligne",
+      "lexicographie"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "pseudonymes-joueurs-en-ligne-free-fire-pubg-onomastique",
+    "titre": "Les pseudonymes des joueurs algériens de jeux en ligne (Free Fire, PUBG Mobile, eFootball) : étude onomastique et identitaire",
+    "question": "Comment les jeunes joueurs algériens construisent-ils leurs pseudonymes dans les jeux mobiles en ligne, et quelles langues, quels procédés et quelles références identitaires y mobilisent-ils ?",
+    "sousDomaine": "lexicologie",
+    "resume": "Le pseudonyme est un nom propre choisi, qui dit beaucoup de l'identité qu'on veut montrer. L'étudiant recueille les pseudonymes de joueurs algériens dans des jeux mobiles très pratiqués (classements publics, clans, captures fournies par les joueurs), les classe selon leur langue (français, anglais, darija, tamazight, mélanges), leur graphie (chiffres, symboles, alphabets décoratifs) et leur procédé de formation, puis interroge une partie des joueurs sur leurs motivations. Le mémoire décrit un système de dénomination propre aux jeux en ligne et le compare aux pseudonymes Facebook déjà étudiés.",
+    "methode": "Onomastique (anthroponymie numérique) : classement formel et sémantique des pseudonymes ; questionnaire et entretiens courts auprès des joueurs.",
+    "corpus": "200 à 300 pseudonymes de joueurs algériens recueillis dans des clans et classements publics de jeux mobiles, et 20 à 30 joueurs interrogés à Bordj Bou Arréridj (cité universitaire, cybercafés, groupes en ligne).",
+    "faisabilite": "Les pseudonymes sont visibles dans les jeux et les groupes de joueurs ; le questionnaire se diffuse en ligne ; un semestre suffit pour le classement et l'analyse.",
+    "langues": [
+      "francais",
+      "anglais",
+      "arabe-algerien",
+      "tamazight"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les pseudonymes sont pris dans des applications de jeu mobile en ligne."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Etude anthroponymique des pseudonymes sur Facebook : cas des étudiants de la faculté des lettres langues de Bouira",
+      "auteur": "Yahiaoui, Lydia ; Amiri, Naouel",
+      "institution": "Université Akli Mohand Oulhadj de Bouira",
+      "pays": "Algérie",
+      "annee": 2020,
+      "type": "memoire-master",
+      "url": "http://dspace.univ-bouira.dz:8080/jspui/handle/123456789/11619",
+      "verifie": "2026-11-30",
+      "preuve": "Notice DSpace (mode=full) ouverte : dc.title=Etude anthroponymique des pseudonymes sur Facebook cas des étudiants de la faculté des lettres langues de Bouira ; dc.contributor.author=YAHIAOUI, Lydia ; AMIRI, Naouel ; dc.publisher=univ-bouira ; dc.date.issued=2020-06 ; dc.type=Thesis ; collection=Mémoires Master."
+    },
+    "angleOuvert": "Le mémoire de Bouira porte sur les pseudonymes Facebook d'étudiants de lettres. Restent ouverts les univers des jeux mobiles en ligne, où les pseudonymes obéissent à d'autres contraintes (graphies décoratives, clans, anglais dominant), une population plus jeune et une comparaison entre plateformes.",
+    "startup": null,
+    "motsCles": [
+      "onomastique",
+      "pseudonymes",
+      "jeux en ligne",
+      "identité numérique",
+      "anthroponymie"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "rap-algerien-genere-par-ia-alternance-codique",
+    "titre": "L'IA sait-elle « rapper algérien » ? Alternance codique dans des textes de rap générés par intelligence artificielle et dans des textes authentiques",
+    "question": "Les textes de rap « algérien » produits par un modèle de langage reproduisent-ils les types, les fréquences et les fonctions de l'alternance codique français/darija observés dans les textes de rappeurs algériens ?",
+    "sousDomaine": "linguistique-de-corpus-tal",
+    "resume": "L'étudiant réunit deux petits corpus comparables : des paroles de rappeurs algériens publiées en ligne, et des textes que des modèles de langage (ChatGPT, Gemini…) produisent quand on leur demande un rap « à l'algérienne » sur les mêmes thèmes. Il annote dans les deux corpus chaque passage d'une langue à l'autre (intraphrastique, interphrastique, extraphrastique), la langue de base et la fonction de l'alternance, puis compare fréquences et fonctions. Le mémoire montre ce que l'IA a appris ou caricaturé du parler algérien, question utile au moment où ces outils écrivent de plus en plus de textes à notre place.",
+    "methode": "Linguistique de corpus comparative ; typologie de l'alternance codique (Poplack, Gumperz) ; annotation manuelle et comptages ; protocole de génération contrôlé (consignes identiques, plusieurs modèles).",
+    "corpus": "Paroles de 20 à 30 chansons de rappeurs algériens (sites de paroles, descriptions de vidéos) et 20 à 30 textes générés par deux modèles de langage avec les mêmes consignes thématiques.",
+    "faisabilite": "Les deux corpus s'obtiennent en ligne en quelques jours ; l'annotation d'environ 60 textes courts et l'analyse comparative tiennent dans un semestre.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "anglais"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les textes produits par des modèles de langage sont l'un des deux corpus étudiés."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Alternance codique dans la chanson du rap cas de Raja Meziane",
+      "auteur": "Djellout, Ghania ; Dikeche, Souhir",
+      "institution": "Université Akli Mohand Oulhadj de Bouira",
+      "pays": "Algérie",
+      "annee": 2022,
+      "type": "memoire-master",
+      "url": "http://dspace.univ-bouira.dz:8080/jspui/handle/123456789/13381",
+      "verifie": "2026-11-30",
+      "preuve": "Notice DSpace (mode=full) ouverte : dc.title=Alternance codique dans la chanson du rap cas de Raja Meziane ; dc.contributor.author=DJELLOUT, Ghania ; DIKECHE, Souhir ; dc.publisher=جامعة البويرة ; dc.date.issued=2022-06 ; dc.type=Thesis ; collection=Mémoires Master."
+    },
+    "angleOuvert": "Le mémoire de Bouira décrit l'alternance codique chez une seule rappeuse, sans comparaison. Restent ouverts un corpus de plusieurs artistes et, surtout, la confrontation avec des textes générés par l'IA, qui permet de mesurer comment les modèles de langage représentent le plurilinguisme algérien.",
+    "startup": null,
+    "motsCles": [
+      "alternance codique",
+      "rap algérien",
+      "texte généré par IA",
+      "corpus comparable",
+      "darija"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "erreurs-transcription-whisper-parole-trilingue-bouira-bba",
+    "titre": "Les erreurs de la transcription automatique face à la parole plurilingue algérienne : analyse phonétique des sorties de Whisper sur un corpus kabyle–darija–français",
+    "question": "Quels traits phonétiques et phonologiques de la parole plurilingue algérienne (emphatiques, spirantisation kabyle, voyelles du français prononcées à l'algérienne, frontières d'alternance) expliquent les erreurs d'un système de reconnaissance automatique de la parole ?",
+    "sousDomaine": "phonetique",
+    "resume": "Les systèmes de reconnaissance vocale comme Whisper transcrivent mal la parole qui mélange kabyle, darija et français. L'étudiant enregistre de courtes conversations spontanées d'étudiants de Bordj Bou Arréridj (région de contact arabe/kabyle), les fait transcrire par Whisper et par un autre outil gratuit, puis compare ces sorties à sa propre transcription. Il classe les erreurs (substitution, omission, mauvaise langue reconnue) et les relie à des faits phonétiques précis, en s'aidant de Praat pour observer les segments en cause. Le mémoire apporte une explication linguistique, et non seulement technique, des échecs de l'IA vocale sur nos langues.",
+    "methode": "Phonétique articulatoire et acoustique (Praat) ; transcription orthographique et phonétique de référence ; typologie des erreurs de reconnaissance et calcul du taux d'erreur de mots (WER).",
+    "corpus": "1 à 2 heures de conversations spontanées enregistrées avec accord auprès de 10 à 15 étudiants de l'université de Bordj Bou Arréridj, kabylophones et arabophones.",
+    "faisabilite": "L'enregistrement se fait au téléphone ; Whisper est gratuit et utilisable en ligne ; la transcription de référence d'une heure de parole et l'analyse des erreurs tiennent dans un semestre.",
+    "langues": [
+      "francais",
+      "tamazight",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les transcriptions produites par Whisper et un second système de reconnaissance vocale sont l'objet de l'analyse."
+      },
+      {
+        "type": "application",
+        "role": "outil",
+        "detail": "Le logiciel Praat sert à observer acoustiquement les segments mal reconnus."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Code-Switching Tamazight- Arabe- Français en Reconnaissance Vocale",
+      "auteur": "Titouh, Hillal",
+      "institution": "Université Akli Mohand Oulhadj de Bouira",
+      "pays": "Algérie",
+      "annee": 2025,
+      "type": "memoire-master",
+      "url": "http://dspace.univ-bouira.dz:8080/jspui/handle/123456789/19069",
+      "verifie": "2026-11-30",
+      "preuve": "Notice DSpace (mode=full) ouverte : dc.title=Code-Switching Tamazight- Arabe- Français en Reconnaissance Vocale ; dc.contributor.author=TiTOUH, Hillal ; dc.publisher=AKLI MOHAND OULHADJ UNIVERSITY - BOUIRA ; dc.date.issued=2025 ; dc.type=Thesis ; collection=Mémoires Master ; dc.subject=Reconnaissance automatique de la parole, Tamazight, Code-switching, Whisper, Fine-tuning."
+    },
+    "angleOuvert": "Le mémoire de Bouira est un travail d'ingénierie : il adapte (fine-tuning) Whisper à la parole trilingue. Reste ouverte l'analyse linguistique des erreurs : quels sons, quelles frontières de langue et quels traits phonologiques font échouer la machine, sur un autre terrain (Bordj Bou Arréridj).",
+    "startup": null,
+    "motsCles": [
+      "reconnaissance automatique de la parole",
+      "Whisper",
+      "phonétique",
+      "alternance codique",
+      "kabyle"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "interruptions-chevauchements-podcasts-algeriens-youtube",
+    "titre": "Chevauchements et interruptions dans les podcasts algériens diffusés sur YouTube : analyse conversationnelle d'échanges en français et en darija",
+    "question": "Comment les participants des podcasts algériens gèrent-ils les tours de parole, et que révèlent leurs chevauchements et interruptions sur la relation entre animateurs et invités et sur le passage d'une langue à l'autre ?",
+    "sousDomaine": "pragmatique",
+    "resume": "Les podcasts vidéo algériens, souvent bilingues, sont devenus un lieu majeur de la parole publique des jeunes. L'étudiant choisit trois ou quatre émissions récentes, en transcrit des extraits (avec l'aide d'une transcription automatique ensuite corrigée), puis repère chaque chevauchement et chaque interruption : qui coupe la parole, à quel moment, pour quoi faire (coopérer, contester, plaisanter), et si l'interruption coïncide avec un changement de langue. Le mémoire décrit les règles d'interaction propres à ce nouveau genre médiatique et les compare à celles du débat télévisé.",
+    "methode": "Analyse conversationnelle et analyse des interactions verbales (Kerbrat-Orecchioni) : transcription selon des conventions, typologie des chevauchements et interruptions, fonctions interactionnelles ; repérage des alternances codiques aux points de prise de parole.",
+    "corpus": "Environ 2 heures d'extraits de 3 ou 4 podcasts algériens publiés sur YouTube (2024-2026), transcrits.",
+    "faisabilite": "Les vidéos sont publiques ; un outil de transcription automatique fait gagner du temps, la correction et l'annotation de 2 heures se font en 6 à 8 semaines.",
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "outil",
+        "detail": "Une transcription automatique (Whisper ou sous-titres YouTube) fournit un premier jet corrigé ensuite à la main."
+      },
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les émissions étudiées sont des podcasts diffusés sur YouTube."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Analyse des chevauchements et interruptions dans le discours médiatique : cas de l'émission télévisée « touche pas à mon poste »",
+      "auteur": "Boukrif, Lylia",
+      "institution": "Université Akli Mohand Oulhadj de Bouira",
+      "pays": "Algérie",
+      "annee": 2022,
+      "type": "memoire-master",
+      "url": "http://dspace.univ-bouira.dz:8080/jspui/handle/123456789/13384",
+      "verifie": "2026-11-30",
+      "preuve": "Notice DSpace (mode=full) ouverte : dc.title=Analyse des chevauchements et interruptions dans le discours médiatique : cas de l'émission télévisée « touche pas à mon poste » ; dc.contributor.author=Boukrif, Lylia ; dc.publisher=جامعة البويرة ; dc.date.issued=2022-06 ; dc.type=Thesis ; collection=Mémoires Master."
+    },
+    "angleOuvert": "Le mémoire de Bouira étudie une émission de télévision française. Restent ouverts un corpus algérien, le genre nouveau du podcast diffusé sur YouTube, le rôle de l'alternance français/darija dans la prise de parole, et l'usage d'une transcription automatique comme outil.",
+    "startup": null,
+    "motsCles": [
+      "analyse conversationnelle",
+      "interruptions",
+      "podcasts",
+      "YouTube",
+      "tours de parole"
+    ]
+  }
+]
