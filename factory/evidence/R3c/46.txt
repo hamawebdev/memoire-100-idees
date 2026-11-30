@@ -1,0 +1,11 @@
+# R3c / n° 46 — checked 2026-11-30 by liens-a (commit 5b15925)
+Site cites: titre=« Étude sémio-linguistique des mèmes Internet en temps de la pandémie du Covid-19 sur la plateforme Reddit » | auteur=Madjeda Semane et Mailys Bencherif | institution=Université Mohamed El Bachir El Ibrahimi de Bordj Bou Arréridj, département de langue française | annee=2025 | type=memoire-master
+source.url: https://dspace.univ-bba.dz/items/501c53ad-3636-499b-8c8f-b2cbea7def36
+Plain fetch (curl, browser UA): 200 445970B
+Page metadata as served:
+  <title>: Étude sémio-linguistique des mèmes Internet en temps de la pandémie du Covid-19 sur la plateforme Reddit
+  citation_title: Étude sémio-linguistique des mèmes Internet en temps de la pandémie du Covid-19 sur la plateforme Reddit
+  citation_author: Madjeda Semane  Mailys Bencherif
+  citation_publication_date: 2025
+  citation_dissertation_institution: جامعة محمد البشير الابراهمي برج يوعريريج
+Site HTML check: <a href> == source.url, target="_blank" rel="noopener" (all 35 checked on instance liens-a).

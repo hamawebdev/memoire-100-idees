@@ -1,0 +1,48 @@
+# R3c / n° 40 — checked 2026-11-30 by liens-a (commit 5b15925)
+Site cites: titre=« Le proverbe algérien d’expression arabe de la région des Aurès : approche sémantico-pragmatique » | auteur=Imene Bendris | institution=Université Mohamed Lamine Debaghine Sétif 2 | annee=2025 | type=these
+source.url: https://dspace.univ-setif2.dz/items/2c6ab123-222b-49ec-be61-19113ec736a0
+Plain fetch (curl, browser UA): 200 1113B (DSpace 7 JS shell)
+Page metadata as served:
+  <title>: DSpace
+Repository REST API (DSpace 7):
+  uuid: 2c6ab123-222b-49ec-be61-19113ec736a0  handle: 123456789/2911
+  dc.title: Le proverbe algérien d’expression arabe de la région des Aurès : approche sémantico-pragmatique
+  dc.contributor.author: Bendris Imen
+  dc.date.issued: 2025
+  dc.publisher: Université Mohamed Lamine debaghine Setif2
+  dc.type: Thesis
+  dc.identifier.uri: https://dspace.univ-setif2.dz/handle/123456789/2911
+Headless Chrome render (shot.mjs --text), first lines:
+  We collect and process your personal information for the following purposes: Functional, Statistical
+  That's okDeclineCustomize
+  Skip to main content
+  Communities & Collections
+  All of DSpace
+  Statistics
+  Log In 
+  Home
+Site walk (Chrome): idea page /idees/40/ link: new tab opened, title « Le proverbe algérien d’expression arabe de la région des Aurès : approche sémantico-pragmatique »
+Site HTML check: <a href> == source.url, target="_blank" rel="noopener" (all 35 checked on instance liens-a).
+PDF cover (pdftotext -f 1 -l 1 of the record's bitstream):
+  République Algérienne Démocratique et Populaire
+  Université Mohamed Lamine Debaghine Sétif 2
+  Faculté des lettres et des langues
+  Département de langue et littérature françaises
+  Thèse
+  DOCTORAT
+  Filière : Langue française
+  Spécialité : Linguistique
+  Présentée par : Bendris Imene
+  Titre
+  Le proverbe algérien d’expression arabe de la
+  région des Aurès : approche sémantico-
+  pragmatique
+  Directeur de recherche : Pr Bouzidi Boubaker
+  Université de : Mohamed Lamine Debaghine Sétif 2
+  Membres du jury
+  Nom et Prénom         Grade               Etablissement
+  Président         Abadlia Nassima            Pr            Université Sétif 2
+  Encadrant         Bouzidi Boubaker           Pr            Université Sétif 2
+  Examinateur         Moumni Yaakoub         MCA           Centre universitaire Mila
+  Examinateur           Mabrak Sami          MCA         Ecole Normale Supérieur Sétif
+  Examinateur          Aichour Feiza         MCA               Université Sétif 2

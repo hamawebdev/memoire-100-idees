@@ -1,0 +1,11 @@
+# R3c / n° 38 — checked 2026-11-30 by liens-a (commit 5b15925)
+Site cites: titre=« L'implicite dans les pratiques langagières des locuteurs algériens dans la série télévisée « Nass Mlah City » » | auteur=Aicha Lilia Chennouf | institution=Université de Batna 2 | annee=2017 | type=these
+source.url: https://dspace.univ-batna2.dz/items/92579685-e3f0-45d7-88ca-a550aef06513
+Plain fetch (curl, browser UA): 200 450160B
+Page metadata as served:
+  <title>: L'implicite dans les pratiques langagières des locuteurs algériens dans la série télévisée "Nass Mlah City". Doctorat thesis(2017), Université de Batna 2.
+  citation_title: L'implicite dans les pratiques langagières des locuteurs algériens dans la série télévisée "Nass Mlah City". Doctorat thesis(2017), Université de Batna 2.
+  citation_author: CHENNOUF Aicha Lilia
+  citation_publication_date: 6/6/2017
+  citation_publisher: University of Batna 2
+Site HTML check: <a href> == source.url, target="_blank" rel="noopener" (all 35 checked on instance liens-a).

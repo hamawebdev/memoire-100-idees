@@ -1,0 +1,14 @@
+# R3c / n° 31 — checked 2026-11-30 by liens-a (commit 5b15925)
+Site cites: titre=« L’expression de la subjectivité dans le discours scientifique. Cas des mémoires de magister français » | auteur=Lemya Aouadi | institution=Université Mohamed Khider de Biskra | annee=2015 | type=memoire-autre
+source.url: https://archives.univ-biskra.dz/handle/123456789/24895
+Plain fetch (curl, browser UA): 200 10979B
+Page metadata as served:
+  <title>: DSpace- Biskra University: L’EXPRESSION DE LA SUBJECTIVITE DANS LE DISCOURS SCIENTIFIQUE Cas des mémoires de magister français
+  DC.creator: AOUADI, Lemya
+  DCTERMS.issued: 2015
+  DC.title: L’EXPRESSION DE LA SUBJECTIVITE DANS LE DISCOURS SCIENTIFIQUE Cas des mémoires de magister français
+  DC.type: Thesis
+  citation_title: L’EXPRESSION DE LA SUBJECTIVITE DANS LE DISCOURS SCIENTIFIQUE Cas des mémoires de magister français
+  citation_author: AOUADI, Lemya
+  citation_date: 2015
+Site HTML check: <a href> == source.url, target="_blank" rel="noopener" (all 35 checked on instance liens-a).

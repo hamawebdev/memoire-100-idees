@@ -1,0 +1,26 @@
+# R3c / n° 6 — checked 2026-11-30 by liens-a (commit 5b15925)
+Site cites: titre=« Le technolecte des ingénieurs tunisiens sur les réseaux sociaux numériques » | auteur=Mouna Cherni | institution=Université d'Orléans et Université de Carthage (cotutelle) | annee=2025 | type=these
+source.url: https://theses.hal.science/tel-05567124v1
+Plain fetch (curl, browser UA): 200 12590B but body = Anubis anti-bot page "Making sure you're not a bot!"
+Page metadata as served:
+  <title>: Making sure you're not a bot!
+Headless Chrome render (shot.mjs --text), first lines:
+  sciences
+  sciences
+  Oh non !
+  Accès refusé : code d'erreur 4d1dbaddfcc0f385.
+  Accueil
+  Protégé par Anubis de Techaro.
+  Design de la mascotte par CELPHASE.
+  Ce site Web utilise Anubis version devel.
+Site HTML check: <a href> == source.url, target="_blank" rel="noopener" (all 35 checked on instance liens-a).
+HAL API https://api.archives-ouvertes.fr/search/?q=halId_s:tel-05567124 :
+   title_s = ['Le technolecte des ingénieurs tunisiens sur les réseaux sociaux numériques', 'The technolect of tunisian engineers in social medias']
+   authFullName_s = ['Mouna Cherni']
+   structName_s = ['Laboratoire Ligérien de Linguistique', 'Bibliothèque nationale de France', "Université d'Orléans", 'Université de Tours', 'Centre National de la Recherche Scientifique']
+   docType_s = THESE
+   defenseDateY_i = 2025
+   producedDateY_i = 2025
+   uri_s = https://theses.hal.science/tel-05567124v1
+   authorityInstitution_s = Université d'Orléans ; Université de Carthage (Tunisie) ; director_s = Lotfi Abouda, Ammar Azouzi ; defenseDate 2025-12-18
+Headless Chrome (default UA): « Oh non ! Accès refusé » (Anubis). Chrome with an ordinary desktop UA (hal.mjs, 20 s wait): page rendered the record — see liens-a report.

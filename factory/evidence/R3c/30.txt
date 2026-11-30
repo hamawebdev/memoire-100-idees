@@ -1,0 +1,26 @@
+# R3c / n° 30 — checked 2026-11-30 by liens-a (commit 5b15925)
+Site cites: titre=« Victimes et bourreaux de l’IA : analyse de discours d’usagers de Reddit autour de la détection de l’IA (2022-2025) » | auteur=Tanguy Sourd | institution=Sorbonne Université | annee=2026 | type=memoire-master
+source.url: https://dumas.ccsd.cnrs.fr/dumas-05748724v1
+Plain fetch (curl, browser UA): 200 12590B but body = Anubis anti-bot page "Making sure you're not a bot!"
+Page metadata as served:
+  <title>: Making sure you're not a bot!
+Headless Chrome render (shot.mjs --text), first lines:
+  sciences
+  sciences
+  Oh non !
+  Accès refusé : code d'erreur 4d1dbaddfcc0f385.
+  Accueil
+  Protégé par Anubis de Techaro.
+  Design de la mascotte par CELPHASE.
+  Ce site Web utilise Anubis version devel.
+Site walk (Chrome): idea page /idees/30/ link: new tab opened at the same URL; headless UA got Anubis; with an ordinary Chrome UA the page showed « Victimes et bourreaux de l’IA … — Tanguy Sourd — Sorbonne Université (CELSA) — 2026 »
+Site HTML check: <a href> == source.url, target="_blank" rel="noopener" (all 35 checked on instance liens-a).
+HAL API https://api.archives-ouvertes.fr/search/?q=halId_s:dumas-05748724 :
+   title_s = ['Victimes et bourreaux de l’IA : analyse de discours d’usagers de Reddit autour de la détection de l’IA (2022-2025)']
+   authFullName_s = ['Tanguy Sourd']
+   structName_s = ["Sorbonne Université - Faculté des Lettres - École des hautes études en sciences de l'information et de la communication (CELSA)", 'Sorbonne Université']
+   docType_s = MEM
+   defenseDateY_i = 2026
+   producedDateY_i = 2026
+   uri_s = https://dumas.ccsd.cnrs.fr/dumas-05748724v1
+Headless Chrome (default UA): « Oh non ! Accès refusé » (Anubis). Chrome with an ordinary desktop UA (hal.mjs, 20 s wait): page rendered the record — see liens-a report.

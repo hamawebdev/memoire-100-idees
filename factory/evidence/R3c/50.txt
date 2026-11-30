@@ -1,0 +1,26 @@
+# R3c / n° 50 — checked 2026-11-30 by liens-a (commit 5b15925)
+Site cites: titre=« The Visual and Linguistic Representations of Football Tifos: The Case of Algerian Ultras » | auteur=Souha Namane et Kamar Moulai | institution=Université Mouloud Mammeri de Tizi-Ouzou | annee=2023 | type=memoire-master
+source.url: https://dspace.ummto.dz/items/051fd22d-d6e8-4e85-881e-ecbf77b045e6
+Plain fetch (curl, browser UA): 200 1119B (DSpace 7 JS shell)
+Page metadata as served:
+  <title>: DSpace
+Repository REST API (DSpace 7):
+  uuid: 051fd22d-d6e8-4e85-881e-ecbf77b045e6  handle: ummto/26319
+  dc.title: The Visual and Linguistic Representations of Football Tifos: The Case of Algerian Ultras
+  dc.contributor.author: Namane Souha
+  dc.contributor.author: Moulai Kamar
+  dc.date.issued: 2023
+  dc.publisher: Mouloud Mammeri University
+  dc.type: Thesis
+  dc.identifier.uri: https://dspace.ummto.dz/handle/ummto/26319
+Headless Chrome render (shot.mjs --text), first lines:
+  We collect and process your personal information for the following purposes: Functional, Statistical
+  That's okDeclineCustomize
+  Skip to main content
+  Communities & Collections
+  All of DSpace
+  Statistics
+  Log In 
+  Home
+Site walk (Chrome): idea page /idees/50/ link: new tab opened, title « The Visual and Linguistic Representations of Football Tifos: The Case of Algerian Ultras »
+Site HTML check: <a href> == source.url, target="_blank" rel="noopener" (all 35 checked on instance liens-a).

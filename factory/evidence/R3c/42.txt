@@ -1,0 +1,12 @@
+# R3c / n° 42 — checked 2026-11-30 by liens-a (commit 5b15925)
+Site cites: titre=« Analyse sémiotique des affiches publicitaires de la gamme Condor Electronics » | auteur=Mourad Benchikh et Elmahdi Belayali | institution=Université Mohamed Boudiaf de M'Sila, département des lettres et langue française | annee=2025 | type=memoire-master
+source.url: https://depot.univ-msila.dz/items/78aa2ea3-d33f-44b3-8499-cf59e7bc6a37
+Plain fetch (curl, browser UA): 200 481446B
+Page metadata as served:
+  <title>: Analyse sémiotique des affiches publicitaires de la gamme Condor Electronics
+  citation_title: Analyse sémiotique des affiches publicitaires de la gamme Condor Electronics
+  citation_author: Benchikh Mourad
+  citation_author: Belayali Elmahdi
+  citation_publication_date: 2025-06-24
+  citation_dissertation_institution: UNIVERSITÉ MOHAMED BOUDIAF - M’SILA
+Site HTML check: <a href> == source.url, target="_blank" rel="noopener" (all 35 checked on instance liens-a).

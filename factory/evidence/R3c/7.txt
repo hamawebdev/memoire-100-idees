@@ -1,0 +1,12 @@
+# R3c / n° 7 — checked 2026-11-30 by liens-a (commit 5b15925)
+Site cites: titre=« L’usage de l’anglais, comme langue médiatrice dans les pratiques langagières des enseignants/apprenants en classe de FLE au cycle moyen. Cas de 2AM Etablissement Abdallah Abdeslam, BBA » | auteur=Chemseddine Hamoudi, Rania Bouarif, Hanna Belmiloud | institution=Université Mohamed El Bachir El Ibrahimi de Bordj Bou Arréridj | annee=2023 | type=memoire-master
+source.url: https://dspace.univ-bba.dz/items/7dfb85ff-28b8-44a5-b67f-b5edbb95594b
+Plain fetch (curl, browser UA): 200 438409B
+Page metadata as served:
+  <title>: L’usage de l’anglais, comme langue médiatrice dans les pratiques langagières des enseignants/apprenants en classe de FLE au cycle moyen. Cas de 2AM Etablissement Abdallah Abdeslam, BBA
+  citation_title: L’usage de l’anglais, comme langue médiatrice dans les pratiques langagières des enseignants/apprenants en classe de FLE au cycle moyen. Cas de 2AM Etablissement Abdallah Abdeslam, BBA
+  citation_author: Hamoudi Chemseddine, Bouarif Rania.
+  citation_author: Belmiloud Hanna.
+  citation_publication_date: 2023
+  citation_dissertation_institution: جامعة محمد البشير الابراهيمي - برج بوعريريج -
+Site HTML check: <a href> == source.url, target="_blank" rel="noopener" (all 35 checked on instance liens-a).

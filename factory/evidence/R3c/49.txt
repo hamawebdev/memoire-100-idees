@@ -1,0 +1,11 @@
+# R3c / n° 49 — checked 2026-11-30 by liens-a (commit 5b15925)
+Site cites: titre=« Pour une analyse linguistique du rôle des smileys dans la communication écrite médiatisée par ordinateur : un retour sur la question des frontières entre oral et écrit » | auteur=Dounia Samai | institution=Université de Batna 2 | annee=2019 | type=these
+source.url: https://dspace.univ-batna2.dz/items/d4bb2a1b-fbde-42e5-bc84-7d65bd155577
+Plain fetch (curl, browser UA): 200 450734B
+Page metadata as served:
+  <title>: Pour une analyse linguistique du rôle des smileys dans la communication écrite médiatisée par ordinateur : Un retour sur la question des frontières entre oral et écrit. Doctorat thesis (2019), Université de Batna 2.
+  citation_title: Pour une analyse linguistique du rôle des smileys dans la communication écrite médiatisée par ordinateur : Un retour sur la question des frontières entre oral et écrit. Doctorat thesis (2019), Université de Batna 2.
+  citation_author: Dounia SAMAI
+  citation_publication_date: 12/18/2019
+  citation_publisher: University of Batna 2
+Site HTML check: <a href> == source.url, target="_blank" rel="noopener" (all 35 checked on instance liens-a).

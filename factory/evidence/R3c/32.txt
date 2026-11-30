@@ -1,0 +1,46 @@
+# R3c / n° 32 — checked 2026-11-30 by liens-a (commit 5b15925)
+Site cites: titre=« Les formes d’adresse dans les interactions verbales chez les non natifs au milieu universitaire algérien – Région de Sétif » | auteur=Karima Lahmar | institution=Université Ferhat Abbas Sétif (dépôt de l'Université Mohamed Lamine Debaghine Sétif 2) | annee=2009 | type=memoire-autre
+source.url: https://dspace.univ-setif2.dz/items/30c101db-3723-40d4-bb7b-5b0e69613b0a
+Plain fetch (curl, browser UA): 200 1113B (DSpace 7 JS shell)
+Page metadata as served:
+  <title>: DSpace
+Repository REST API (DSpace 7):
+  uuid: 30c101db-3723-40d4-bb7b-5b0e69613b0a  handle: setif2/118
+  dc.title: Les formes d’adresse dans les interactions verbales chez les non natifs au milieu universitaire algérien –Région de Sétif-
+  dc.contributor.author: Lahmer, Karima
+  dc.date.issued: 2009
+  dc.publisher: Université Mohamed Lamine Debaghine -Setif2
+  dc.type: Thesis
+  dc.identifier.uri: https://dspace.univ-setif2.dz/handle/setif2/118
+Headless Chrome render (shot.mjs --text), first lines:
+  We collect and process your personal information for the following purposes: Functional, Statistical
+  That's okDeclineCustomize
+  Skip to main content
+  Communities & Collections
+  All of DSpace
+  Statistics
+  Log In 
+  Home
+Site HTML check: <a href> == source.url, target="_blank" rel="noopener" (all 35 checked on instance liens-a).
+PDF cover (pdftotext -f 1 -l 1 of the record's bitstream):
+  MINISTERE DE L’ENSEIGNEMENT SUPERIEUR ET DE LA RECHERCHE
+  SCIENTIFIQUE
+  UNIVERSITE FERHAT ABBAS, SETIF (ALGERIE)
+  FACULTE DES LETTRES ET DES SCIENCES SOCIALES
+  DEPARTEMENT DES LANGUES ETRANGERES
+  ECOLE DOCTORALE DE FRANÇAIS
+  ANTENNE DE SETIF
+  Mémoire élaboré en vue de l’obtention du diplôme de
+  Magistère
+  Option : sciences du langage
+  Préparé par :
+  LAHMAR Karima
+  Thème
+  Les formes d'adresse dans les interactions verbales chez les non
+  natifs au milieu universitaire algérien
+  Région de Sétif
+  Les membres du jury
+  Pr. KHADRAOUI Saïd           M.C. Université de BATNA          Président
+  Dr. ABDELHAMID Samir         M.C. Université de BATNA         Rapporteur
+  Dr. DAKHIA Abdelouahab       M.C. Université de BISKRA         Examinateur
+  Dr. BENZEROUAL Tarek         M.C. Université de BATNA          Examinateur

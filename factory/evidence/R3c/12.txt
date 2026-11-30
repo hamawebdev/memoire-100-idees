@@ -1,0 +1,11 @@
+# R3c / n° 12 — checked 2026-11-30 by liens-a (commit 5b15925)
+Site cites: titre=« La langue kabyle face à la langue française : sécurité / insécurité linguistique, représentation et maintien de la langue kabyle » | auteur=Thiziri Ait Mohand Said | institution=Université El Hadj Lakhdar de Batna (dépôt de l'Université de Batna 2) | annee=2012 | type=memoire-autre
+source.url: https://dspace.univ-batna2.dz/items/4a4e71f4-ee59-4d05-9571-2814d63824e7
+Plain fetch (curl, browser UA): 200 454101B
+Page metadata as served:
+  <title>: LA LANGUE KABYLE FACE A LA LANGUE FRANÇAISE : SECURITE /INSECURITE LINGUISTIQUE, REPRESENTATION ET MAINTIEN DE LA LANGUE KABYLE. Magister thesis (2012), Université de Batna 2.
+  citation_title: LA LANGUE KABYLE FACE A LA LANGUE FRANÇAISE : SECURITE /INSECURITE LINGUISTIQUE, REPRESENTATION ET MAINTIEN DE LA LANGUE KABYLE. Magister thesis (2012), Université de Batna 2.
+  citation_author: AIT MOHAND SAID THIZIRI
+  citation_publication_date: 3/13/2017
+  citation_publisher: University of Batna 2
+Site HTML check: <a href> == source.url, target="_blank" rel="noopener" (all 35 checked on instance liens-a).

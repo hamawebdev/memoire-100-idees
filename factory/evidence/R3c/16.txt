@@ -1,0 +1,26 @@
+# R3c / n° 16 — checked 2026-11-30 by liens-a (commit 5b15925)
+Site cites: titre=« Les pratiques langagières des jeunes utilisateurs à l'ère de l'intelligence artificielle » | auteur=Ould Amer, Sabrina ; Touhami, Khadidja | institution=Université Ibn Khaldoun de Tiaret | annee=2026 | type=memoire-master
+source.url: https://dspace.univ-tiaret.dz/handle/123456789/18484
+Plain fetch (curl, browser UA): 200 751B (DSpace 7 JS shell)
+Page metadata as served:
+  <title>: DSpace
+Repository REST API (DSpace 7):
+  uuid: 5b3c51c6-a280-4321-b30f-80f7c140f4f2  handle: 123456789/18484
+  dc.title: Les pratiques langagières des jeunes utilisateurs à l’ère de l’intelligence artificielle
+  dc.contributor.author: Ould amer Sabrina
+  dc.contributor.author: Touhami Khadidja
+  dc.date.issued: 2026-06
+  dc.publisher: Université Ibn Khaldoun –Tiaret
+  dc.type: Thesis
+  dc.identifier.uri: https://dspace.univ-tiaret.dz/handle/123456789/18484
+Headless Chrome render (shot.mjs --text), first lines:
+  We collect and process your personal information for the following purposes: Functional, Statistical
+  That's okDeclineCustomize
+  Skip to main content
+  Communities & Collections
+  All of DSpace
+  Statistics
+  Log In 
+  Home
+Site walk (Chrome): idea page /idees/16/ link: new tab opened, redirected to /items/5b3c51c6-…, title « Les pratiques langagières des jeunes utilisateurs à l’ère de l’intelligence artificielle »
+Site HTML check: <a href> == source.url, target="_blank" rel="noopener" (all 35 checked on instance liens-a).

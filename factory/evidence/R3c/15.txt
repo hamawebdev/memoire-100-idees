@@ -1,0 +1,25 @@
+# R3c / n° 15 — checked 2026-11-30 by liens-a (commit 5b15925)
+Site cites: titre=« Regards et discours puristes au sein d'un groupe fermé de ludolinguistes en ligne : une approche exploratoire » | auteur=Éloïse Warette | institution=Université Grenoble Alpes | annee=2021 | type=memoire-master
+source.url: https://dumas.ccsd.cnrs.fr/dumas-03516634v1
+Plain fetch (curl, browser UA): 200 12590B but body = Anubis anti-bot page "Making sure you're not a bot!"
+Page metadata as served:
+  <title>: Making sure you're not a bot!
+Headless Chrome render (shot.mjs --text), first lines:
+  sciences
+  sciences
+  Oh non !
+  Accès refusé : code d'erreur 4d1dbaddfcc0f385.
+  Accueil
+  Protégé par Anubis de Techaro.
+  Design de la mascotte par CELPHASE.
+  Ce site Web utilise Anubis version devel.
+Site HTML check: <a href> == source.url, target="_blank" rel="noopener" (all 35 checked on instance liens-a).
+HAL API https://api.archives-ouvertes.fr/search/?q=halId_s:dumas-03516634 :
+   title_s = ["Regards et discours puristes au sein d'un groupe fermé de ludolinguistes en ligne : une approche exploratoire"]
+   authFullName_s = ['Éloïse Warette']
+   structName_s = ['Université Grenoble Alpes - UFR Langage, lettres et arts du spectacle, information et communication - Dpt Sciences du langage et français langue étrangère', 'Université Grenoble Alpes']
+   docType_s = MEM
+   defenseDateY_i = 2021
+   producedDateY_i = 2021
+   uri_s = https://dumas.ccsd.cnrs.fr/dumas-03516634v1
+Headless Chrome (default UA): « Oh non ! Accès refusé » (Anubis). Chrome with an ordinary desktop UA (hal.mjs, 20 s wait): page rendered the record — see liens-a report.

@@ -1,0 +1,18 @@
+# R3c / n° 28 — checked 2026-11-30 by liens-a (commit 5b15925)
+Site cites: titre=« Analyse du discours verbal violent dans les groupes facebook algériens : cas de la page « féministes algériennes » » | auteur=Kebbar, Fazia ; Ziar, Maissa | institution=Université Akli Mohand Oulhadj de Bouira | annee=2023 | type=memoire-master
+source.url: http://dspace.univ-bouira.dz:8080/jspui/handle/123456789/16814
+Plain fetch (curl, browser UA): 200 17013B
+Page metadata as served:
+  <title>: Bouira University Digital Space: Analyse du discours verbal violent dans les groupes facebook algériens : cas de la page « féministes algériennes »
+  DC.creator: Kebbar, Fazia
+  DC.creator: Ziar, Maissa
+  DCTERMS.issued: 2023-07-31
+  DC.publisher: Université de Bouira
+  DC.title: Analyse du discours verbal violent dans les groupes facebook algériens : cas de la page « féministes algériennes »
+  DC.type: Thesis
+  citation_dissertation_institution: Université de Bouira
+  citation_title: Analyse du discours verbal violent dans les groupes facebook algériens : cas de la page « féministes algériennes »
+  citation_author: Kebbar, Fazia
+  citation_author: Ziar, Maissa
+  citation_date: 2023-07-31
+Site HTML check: <a href> == source.url, target="_blank" rel="noopener" (all 35 checked on instance liens-a).

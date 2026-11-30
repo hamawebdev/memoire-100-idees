@@ -1,0 +1,36 @@
+# R3c / n° 43 — checked 2026-11-30 by liens-a (commit 5b15925)
+Site cites: titre=« Apport de la sémio-pragmatique dans les affiches publicitaires. Cas des opérateurs de téléphonie mobile en Algérie : Mobilis, Djezzy, Nedjma » | auteur=Sarra Bourenane | institution=Université Mohamed Khider de Biskra | annee=2017 | type=memoire-autre
+source.url: https://archives.univ-biskra.dz/handle/123456789/24870
+Plain fetch (curl, browser UA): 200 11166B
+Page metadata as served:
+  <title>: DSpace- Biskra University: APPROCHE SÉMIO-PRAGMATIQUE DES AFFICHES PUBLICITAIRES CAS DES OPÉRATEURS DE TÉLÉPHONIE MOBILE EN ALGÉRIE MOBILIS, DJEZZY, NEDJMA
+  DC.creator: BOURENANE, SARRA
+  DCTERMS.issued: 2017
+  DC.title: APPROCHE SÉMIO-PRAGMATIQUE DES AFFICHES PUBLICITAIRES CAS DES OPÉRATEURS DE TÉLÉPHONIE MOBILE EN ALGÉRIE MOBILIS, DJEZZY, NEDJMA
+  DC.type: Thesis
+  citation_title: APPROCHE SÉMIO-PRAGMATIQUE DES AFFICHES PUBLICITAIRES CAS DES OPÉRATEURS DE TÉLÉPHONIE MOBILE EN ALGÉRIE MOBILIS, DJEZZY, NEDJMA
+  citation_author: BOURENANE, SARRA
+  citation_date: 2017
+Site walk (Chrome): idea page /idees/43/ link: new tab opened, title « DSpace- Biskra University: APPROCHE SÉMIO-PRAGMATIQUE DES AFFICHES PUBLICITAIRES CAS DES OPÉRATEURS DE TÉLÉPHONIE MOBILE EN ALGÉRIE MOBILIS, DJEZZY, NEDJMA »
+Site HTML check: <a href> == source.url, target="_blank" rel="noopener" (all 35 checked on instance liens-a).
+PDF cover (pdftotext -f 1 -l 1 of the record's bitstream):
+  RÉPUBLIQUE ALGÉRIENNE DÉMOCRATIQUE ET POPULAIRE
+  MINISTÈRE DE L'ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE SCIENTIFIQUE
+  UNIVERSITÉ MOHAMED KHIDER BISKRA
+  FACULTÉ DES LETTRES ET DES LANGUES
+  DÉPARTEMENT DES LETTRES ET DES LANGUES ÉTRANGÈRES
+  FILIÈRE DE FRANÇAIS
+  MÉMOIRE PRÉSENTÉ EN VUE DE L’OBTENTION D’UN DIPLÔME DE MAGISTÈRE
+  OPTION : SCIENCES DU LANGAGE
+  APPORT DE LA SÉMIO-PRAGMATIQUE DANS
+  LES AFFICHES PUBLICITAIRES
+  CAS DES OPÉRATEURS DE TÉLÉPHONIE MOBILE EN ALGÉRIE
+  MOBILIS, DJEZZY, NEDJMA
+  Sous la direction du :                                              Présenté par :
+  Pr. BENSALAH Bachir                                               BOURENANE Sarra
+  Membres du jury :
+  -    Président : Pr. Abdelouahab DAKHIA. Université de Biskra
+  -    Rapporteur : Pr. Bachir BENSALAH. Universté de Biskra
+  -    Examinateur : Pr. Samir ABDELHAMID. Université de Batna
+  -    Examinatrice : Dr. Chafika FEMMAM. Université de Biskra
+  ANNÉE UNIVERSITAIRE 2016 – 2017

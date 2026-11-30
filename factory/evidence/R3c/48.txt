@@ -1,0 +1,26 @@
+# R3c / n° 48 — checked 2026-11-30 by liens-a (commit 5b15925)
+Site cites: titre=« L'usage du bilinguisme chez les étudiants algériens dans les écrits numériques. Cas des mèmes internet » | auteur=Zeghlache, Lina | institution=Université Ibn Khaldoun de Tiaret | annee=2024 | type=these
+source.url: https://dspace.univ-tiaret.dz/handle/123456789/14615
+Plain fetch (curl, browser UA): 200 751B (DSpace 7 JS shell)
+Page metadata as served:
+  <title>: DSpace
+Repository REST API (DSpace 7):
+  uuid: 8a459760-2819-4877-88ba-8b74cb688d5e  handle: 123456789/14615
+  dc.title: L’usage du bilinguisme chez les étudiants Algériens dans les écrits numériques. Cas des mèmes internet.
+  dc.contributor.author: ZEGHLACHE, Lina
+  dc.date.issued: 2024-06-12
+  dc.publisher: كلية الآداب و اللغات
+  dc.type: Thesis
+  networks now play a central role in online communication, bringing together countless
+  internet users who have intelligently exploited communication tools to cr
+  dc.identifier.uri: http://dspace.univ-tiaret.dz:80/handle/123456789/14615
+Headless Chrome render (shot.mjs --text), first lines:
+  We collect and process your personal information for the following purposes: Functional, Statistical
+  That's okDeclineCustomize
+  Skip to main content
+  Communities & Collections
+  All of DSpace
+  Statistics
+  Log In 
+  Home
+Site HTML check: <a href> == source.url, target="_blank" rel="noopener" (all 35 checked on instance liens-a).

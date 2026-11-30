@@ -1,0 +1,11 @@
+# R3c / n° 17 — checked 2026-11-30 by liens-a (commit 5b15925)
+Site cites: titre=« La représentation du darija dans le discours linguistique marocain » | auteur=Anas Boukhari | institution=Université Sidi Mohamed Ben Abdellah, Faculté des Lettres et des Sciences Humaines Dhar El Mahraz, Fès | annee=2020 | type=these
+source.url: https://toubkal.imist.ma/handle/123456789/34252
+Plain fetch (curl, browser UA): 200 486099B -> redirects to https://toubkal.imist.ma/items/4a38c6c9-16ff-4889-bf91-68139eddcdbc
+Page metadata as served:
+  <title>: La représentation du darija dans le discours linguistique marocain
+  citation_title: La représentation du darija dans le discours linguistique marocain
+  citation_author: Boukhari Anas
+  citation_publication_date: 2020
+  citation_publisher: Faculté des Lettres et des Sciences Humaines, Dhar El Mehraz, Fès
+Site HTML check: <a href> == source.url, target="_blank" rel="noopener" (all 35 checked on instance liens-a).
