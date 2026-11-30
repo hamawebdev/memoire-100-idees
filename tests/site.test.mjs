@@ -142,6 +142,14 @@ async function essai(nom, base) {
     const sds = await page.locator('#liste > .carte:visible').evaluateAll((cs) => cs.map((c) => c.dataset.sd));
     verifier(sds.filter((x) => x === sd).length === attendu.sd(sd), t(`recherche du sous-domaine « ${libelle} » : ses idées doivent être trouvées`));
   }
+  // Mot de 4 lettres ou plus : trouvé aussi à l'intérieur d'un mot (« linguistique » dans « sociolinguistique »).
+  for (const [q, dedans] of [['linguistique', 'sociolinguistique'], ['discours', 'metadiscours'], ['logie', 'neologie']]) {
+    const att = idees.filter((i) => indexRecherche(i).includes(normaliser(q))).length;
+    const avecDedans = idees.filter((i) => indexRecherche(i).includes(dedans)).length;
+    await page.fill('#f-q', q);
+    verifier(await visibles() === att, t(`recherche « ${q} » : ${await visibles()} au lieu de ${att}`));
+    verifier(await visibles() >= avecDedans, t(`recherche « ${q} » : les idées contenant « ${dedans} » doivent être trouvées`));
+  }
   await page.fill('#f-q', 'zzzqqqxyz');
   verifier(await visibles() === 0 && await page.locator('#vide').isVisible(), t('recherche sans résultat : message absent'));
   await page.fill('#f-q', '');

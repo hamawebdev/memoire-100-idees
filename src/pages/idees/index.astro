@@ -88,10 +88,11 @@ const attrs = (i: (typeof idees)[number]) => ({
     function mots(s) {
       return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
     }
-    // Un mot court (IA, TAL, FLE, app…) doit être un mot entier (ou son pluriel en -s) ; un mot plus long, le début d'un mot.
+    // Un mot court (IA, TAL, FLE, app…) doit être un mot entier (ou son pluriel en -s) ; un mot plus long peut être n'importe où dans un mot
+    // (« linguistique » trouve « sociolinguistique »).
     function trouve(index, m) {
       return m.length <= MOT_COURT ? index.indexOf(' ' + m + ' ') !== -1 || index.indexOf(' ' + m + 's ') !== -1
-        : index.indexOf(' ' + m) !== -1;
+        : index.indexOf(m) !== -1;
     }
     function choisir(select, valeur) {
       for (var k = 0; k < select.options.length; k++) if (select.options[k].value === valeur) { select.value = valeur; return; }

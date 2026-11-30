@@ -60,7 +60,7 @@ export function mots(s) {
 /**
  * Index de recherche d'une idée : ses mots, séparés et entourés d'espaces (« ␣mot1␣mot2␣ »),
  * avec les libellés de technologie et de sous-domaine, et les sigles ↔ formes développées.
- * La page catalogue compare chaque mot cherché à cet index (mot entier si court, début de mot sinon).
+ * La page catalogue compare chaque mot cherché à cet index (mot entier si court, n'importe où dans un mot sinon).
  */
 export function indexRecherche(i) {
   const champs = [i.titre, i.question, i.resume, i.methode, i.corpus, ...(i.motsCles ?? []), i.source?.titre, i.source?.auteur,
@@ -81,5 +81,5 @@ export const MOT_COURT = 3;
 /** Même règle que le script du catalogue : vrai si chaque mot de la requête est trouvé dans l'index. */
 export function correspond(index, requete) {
   return mots(requete).every((m) =>
-    m.length <= MOT_COURT ? index.includes(` ${m} `) || index.includes(` ${m}s `) : index.includes(` ${m}`));
+    m.length <= MOT_COURT ? index.includes(` ${m} `) || index.includes(` ${m}s `) : index.includes(m));
 }
