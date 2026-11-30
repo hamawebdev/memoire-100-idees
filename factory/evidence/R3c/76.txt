@@ -1,40 +1,40 @@
-R3c evidence, idea 76 (ideas.json @5b15925), checked 2026-11-30 by verif-liens-b
-site source: titre='L’évaluation en FLE à l’école primaire publique en Algérie : formations, représentations et pratiques'
-  auteur='Mohamed Mehdi Aoudache' institution='Université Grenoble Alpes' annee=2014 type=memoire-master
-  url=https://dumas.ccsd.cnrs.fr/dumas-01078272v1
-plain fetch (curl -sL, browser UA): 76 200 text/html 12590 https://dumas.ccsd.cnrs.fr/dumas-01078272v1 (Anubis page "Making sure you're not a bot!")  [code size final-url]
---- what the page served (metadata extracted from HTML):
-<title>: Making sure you're not a bot!
---- HAL API: https://api.archives-ouvertes.fr/search/?q=halId_s:dumas-01078272
-  title_s: ['L’évaluation en FLE à l’école primaire publique en Algérie : formations, représentations et pratiques']
-  authFullName_s: ['Mohamed Mehdi Aoudache']
-  structName_s: ['Université Grenoble Alpes - UFR Langage, lettres et arts du spectacle, information et communication - Dpt Sciences du langage et français langue étrangère', 'Université Grenoble Alpes [2016-2019]', 'LInguistique et DIdactique des Langues Étrangères et Maternelles', 'Université Stendhal - Grenoble 3']
-  producedDateY_i: 2014
-  defenseDateY_i: 2014
-  docType_s: MEM
-  uri_s: https://dumas.ccsd.cnrs.fr/dumas-01078272v1
---- opened in headless Chrome with a normal desktop Chrome user agent (Anubis challenge passed), 15 s wait; first lines:
-  url: https://dumas.ccsd.cnrs.fr/dumas-01078272v1
-  title: L’évaluation en FLE à l’école primaire publique en Algérie : formations, représentations et pratiques - DUMAS - Dépôt Universitaire de Mémoires Après Soutenance
-  Recherche
-  Accéder directement au contenu
-  Pied de page
-  Documentation
-  FR
+R3c evidence, idea 76, ROUND 2 (ideas.json @b67c923), checked 2026-11-30 by verif-liens-b. Round-1 evidence for the old source (DUMAS dumas-01078272) is in commit 0b23b49.
+site source: titre='La rétroaction corrective à l'écrit dans l'enseignement/apprentissage du FLE : cas des apprenants de 3e année secondaire'
+  auteur='Djamel Abdenacer Ben Herira, Sami Adjil, Abdelhalim Benkhrefallah' institution='Université Mohamed El Bachir El Ibrahimi de Bordj Bou Arréridj' annee=2025 type=memoire-master
+  url=https://dspace.univ-bba.dz/items/cd1ad11a-5dd7-483a-a554-396c81e7bc70
+plain fetch (curl -sL, browser UA): 200, 446591 bytes, final URL unchanged; citation_title = same as dc.title below; citation_author = 'Ben herira Djamel Abdenacer  Adjil Sami  Benkhrefallah Abdelhalim'; citation_publication_date 2025
+--- DSpace 7 REST API: https://dspace.univ-bba.dz/server/api/pid/find?id=hdl:123456789/786 -> /server/api/core/items/cd1ad11a-5dd7-483a-a554-396c81e7bc70 (200)
+  dc.title: LARETROACTIONCORRECTIVEAL’ECRIT DANSL’ENSEIGNEMENT/APPRENTISSAGEDU FLE : CAS DES APPRENANTS DU 3ANNEE SECONDAIRE
+  dc.contributor.author: Ben herira Djamel Abdenacer Adjil Sami Benkhrefallah Abdelhalim
+  dc.date.issued: 2025
+  dc.publisher: جامعة محمد البشير الابراهمي برج يوعريريج
+  dc.type: Thesis
+  dc.identifier.uri: https://dspace.univ-bba.dz/handle/123456789/786
+  owningCollection: قسم الادب واللغات الاجنبية مذكرات الماستر (Master's theses, Department of Letters and Foreign Languages)
+--- rendered in headless Chrome (normal desktop UA), 15 s wait:
+  Skip to main content
+  Communautés et collections
+  Tout DSpace
+  Statistiques
   Se connecter
-  Portail HAL dumas
-  Recherche
-  Déposer
   Accueil
-  Derniers dépôts
-  Collections
-  Consulter
-  Ressources
-  Mémoires Année : 2014
-  L’évaluation en FLE à l’école primaire publique en Algérie : formations, représentations et pratiques
-  Mohamed Mehdi Aoudache (1, 2)
-  Afficher plus de détails
-  1 UGA UFR LLASIC SLFLE - Université Grenoble Alpes - UFR Langage, lettres et arts du spectacle, information et communication - Dpt Sciences du langage et français langue étrangère
-  2 LIDILEM - LInguistique et DIdactique des Langues Étrangères et Maternelles
+  Faculté des lettres et des langues
+  قسم الادب واللغات الاجنبية مذكرات الماستر
+  LARETROACTIONCORRECTIVEAL’ECRIT DANSL’ENSEIGNEMENT/APPRENTISSAGEDU FLE : CAS DES APPRENANTS DU 3ANNEE SECONDAIRE
+  LARETROACTIONCORRECTIVEAL’ECRIT DANSL’ENSEIGNEMENT/APPRENTISSAGEDU FLE : CAS DES APPRENANTS DU 3ANNEE SECONDAIRE
+  Fichiers
+  La rétroaction corrective à l'écrit dans l'enseignement-apprentissage du FLE ( cas des apprenants du 3AS) (2).pdf (4.43 MB)
+  Date
+  2025
+  Auteurs
+  Ben herira Djamel Abdenacer Adjil Sami Benkhrefallah Abdelhalim
+  Éditeur
+  جامعة محمد البشير الابراهمي برج يوعريريج
   Résumé
-  fr
+  Ce mémoire propose une étude approfondie de la rétroaction corrective à l’écrit dans le cadre de l’enseignement/apprentissage du français langue étrangère (FLE) au niveau du cycle secondaire. Il met l’accent sur les diff
+  Mots clés :
+  La rétroaction corrective, enseignement /apprentissage du FLE, Production écrite, la correction, la production écrite, Correction des erreurs.
+--- site walk (instance liensb2 @b67c923, Chrome): /idees/index.html -> click card -> http://127.0.0.1:40791/idees/76/index.html
+  a.lien-source count=1 href=https://dspace.univ-bba.dz/items/cd1ad11a-5dd7-483a-a554-396c81e7bc70 target=_blank rel=noopener text='Ouvrir le travail (nouvel onglet)'
+  click -> new tab https://dspace.univ-bba.dz/items/cd1ad11a-5dd7-483a-a554-396c81e7bc70 | tab title: LARETROACTIONCORRECTIVEAL’ECRIT DANSL’ENSEIGNEMENT/APPRENTISSAGEDU FLE : CAS DES APPRENANTS DU 3ANNEE SECONDAIRE | idea page still open: True
+  screenshots: factory/evidence/R3c/round2-b/76-idee.png, 76-idee-390.png (390 px: no horizontal overflow)
