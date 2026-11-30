@@ -1,16 +1,16 @@
 ---
-import { lien as lienRelatif } from '../lib/chemin.mjs';
+import { lien as lienRelatif, lienAbsolu } from '../lib/chemin.mjs';
 
 interface Props {
   titre: string;
   description?: string;
   actif?: 'accueil' | 'idees' | 'sous-domaines' | 'methode' | 'decisions' | null;
-  /** Page 404 : servie à n'importe quelle adresse, ses liens partent donc de la racine du serveur. */
+  /** Page 404 : servie à n'importe quelle adresse, ses liens partent donc de la racine de publication (BASE_URL). */
   liensAbsolus?: boolean;
 }
 const { titre, description = '100 idées de mémoire de Master 2 en sciences du langage, filière français.', actif = null, liensAbsolus = false } = Astro.props;
 const p = Astro.url.pathname;
-const lien = (chemin: string, cible: string) => (liensAbsolus ? '/' + cible : lienRelatif(chemin, cible));
+const lien = (chemin: string, cible: string) => (liensAbsolus ? lienAbsolu(cible) : lienRelatif(chemin, cible));
 const nav = [
   { cle: 'accueil', texte: 'Accueil', href: lien(p, '') },
   { cle: 'idees', texte: 'Les 100 idées', href: lien(p, 'idees/') },
