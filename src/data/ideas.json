@@ -185,53 +185,36 @@
  },
  {
   "num": 5,
-  "slug": "alternance-codique-publicite-numerique-operateurs-mobiles",
-  "titre": "L'alternance codique dans la publicité numérique des opérateurs de téléphonie mobile en Algérie : Djezzy, Mobilis et Ooredoo sur Facebook, Instagram et TikTok (2023-2025)",
-  "question": "Comment l'alternance entre français, arabe algérien, arabe standard, tamazight et anglais est-elle mise au service de la persuasion dans les publicités numériques des trois opérateurs algériens de téléphonie mobile, et varie-t-elle selon la plateforme ?",
+  "slug": "langues-graphies-petites-annonces-ouedkniss",
+  "titre": "Les langues du commerce en ligne algérien : français, darija et arabe standard dans les petites annonces d'Ouedkniss",
+  "question": "Comment les vendeurs algériens répartissent-ils le français, l'arabe standard et la darija dans les petites annonces d'Ouedkniss, et cette répartition varie-t-elle selon la catégorie de produit ?",
   "sousDomaine": "sociolinguistique",
-  "resume": "Les opérateurs de téléphonie mobile sont parmi les plus gros annonceurs d'Algérie et leur publicité a quitté l'affiche et la télévision pour les réseaux sociaux. L'étudiant constitue un corpus de publicités vidéo et visuelles publiées par Djezzy, Mobilis et Ooredoo sur trois plateformes, repère chaque passage d'une langue à l'autre, le classe (alternance intra- ou interphrastique, emprunt, slogan figé) et le met en relation avec la fonction persuasive du segment (accroche, argument, offre, appel à l'action) et avec le public visé. Le travail montre quelles langues portent l'affectif, l'humour, le technique et le prestige dans la communication commerciale algérienne d'aujourd'hui, et si l'anglais et le tamazight y gagnent du terrain.",
-  "methode": "Analyse sociolinguistique de l'alternance codique (typologie de Poplack, modèle de la langue matrice de Myers-Scotton) croisée avec une analyse fonctionnelle du discours publicitaire ; comptage des choix de langue par plateforme et par opérateur.",
-  "corpus": "Environ 120 publicités (vidéos courtes, visuels, stories) publiées entre 2023 et 2025 sur les pages officielles Facebook, Instagram et TikTok de Djezzy, Mobilis et Ooredoo Algérie, collectées par téléchargement et captures d'écran ; vidéos transcrites.",
-  "faisabilite": "Le corpus est public et se collecte en deux à trois semaines depuis Bordj Bou Arréridj ; la transcription automatique réduit le temps de saisie, et l'analyse tient dans un semestre.",
+  "resume": "Ouedkniss est le premier site algérien de petites annonces : voitures, téléphones, immobilier, vêtements. Ses annonces, rédigées par des particuliers, offrent un témoignage direct de l'écrit ordinaire en Algérie. L'étudiant constitue un corpus équilibré par catégorie et code la langue et la graphie de chaque titre et de chaque description, ainsi que les termes techniques empruntés. L'hypothèse est que le français domine dans les catégories techniques (automobile, informatique) et recule au profit de la darija et de l'arabe standard dans d'autres (vêtements, immobilier). Le mémoire décrit ainsi une répartition fonctionnelle des langues dans l'économie numérique ordinaire.",
+  "methode": "Analyse sociolinguistique quantitative d'un corpus écrit (codage des langues et graphies, tableaux croisés par catégorie) et analyse qualitative des emprunts et des mélanges.",
+  "corpus": "400 annonces publiques d'Ouedkniss localisées dans la wilaya de Bordj Bou Arréridj, réparties en quatre catégories (100 chacune), relevées par captures datées.",
+  "faisabilite": "Les annonces sont publiques et filtrables par wilaya ; le relevé prend deux semaines et le codage un mois.",
   "langues": [
    "francais",
    "arabe-algerien",
-   "arabe-standard",
-   "tamazight",
-   "anglais"
+   "arabe-standard"
   ],
   "technologie": [
    {
-    "type": "application",
+    "type": "site-web",
     "role": "objet",
-    "detail": "Les publicités étudiées sont celles diffusées dans les applications Facebook, Instagram et TikTok."
-   },
-   {
-    "type": "ia",
-    "role": "outil",
-    "detail": "Les spots vidéo sont transcrits automatiquement avec un modèle de reconnaissance vocale (Whisper), puis corrigés à la main."
+    "detail": "Les annonces publiées sur le site Ouedkniss constituent le corpus."
    }
   ],
-  "statut": "existant",
-  "source": {
-   "titre": "L'alternance codique dans la publicité de téléphonie mobile en Algérie. Cas de trois opérateurs : Djezzy, Nedjma, Mobilis",
-   "auteur": "Wissem Bounouala",
-   "institution": "Aix Marseille Université",
-   "pays": "France",
-   "annee": 2019,
-   "type": "memoire-master",
-   "url": "https://dumas.ccsd.cnrs.fr/dumas-04172958v1",
-   "verifie": "2026-11-30",
-   "preuve": "API HAL https://api.archives-ouvertes.fr/search/?q=halId_s:dumas-04172958 : title_s=« L'alternance codique dans la publicité de téléphonie mobile en Algérie. Cas de trois opérateurs : Djezzy, Nedjma, Mobilis » ; authFullName_s=Wissem Bounouala ; institution=Aix Marseille Université ; producedDateY_i=2019 ; docType_s=MEM (mémoire déposé sur DUMAS) ; director_s=Cyril Aslanov ; uri_s=https://dumas.ccsd.cnrs.fr/dumas-04172958v1. La page DUMAS elle-même renvoie un contrôle anti-robot depuis la machine de recherche (curl : « Making sure you're not a bot! » ; Chrome headless : « Access Denied ») ; l'enregistrement a donc été lu dans l'API officielle de HAL/DUMAS, dont uri_s est l'URL donnée."
-  },
-  "angleOuvert": "Le mémoire de 2019 décrit l'alternance codique dans la publicité des trois opérateurs de l'époque (Djezzy, Nedjma, Mobilis) ; il ne traite pas des formats propres aux réseaux sociaux (vidéo courte, story, publication sponsorisée), ni de Nedjma devenu Ooredoo, ni de la place de l'anglais et du tamazight depuis l'officialisation de ce dernier. Le nouveau mémoire compare les plateformes et suit ces deux langues.",
+  "statut": "nouveau",
+  "source": null,
+  "angleOuvert": null,
   "startup": null,
   "motsCles": [
-   "alternance codique",
-   "publicité numérique",
-   "réseaux sociaux",
-   "téléphonie mobile",
-   "contact de langues"
+   "écrit ordinaire",
+   "petites annonces",
+   "Ouedkniss",
+   "répartition fonctionnelle",
+   "emprunts"
   ]
  },
  {
@@ -1600,50 +1583,41 @@
  },
  {
   "num": 39,
-  "slug": "humour-algerien-instagram-compris-traduit-par-ia",
-  "titre": "L'IA comprend-elle l'humour algérien ? Explication et traduction de sketchs d'humoristes algériens sur Instagram par des modèles de langage",
-  "question": "Les modèles de langage parviennent-ils à expliquer et à traduire les ressorts pragmatiques de l'humour algérien (implicite, sous-entendus culturels, jeux sur les langues, ironie) dans des sketchs publiés sur Instagram, et où échouent-ils ?",
+  "slug": "excuses-publiques-influenceurs-algeriens-menagement-des-faces",
+  "titre": "S'excuser devant ses abonnés : l'acte d'excuse publique dans les vidéos d'influenceurs algériens après une polémique",
+  "question": "Comment les influenceurs algériens construisent-ils leurs excuses publiques après une polémique, quelles composantes de l'excuse retiennent-ils ou évitent-ils, et comment leurs abonnés évaluent-ils ces excuses en commentaire ?",
   "sousDomaine": "pragmatique",
-  "resume": "L'humour repose sur l'implicite et sur une culture partagée : c'est un test difficile pour l'intelligence artificielle. L'étudiant sélectionne une vingtaine de courts sketchs d'humoristes algériens publiés sur Instagram, les transcrit et en analyse les mécanismes humoristiques (présupposés, sous-entendus, ironie, stéréotypes, jeux entre darija et français). Il demande ensuite à deux modèles de langage d'expliquer la chute et de traduire le sketch en français standard, puis compare leurs réponses à son analyse et à celle d'étudiants algériens. Le mémoire décrit précisément ce qui, dans l'humour algérien, résiste à la machine.",
-  "methode": "Pragmatique de l'humour (implicite, Ducrot ; ironie, Sperber et Wilson ; script-based theory, Raskin) ; protocole de test d'IA ; questionnaire de comparaison auprès d'étudiants.",
-  "corpus": "20 sketchs courts d'humoristes algériens publiés sur Instagram (2024-2026), leurs transcriptions, les réponses de deux modèles de langage et les explications de 30 à 40 étudiants.",
-  "faisabilite": "Les sketchs sont publics et courts ; les tests d'IA sont gratuits ; le questionnaire se fait en classe ; l'ensemble tient en un semestre.",
+  "resume": "Après une vidéo jugée offensante, un propos maladroit ou une arnaque dénoncée, de nombreux influenceurs algériens publient une vidéo d'excuses. Ce genre obéit à des contraintes fortes : reconnaître la faute sans perdre la face, s'adresser à une communauté entière, parfois invoquer Dieu ou la famille. Le mémoire analyse un corpus de ces vidéos selon la structure de l'acte d'excuse (reconnaissance, responsabilité, explication, réparation, promesse) et la théorie du ménagement des faces, puis étudie la réception dans les commentaires (acceptation, rejet, ironie). Le sujet relie la pragmatique classique de l'excuse à un genre numérique très algérien et peu étudié.",
+  "methode": "Pragmatique de l'excuse (Olshtain et Cohen ; Kerbrat-Orecchioni) et du ménagement des faces (Goffman) ; transcription ; codage des composantes de l'excuse et des réactions.",
+  "corpus": "15 vidéos d'excuses publiques d'influenceurs algériens (Instagram, TikTok, YouTube), transcrites, et 450 commentaires (30 par vidéo) relevés par captures datées.",
+  "faisabilite": "Les vidéos se repèrent par la presse en ligne et les recherches par mot-clé ; la transcription de courtes vidéos et le codage tiennent en deux mois.",
   "langues": [
    "francais",
-   "arabe-algerien"
+   "arabe-algerien",
+   "arabe-standard"
   ],
   "technologie": [
    {
-    "type": "ia",
-    "role": "objet",
-    "detail": "Les explications et traductions produites par des modèles de langage sont évaluées."
-   },
-   {
     "type": "application",
     "role": "objet",
-    "detail": "Les sketchs étudiés sont publiés sur Instagram."
+    "detail": "Les vidéos d'excuses publiées sur Instagram et TikTok, et leurs commentaires, forment le corpus."
+   },
+   {
+    "type": "site-web",
+    "role": "objet",
+    "detail": "Les vidéos d'excuses publiées sur YouTube, et leurs commentaires, complètent le corpus."
    }
   ],
-  "statut": "existant",
-  "source": {
-   "titre": "Stratégies humoristiques et enjeux identitaires sur Instagram : Analyse des sketchs de Réda Seddiki, Amine Radi et Ilyes Djadel",
-   "auteur": "Merad Boudia, Djazila",
-   "institution": "Université Abou Bekr Belkaïd de Tlemcen",
-   "pays": "Algérie",
-   "annee": 2026,
-   "type": "memoire-master",
-   "url": "https://dspace.univ-tlemcen.dz/handle/112/25821",
-   "verifie": "2026-11-30",
-   "preuve": "Page handle ouverte (titre de page = titre du travail) et métadonnées via l'API du dépôt : dc.title=Stratégies humoristiques et enjeux identitaires sur Instagram : Analyse des sketchs de Réda SEDDIKI, Amine RADI et Ilyes DJADEL ; dc.contributor.author=MERAD BOUDIA Djazila ; dc.publisher=University of Tlemcen ; dc.date.issued=2026-03-15 ; dc.type=Thesis ; collection=Master en Français ; résumé : « Ce Projet de Fin d'Étude… »."
-  },
-  "angleOuvert": "Le mémoire de Tlemcen analyse les stratégies humoristiques et identitaires de trois humoristes franco-maghrébins. Restent ouverts des humoristes algériens s'exprimant en darija, l'analyse pragmatique fine de l'implicite, et la confrontation avec l'interprétation qu'en donne l'intelligence artificielle.",
+  "statut": "nouveau",
+  "source": null,
+  "angleOuvert": null,
   "startup": null,
   "motsCles": [
-   "humour",
-   "implicite",
-   "ironie",
-   "intelligence artificielle",
-   "Instagram"
+   "excuse",
+   "face",
+   "influenceurs",
+   "réseaux sociaux",
+   "réception"
   ]
  },
  {

@@ -6,14 +6,14 @@ Agent `curateur`, 30 novembre 2026. Entrée : les huit fichiers `factory/work/ca
 
 | Fichier | Candidats | dont existants | Retenus | dont existants retenus |
 |---|---|---|---|---|
-| idees-a | 40 | 5 | 21 | 4 |
+| idees-a | 40 | 5 | 23 | 4 |
 | idees-b | 37 | 3 | 16 | 2 |
 | rech-dz-est | 25 | 25 | 22 | 22 |
-| rech-dz-ouest | 25 | 25 | 17 | 17 |
-| rech-france | 23 | 23 | 7 | 7 |
+| rech-dz-ouest | 25 | 25 | 16 | 16 |
+| rech-france | 23 | 23 | 6 | 6 |
 | rech-francophonie | 25 | 25 | 9 | 9 |
 | rech-maghreb | 25 | 25 | 8 | 8 |
-| **Total** | **200** | **131** | **100** | **69** |
+| **Total** | **200** | **131** | **100** | **67** |
 
 Aucune URL de source n'apparaît dans deux fichiers (contrôle fait sur les 131 sources). Les deux candidats d'idees-a/idees-b qui citent un dépôt de BBA (mèmes Reddit, traduction automatique en informatique) renvoient à des notices différentes de celles de rech-dz-est.
 
@@ -46,6 +46,12 @@ Les 69 liens des travaux existants retenus ont été rouverts le 30/11/2026 (`fa
 
 - **69 travaux existants au lieu de 35 à 55.** Les recherches et les rédacteurs ont confirmé 131 travaux ; la règle première du plan est de garder « every confirmed one that is a good fit ». Après dédoublonnage, chaque existant retenu a une source proche du sujet et un angle ouvert réel. 45 des 69 sources sont algériennes. Les 31 idées nouvelles couvrent les objets qu'aucun travail trouvé ne traite.
 
+## Corrections après les tests (fixer contenu, 30/11/2026)
+
+Constats : `factory/findings/contenu-a-1.md`, `contenu-b-1.md`, `liens-a-1.md`. Contrôle de non-régression : `factory/tmp/fix-contenu/check.py` (échoue sur les données d'avant correction) ; modifications appliquées par `factory/tmp/fix-contenu/apply.py`.
+
+- **Doublons (R1).** n° 5 (publicités des opérateurs, source Aix-Marseille 2019) faisait double emploi avec n° 43 (mêmes publicités des mêmes opérateurs, source Biskra 2017) ; n° 39 (humour de sketchs Instagram et IA, source Tlemcen 2026) avec n° 38 (implicite et humour de web-séries YouTube, source Batna 2 2017). Selon D14, on garde la source de l'Est algérien (n° 43, n° 38). Remplacements, dans le même sous-domaine, par des candidats écartés seulement pour l'équilibre : n° 5 ← idees-a#8 (langues des petites annonces d'Ouedkniss, sociolinguistique) ; n° 39 ← idees-a#29 (excuses publiques d'influenceurs, pragmatique). Les autres idées tirées du commerce en ligne ou des messageries ont été écartées pour ne pas créer de nouveau doublon (rech-maghreb#3 recoupait n° 34, rech-france#6 recoupait n° 79, idees-a#6 recoupait n° 7). Bilan : 67 travaux existants, 33 idées nouvelles.
+
 ## Correspondance n° → candidat
 
 
@@ -55,7 +61,7 @@ Les 69 liens des travaux existants retenus ont été rouverts le 30/11/2026 (`fa
 | 2 | rech-dz-est#2 | existant |
 | 3 | rech-dz-est#4 | existant |
 | 4 | rech-dz-ouest#12 | existant |
-| 5 | rech-france#0 | existant |
+| 5 | idees-a#8 | nouveau |
 | 6 | rech-maghreb#16 | existant |
 | 7 | rech-dz-est#3 | existant |
 | 8 | rech-dz-ouest#11 | existant |
@@ -89,7 +95,7 @@ Les 69 liens des travaux existants retenus ont été rouverts le 30/11/2026 (`fa
 | 36 | rech-dz-ouest#5 | existant |
 | 37 | rech-dz-ouest#9 | existant |
 | 38 | rech-dz-est#17 | existant |
-| 39 | rech-dz-ouest#15 | existant |
+| 39 | idees-a#29 | nouveau |
 | 40 | rech-dz-est#5 | existant |
 | 41 | idees-a#22 | nouveau |
 | 42 | idees-a#30 | existant |
@@ -161,7 +167,6 @@ Les 69 liens des travaux existants retenus ont été rouverts le 30/11/2026 (`fa
 | idees-a#2 | Français, anglais ou arabe pour s'adresser à l'intelligence artificielle ? Choix de langue… | doublon : langue des requêtes adressées à l'IA, gardé comme travail existant (n° 16) |
 | idees-a#3 | Écrire la darija en lettres latines et en chiffres : normes graphiques spontanées de l'ara… | proche : l'arabizi dans WhatsApp est couvert par n° 2 et n° 66 |
 | idees-a#6 | Arabe, français ou anglais ? La langue d'interface que les jeunes de Bordj Bou Arréridj ch… | équilibre : sociolinguistique déjà à 17 idées |
-| idees-a#8 | Les langues du commerce en ligne algérien : français, darija et arabe standard dans les pe… | équilibre : sociolinguistique déjà à 17 idées |
 | idees-a#9 | Dessins animés en ligne et langues de l'enfant : représentations de parents de Bordj Bou A… | doublon : représentations des parents (français/anglais), gardé comme travail existant (n° 8) |
 | idees-a#10 | Ce que l'intelligence artificielle dit de l'Algérie : représentations discursives de l'his… | recoupe n° 17 (discours des IA sur les langues d'Algérie) |
 | idees-a#15 | Évaluer en ligne : subjectivité et axiologie dans les avis Google Maps sur les restaurants… | équilibre : analyse du discours déjà à 14 idées |
@@ -171,7 +176,6 @@ Les 69 liens des travaux existants retenus ont été rouverts le 30/11/2026 (`fa
 | idees-a#24 | Interagir en direct : adresse, requêtes et remerciements dans les lives TikTok de créateur… | équilibre : pragmatique |
 | idees-a#25 | Prendre la parole à l'antenne : tours de parole et alternance des langues dans une émissio… | équilibre : pragmatique ; terrain proche de n° 36 |
 | idees-a#27 | Refuser en français : stratégies de refus d'étudiants algériens de français comparées à ce… | recoupe n° 33 (requêtes et politesse adressées à ChatGPT) |
-| idees-a#29 | S'excuser devant ses abonnés : l'acte d'excuse publique dans les vidéos d'influenceurs alg… | équilibre : pragmatique |
 | idees-a#32 | La publicité générée par l'IA : stéréotypes visuels et ancrage local dans les images publi… | recoupe n° 47 (images satiriques générées par IA) et n° 25 (publicités générées par IA) |
 | idees-a#35 | Les stickers WhatsApp algériens : image détournée, texte en darija et fonctions dans la co… | doublon : stickers WhatsApp, couverts par n° 49 |
 | idees-a#37 | Faire peur ou faire sourire ? Sémiotique des affiches de prévention routière en Algérie… | équilibre : sémiotique |
@@ -225,7 +229,7 @@ Les 69 liens des travaux existants retenus ont été rouverts le 30/11/2026 (`fa
 | rech-france#22 | Le kabyle à l'ère numérique : discours épilinguistiques d'étudiants kabylophones de Bordj … | doublon : le kabyle chez les étudiants kabylophones de BBA, gardé avec une source algérienne (n° 12) |
 | rech-francophonie#0 | Les emprunts au français dans la darija des jeunes de Bordj Bou Arréridj : usages en ligne… | recoupe n° 91 (emprunts au français dans la darija de BBA) |
 | rech-francophonie#1 | Insécurité linguistique et recours à l'IA générative chez les étudiants de français de l'U… | doublon : insécurité linguistique et IA, gardé avec une source de Biskra (n° 14) |
-| rech-francophonie#3 | Traduire l'humour algérien par la machine : Google Traduction, DeepL et ChatGPT face aux p… | doublon : l'IA et l'humour algérien, n° 39 |
+| rech-francophonie#3 | Traduire l'humour algérien par la machine : Google Traduction, DeepL et ChatGPT face aux p… | doublon de l'ancien n° 39 (l'IA et l'humour algérien), lui-même écarté après test ; l'humour des sketchs en ligne reste traité par n° 38 |
 | rech-francophonie#4 | La prononciation des voyelles antérieures arrondies du français par des étudiants arabopho… | doublon : voyelles antérieures arrondies, n° 87 |
 | rech-francophonie#5 | Le purisme linguistique en ligne : discours normatifs dans les commentaires des pages algé… | doublon : purisme en ligne, n° 15 |
 | rech-francophonie#7 | Les algérianismes dans les dictionnaires en ligne : traitement lexicographique comparé dan… | doublon : algérianismes et dictionnaires en ligne, n° 55 |
@@ -235,14 +239,14 @@ Les 69 liens des travaux existants retenus ont été rouverts le 30/11/2026 (`fa
 | rech-francophonie#16 | Enseigner le vocabulaire des émotions avec des émojis en FLE à l'école primaire algérienne… | didactique plafonnée ; le primaire est déjà très étudié à BBA |
 | rech-francophonie#18 | Correcteurs orthographiques et grammaticaux automatiques face aux erreurs d'apprenants alg… | doublon : correcteurs automatiques, n° 72 |
 | rech-francophonie#19 | Insultes et attaques verbales dans les commentaires des pages Facebook du football algérie… | source lointaine (discours haineux d'extrême droite) ; violence verbale déjà dans n° 28 |
-| rech-francophonie#20 | La dynamique des langues dans les publicités des opérateurs de téléphonie en Algérie (Djez… | même corpus (publicités des opérateurs) que n° 5 et n° 43 |
+| rech-francophonie#20 | La dynamique des langues dans les publicités des opérateurs de téléphonie en Algérie (Djez… | même corpus (publicités des opérateurs) que n° 43 (et que l'ancien n° 5, écarté après test) |
 | rech-francophonie#21 | Le parler des gamers algériens : étude lexico-sémantique du vocabulaire du jeu vidéo en li… | équilibre : lexicologie |
 | rech-francophonie#22 | Concurrence des langues dans le paysage linguistique de Bordj Bou Arréridj : enseignes, af… | doublon : paysage linguistique de BBA, n° 1 |
 | rech-francophonie#23 | La métaphore dans les titres de la presse algérienne francophone en ligne : fonctionnement… | recoupe n° 98 (titres de presse) et n° 99 (métaphores dans la presse) |
 | rech-maghreb#2 | Les parlers jeunes de Bordj Bou Arréridj sur TikTok : procédés lexicaux et alternance fran… | doublon : parler jeune sur TikTok, gardé avec une source de Sétif 2 (n° 3) |
 | rech-maghreb#3 | Formules de politesse et actes de langage dans les échanges commerciaux en ligne : le cas … | équilibre : pragmatique ; source marocaine |
 | rech-maghreb#5 | Les expressions figées somatiques de la darija algérienne et du français à l'épreuve de la… | doublon : expressions figées et traduction automatique, gardé avec une source de Sétif (n° 63) |
-| rech-maghreb#6 | Énonciation et stratégies persuasives dans la publicité numérique des opérateurs de téléph… | même corpus (publicités des opérateurs) que n° 5 et n° 43 |
+| rech-maghreb#6 | Énonciation et stratégies persuasives dans la publicité numérique des opérateurs de téléph… | même corpus (publicités des opérateurs) que n° 43 (et que l'ancien n° 5, écarté après test) |
 | rech-maghreb#7 | Discours et stéréotypes dans la caricature de presse algérienne en ligne : analyse sémio-l… | recoupe n° 47 (caricatures et IA) |
 | rech-maghreb#8 | Alternance codique français/darija/anglais dans les commentaires Instagram d'étudiants alg… | recoupe n° 4 et n° 65 |
 | rech-maghreb#11 | La reconnaissance automatique de la parole face au français parlé en Algérie : évaluation … | doublon : reconnaissance vocale et parole algérienne, n° 89 |
@@ -256,3 +260,5 @@ Les 69 liens des travaux existants retenus ont été rouverts le 30/11/2026 (`fa
 | rech-maghreb#21 | L'intégration des emprunts au français dans la darija des commerçants en électronique et t… | même objet (intégration des emprunts au français dans la darija de BBA) que n° 91 |
 | rech-maghreb#23 | Insécurité linguistique et recours aux outils d'IA chez les étudiants de français de l'uni… | doublon : insécurité linguistique et IA, n° 14 |
 | rech-maghreb#24 | Connotation, dénotation et stéréotypes dans les campagnes de sensibilisation publique algé… | équilibre : sémiotique ; source libanaise lointaine |
+| rech-france#0 | L'alternance codique dans la publicité numérique des opérateurs de téléphonie mobile en Al… | écarté après test (contenu-a-1 et contenu-b-1, R1) : même sujet que n° 43 (publicités des trois opérateurs sur les réseaux sociaux, choix des langues et persuasion) ; la source de l'Est algérien (n° 43, Biskra) est préférée (D14) |
+| rech-dz-ouest#15 | L'IA comprend-elle l'humour algérien ? Explication et traduction de sketchs d'humoristes a… | écarté après test (contenu-a-1, R1) : même noyau que n° 38 (implicite et humour de sketchs algériens en ligne, alternance darija/français) ; la source de l'Est algérien (n° 38, Batna 2) est préférée (D14) |
