@@ -324,5 +324,337 @@
       "apprentissage informel",
       "alternance codique"
     ]
+  },
+  {
+    "num": null,
+    "slug": "contre-discours-commentaires-facebook-violences-femmes-algerie",
+    "titre": "Discours et contre-discours dans les commentaires Facebook sur les violences faites aux femmes en Algérie",
+    "question": "Comment le discours et le contre-discours se co-construisent-ils dans les commentaires plurilingues publiés sous les publications algériennes consacrées aux violences faites aux femmes, et quels procédés de désignation, d'argumentation et de disqualification de l'autre y dominent ?",
+    "sousDomaine": "analyse-du-discours",
+    "resume": "Chaque féminicide médiatisé en Algérie suscite sous les publications Facebook des centaines de commentaires opposés, en français, en arabe standard et en arabe algérien. L'étudiant réunit les commentaires publiés sous des publications de pages militantes, de médias en ligne et de pages généralistes, les classe selon la position exprimée, puis analyse comment chaque camp désigne les victimes, les auteurs et l'adversaire, quels arguments (religieux, juridiques, émotionnels) il mobilise, et comment le choix de la langue participe à la polémique. Le mémoire montre la mécanique d'un débat de société algérien tel qu'il se tient réellement en ligne.",
+    "methode": "Analyse du discours polémique (désignation, argumentation, altérité, contre-discours) sur corpus ; pré-classement des positions par un grand modèle de langage, vérifié intégralement à la main ; relevé des langues par commentaire.",
+    "corpus": "1 200 commentaires publics publiés en 2023-2026 sous une dizaine de publications de pages Facebook algériennes (page militante de recensement des féminicides, médias en ligne, pages généralistes), anonymisés.",
+    "faisabilite": "Les publications et commentaires sont publics ; la collecte et l'anonymisation prennent trois semaines ; l'analyse porte sur un échantillon raisonné. L'étudiant choisit des publications sans images de victimes.",
+    "langues": [
+      "francais",
+      "arabe-standard",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les commentaires étudiés sont produits dans Facebook."
+      },
+      {
+        "type": "ia",
+        "role": "outil",
+        "detail": "Un grand modèle de langage pré-classe les positions des commentaires, contrôlées ensuite une à une."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Mécanique contre-discursive : étude de commentaires sur le réseau social-numérique Facebook autour de débats de société à propos de l’homosexualité",
+      "auteur": "Cyane Guichon",
+      "institution": "Université Grenoble Alpes",
+      "pays": "France",
+      "annee": 2018,
+      "type": "memoire-master",
+      "url": "https://dumas.ccsd.cnrs.fr/dumas-01924888v1",
+      "verifie": "2026-11-30",
+      "preuve": "API HAL https://api.archives-ouvertes.fr/search/?q=halId_s:dumas-01924888 : title_s=« Mécanique contre-discursive : étude de commentaires sur le réseau social-numérique Facebook autour de débats de société à propos de l’homosexualité » ; authFullName_s=Cyane Guichon ; institution=Université Grenoble Alpes [2016-2019] ; producedDateY_i=2018 ; docType_s=MEM (mémoire déposé sur DUMAS) ; director_s=Francis Grossmann, Claudine Moïse ; uri_s=https://dumas.ccsd.cnrs.fr/dumas-01924888v1. La page DUMAS elle-même renvoie un contrôle anti-robot depuis la machine de recherche (curl : « Making sure you're not a bot! » ; Chrome headless : « Access Denied ») ; l'enregistrement a donc été lu dans l'API officielle de HAL/DUMAS, dont uri_s est l'URL donnée."
+    },
+    "angleOuvert": "Le mémoire de 2018 étudie le couple discours/contre-discours dans des commentaires Facebook français autour de l'homosexualité, sur des pages militantes françaises. Restent ouverts un autre débat de société, un espace numérique algérien plurilingue où la langue du commentaire est elle-même un choix polémique, et l'aide d'une IA pour trier un grand volume de commentaires.",
+    "startup": null,
+    "motsCles": [
+      "contre-discours",
+      "polémique",
+      "Facebook",
+      "violences faites aux femmes",
+      "plurilinguisme"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "purisme-insecurite-linguistique-fautes-de-francais-facebook-algerie",
+    "titre": "« Il ne sait même pas parler français ! » : discours puristes et insécurité linguistique dans les pages Facebook algériennes qui épinglent les fautes de français",
+    "question": "Quelles représentations de la norme du français et de ses locuteurs légitimes expriment les publications et commentaires algériens qui se moquent des fautes de français de personnalités publiques, et comment des étudiants de français de Bordj Bou Arréridj se situent-ils face à ce purisme ?",
+    "sousDomaine": "sociolinguistique",
+    "resume": "Vidéos d'élus, de joueurs ou d'animateurs « massacrant » le français circulent largement en Algérie et déclenchent moqueries, corrections et débats. L'étudiant collecte ces publications et leurs commentaires, relève les discours sur la langue (ce qui est jugé faute, qui a le droit de corriger, ce que dit la faute du locuteur), puis mène des entretiens avec des étudiants de français pour savoir s'ils participent à ces épinglages et comment ces moqueries affectent leur propre prise de parole. Le mémoire relie la linguistique populaire en ligne à l'insécurité linguistique des futurs enseignants de français.",
+    "methode": "Analyse des discours épilinguistiques (linguistique populaire, purisme, norme) sur corpus en ligne + entretiens semi-directifs ; analyse thématique.",
+    "corpus": "40 publications Facebook et TikTok algériennes (2022-2026) épinglant des fautes de français et 800 commentaires ; 12 entretiens avec des étudiants de licence et master de français de Bordj Bou Arréridj.",
+    "faisabilite": "Les publications sont publiques et les étudiants sont sur place ; les entretiens et leur transcription tiennent en un mois ; l'ensemble est réalisable en un semestre.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les épinglages de fautes circulent et sont commentés dans Facebook et TikTok."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Regards et discours puristes au sein d'un groupe fermé de ludolinguistes en ligne : une approche exploratoire",
+      "auteur": "Éloïse Warette",
+      "institution": "Université Grenoble Alpes",
+      "pays": "France",
+      "annee": 2021,
+      "type": "memoire-master",
+      "url": "https://dumas.ccsd.cnrs.fr/dumas-03516634v1",
+      "verifie": "2026-11-30",
+      "preuve": "API HAL https://api.archives-ouvertes.fr/search/?q=halId_s:dumas-03516634 : title_s=« Regards et discours puristes au sein d'un groupe fermé de ludolinguistes en ligne : une approche exploratoire » ; authFullName_s=Éloïse Warette ; institution=Université Grenoble Alpes ; producedDateY_i=2021 ; docType_s=MEM (mémoire déposé sur DUMAS) ; director_s=Cyril Trimaille ; uri_s=https://dumas.ccsd.cnrs.fr/dumas-03516634v1. La page DUMAS elle-même renvoie un contrôle anti-robot depuis la machine de recherche (curl : « Making sure you're not a bot! » ; Chrome headless : « Access Denied ») ; l'enregistrement a donc été lu dans l'API officielle de HAL/DUMAS, dont uri_s est l'URL donnée."
+    },
+    "angleOuvert": "Le mémoire de 2021 étudie les regards puristes d'un groupe Facebook fermé de « ludolinguistes » français, locuteurs natifs qui épinglent des fautes par jeu. En Algérie, le français est une langue seconde chargée d'enjeux sociaux et politiques : l'épinglage y vise souvent des personnalités publiques et touche des locuteurs non natifs, ce qui pose la question de l'insécurité linguistique, absente du mémoire source.",
+    "startup": null,
+    "motsCles": [
+      "purisme",
+      "insécurité linguistique",
+      "linguistique populaire",
+      "norme",
+      "Facebook"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "emoji-conversations-whatsapp-etudiants-plurilingues",
+    "titre": "L'emoji dans les conversations WhatsApp et Messenger d'étudiants algériens plurilingues : fonctions sémiotiques et articulation avec l'alternance des langues",
+    "question": "Quelles fonctions (expressive, modalisatrice, illocutoire, substitutive, phatique) remplissent les emoji dans les conversations numériques d'étudiants algériens, et leur emploi varie-t-il selon la langue ou l'alphabet du message qu'ils accompagnent ?",
+    "sousDomaine": "semiotique",
+    "resume": "Les étudiants algériens écrivent leurs messages en français, en arabe algérien en lettres latines ou arabes, et y ajoutent des emoji dont le sens n'est pas toujours celui du dictionnaire Unicode. L'étudiant recueille, avec consentement, des conversations de groupes d'étudiants, relève chaque emoji, sa position et le message qu'il accompagne, et classe ses fonctions. Il compare l'emploi selon la langue du message et complète par un petit questionnaire d'interprétation de séquences ambiguës. Le mémoire décrit un signe devenu ordinaire dans l'écrit numérique algérien et son rôle dans la gestion des langues.",
+    "methode": "Analyse sémiotique et pragmatique des emoji (typologie fonctionnelle), analyse quantitative par langue et par alphabet ; questionnaire d'interprétation auprès de 60 étudiants.",
+    "corpus": "Conversations de 4 à 5 groupes WhatsApp ou Messenger d'étudiants de Bordj Bou Arréridj (environ 3 000 messages), données avec le consentement des membres et anonymisées.",
+    "faisabilite": "Les groupes sont accessibles à un étudiant de la même université ; l'export des conversations est natif dans WhatsApp ; l'analyse se fait dans un tableur en un semestre.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les conversations étudiées sont produites dans WhatsApp et Messenger."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Les emoji, une pratique textuelle ordinaire ? : étude des mutations d’un objet trivial en tension entre pratique et encadrement",
+      "auteur": "Julia Bélouis",
+      "institution": "Université Paris-Sorbonne",
+      "pays": "France",
+      "annee": 2017,
+      "type": "memoire-master",
+      "url": "https://dumas.ccsd.cnrs.fr/dumas-01873340v1",
+      "verifie": "2026-11-30",
+      "preuve": "API HAL https://api.archives-ouvertes.fr/search/?q=halId_s:dumas-01873340 : title_s=« Les emoji, une pratique textuelle ordinaire ? : étude des mutations d’un objet trivial en tension entre pratique et encadrement » ; authFullName_s=Julia Bélouis ; institution=Université Paris-Sorbonne ; producedDateY_i=2017 ; docType_s=MEM (mémoire déposé sur DUMAS) ; director_s=Étienne Candel ; uri_s=https://dumas.ccsd.cnrs.fr/dumas-01873340v1. La page DUMAS elle-même renvoie un contrôle anti-robot depuis la machine de recherche (curl : « Making sure you're not a bot! » ; Chrome headless : « Access Denied ») ; l'enregistrement a donc été lu dans l'API officielle de HAL/DUMAS, dont uri_s est l'URL donnée."
+    },
+    "angleOuvert": "Le mémoire de 2017 étudie l'emoji comme pratique textuelle ordinaire et ses mutations entre usages et encadrement industriel (Unicode, claviers). Il ne traite pas d'un contexte plurilingue ni du lien entre emoji, langue et alphabet du message ; le nouveau mémoire le fait sur des conversations réelles d'étudiants algériens.",
+    "startup": null,
+    "motsCles": [
+      "emoji",
+      "sémiotique",
+      "écrit numérique",
+      "WhatsApp",
+      "plurilinguisme"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "memes-internet-algeriens-francais-darija-images-ia",
+    "titre": "Les mèmes internet algériens : rapports texte-image, alternance français-darija et irruption des images générées par IA",
+    "question": "Comment les mèmes publiés par les pages humoristiques algériennes articulent-ils texte plurilingue et image pour produire de la dérision, et que change l'emploi croissant d'images générées par intelligence artificielle dans ces mèmes ?",
+    "sousDomaine": "semiotique",
+    "resume": "Les pages humoristiques algériennes publient chaque jour des mèmes qui commentent l'actualité, l'université, le football ou la vie quotidienne, souvent en mêlant français et arabe algérien. L'étudiant réunit un corpus de mèmes, décrit leurs gabarits visuels, la relation entre l'image et le texte (ancrage, relais, détournement), les langues employées et les références culturelles nécessaires pour les comprendre. Il isole les mèmes fabriqués avec des images générées par IA et compare leurs procédés à ceux des mèmes classiques. Le mémoire propose une sémiotique d'un genre numérique central dans la culture des jeunes Algériens.",
+    "methode": "Analyse sémiotique de l'image et du texte (Barthes : ancrage et relais ; Groupe µ ; intertextualité), grille d'analyse multimodale, comptage des langues et des gabarits ; repérage des images générées par IA.",
+    "corpus": "300 mèmes publiés en 2024-2026 sur 5 pages Facebook et Instagram humoristiques algériennes à forte audience, dont un sous-corpus d'images générées par IA.",
+    "faisabilite": "Les mèmes sont publics et se collectent par captures d'écran ; la grille d'analyse s'applique dans un tableur ; le travail tient dans un semestre.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les mèmes circulent dans Facebook et Instagram."
+      },
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Une partie du corpus est faite d'images générées par intelligence artificielle, étudiées comme telles."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Le mème internet politique français, un renouveau singulier de l’expression politique sur Internet",
+      "auteur": "Adrien Raffray",
+      "institution": "Sorbonne Université",
+      "pays": "France",
+      "annee": 2020,
+      "type": "memoire-master",
+      "url": "https://dumas.ccsd.cnrs.fr/dumas-03271311v1",
+      "verifie": "2026-11-30",
+      "preuve": "API HAL https://api.archives-ouvertes.fr/search/?q=halId_s:dumas-03271311 : title_s=« Le mème internet politique français, un renouveau singulier de l’expression politique sur Internet » ; authFullName_s=Adrien Raffray ; institution=Sorbonne Université ; producedDateY_i=2020 ; docType_s=MEM (mémoire déposé sur DUMAS) ; director_s=Matthieu Parelon ; uri_s=https://dumas.ccsd.cnrs.fr/dumas-03271311v1. La page DUMAS elle-même renvoie un contrôle anti-robot depuis la machine de recherche (curl : « Making sure you're not a bot! » ; Chrome headless : « Access Denied ») ; l'enregistrement a donc été lu dans l'API officielle de HAL/DUMAS, dont uri_s est l'URL donnée."
+    },
+    "angleOuvert": "Le mémoire de 2020 analyse près de 300 mèmes internet politiques français comme forme de dérision et d'expression citoyenne. Restent ouverts les mèmes algériens, leur plurilinguisme (français, darija, arabe standard) et la place nouvelle des images générées par IA, inexistantes dans le corpus de 2020.",
+    "startup": null,
+    "motsCles": [
+      "mème",
+      "sémiotique",
+      "multimodalité",
+      "humour",
+      "images générées par IA"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "correction-voyelles-arrondies-retour-visuel-reconnaissance-vocale",
+    "titre": "Corriger la prononciation des voyelles antérieures arrondies du français chez des étudiants algériens : apport d'un retour visuel et d'une application de reconnaissance vocale",
+    "question": "Un entraînement de six semaines combinant retour visuel (spectrogramme, formants) et application de reconnaissance vocale améliore-t-il davantage la production de /y/, /ø/ et /œ/ par des étudiants algériens de première année qu'un entraînement classique par imitation ?",
+    "sousDomaine": "phonetique",
+    "resume": "Les voyelles /y/, /ø/ et /œ/, absentes de l'arabe algérien et du kabyle, restent difficiles même pour des étudiants de français (« pur » prononcé « pir »). L'étudiant constitue deux groupes d'étudiants de première année, enregistre leurs productions avant et après six semaines d'entraînement, l'un par imitation classique, l'autre avec un retour visuel dans Praat et une application gratuite de reconnaissance vocale qui affiche ce qu'elle a compris. Il mesure les formants et fait juger les productions par des auditeurs. Le mémoire teste un dispositif de correction phonétique peu coûteux et transférable aux classes algériennes.",
+    "methode": "Expérimentation pré-test/post-test avec groupe témoin ; mesures acoustiques (F1, F2, F3) dans Praat ; test de perception par des auditeurs ; questionnaire d'usage de l'application.",
+    "corpus": "24 étudiants volontaires de première année de licence de français à Bordj Bou Arréridj (2 groupes de 12), enregistrés sur une liste de 30 mots et une lecture.",
+    "faisabilite": "Six séances d'une heure s'organisent en accord avec un enseignant de phonétique ; Praat et les applications de dictée sont gratuites ; l'analyse acoustique de 24 locuteurs tient dans le semestre.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "tamazight"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "outil",
+        "detail": "Une application gratuite de reconnaissance vocale sert de retour immédiat à l'apprenant."
+      },
+      {
+        "type": "ia",
+        "role": "outil",
+        "detail": "La reconnaissance vocale repose sur un modèle d'IA dont la réponse sert d'indice d'intelligibilité."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Progrès de prononciation d'un groupe d'arabophones débutants avec l'approche Silent Way",
+      "auteur": "Cécile de Vos",
+      "institution": "Université Grenoble Alpes",
+      "pays": "France",
+      "annee": 2017,
+      "type": "memoire-master",
+      "url": "https://dumas.ccsd.cnrs.fr/dumas-01647051v1",
+      "verifie": "2026-11-30",
+      "preuve": "API HAL https://api.archives-ouvertes.fr/search/?q=halId_s:dumas-01647051 : title_s=« Progrès de prononciation d'un groupe d'arabophones débutants avec l'approche Silent Way » ; authFullName_s=Cécile de Vos ; institution=Université Grenoble Alpes [2016-2019] ; producedDateY_i=2017 ; docType_s=MEM (mémoire déposé sur DUMAS) ; director_s=Jean-Marc Colletta ; uri_s=https://dumas.ccsd.cnrs.fr/dumas-01647051v1. La page DUMAS elle-même renvoie un contrôle anti-robot depuis la machine de recherche (curl : « Making sure you're not a bot! » ; Chrome headless : « Access Denied ») ; l'enregistrement a donc été lu dans l'API officielle de HAL/DUMAS, dont uri_s est l'URL donnée."
+    },
+    "angleOuvert": "Le mémoire de 2017 suit les progrès de prononciation d'une famille d'arabophones soudanais débutants, en France, avec l'approche Silent Way, évalués sur le corpus IPFC. Restent ouverts un public d'étudiants algériens avancés, une comparaison contrôlée entre deux groupes et l'apport des outils numériques (retour visuel, reconnaissance vocale) absents du dispositif source.",
+    "startup": null,
+    "motsCles": [
+      "correction phonétique",
+      "voyelles arrondies",
+      "Praat",
+      "reconnaissance vocale",
+      "apprenants arabophones"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "rythme-francais-etudiants-algeriens-mesures-automatiques",
+    "titre": "Le rythme du français parlé par des étudiants algériens : mesures automatiques de durée et comparaison avec des locuteurs natifs",
+    "question": "En quoi le rythme du français parlé par des étudiants algériens arabophones et kabylophones diffère-t-il de celui de locuteurs natifs, mesuré par des métriques de durée calculées après alignement automatique, et ces écarts expliquent-ils le jugement d'« accent » porté par des auditeurs ?",
+    "sousDomaine": "phonetique",
+    "resume": "L'accent d'un locuteur tient autant au rythme qu'aux sons. L'étudiant enregistre des étudiants algériens lisant un texte et racontant un souvenir, aligne automatiquement les enregistrements sur leur transcription avec un outil en ligne, calcule des métriques rythmiques (durées vocaliques et consonantiques, variabilité, débit) et les compare à des enregistrements de natifs tirés d'un corpus oral libre d'accès. Un test d'écoute auprès d'auditeurs francophones permet de voir quelles mesures prédisent l'impression d'accent. Le mémoire apporte des données chiffrées sur la prosodie du français d'Algérie, très peu décrite.",
+    "methode": "Phonétique expérimentale : alignement automatique texte-son (WebMAUS ou Montreal Forced Aligner), métriques rythmiques (%V, ΔC, nPVI, débit), statistiques descriptives et corrélations ; test de perception.",
+    "corpus": "20 étudiants de master de français de Bordj Bou Arréridj (arabophones et kabylophones), 4 minutes chacun ; enregistrements de 20 natifs issus d'un corpus oral public (CEFC/ORFÉO ou ESLO) ; 15 auditeurs.",
+    "faisabilite": "L'enregistrement est rapide ; l'alignement automatique évite l'annotation manuelle des segments ; les calculs se font dans Praat ou un tableur ; le semestre suffit.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "tamazight"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "outil",
+        "detail": "L'alignement automatique se fait avec le service web WebMAUS."
+      },
+      {
+        "type": "ia",
+        "role": "outil",
+        "detail": "L'aligneur repose sur des modèles acoustiques appris automatiquement."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Proximité rythmique entre apprenants et natifs du français : évaluation d’une métrique basée sur le CEFC",
+      "auteur": "Sylvain Coulange",
+      "institution": "Université Grenoble Alpes",
+      "pays": "France",
+      "annee": 2019,
+      "type": "memoire-master",
+      "url": "https://dumas.ccsd.cnrs.fr/dumas-03170291v1",
+      "verifie": "2026-11-30",
+      "preuve": "API HAL https://api.archives-ouvertes.fr/search/?q=halId_s:dumas-03170291 : title_s=« Proximité rythmique entre apprenants et natifs du français : évaluation d’une métrique basée sur le CEFC » ; authFullName_s=Sylvain Coulange ; institution=Université Grenoble Alpes [2016-2019] ; producedDateY_i=2019 ; docType_s=MEM (mémoire déposé sur DUMAS) ; director_s=Solange Rossato ; uri_s=https://dumas.ccsd.cnrs.fr/dumas-03170291v1. La page DUMAS elle-même renvoie un contrôle anti-robot depuis la machine de recherche (curl : « Making sure you're not a bot! » ; Chrome headless : « Access Denied ») ; l'enregistrement a donc été lu dans l'API officielle de HAL/DUMAS, dont uri_s est l'URL donnée."
+    },
+    "angleOuvert": "Le mémoire de 2019 modélise le rythme du français à partir du corpus CEFC et évalue une métrique de proximité entre apprenants et natifs, sans cibler un public particulier. Reste ouverte l'application de ces mesures à des locuteurs algériens, avec la première langue (arabe algérien ou kabyle) comme variable et un test de perception d'accent.",
+    "startup": null,
+    "motsCles": [
+      "rythme",
+      "prosodie",
+      "accent",
+      "alignement automatique",
+      "français d'Algérie"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "feminisation-noms-metiers-presse-algerienne-traduction-automatique",
+    "titre": "La féminisation des noms de métiers et de fonctions dans la presse algérienne francophone et dans la traduction automatique arabe-français",
+    "question": "Comment la presse algérienne francophone désigne-t-elle les femmes exerçant une fonction (la ministre, Madame le ministre, la directrice, la professeure), et les systèmes de traduction automatique reproduisent-ils le genre grammatical marqué en arabe lorsqu'ils traduisent ces noms vers le français ?",
+    "sousDomaine": "lexicologie",
+    "resume": "L'arabe marque nettement le féminin des noms de métiers (مديرة، أستاذة، وزيرة), alors que l'usage français hésite encore entre formes féminisées et masculin générique. L'étudiant relève dans la presse algérienne francophone en ligne les désignations de femmes en fonction et classe les formes employées (féminin morphologique, épicène, masculin avec « Madame »). Il soumet ensuite à DeepL, Google Traduction et ChatGPT des phrases arabes de presse contenant ces noms et analyse le genre qu'ils restituent. Le mémoire décrit une norme lexicale en mouvement et un biais possible des outils que les étudiants utilisent tous les jours.",
+    "methode": "Lexicologie et morphologie du genre sur corpus (relevé, typologie, fréquences) ; protocole de test de traduction automatique sur 100 phrases ; comparaison avec les recommandations de féminisation (guides français et canadiens).",
+    "corpus": "Articles de 4 quotidiens algériens francophones en ligne (2022-2026) contenant des désignations de femmes en fonction (environ 500 occurrences) ; 100 phrases de presse arabophone algérienne traduites par 3 systèmes.",
+    "faisabilite": "Les archives des sites sont consultables en ligne ; les systèmes de traduction sont gratuits ; le relevé et le test se font en un semestre.",
+    "langues": [
+      "francais",
+      "arabe-standard"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Le corpus de presse est collecté sur les sites des quotidiens."
+      },
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les traductions de DeepL, Google Traduction et ChatGPT sont analysées comme objet."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "La typographie inclusive : émergences, usages et circulations dans les espaces francophones (2017-2023)",
+      "auteur": "Louise Walter",
+      "institution": "Université Paris Nanterre",
+      "pays": "France",
+      "annee": 2023,
+      "type": "memoire-master",
+      "url": "https://dumas.ccsd.cnrs.fr/dumas-04342456v1",
+      "verifie": "2026-11-30",
+      "preuve": "API HAL https://api.archives-ouvertes.fr/search/?q=halId_s:dumas-04342456 : title_s=« La typographie inclusive : émergences, usages et circulations dans les espaces francophones (2017-2023) » ; authFullName_s=Louise Walter ; institution=Université Paris Nanterre ; producedDateY_i=2023 ; docType_s=MEM (mémoire déposé sur DUMAS) ; director_s=Julien Hage ; uri_s=https://dumas.ccsd.cnrs.fr/dumas-04342456v1. La page DUMAS elle-même renvoie un contrôle anti-robot depuis la machine de recherche (curl : « Making sure you're not a bot! » ; Chrome headless : « Access Denied ») ; l'enregistrement a donc été lu dans l'API officielle de HAL/DUMAS, dont uri_s est l'URL donnée."
+    },
+    "angleOuvert": "Le mémoire de 2023 étudie l'émergence et la circulation des typographies inclusives dans les espaces francophones, du point de vue du design graphique. Il ne traite pas de la féminisation des noms de métiers dans un français hors de France, ni du passage d'une langue où le féminin est marqué (l'arabe) au français par les outils de traduction automatique.",
+    "startup": null,
+    "motsCles": [
+      "féminisation",
+      "noms de métiers",
+      "genre grammatical",
+      "presse algérienne",
+      "traduction automatique"
+    ]
   }
 ]
