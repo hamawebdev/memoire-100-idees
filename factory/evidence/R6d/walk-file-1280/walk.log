@@ -1,0 +1,74 @@
+[home->Sociolinguistique] {"url":"…/idees/index.html?sd=sociolinguistique","nums":"1","count":"1 idée(s) sur 6","q":"","sd":"sociolinguistique","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[select sd=phonetique (no submit)] {"url":"…/idees/index.html?sd=phonetique","nums":"6","count":"1 idée(s) sur 6","q":"","sd":"phonetique","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[after Filtrer] {"url":"…/idees/index.html?sd=phonetique","nums":"6","count":"1 idée(s) sur 6","q":"","sd":"phonetique","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[+statut existant] {"url":"…/idees/index.html?sd=phonetique&statut=existant","nums":"6","count":"1 idée(s) sur 6","q":"","sd":"phonetique","statut":"existant","tech":"","startup":false,"empty":"","overflow":false}
+[+statut nouveau (expect 0)] {"url":"…/idees/index.html?sd=phonetique&statut=nouveau","nums":"","count":"0 idée(s) sur 6","q":"","sd":"phonetique","statut":"nouveau","tech":"","startup":false,"empty":"Aucune idée ne correspond à ces critères. Tout afficher","overflow":false}
+[back #1] {"url":"file:///mnt/data/ideas%20100/factory/tmp/inst-ts1/dist/index.html","nums":"","count":"","q":"-","sd":"-","statut":"-","tech":"-","startup":"-","empty":"","overflow":false}
+[back #2] {"url":"about:blank","nums":"","count":"","q":"-","sd":"-","statut":"-","tech":"-","startup":"-","empty":"","overflow":false}
+[back #3] {"url":"about:blank","nums":"","count":"","q":"-","sd":"-","statut":"-","tech":"-","startup":"-","empty":"","overflow":false}
+[forward] {"url":"file:///mnt/data/ideas%20100/factory/tmp/inst-ts1/dist/index.html","nums":"","count":"","q":"-","sd":"-","statut":"-","tech":"-","startup":"-","empty":"","overflow":false}
+[Tout afficher (form)] {"url":"…/idees/index.html","nums":"1,2,3,4,5,6","count":"6 idée(s)","q":"","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[Tout afficher (empty state)] {"url":"…/idees/index.html","nums":"1,2,3,4,5,6","count":"6 idée(s)","q":"","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[home badge Travail existant] {"url":"…/idees/index.html?statut=existant","nums":"1,3,6","count":"3 idée(s) sur 6","q":"","sd":"","statut":"existant","tech":"","startup":false,"empty":"","overflow":false}
+[home badge Idée nouvelle] {"url":"…/idees/index.html?statut=nouveau","nums":"2,4,5","count":"3 idée(s) sur 6","q":"","sd":"","statut":"nouveau","tech":"","startup":false,"empty":"","overflow":false}
+[home tech ia] {"url":"…/idees/index.html?tech=ia","nums":"1,2","count":"2 idée(s) sur 6","q":"","sd":"","statut":"","tech":"ia","startup":false,"empty":"","overflow":false}
+[home tech application] {"url":"file:///mnt/data/ideas%20100/factory/tmp/inst-ts1/dist/index.html","nums":"","count":"","q":"-","sd":"-","statut":"-","tech":"-","startup":"-","empty":"","overflow":false}
+[home tech site-web] {"url":"file:///mnt/data/ideas%20100/factory/tmp/inst-ts1/dist/index.html","nums":"","count":"","q":"-","sd":"-","statut":"-","tech":"-","startup":"-","empty":"","overflow":false}
+[home tech aucune] {"url":"…/idees/index.html?tech=aucune","nums":"4","count":"1 idée(s) sur 6","q":"","sd":"","statut":"","tech":"aucune","startup":false,"empty":"","overflow":false}
+[home tech startup] {"url":"…/idees/index.html?startup=1","nums":"2","count":"1 idée(s) sur 6","q":"","sd":"","statut":"","tech":"","startup":true,"empty":"","overflow":false}
+[select tech ia] {"url":"…/idees/index.html?tech=ia","nums":"1,2","count":"2 idée(s) sur 6","q":"","sd":"","statut":"","tech":"ia","startup":false,"empty":"","overflow":false}
+[select tech application] {"url":"…/idees/index.html?tech=application","nums":"1,5,6","count":"3 idée(s) sur 6","q":"","sd":"","statut":"","tech":"application","startup":false,"empty":"","overflow":false}
+[select tech site-web] {"url":"…/idees/index.html?tech=site-web","nums":"2,3","count":"2 idée(s) sur 6","q":"","sd":"","statut":"","tech":"site-web","startup":false,"empty":"","overflow":false}
+[select tech aucune] {"url":"…/idees/index.html?tech=aucune","nums":"4","count":"1 idée(s) sur 6","q":"","sd":"","statut":"","tech":"aucune","startup":false,"empty":"","overflow":false}
+[startup checkbox] {"url":"…/idees/index.html?startup=1","nums":"2","count":"1 idée(s) sur 6","q":"","sd":"","statut":"","tech":"","startup":true,"empty":"","overflow":false}
+[type q="ALTERNANCE" (live?)] {"url":"…/idees/index.html?q=ALTERNANCE","nums":"1","count":"1 idée(s) sur 6","q":"ALTERNANCE","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[enter q="ALTERNANCE"] {"url":"…/idees/index.html?q=ALTERNANCE","nums":"1","count":"1 idée(s) sur 6","q":"ALTERNANCE","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[type q="neologismes" (live?)] {"url":"…/idees/index.html?q=neologismes","nums":"3","count":"1 idée(s) sur 6","q":"neologismes","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[enter q="neologismes"] {"url":"…/idees/index.html?q=neologismes","nums":"3","count":"1 idée(s) sur 6","q":"neologismes","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[type q="Néologismes" (live?)] {"url":"…/idees/index.html?q=N%C3%A9ologismes","nums":"3","count":"1 idée(s) sur 6","q":"Néologismes","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[enter q="Néologismes"] {"url":"…/idees/index.html?q=N%C3%A9ologismes","nums":"3","count":"1 idée(s) sur 6","q":"Néologismes","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[type q="NÉOLOGISMES" (live?)] {"url":"…/idees/index.html?q=N%C3%89OLOGISMES","nums":"3","count":"1 idée(s) sur 6","q":"NÉOLOGISMES","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[enter q="NÉOLOGISMES"] {"url":"…/idees/index.html?q=N%C3%89OLOGISMES","nums":"3","count":"1 idée(s) sur 6","q":"NÉOLOGISMES","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[type q="arreridj" (live?)] {"url":"…/idees/index.html?q=arreridj","nums":"4","count":"1 idée(s) sur 6","q":"arreridj","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[enter q="arreridj"] {"url":"…/idees/index.html?q=arreridj","nums":"4","count":"1 idée(s) sur 6","q":"arreridj","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[type q="Bordj Bou Arréridj" (live?)] {"url":"…/idees/index.html?q=Bordj+Bou+Arr%C3%A9ridj","nums":"4","count":"1 idée(s) sur 6","q":"Bordj Bou Arréridj","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[enter q="Bordj Bou Arréridj"] {"url":"…/idees/index.html?q=Bordj+Bou+Arr%C3%A9ridj","nums":"4","count":"1 idée(s) sur 6","q":"Bordj Bou Arréridj","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[type q="praat" (live?)] {"url":"…/idees/index.html?q=praat","nums":"6","count":"1 idée(s) sur 6","q":"praat","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[enter q="praat"] {"url":"…/idees/index.html?q=praat","nums":"6","count":"1 idée(s) sur 6","q":"praat","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[type q="Auteure Exemple" (live?)] {"url":"…/idees/index.html?q=Auteure+Exemple","nums":"3","count":"1 idée(s) sur 6","q":"Auteure Exemple","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[enter q="Auteure Exemple"] {"url":"…/idees/index.html?q=Auteure+Exemple","nums":"3","count":"1 idée(s) sur 6","q":"Auteure Exemple","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[type q="darija tiktok" (live?)] {"url":"…/idees/index.html?q=darija+tiktok","nums":"1","count":"1 idée(s) sur 6","q":"darija tiktok","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[enter q="darija tiktok"] {"url":"…/idees/index.html?q=darija+tiktok","nums":"1","count":"1 idée(s) sur 6","q":"darija tiktok","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[type q="kabylophones" (live?)] {"url":"…/idees/index.html?q=kabylophones","nums":"6","count":"1 idée(s) sur 6","q":"kabylophones","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[enter q="kabylophones"] {"url":"…/idees/index.html?q=kabylophones","nums":"6","count":"1 idée(s) sur 6","q":"kabylophones","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[type q="l’alternance" (live?)] {"url":"…/idees/index.html?q=l%E2%80%99alternance","nums":"1","count":"1 idée(s) sur 6","q":"l’alternance","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[enter q="l’alternance"] {"url":"…/idees/index.html?q=l%E2%80%99alternance","nums":"1","count":"1 idée(s) sur 6","q":"l’alternance","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[type q="l'alternance" (live?)] {"url":"…/idees/index.html?q=l%27alternance","nums":"1","count":"1 idée(s) sur 6","q":"l'alternance","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[enter q="l'alternance"] {"url":"…/idees/index.html?q=l%27alternance","nums":"1","count":"1 idée(s) sur 6","q":"l'alternance","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[type q="IA" (live?)] {"url":"…/idees/index.html?q=IA","nums":"1,2,3,4,5,6","count":"6 idée(s)","q":"IA","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[enter q="IA"] {"url":"…/idees/index.html?q=IA","nums":"1,2,3,4,5,6","count":"6 idée(s)","q":"IA","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[type q="ia" (live?)] {"url":"…/idees/index.html?q=ia","nums":"1,2,3,4,5,6","count":"6 idée(s)","q":"ia","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[enter q="ia"] {"url":"…/idees/index.html?q=ia","nums":"1,2,3,4,5,6","count":"6 idée(s)","q":"ia","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[type q="zzzz" (live?)] {"url":"…/idees/index.html?q=zzzz","nums":"","count":"0 idée(s) sur 6","q":"zzzz","sd":"","statut":"","tech":"","startup":false,"empty":"Aucune idée ne correspond à ces critères. Tout afficher","overflow":false}
+[enter q="zzzz"] {"url":"…/idees/index.html?q=zzzz","nums":"","count":"0 idée(s) sur 6","q":"zzzz","sd":"","statut":"","tech":"","startup":false,"empty":"Aucune idée ne correspond à ces critères. Tout afficher","overflow":false}
+[type q="   " (live?)] {"url":"…/idees/index.html","nums":"1,2,3,4,5,6","count":"6 idée(s)","q":"   ","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[enter q="   "] {"url":"…/idees/index.html","nums":"1,2,3,4,5,6","count":"6 idée(s)","q":"   ","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[type q="alternance  codique" (live?)] {"url":"…/idees/index.html?q=alternance++codique","nums":"1","count":"1 idée(s) sur 6","q":"alternance  codique","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[enter q="alternance  codique"] {"url":"…/idees/index.html?q=alternance++codique","nums":"1","count":"1 idée(s) sur 6","q":"alternance  codique","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[type q="œ" (live?)] {"url":"…/idees/index.html?q=%C5%93","nums":"","count":"0 idée(s) sur 6","q":"œ","sd":"","statut":"","tech":"","startup":false,"empty":"Aucune idée ne correspond à ces critères. Tout afficher","overflow":false}
+[enter q="œ"] {"url":"…/idees/index.html?q=%C5%93","nums":"","count":"0 idée(s) sur 6","q":"œ","sd":"","statut":"","tech":"","startup":false,"empty":"Aucune idée ne correspond à ces critères. Tout afficher","overflow":false}
+[q=application+existant+ia] {"url":"…/idees/index.html?statut=existant&tech=ia&q=application","nums":"","count":"0 idée(s) sur 6","q":"application","sd":"","statut":"existant","tech":"ia","startup":false,"empty":"Aucune idée ne correspond à ces critères. Tout afficher","overflow":false}
+[deeplink ?sd=phonetique&statut=existant&q=nasales] {"url":"…/idees/index.html?sd=phonetique&statut=existant&q=nasales","nums":"6","count":"1 idée(s) sur 6","q":"nasales","sd":"phonetique","statut":"existant","tech":"","startup":false,"empty":"","overflow":false}
+[deeplink ?q=N%C3%A9ologismes] {"url":"…/idees/index.html?q=N%C3%A9ologismes","nums":"3","count":"1 idée(s) sur 6","q":"Néologismes","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[deeplink ?tech=aucune] {"url":"…/idees/index.html?tech=aucune","nums":"4","count":"1 idée(s) sur 6","q":"","sd":"","statut":"","tech":"aucune","startup":false,"empty":"","overflow":false}
+[deeplink ?sd=inconnu] {"url":"…/idees/index.html?sd=inconnu","nums":"1,2,3,4,5,6","count":"6 idée(s)","q":"","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[deeplink ?statut=xyz] {"url":"…/idees/index.html?statut=xyz","nums":"1,2,3,4,5,6","count":"6 idée(s)","q":"","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[deeplink ?startup=1&tech=ia] {"url":"…/idees/index.html?startup=1&tech=ia","nums":"2","count":"1 idée(s) sur 6","q":"","sd":"","statut":"","tech":"ia","startup":true,"empty":"","overflow":false}
+[deeplink ?q=%3Cscript%3Ealert(1)%3C%2Fscript%3E] {"url":"…/idees/index.html?q=%3Cscript%3Ealert(1)%3C%2Fscript%3E","nums":"","count":"0 idée(s) sur 6","q":"<script>alert(1)</script>","sd":"","statut":"","tech":"","startup":false,"empty":"Aucune idée ne correspond à ces critères. Tout afficher","overflow":false}
+[deeplink ?sd=syntaxe-semantique] {"url":"…/idees/index.html?sd=syntaxe-semantique","nums":"","count":"0 idée(s) sur 6","q":"","sd":"syntaxe-semantique","statut":"","tech":"","startup":false,"empty":"Aucune idée ne correspond à ces critères. Tout afficher","overflow":false}
+[reload] {"url":"…/idees/index.html?sd=syntaxe-semantique","nums":"","count":"0 idée(s) sur 6","q":"","sd":"syntaxe-semantique","statut":"","tech":"","startup":false,"empty":"Aucune idée ne correspond à ces critères. Tout afficher","overflow":false}
+[home search Néologismes] {"url":"…/idees/index.html?q=N%C3%A9ologismes","nums":"3","count":"1 idée(s) sur 6","q":"Néologismes","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+[home search empty] {"url":"…/idees/index.html?q=","nums":"1,2,3,4,5,6","count":"6 idée(s)","q":"","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+detail url file:///mnt/data/ideas%20100/factory/tmp/inst-ts1/dist/idees/6/index.html
+[back from detail] {"url":"…/idees/index.html?statut=existant&q=nasales","nums":"6","count":"1 idée(s) sur 6","q":"nasales","sd":"","statut":"existant","tech":"","startup":false,"empty":"","overflow":false}
+PROBLEMS []

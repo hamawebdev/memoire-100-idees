@@ -1,0 +1,54 @@
+← Les 6 idées
+
+IDÉE N° 6
+
+Travail existant
+Phonétique et phonologie
+Application
+[EXEMPLE] La réalisation des voyelles nasales du français chez des étudiants arabophones et kabylophones
+
+PROBLÉMATIQUE
+
+Les voyelles nasales du français sont-elles réalisées différemment par des étudiants arabophones et kabylophones ?
+
+SOUS-DOMAINE
+Phonétique et phonologie
+RÉSUMÉ
+Fiche d'exemple, remplacée par le curateur. L'étudiant enregistre la lecture d'une liste de mots par deux groupes d'étudiants, mesure les voyelles avec Praat et compare les réalisations. Le travail propose ensuite quelques exercices de correction phonétique. Le mémoire précise la démarche de collecte, les choix d'analyse et les limites de l'étude, puis propose des prolongements possibles pour un travail de doctorat ou pour l'enseignement du français dans les universités algériennes, en tenant compte des langues réellement en contact dans la région.
+MÉTHODE
+Phonétique expérimentale, mesures acoustiques sous Praat
+CORPUS OU TERRAIN
+20 locuteurs, lecture d'une liste de 40 mots
+FAISABILITÉ EN UN SEMESTRE
+Enregistrements au département avec un micro simple ; Praat est gratuit.
+LANGUES EN JEU
+Français · Arabe algérien (darija) · Tamazight (kabyle, chaoui, mozabite…)
+IA, APPLICATION OU SITE WEB
+Application, outil d'analyse : Le logiciel Praat sert aux mesures acoustiques.
+MOTS-CLÉS
+phonétique
+voyelles nasales
+Praat
+Travail existant sur lequel s’appuyer
+TITRE
+[EXEMPLE] Les difficultés de prononciation des voyelles du français
+AUTEUR
+Auteur Exemple 3
+ÉTABLISSEMENT
+Université Exemple 3 (Maroc)
+ANNÉE
+2020
+TYPE DE TRAVAIL
+Mémoire de master
+LIEN
+Ouvrir le travail (nouvel onglet)
+https://example.org/memoire-exemple-6
+Lien ouvert et vérifié le 30 novembre 2026.
+Angle resté ouvert
+
+Le travail source portait sur des arabophones seuls ; la comparaison avec des locuteurs kabylophones reste à faire.
+
+← N° 5
+[EXEMPLE] Les formules de politesse dans les courriels d'étudiants à leurs enseignants
+
+Retour au catalogue

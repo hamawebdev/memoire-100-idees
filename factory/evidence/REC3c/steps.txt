@@ -1,0 +1,3 @@
+Walk scripts: /tmp/claude-1000/-mnt-data-ideas-100/0e5fc66c-11dc-4bce-ae3e-ce882e82c52d/scratchpad/walk.mjs (catalogue) and walk2.mjs (navigation/fiches), playwright-core + headless Chrome, fr-FR, instance ts1 from commit fd29d1a (seed data, 6 [EXEMPLE] records), over http://127.0.0.1:42251/ and file:///…/inst-ts1/dist/index.html, at 390x844 (touch) and 1280x900.
+Steps: read every page's visible text (txt files under R6e/, R6/, R6d/) at both widths; grep of dist for aria-label/title/placeholder/alt values and html lang.
+Seen: all 11 pages lang="fr", nav, labels, buttons, counters, empty state, aria-labels in French. Only English seen: the server's 404 page for a mistyped URL (outside the built site; see Also noticed).

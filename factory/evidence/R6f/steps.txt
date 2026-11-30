@@ -1,0 +1,3 @@
+Walk scripts: /tmp/claude-1000/-mnt-data-ideas-100/0e5fc66c-11dc-4bce-ae3e-ce882e82c52d/scratchpad/walk.mjs (catalogue) and walk2.mjs (navigation/fiches), playwright-core + headless Chrome, fr-FR, instance ts1 from commit fd29d1a (seed data, 6 [EXEMPLE] records), over http://127.0.0.1:42251/ and file:///…/inst-ts1/dist/index.html, at 390x844 (touch) and 1280x900.
+Steps: listed all built files; grep of dist for password/login/connexion/admin/inscription; forms and input types; fetch/localStorage/module scripts.
+Seen: 11 static pages; only two GET search forms (home search, catalogue filters); no password/email/file inputs, no fetch, no storage, no admin page. Matches only in the explanatory sentences "sans compte ni administration" and D2.

@@ -1,0 +1,56 @@
+← Les 6 idées
+
+IDÉE N° 3
+
+Travail existant
+Lexicologie, terminologie et néologie
+Site web
+[EXEMPLE] Les néologismes dans la presse électronique algérienne d'expression française
+
+PROBLÉMATIQUE
+
+Quels procédés de formation produisent les néologismes de la presse électronique algérienne francophone ?
+
+SOUS-DOMAINE
+Lexicologie, terminologie et néologie
+RÉSUMÉ
+Fiche d'exemple, remplacée par le curateur. L'étudiant relève les mots nouveaux dans les articles d'un journal en ligne algérien sur une année, les classe selon leur procédé de formation (emprunt, dérivation, composition, troncation) et observe la part des emprunts à l'arabe et au tamazight. Le résultat est un petit glossaire commenté. Le mémoire précise la démarche de collecte, les choix d'analyse et les limites de l'étude, puis propose des prolongements possibles pour un travail de doctorat ou pour l'enseignement du français dans les universités algériennes, en tenant compte des langues réellement en contact dans la région.
+MÉTHODE
+Repérage semi-automatique sur corpus et typologie des procédés néologiques de Sablayrolles
+CORPUS OU TERRAIN
+300 articles d'un quotidien algérien en ligne, 2024-2025
+FAISABILITÉ EN UN SEMESTRE
+Les articles sont en libre accès ; un concordancier gratuit suffit pour le repérage.
+LANGUES EN JEU
+Français · Arabe algérien (darija) · Tamazight (kabyle, chaoui, mozabite…)
+IA, APPLICATION OU SITE WEB
+Site web, objet d'étude : La presse en ligne est la source du corpus.
+MOTS-CLÉS
+néologie
+presse
+emprunt
+Travail existant sur lequel s’appuyer
+TITRE
+[EXEMPLE] La néologie dans la presse écrite algérienne
+AUTEUR
+Auteure Exemple
+ÉTABLISSEMENT
+Université Exemple 2 (Algérie)
+ANNÉE
+2019
+TYPE DE TRAVAIL
+Mémoire de master
+LIEN
+Ouvrir le travail (nouvel onglet)
+https://example.org/memoire-exemple-3
+Lien ouvert et vérifié le 30 novembre 2026.
+Angle resté ouvert
+
+Le travail source étudiait la presse papier ; la presse en ligne et ses commentaires de lecteurs restent à décrire.
+
+← N° 2
+[EXEMPLE] Un agent conversationnel pour l'entraînement à l'oral en FLE : conception et évaluation
+N° 4 →
+[EXEMPLE] Le paysage linguistique des enseignes commerciales de Bordj Bou Arréridj
+
+Retour au catalogue
