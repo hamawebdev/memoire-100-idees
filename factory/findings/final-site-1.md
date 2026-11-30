@@ -92,3 +92,10 @@ Enter, reload, Back from a fiche and the home search box all keep the query (HTT
 - Not changed: « mème/même » (lead's decision), and D6 against Méthode (not in my paths).
 
 Full suite on the fixed tree with the current 100 ideas: 4384 checks, 0 failures (HTTP and file://). On the build of 36bb2f5, 44 failures, all from the new checks. `src/data/ideas.json` was not touched.
+
+### R6d correction (lead's decision): language labels without their examples. Fixed (commit c7a7e37)
+- What was wrong: with the full label « Tamazight (kabyle, chaoui, mozabite…) » in the index, « chaoui », « kabyle » and « mozabite » each returned all 29 Tamazight ideas, which misleads the reader.
+- Fix: the index now uses `LANGUES_RECHERCHE` in `src/lib/labels.mjs`: Français, Arabe standard, « Arabe algérien darija », « Tamazight », Anglais. « Autre » is not indexed.
+- Results: tamazight → 30 (all 29 tagged, plus one idea that names it). darija → 78/78. chaoui → 3 (n° 13, 48, 51). kabyle → 16. mozabite → 0. These now match only the ideas whose own text names them.
+- Test: « chaoui », « kabyle » and « mozabite » must give exactly the ideas whose own fields name them. The tagged-ideas check still covers darija, arabe algérien, tamazight, anglais and arabe standard.
+- On f93e03b the 3 new checks fail, over HTTP and over file:// (6 failures). After the fix: 4378 checks, 0 failures.
