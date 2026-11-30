@@ -4,18 +4,18 @@
   "text": "Exactly 100, no duplicates or near-duplicates",
   "kind": "requirement",
   "part": "curation",
-  "owner": null,
-  "status": "open",
-  "evidence": null
+  "owner": "curateur",
+  "status": "built",
+  "evidence": "curation 4ee01d0: src/data/ideas.json, research/RAPPORT.md, factory/work/curation.md"
  },
  {
   "id": "R1b",
   "text": "every one a topic a Master 2 student of French linguistics could take as a mémoire, so that all 100 relate to my studies",
   "kind": "requirement",
   "part": "curation",
-  "owner": null,
-  "status": "open",
-  "evidence": null
+  "owner": "curateur",
+  "status": "built",
+  "evidence": "curation 4ee01d0: src/data/ideas.json, research/RAPPORT.md, factory/work/curation.md"
  },
  {
   "id": "R1c",
@@ -40,18 +40,18 @@
   "text": "Check: the report says which kinds of sources and which countries were covered.",
   "kind": "requirement",
   "part": "research-report",
-  "owner": null,
-  "status": "open",
-  "evidence": null
+  "owner": "curateur",
+  "status": "built",
+  "evidence": "curation 4ee01d0: src/data/ideas.json, research/RAPPORT.md, factory/work/curation.md"
  },
  {
   "id": "R3",
   "text": "An idea may be a work already done, in which case it references the link of that work, or just a new idea with no source. Each is clearly labelled as one or the other.",
   "kind": "requirement",
   "part": "curation+site",
-  "owner": null,
-  "status": "open",
-  "evidence": null
+  "owner": "curateur",
+  "status": "built",
+  "evidence": "curation 4ee01d0: src/data/ideas.json, research/RAPPORT.md, factory/work/curation.md"
  },
  {
   "id": "R3c",
@@ -67,27 +67,27 @@
   "text": "Each idea fits the LMD master's framework and what a French department in Algeria accepts as a mémoire, including its originality rules",
   "kind": "requirement",
   "part": "cadre+curation",
-  "owner": null,
-  "status": "open",
-  "evidence": null
+  "owner": "curateur",
+  "status": "built",
+  "evidence": "curation 4ee01d0: src/data/ideas.json, research/RAPPORT.md, factory/work/curation.md"
  },
  {
   "id": "R4b",
   "text": "is realistic in Algeria (corpora and fieldwork a student here can reach, the languages actually in contact here)",
   "kind": "requirement",
   "part": "curation",
-  "owner": null,
-  "status": "open",
-  "evidence": null
+  "owner": "curateur",
+  "status": "built",
+  "evidence": "curation 4ee01d0: src/data/ideas.json, research/RAPPORT.md, factory/work/curation.md"
  },
  {
   "id": "R5",
   "text": "Modern ideas, involving AI, an app or a website (studied, tool used, or delivered) for a clear majority of the 100, each marked with which of the three it involves.",
   "kind": "requirement",
   "part": "curation+site",
-  "owner": null,
-  "status": "open",
-  "evidence": null
+  "owner": "curateur",
+  "status": "built",
+  "evidence": "curation 4ee01d0: src/data/ideas.json, research/RAPPORT.md, factory/work/curation.md"
  },
  {
   "id": "R6",
@@ -131,8 +131,8 @@
   "kind": "requirement",
   "part": "site",
   "owner": "site",
-  "status": "failed",
-  "evidence": "factory/findings/site-1.md: « IA » matches substrings"
+  "status": "verified",
+  "evidence": "factory/findings/site-2.md (test-site r2, f180fa9, seed); re-walk on final data in last pass"
  },
  {
   "id": "R6e",
@@ -175,27 +175,27 @@
   "text": "For each existing work, say what angle remains open",
   "kind": "recommendation",
   "part": "curation+site",
-  "owner": null,
-  "status": "open",
-  "evidence": null
+  "owner": "curateur",
+  "status": "built",
+  "evidence": "curation 4ee01d0: src/data/ideas.json, research/RAPPORT.md, factory/work/curation.md"
  },
  {
   "id": "REC3",
   "text": "Each idea is a defensible mémoire: doable by one student in about a semester, with a named method and a reachable corpus or field",
   "kind": "recommendation",
   "part": "curation",
-  "owner": null,
-  "status": "open",
-  "evidence": null
+  "owner": "curateur",
+  "status": "built",
+  "evidence": "curation 4ee01d0: src/data/ideas.json, research/RAPPORT.md, factory/work/curation.md"
  },
  {
   "id": "REC3b",
   "text": "title and research question worded in French as they would appear on a cover page",
   "kind": "recommendation",
   "part": "curation",
-  "owner": null,
-  "status": "open",
-  "evidence": null
+  "owner": "curateur",
+  "status": "built",
+  "evidence": "curation 4ee01d0: src/data/ideas.json, research/RAPPORT.md, factory/work/curation.md"
  },
  {
   "id": "REC3c",
@@ -211,27 +211,27 @@
   "text": "A real spread across the discipline (sociolinguistics, discourse analysis, pragmatics, semiotics, lexicology, corpus and computational linguistics, didactics where the department accepts it)",
   "kind": "recommendation",
   "part": "curation",
-  "owner": null,
-  "status": "open",
-  "evidence": null
+  "owner": "curateur",
+  "status": "built",
+  "evidence": "curation 4ee01d0: src/data/ideas.json, research/RAPPORT.md, factory/work/curation.md"
  },
  {
   "id": "REC4b",
   "text": "and across the French / Arabic / darija / Tamazight contact situation",
   "kind": "recommendation",
   "part": "curation",
-  "owner": null,
-  "status": "open",
-  "evidence": null
+  "owner": "curateur",
+  "status": "built",
+  "evidence": "curation 4ee01d0: src/data/ideas.json, research/RAPPORT.md, factory/work/curation.md"
  },
  {
   "id": "REC5",
   "text": "If the research confirms that an Algerian final year project may officially take the form of a startup or product, mark the ideas that would qualify.",
   "kind": "recommendation",
   "part": "cadre+curation+site",
-  "owner": null,
-  "status": "open",
-  "evidence": null
+  "owner": "curateur",
+  "status": "built",
+  "evidence": "curation 4ee01d0: src/data/ideas.json, research/RAPPORT.md, factory/work/curation.md"
  },
  {
   "id": "LIM1",

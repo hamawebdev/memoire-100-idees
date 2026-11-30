@@ -57,3 +57,20 @@ Ce travail a été mené sans pouvoir vous poser de questions. Chaque point lais
 ## D12. La didactique reste minoritaire
 **Constat :** le département de français de Bordj Bou Arréridj propose deux masters distincts : « linguistique » et « didactique des langues étrangères ».
 **Décision :** au plus 12 idées sur 100 relèvent de la didactique, et toujours avec un angle linguistique (erreurs, interlangue, discours de classe). Les autres relèvent des sciences du langage.
+
+## D13. 69 travaux existants et 31 idées nouvelles
+**Décision :** toute idée appuyée sur un travail réel et confirmé, et adaptée à votre mémoire, a été retenue de préférence à une idée sans source. On arrive ainsi à 69 travaux existants, au-delà de la fourchette de 35 à 55 prévue au départ.
+**Pourquoi :** vous avez demandé des idées tirées de ce que les étudiants font réellement. Une idée adossée à un mémoire soutenu vous donne aussi une première référence bibliographique et un angle à défendre devant le jury. Les 31 idées nouvelles couvrent ce que les dépôts ne couvrent pas.
+**Écarté :** plafonner les travaux existants à 55 et remplacer les autres par des idées sans source.
+
+## D14. Ordre de préférence entre deux sujets proches
+**Décision :** quand deux candidats traitaient le même sujet, on a gardé en priorité celui de Bordj Bou Arréridj, puis celui de l'Est algérien, puis celui du reste de l'Algérie, puis la source étrangère la plus proche, et en dernier une idée nouvelle. La liste complète des 369 titres de master de Bordj Bou Arréridj a aussi été consultée. Un sujet déjà soutenu localement en 2023 (l'alternance codique en classe de français) a été écarté pour cette raison.
+**Pourquoi :** une source proche de vous est plus facile à consulter et plus parlante pour votre jury. L'écart d'un sujet déjà soutenu sur place respecte les règles d'originalité (D11).
+
+## D15. 7 idées « startup » seulement
+**Décision :** le badge Startup n'est attribué qu'aux 7 idées dont le livrable est un produit qui a de vrais utilisateurs (n° 53, 54, 55, 58, 80, 81, 88).
+**Écarté :** gonfler ce nombre. Voir D10.
+
+## D16. Terrain accessible depuis Bordj Bou Arréridj
+**Décision :** les idées qui exigeaient un terrain trop éloigné de Bordj Bou Arréridj ont été écartées ; c'est le cas d'une enquête auprès de locuteurs mozabites du M'zab. Les sources étrangères sont toujours transposées sur un terrain algérien : la région, les réseaux sociaux ou la presse algérienne, les écoles de la wilaya.
+**Pourquoi :** les données doivent pouvoir être recueillies en un semestre.
