@@ -165,6 +165,28 @@ async function essai(nom, base) {
   await page.fill('#f-q', 'startup');
   const startupsVues = await page.locator('#liste > .carte:visible').evaluateAll((cs) => cs.filter((c) => c.dataset.startup === '1').length);
   verifier(startupsVues === attendu.startup(), t(`recherche « startup » : ${startupsVues} projets startup trouvés sur ${attendu.startup()}`));
+  // Langues : le libellé affiché sur la fiche (« Arabe algérien (darija) », « Tamazight (kabyle, chaoui, mozabite…) »…) est cherchable.
+  const numsVus = () => page.locator('#liste > .carte:visible .carte-num').evaluateAll((ns) => ns.map((n) => Number(n.textContent.replace(/\D+/g, ''))));
+  for (const [q, l] of [['darija', 'arabe-algerien'], ['arabe algérien', 'arabe-algerien'], ['tamazight', 'tamazight'], ['kabyle', 'tamazight'],
+    ['chaoui', 'tamazight'], ['mozabite', 'tamazight'], ['anglais', 'anglais'], ['arabe standard', 'arabe-standard']]) {
+    const etiquetees = idees.filter((i) => i.langues.includes(l)).map((i) => i.num);
+    if (etiquetees.length === 0) continue;
+    await page.fill('#f-q', q);
+    const vus = await numsVus();
+    const manquent = etiquetees.filter((n) => !vus.includes(n));
+    verifier(manquent.length === 0, t(`recherche « ${q} » : idées de langue ${l} non trouvées : n° ${manquent.join(', ')}`));
+    const att = idees.filter((i) => correspond(indexRecherche(i), q)).length;
+    verifier(vus.length === att, t(`recherche « ${q} » : ${vus.length} au lieu de ${att}`));
+  }
+  // Formes courtes et marques en deux mots.
+  for (const [court, long] of [['Tik Tok', 'TikTok'], ['tik-tok', 'TikTok'], ['chat gpt', 'ChatGPT']]) {
+    await page.fill('#f-q', long); const nl = await visibles();
+    await page.fill('#f-q', court); const nc = await visibles();
+    verifier(nc === nl, t(`recherche « ${court} » (${nc}) doit valoir « ${long} » (${nl})`));
+  }
+  const attPub = idees.filter((i) => motEntier(i, / (pub|pubs|publicit[a-z]*) /)).length;
+  await page.fill('#f-q', 'pub');
+  verifier(await visibles() === attPub, t(`recherche « pub » : ${await visibles()} au lieu de ${attPub} (publicité, publicitaire…)`));
   await page.fill('#f-q', 'zzzqqqxyz');
   verifier(await visibles() === 0 && await page.locator('#vide').isVisible(), t('recherche sans résultat : message absent'));
   await page.fill('#f-q', '');
@@ -208,6 +230,24 @@ async function essai(nom, base) {
     c.font = `${st.fontSize} ${st.fontFamily}`;
     return c.measureText(el.placeholder).width <= el.clientWidth - parseFloat(st.paddingLeft) - parseFloat(st.paddingRight);
   }), t('accueil : l’exemple de la case de recherche est coupé à 390 px'));
+
+  // Écriture arabe dans le texte français : chaque passage est isolé (<bdi>) pour garder guillemets et virgules en place.
+  const arabe = /[\u0590-\u08FF\uFB1D-\uFDFF\uFE70-\uFEFF]/;
+  for (const i of idees.filter((i) => arabe.test(JSON.stringify(i)))) {
+    await page.goto(base + `idees/${i.num}/index.html`);
+    const nus = await page.locator('main').evaluate((m) => {
+      const w = document.createTreeWalker(m, NodeFilter.SHOW_TEXT); const r = []; let n;
+      while ((n = w.nextNode())) if (/[\u0590-\u08FF\uFB1D-\uFDFF\uFE70-\uFEFF]/.test(n.textContent) && !n.parentElement.closest('bdi')) r.push(n.textContent.slice(0, 60));
+      return r;
+    });
+    verifier(nus.length === 0, t(`fiche n° ${i.num} : texte arabe non isolé : ${nus.join(' | ')}`));
+  }
+  // Précédente / suivante : un titre coupé doit pouvoir montrer « … » (Chrome ne le dessine pas sur une ligne alignée à droite).
+  const tries = [...idees].sort((a, b) => a.num - b.num);
+  const avantLePlusLong = tries.slice(0, -1).reduce((a, i, k) => (tries[k + 1].titre.length > tries[a + 1].titre.length ? k : a), 0);
+  await page.goto(base + `idees/${tries[avantLePlusLong].num}/index.html`);
+  const alignesDroite = await page.locator('.suite a span').evaluateAll((ss) => ss.filter((x) => x.scrollHeight > x.clientHeight + 1 && /right|end/.test(getComputedStyle(x).textAlign)).length);
+  verifier(alignesDroite === 0, t('précédente/suivante : titre coupé aligné à droite (pas de « … »)'));
 
   // Sous-domaines, méthode, décisions.
   await page.goto(base + 'sous-domaines/index.html');

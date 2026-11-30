@@ -52,7 +52,14 @@ export const SIGLES = {
   'fle': 'francais langue etrangere',
   'fos': 'francais sur objectif specifique',
   'fou': 'francais sur objectif universitaire',
+  // Noms de marque souvent tapés en deux mots.
+  'tiktok': 'tik tok',
+  'chatgpt': 'chat gpt',
 };
+
+// Formes courtes courantes : un mot de l'idée commençant par la forme longue lui ajoute la forme courte
+// (« publicité », « publicitaire » → « pub »).
+export const ABREGES = { 'pub': 'publicit' };
 
 /** Découpe un texte en mots normalisés (sans accents, minuscules) ; apostrophes et tirets séparent les mots. */
 export function mots(s) {
@@ -61,13 +68,15 @@ export function mots(s) {
 
 /**
  * Index de recherche d'une idée : ses mots, séparés et entourés d'espaces (« ␣mot1␣mot2␣ »),
- * avec les libellés de technologie, de sous-domaine et « Projet startup », et les sigles ↔ formes développées.
+ * avec les libellés de technologie, de sous-domaine, de langue (sauf « Autre ») et « Projet startup », les sigles ↔ formes développées
+ * et les formes courtes (ABREGES).
  * La page catalogue compare chaque mot cherché à cet index (mot entier si court, n'importe où dans un mot sinon).
  */
 export function indexRecherche(i) {
   const champs = [i.titre, i.question, i.resume, i.methode, i.corpus, ...(i.motsCles ?? []), i.source?.titre, i.source?.auteur,
     SOUS_DOMAINES[i.sousDomaine], ...(i.technologie ?? []).map((t) => TECH_TYPES[t.type]),
-    i.startup ? 'Projet startup start-up' : null];
+    i.startup ? 'Projet startup start-up' : null,
+    ...(i.langues ?? []).filter((l) => l !== 'autre').map((l) => LANGUES[l])];
   const liste = mots(champs.filter(Boolean).join(' \n '));
   const suite = ` ${liste.join(' ')} `;
   const ens = new Set(liste);
@@ -75,6 +84,7 @@ export function indexRecherche(i) {
     if (suite.includes(` ${forme} `)) ens.add(sigle);
     if (ens.has(sigle)) for (const m of forme.split(' ')) ens.add(m);
   }
+  for (const [court, debut] of Object.entries(ABREGES)) if (liste.some((m) => m.startsWith(debut))) ens.add(court);
   return ` ${[...ens].join(' ')} `;
 }
 

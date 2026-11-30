@@ -9,7 +9,7 @@ const p = Astro.url.pathname;
 const compteSd = (sd: string) => idees.filter((i) => i.sousDomaine === sd).length;
 
 // Index de recherche (labels.mjs) : mots du titre, de la question, du résumé, de la méthode, du corpus, des mots-clés,
-// du titre et de l'auteur de la source, plus le sous-domaine, les technologies (IA, application, site web) et « Projet startup ».
+// du titre et de l'auteur de la source, plus le sous-domaine, les technologies (IA, application, site web), les langues et « Projet startup ».
 const attrs = (i: (typeof idees)[number]) => ({
   'data-sd': i.sousDomaine,
   'data-statut': i.statut,
