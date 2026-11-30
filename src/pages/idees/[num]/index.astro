@@ -1,0 +1,142 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { idees, type Idee } from '../../../lib/idees';
+import { SOUS_DOMAINES, LANGUES, TECH_TYPES, TECH_ROLES, STATUTS, SOURCE_TYPES } from '../../../lib/labels.mjs';
+import { lien } from '../../../lib/chemin.mjs';
+
+export function getStaticPaths() {
+  return idees.map((idee, k) => ({
+    params: { num: String(idee.num) },
+    props: { idee, prec: idees[k - 1] ?? null, suiv: idees[k + 1] ?? null },
+  }));
+}
+interface Props { idee: Idee; prec: Idee | null; suiv: Idee | null }
+const { idee: i, prec, suiv } = Astro.props;
+const p = Astro.url.pathname;
+const s = i.source;
+const dateFr = (iso: string) => {
+  const d = new Date(iso + 'T12:00:00Z');
+  return isNaN(d.getTime()) ? iso : d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+};
+---
+<Base titre={`N° ${i.num} — ${i.titre}`} actif="idees" description={i.question}>
+  <p class="fil"><a href={lien(p, 'idees/')}>← Les {idees.length} idées</a></p>
+
+  <article class="fiche">
+    <header>
+      <p class="fiche-num">Idée n° {i.num}</p>
+      <ul class="badges" aria-label="Caractéristiques">
+        <li class={`badge badge-${i.statut}`}>{STATUTS[i.statut]}</li>
+        <li><a class="badge badge-sd" href={lien(p, `idees/?sd=${i.sousDomaine}`)}>{SOUS_DOMAINES[i.sousDomaine]}</a></li>
+        {i.technologie.map((t) => <li class="badge badge-tech">{TECH_TYPES[t.type]}</li>)}
+        {i.startup && <li class="badge badge-startup">Projet startup</li>}
+      </ul>
+      <h1>{i.titre}</h1>
+      <div class="problematique">
+        <p class="etiquette">Problématique</p>
+        <p>{i.question}</p>
+      </div>
+    </header>
+
+    <dl class="champs">
+      <dt>Sous-domaine</dt>
+      <dd>{SOUS_DOMAINES[i.sousDomaine]}</dd>
+
+      <dt>Résumé</dt>
+      <dd>{i.resume}</dd>
+
+      <dt>Méthode</dt>
+      <dd>{i.methode}</dd>
+
+      <dt>Corpus ou terrain</dt>
+      <dd>{i.corpus}</dd>
+
+      <dt>Faisabilité en un semestre</dt>
+      <dd>{i.faisabilite}</dd>
+
+      <dt>Langues en jeu</dt>
+      <dd>{i.langues.map((l) => LANGUES[l]).join(' · ')}</dd>
+
+      <dt>IA, application ou site web</dt>
+      <dd>
+        {i.technologie.length === 0
+          ? <p>Aucune : sujet sans composante technologique.</p>
+          : <ul class="techs">{i.technologie.map((t) => (
+              <li><strong>{TECH_TYPES[t.type]}</strong>, <em>{TECH_ROLES[t.role]}</em> : {t.detail}</li>
+            ))}</ul>}
+      </dd>
+
+      {i.startup && <>
+        <dt>Projet startup (« Un diplôme – Une startup »)</dt>
+        <dd>{i.startup}</dd>
+      </>}
+
+      <dt>Mots-clés</dt>
+      <dd>
+        <ul class="mots">
+          {i.motsCles.map((m) => <li><a href={lien(p, `idees/?q=${encodeURIComponent(m)}`)}>{m}</a></li>)}
+        </ul>
+      </dd>
+    </dl>
+
+    {s ? (
+      <section class="source" aria-labelledby="titre-source">
+        <h2 id="titre-source">Travail existant sur lequel s’appuyer</h2>
+        <dl class="champs">
+          <dt>Titre</dt><dd>{s.titre}</dd>
+          <dt>Auteur</dt><dd>{s.auteur}</dd>
+          <dt>Établissement</dt><dd>{s.institution} ({s.pays})</dd>
+          <dt>Année</dt><dd>{s.annee}</dd>
+          <dt>Type de travail</dt><dd>{SOURCE_TYPES[s.type]}</dd>
+          <dt>Lien</dt>
+          <dd>
+            <a class="lien-source" href={s.url} target="_blank" rel="noopener">Ouvrir le travail (nouvel onglet)</a>
+            <span class="url">{s.url}</span>
+            <span class="verifie">Lien ouvert et vérifié le {dateFr(s.verifie)}.</span>
+          </dd>
+        </dl>
+        <h3>Angle resté ouvert</h3>
+        <p>{i.angleOuvert}</p>
+      </section>
+    ) : (
+      <section class="source source-nouveau" aria-labelledby="titre-source">
+        <h2 id="titre-source">Idée nouvelle</h2>
+        <p>Aucun travail de fin d’études n’est cité comme point d’appui : le sujet est proposé tel quel.</p>
+      </section>
+    )}
+  </article>
+
+  <nav class="suite" aria-label="Idée précédente et suivante">
+    {prec ? <a rel="prev" href={lien(p, `idees/${prec.num}/`)}>← N° {prec.num}<span>{prec.titre}</span></a> : <span></span>}
+    {suiv ? <a rel="next" class="suiv" href={lien(p, `idees/${suiv.num}/`)}>N° {suiv.num} →<span>{suiv.titre}</span></a> : <span></span>}
+  </nav>
+  <p><a href={lien(p, 'idees/')}>Retour au catalogue</a></p>
+</Base>
+
+<style>
+  .fil { margin: 1.2rem 0 0; font-size: 0.95rem; }
+  .fiche { max-width: 50rem; }
+  .fiche-num { margin: 1rem 0 0.2rem; font-size: 0.85rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--encre-2); }
+  .fiche h1 { margin-top: 0.6rem; }
+  .badges a.badge { text-decoration: none; }
+  .problematique { background: var(--carte); border-left: 4px solid var(--accent); border-radius: 0 8px 8px 0; padding: 0.7rem 1rem; margin: 1rem 0 1.5rem; }
+  .problematique p { margin: 0; font-family: var(--serif); font-size: 1.15rem; }
+  .problematique .etiquette, .champs dt { font-family: var(--sans); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--encre-2); }
+  .problematique .etiquette { margin-bottom: 0.2rem; }
+  .champs { margin: 0; }
+  .champs dt { margin-top: 1.1rem; }
+  .champs dd { margin: 0.2rem 0 0; }
+  .champs dd p { margin: 0; }
+  .techs, .mots { margin: 0; padding-left: 1.2rem; }
+  .mots { padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 0.3rem 0.9rem; }
+  .source { margin-top: 2rem; background: var(--existant-fond); border: 1px solid #9fd6be; border-radius: 10px; padding: 0.2rem 1.1rem 1rem; }
+  .source h2 { margin-top: 1rem; font-size: 1.3rem; }
+  .source-nouveau { background: var(--nouveau-fond); border-color: #cfb6ee; }
+  .lien-source { font-weight: 700; }
+  .url { display: block; font-size: 0.85rem; color: var(--encre-2); word-break: break-all; }
+  .verifie { display: block; font-size: 0.85rem; color: var(--encre-2); }
+  .suite { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 2.5rem 0 1rem; max-width: 50rem; }
+  .suite a { display: block; padding: 0.7rem 0.9rem; border: 1px solid var(--trait); border-radius: 8px; background: var(--carte); text-decoration: none; font-weight: 600; min-width: 0; }
+  .suite a span { display: block; font-weight: 400; font-size: 0.88rem; color: var(--encre-2); overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+  .suite .suiv { text-align: right; }
+</style>

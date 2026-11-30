@@ -1,0 +1,189 @@
+#!/usr/bin/env node
+// Test du site construit : pages attendues, liens internes, filtres et recherche,
+// par un serveur HTTP local ET en ouvrant les fichiers depuis le disque (file://).
+//   npm run build && npm test            (ou : node tests/site.test.mjs [dossier-dist])
+// Les nombres attendus sont calculés à partir de src/data/ideas.json : le test vaut pour la graine comme pour les 100 idées.
+import { readFileSync, existsSync, statSync } from 'node:fs';
+import { createServer } from 'node:http';
+import { join, resolve, dirname, extname } from 'node:path';
+import { pathToFileURL, fileURLToPath } from 'node:url';
+import { chromium } from 'playwright-core';
+import { normaliser, SOUS_DOMAINES } from '../src/lib/labels.mjs';
+
+const racine = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const dist = resolve(process.argv[2] ?? join(racine, 'dist'));
+const idees = JSON.parse(readFileSync(join(racine, 'src/data/ideas.json'), 'utf8'));
+const N = idees.length;
+
+let echecs = 0, ok = 0;
+const verifier = (cond, msg) => { if (cond) ok++; else { echecs++; console.error('ÉCHEC : ' + msg); } };
+
+// ---------- 1. Fichiers construits ----------
+const pages = ['index.html', 'idees/index.html', 'sous-domaines/index.html', 'methode/index.html', 'decisions/index.html',
+  ...idees.map((i) => `idees/${i.num}/index.html`)];
+for (const pg of pages) verifier(existsSync(join(dist, pg)), `page manquante : ${pg}`);
+
+for (const pg of pages.filter((pg) => existsSync(join(dist, pg)))) {
+  const html = readFileSync(join(dist, pg), 'utf8');
+  verifier(!/<script[^>]*type="module"/.test(html), `${pg} : script module (interdit pour file://)`);
+  verifier(!/<link[^>]*rel="stylesheet"/.test(html), `${pg} : feuille de style externe (doit être intégrée)`);
+  verifier(/<html lang="fr">/.test(html), `${pg} : lang="fr" absent`);
+  for (const [, href] of html.matchAll(/href="([^"]*)"/g)) {
+    if (/^(https?:|mailto:|data:|#)/.test(href)) continue;
+    verifier(!href.startsWith('/'), `${pg} : lien absolu ${href} (casse file://)`);
+    const cible = resolve(dirname(join(dist, pg)), href.split(/[?#]/)[0]);
+    verifier(existsSync(cible) && statSync(cible).isFile(), `${pg} : lien interne cassé ${href}`);
+  }
+}
+
+// ---------- 2. Navigateur, en HTTP puis en file:// ----------
+const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.svg': 'image/svg+xml' };
+const serveur = createServer((req, res) => {
+  let f = join(dist, decodeURIComponent(new URL(req.url, 'http://x').pathname));
+  if (existsSync(f) && statSync(f).isDirectory()) f = join(f, 'index.html');
+  if (!f.startsWith(dist) || !existsSync(f)) { res.writeHead(404); return res.end('404'); }
+  res.writeHead(200, { 'content-type': types[extname(f)] ?? 'application/octet-stream' });
+  res.end(readFileSync(f));
+});
+await new Promise((r) => serveur.listen(0, '127.0.0.1', r));
+const httpBase = `http://127.0.0.1:${serveur.address().port}/`;
+const fileBase = pathToFileURL(dist + '/').href;
+
+const navigateur = await chromium.launch({ executablePath: process.env.CHROME ?? '/usr/bin/google-chrome', headless: true });
+
+const attendu = {
+  sd: (sd) => idees.filter((i) => i.sousDomaine === sd).length,
+  statut: (s) => idees.filter((i) => i.statut === s).length,
+  tech: (t) => idees.filter((i) => (t === 'aucune' ? i.technologie.length === 0 : i.technologie.some((x) => x.type === t))).length,
+  startup: () => idees.filter((i) => i.startup).length,
+};
+
+async function essai(nom, base) {
+  const ctx = await navigateur.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, locale: 'fr-FR' });
+  const page = await ctx.newPage();
+  const erreurs = [];
+  page.on('pageerror', (e) => erreurs.push(String(e)));
+  page.on('console', (m) => { if (m.type() === 'error') erreurs.push(m.text()); });
+  const visibles = () => page.locator('#liste > .carte:visible').count();
+  const debordement = () => page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
+  const t = (msg) => `[${nom}] ${msg}`;
+
+  // Parcours depuis l'accueil, en cliquant.
+  await page.goto(base + 'index.html');
+  verifier(!(await debordement()), t('accueil : défilement horizontal à 390 px'));
+  for (const lienNav of ['Accueil', 'Les 100 idées', 'Sous-domaines', 'Méthode', 'Décisions'])
+    verifier(await page.locator('nav[aria-label="Navigation principale"]').getByRole('link', { name: lienNav }).count() === 1, t(`menu : « ${lienNav} » absent`));
+  await page.locator('nav').getByRole('link', { name: 'Les 100 idées' }).click();
+  await page.waitForLoadState();
+  verifier(page.url().endsWith('idees/index.html'), t(`le menu mène à ${page.url()}`));
+  verifier(await visibles() === N, t(`catalogue : ${await visibles()} cartes visibles au lieu de ${N}`));
+  verifier((await page.locator('#compte').innerText()).startsWith(`${N} idée(s)`), t('compteur initial'));
+  verifier(!(await debordement()), t('catalogue : défilement horizontal à 390 px'));
+  const sdBadges = await page.locator('#liste > .carte .badge-sd').count();
+  verifier(sdBadges === N, t(`chaque carte doit montrer son sous-domaine (${sdBadges}/${N})`));
+
+  // Filtres un par un.
+  for (const sd of Object.keys(SOUS_DOMAINES)) {
+    await page.selectOption('#f-sd', sd);
+    verifier(await visibles() === attendu.sd(sd), t(`filtre sous-domaine ${sd}`));
+  }
+  await page.selectOption('#f-sd', '');
+  for (const s of ['existant', 'nouveau']) {
+    await page.selectOption('#f-statut', s);
+    verifier(await visibles() === attendu.statut(s), t(`filtre statut ${s}`));
+  }
+  verifier(page.url().includes('statut=nouveau'), t(`l'adresse ne reflète pas le filtre (${page.url()})`));
+  await page.selectOption('#f-statut', '');
+  for (const tech of ['ia', 'application', 'site-web', 'aucune']) {
+    await page.selectOption('#f-tech', tech);
+    verifier(await visibles() === attendu.tech(tech), t(`filtre technologie ${tech}`));
+  }
+  await page.selectOption('#f-tech', '');
+  await page.check('#f-startup');
+  verifier(await visibles() === attendu.startup(), t('filtre startup'));
+  await page.uncheck('#f-startup');
+
+  // Filtres combinés.
+  await page.selectOption('#f-statut', 'existant');
+  await page.selectOption('#f-tech', 'ia');
+  const combi = idees.filter((i) => i.statut === 'existant' && i.technologie.some((x) => x.type === 'ia')).length;
+  verifier(await visibles() === combi, t('filtres combinés statut + technologie'));
+  await page.click('#f-reset');
+  verifier(await visibles() === N, t('« Tout afficher » ne remet pas tout'));
+
+  // Recherche insensible aux accents et à la casse : un mot accentué du premier titre, tapé sans accents en majuscules.
+  const mot = idees.flatMap((i) => i.titre.split(/[^\p{L}]+/u)).find((m) => m.length > 5 && m !== normaliser(m)) ?? idees[0].motsCles[0];
+  const saisie = normaliser(mot).toUpperCase();
+  const attenduRech = idees.filter((i) => normaliser([i.titre, i.question, i.resume, i.methode, i.corpus, ...i.motsCles, i.source?.titre, i.source?.auteur].filter(Boolean).join(' ')).includes(normaliser(mot))).length;
+  await page.fill('#f-q', saisie);
+  verifier(await visibles() === attenduRech && attenduRech > 0, t(`recherche « ${saisie} » (pour « ${mot} ») : ${await visibles()} au lieu de ${attenduRech}`));
+  await page.fill('#f-q', 'zzzqqqxyz');
+  verifier(await visibles() === 0 && await page.locator('#vide').isVisible(), t('recherche sans résultat : message absent'));
+  await page.fill('#f-q', '');
+
+  // Lien direct avec paramètres.
+  await page.goto(base + 'idees/index.html?statut=existant&tech=ia');
+  verifier(await visibles() === combi, t('lien direct ?statut=existant&tech=ia'));
+  verifier(await page.inputValue('#f-statut') === 'existant', t('lien direct : le filtre n’est pas pré-rempli'));
+
+  // Recherche depuis l'accueil.
+  await page.goto(base + 'index.html');
+  await page.fill('#q', saisie);
+  await page.press('#q', 'Enter');
+  await page.waitForLoadState();
+  verifier(await visibles() === attenduRech, t('recherche lancée depuis l’accueil'));
+
+  // Fiche complète, en cliquant sur la première carte.
+  await page.goto(base + 'idees/index.html');
+  await page.locator('#liste > .carte').first().getByRole('link').click();
+  await page.waitForLoadState();
+  const i1 = idees[0];
+  verifier((await page.locator('h1').innerText()).trim() === i1.titre, t('fiche n° 1 : titre'));
+  const corps = await page.locator('main').innerText();
+  for (const champ of ['question', 'resume', 'methode', 'corpus', 'faisabilite'])
+    verifier(corps.includes(i1[champ]), t(`fiche n° 1 : champ ${champ} absent`));
+  verifier(!(await debordement()), t('fiche : défilement horizontal à 390 px'));
+  const existant = idees.find((i) => i.statut === 'existant');
+  if (existant) {
+    await page.goto(base + `idees/${existant.num}/index.html`);
+    const a = page.locator('a.lien-source');
+    verifier(await a.getAttribute('href') === existant.source.url, t('lien source : adresse'));
+    verifier(await a.getAttribute('target') === '_blank' && (await a.getAttribute('rel')).includes('noopener'), t('lien source : nouvel onglet'));
+    verifier((await page.locator('main').innerText()).includes(existant.angleOuvert), t('angle resté ouvert absent'));
+    verifier(!(await page.locator('main').innerText()).includes(existant.source.preuve) || existant.source.preuve.length < 5, t('la preuve ne doit pas s’afficher'));
+  }
+
+  // Sous-domaines, méthode, décisions.
+  await page.goto(base + 'sous-domaines/index.html');
+  verifier(await page.locator('section.groupe').count() === Object.keys(SOUS_DOMAINES).length, t('sous-domaines : 9 sections'));
+  verifier(await page.locator('section.groupe ol li').count() === N, t('sous-domaines : toutes les idées listées'));
+  for (const pg of ['methode', 'decisions']) {
+    await page.goto(base + `${pg}/index.html`);
+    verifier(await page.locator('main h1').count() >= 1, t(`${pg} : pas de titre`));
+    verifier(!(await debordement()), t(`${pg} : défilement horizontal à 390 px`));
+  }
+
+  verifier(erreurs.length === 0, t(`erreurs dans la console : ${erreurs.join(' | ')}`));
+  await ctx.close();
+}
+
+// Sans JavaScript, toutes les cartes restent affichées.
+async function sansJs(base) {
+  const ctx = await navigateur.newContext({ javaScriptEnabled: false });
+  const page = await ctx.newPage();
+  await page.goto(base + 'idees/index.html?statut=existant');
+  verifier(await page.locator('#liste > .carte:visible').count() === N, '[sans JS] toutes les cartes doivent s’afficher');
+  await ctx.close();
+}
+
+try {
+  await essai('http', httpBase);
+  await essai('file', fileBase);
+  await sansJs(fileBase);
+} finally {
+  await navigateur.close();
+  serveur.close();
+}
+
+console.log(`${ok} vérifications réussies, ${echecs} échec(s) — ${N} idées, ${pages.length} pages.`);
+process.exit(echecs ? 1 : 0);

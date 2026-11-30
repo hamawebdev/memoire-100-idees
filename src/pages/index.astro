@@ -1,11 +1,103 @@
 ---
 import Base from '../layouts/Base.astro';
-import { totaux } from '../lib/idees';
+import { idees, totaux } from '../lib/idees';
+import { SOUS_DOMAINES } from '../lib/labels.mjs';
 import { lien } from '../lib/chemin.mjs';
+
 const p = Astro.url.pathname;
+const compteSd = (sd: string) => idees.filter((i) => i.sousDomaine === sd).length;
+const chiffres = [
+  { n: totaux.total, texte: 'idées au total', href: lien(p, 'idees/') },
+  { n: totaux.existants, texte: 'travaux existants, avec leur lien', href: lien(p, 'idees/?statut=existant'), cls: 'existant' },
+  { n: totaux.nouveaux, texte: 'idées nouvelles', href: lien(p, 'idees/?statut=nouveau'), cls: 'nouveau' },
+  { n: totaux.avecTech, texte: 'mobilisent l’IA, une application ou un site web', href: null },
+];
 ---
 <Base titre="Accueil" actif="accueil">
-  <h1>{totaux.total} idées de mémoire</h1>
-  <p class="chapeau">{totaux.existants} travaux existants, {totaux.nouveaux} idées nouvelles.</p>
-  <p><a href={lien(p, 'idees/')}>Voir les idées</a></p>
+  <section class="intro">
+    <h1>{totaux.total} idées de mémoire de Master 2 en sciences du langage</h1>
+    <p class="chapeau">Des sujets pour le mémoire de fin d’études en linguistique française, pensés pour une université algérienne (LMD), tirés de travaux réellement soutenus en Algérie, au Maghreb, en France et dans la francophonie, ou proposés comme idées nouvelles.</p>
+    <form class="recherche" method="get" action={lien(p, 'idees/')} role="search">
+      <label for="q">Chercher une idée</label>
+      <div class="recherche-ligne">
+        <input id="q" name="q" type="search" placeholder="ex. darija, publicité, IA, Praat, tamazight…" />
+        <button type="submit">Chercher</button>
+      </div>
+    </form>
+  </section>
+
+  <ul class="chiffres">
+    {chiffres.map((c) => (
+      <li class={c.cls ? `chiffre chiffre-${c.cls}` : 'chiffre'}>
+        {c.href
+          ? <a href={c.href}><strong>{c.n}</strong><span>{c.texte}</span></a>
+          : <div><strong>{c.n}</strong><span>{c.texte}</span></div>}
+      </li>
+    ))}
+  </ul>
+
+  <div class="entrees">
+    <section>
+      <h2>Par statut</h2>
+      <ul class="liens">
+        <li><a href={lien(p, 'idees/?statut=existant')}><span class="badge badge-existant">Travail existant</span></a> <span class="nb">{totaux.existants}</span><br /><small>Un mémoire ou une thèse déjà soutenu, avec son lien, et l’angle qui reste à traiter.</small></li>
+        <li><a href={lien(p, 'idees/?statut=nouveau')}><span class="badge badge-nouveau">Idée nouvelle</span></a> <span class="nb">{totaux.nouveaux}</span><br /><small>Un sujet proposé sans travail source.</small></li>
+      </ul>
+    </section>
+    <section>
+      <h2>Par technologie</h2>
+      <ul class="liens">
+        <li><a href={lien(p, 'idees/?tech=ia')}>Intelligence artificielle</a> <span class="nb">{totaux.ia}</span></li>
+        <li><a href={lien(p, 'idees/?tech=application')}>Application</a> <span class="nb">{totaux.application}</span></li>
+        <li><a href={lien(p, 'idees/?tech=site-web')}>Site web</a> <span class="nb">{totaux.siteWeb}</span></li>
+        <li><a href={lien(p, 'idees/?tech=aucune')}>Sans technologie</a> <span class="nb">{totaux.sansTech}</span></li>
+        {totaux.startup > 0 && <li><a href={lien(p, 'idees/?startup=1')}>Projets startup</a> <span class="nb">{totaux.startup}</span></li>}
+      </ul>
+      <p><small>Une idée peut combiner plusieurs technologies ; chaque fiche dit si elle est objet d’étude, outil d’analyse ou livrable.</small></p>
+    </section>
+    <section class="entree-sd">
+      <h2>Par sous-domaine</h2>
+      <ul class="liens">
+        {Object.entries(SOUS_DOMAINES).map(([k, v]) => (
+          <li><a href={lien(p, `idees/?sd=${k}`)}>{v}</a> <span class="nb">{compteSd(k)}</span></li>
+        ))}
+      </ul>
+      <p><a href={lien(p, 'sous-domaines/')}>Voir toutes les idées par sous-domaine</a></p>
+    </section>
+  </div>
+
+  <section class="aide">
+    <h2>Comment choisir</h2>
+    <ol>
+      <li>Parcourez <a href={lien(p, 'idees/')}>les {totaux.total} idées</a> ou filtrez-les par sous-domaine, statut et technologie.</li>
+      <li>Ouvrez une fiche : titre et problématique tels qu’ils figureraient sur la page de garde, méthode, corpus, faisabilité en un semestre.</li>
+      <li>Pour un travail existant, ouvrez le lien de la source et lisez l’« angle resté ouvert » : c’est lui qui rend votre mémoire original.</li>
+      <li>Les sources consultées et le cadre algérien sont décrits dans <a href={lien(p, 'methode/')}>Méthode</a> ; les choix faits pour vous sont dans <a href={lien(p, 'decisions/')}>Décisions</a>.</li>
+    </ol>
+  </section>
 </Base>
+
+<style>
+  .intro { max-width: 50rem; }
+  .recherche { margin: 1.4rem 0 0.5rem; }
+  .recherche label { display: block; font-weight: 600; margin-bottom: 0.3rem; }
+  .recherche-ligne { display: flex; gap: 0.5rem; }
+  .recherche input { flex: 1; min-width: 0; font: inherit; padding: 0.55rem 0.75rem; border: 1px solid #b8b2a3; border-radius: 6px; background: #fff; color: var(--encre); }
+  .recherche button { font: inherit; font-weight: 600; padding: 0.55rem 1.1rem; border-radius: 6px; border: 0; background: var(--accent); color: #fff; cursor: pointer; }
+  .chiffres { list-style: none; padding: 0; margin: 1.8rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: 0.8rem; }
+  .chiffre > a, .chiffre > div { display: flex; flex-direction: column; height: 100%; padding: 0.9rem 1rem; background: var(--carte); border: 1px solid var(--trait); border-radius: 10px; text-decoration: none; color: var(--encre); }
+  .chiffre a:hover { border-color: var(--accent); }
+  .chiffre strong { font-family: var(--serif); font-size: 2.2rem; line-height: 1.1; color: var(--accent); }
+  .chiffre-existant strong { color: var(--existant); }
+  .chiffre-nouveau strong { color: var(--nouveau); }
+  .chiffre span { font-size: 0.95rem; color: var(--encre-2); }
+  .entrees { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 0 2rem; }
+  .entrees h2 { font-size: 1.3rem; }
+  .liens { list-style: none; padding: 0; margin: 0; }
+  .liens li { padding: 0.4rem 0; border-bottom: 1px dashed var(--trait); }
+  .liens small { color: var(--encre-2); }
+  .liens .badge { font-size: 0.9rem; }
+  .nb { font-size: 0.85rem; font-weight: 600; color: var(--encre-2); background: #f1efe8; border-radius: 999px; padding: 0.05rem 0.5rem; }
+  .aide { max-width: 50rem; margin-top: 1rem; }
+  .aide li { margin: 0.3rem 0; }
+</style>

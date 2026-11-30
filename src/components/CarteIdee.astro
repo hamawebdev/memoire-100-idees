@@ -1,0 +1,31 @@
+---
+import type { Idee } from '../lib/idees';
+import { SOUS_DOMAINES, TECH_TYPES, STATUTS } from '../lib/labels.mjs';
+import { lien } from '../lib/chemin.mjs';
+
+interface Props { idee: Idee; attrs?: Record<string, string> }
+const { idee: i, attrs = {} } = Astro.props;
+const p = Astro.url.pathname;
+---
+<li class="carte" {...attrs}>
+  <p class="carte-num">N° {i.num}</p>
+  <h3 class="carte-titre"><a href={lien(p, `idees/${i.num}/`)}>{i.titre}</a></h3>
+  <p class="carte-q">{i.question}</p>
+  <ul class="badges" aria-label="Caractéristiques">
+    <li class={`badge badge-${i.statut}`}>{STATUTS[i.statut]}</li>
+    <li class="badge badge-sd">{SOUS_DOMAINES[i.sousDomaine]}</li>
+    {i.technologie.map((t) => <li class="badge badge-tech">{TECH_TYPES[t.type]}</li>)}
+    {i.startup && <li class="badge badge-startup">Projet startup</li>}
+  </ul>
+</li>
+
+<style is:global>
+  .cartes { list-style: none; padding: 0; margin: 1rem 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 21rem), 1fr)); gap: 0.9rem; }
+  .carte { background: var(--carte); border: 1px solid var(--trait); border-radius: 10px; padding: 0.9rem 1rem 0.7rem; display: flex; flex-direction: column; min-width: 0; }
+  .carte:hover { border-color: #b9cde2; box-shadow: 0 2px 10px rgba(29, 79, 122, 0.08); }
+  .carte-num { margin: 0; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.05em; color: var(--encre-2); text-transform: uppercase; }
+  .carte-titre { margin: 0.2rem 0 0.4rem; font-size: 1.08rem; }
+  .carte-titre a { color: var(--encre); text-decoration: none; }
+  .carte-titre a:hover { color: var(--accent); text-decoration: underline; }
+  .carte-q { margin: 0 0 0.3rem; font-size: 0.93rem; color: var(--encre-2); flex: 1; }
+</style>

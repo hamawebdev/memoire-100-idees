@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import { rendreMarkdown } from '../lib/markdown';
+
+interface Props { fichier: string; titre: string; actif: 'methode' | 'decisions' }
+const { fichier, titre, actif } = Astro.props;
+const html = rendreMarkdown(fichier);
+---
+<Base titre={titre} actif={actif}>
+  {html
+    ? <article class="prose" set:html={html} />
+    : <>
+        <h1>{titre}</h1>
+        <p class="avis">Cette page est en cours de rédaction.</p>
+      </>}
+</Base>

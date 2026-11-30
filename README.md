@@ -1,0 +1,33 @@
+# 100 idées de mémoire — Master 2, sciences du langage (français)
+
+Site statique (Astro) qui présente 100 idées de mémoire de fin d’études, avec pour chacune son sous-domaine, son statut (« Travail existant », avec le lien du travail soutenu, ou « Idée nouvelle ») et son lien éventuel avec l’IA, une application ou un site web.
+
+## Ouvrir le site
+
+**Le plus simple :** ouvrez le fichier `dist/index.html` dans votre navigateur (double-clic). Tout fonctionne sans connexion ni serveur : filtres, recherche, fiches.
+
+**Avec Node.js (version 22 ou plus récente) :**
+
+```
+npm install
+npm start
+```
+
+puis ouvrez l’adresse affichée (en général http://localhost:4321/).
+
+## Ce que contient le site
+
+- **Accueil** : les chiffres clés, une recherche, des entrées par statut, par technologie et par sous-domaine.
+- **Les 100 idées** : le catalogue, avec des filtres (sous-domaine, statut, technologie, projet startup) et une recherche insensible aux accents et aux majuscules. L’adresse de la page garde les filtres choisis : vous pouvez la mettre en favori.
+- **Fiche d’une idée** : titre et problématique tels qu’ils figureraient sur la page de garde, résumé, méthode, corpus, faisabilité, langues, technologie, et pour un travail existant, la référence complète, son lien et l’angle resté ouvert.
+- **Sous-domaines**, **Méthode** (le rapport de recherche) et **Décisions** (les choix faits et leurs raisons).
+
+## Pour modifier les idées
+
+Les idées sont dans `src/data/ideas.json`. Après une modification :
+
+```
+npm run check:data:final   # vérifie le fichier (100 idées, champs complets)
+npm run build              # régénère dist/
+npm test                   # vérifie le site construit (Chrome requis)
+```

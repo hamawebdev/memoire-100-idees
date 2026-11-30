@@ -1,0 +1,155 @@
+---
+import Base from '../../layouts/Base.astro';
+import CarteIdee from '../../components/CarteIdee.astro';
+import { idees, totaux } from '../../lib/idees';
+import { SOUS_DOMAINES, TECH_TYPES, normaliser } from '../../lib/labels.mjs';
+import { lien } from '../../lib/chemin.mjs';
+
+const p = Astro.url.pathname;
+const compteSd = (sd: string) => idees.filter((i) => i.sousDomaine === sd).length;
+
+// Texte de recherche : titre, question, résumé, méthode, corpus, mots-clés, titre et auteur de la source.
+const texte = (i: (typeof idees)[number]) =>
+  normaliser([i.titre, i.question, i.resume, i.methode, i.corpus, ...i.motsCles, i.source?.titre, i.source?.auteur]
+    .filter(Boolean).join(' \n '));
+const attrs = (i: (typeof idees)[number]) => ({
+  'data-sd': i.sousDomaine,
+  'data-statut': i.statut,
+  'data-tech': i.technologie.length ? i.technologie.map((t) => t.type).join(' ') : 'aucune',
+  'data-startup': i.startup ? '1' : '0',
+  'data-texte': texte(i),
+});
+---
+<Base titre="Les 100 idées" actif="idees" description="Catalogue des idées de mémoire, avec filtres et recherche.">
+  <h1>Les {totaux.total} idées</h1>
+  <p class="chapeau">Filtrez par sous-domaine, par statut (travail existant ou idée nouvelle) et par technologie, ou cherchez un mot. Cliquez sur un titre pour lire la fiche complète.</p>
+
+  <form id="filtres" class="filtres" method="get" action="index.html" role="search">
+    <div class="champ champ-q">
+      <label for="f-q">Rechercher</label>
+      <input id="f-q" name="q" type="search" placeholder="ex. alternance codique, TikTok, Praat…" autocomplete="off" />
+    </div>
+    <div class="champ">
+      <label for="f-sd">Sous-domaine</label>
+      <select id="f-sd" name="sd">
+        <option value="">Tous les sous-domaines</option>
+        {Object.entries(SOUS_DOMAINES).map(([k, v]) => <option value={k}>{v} ({compteSd(k)})</option>)}
+      </select>
+    </div>
+    <div class="champ">
+      <label for="f-statut">Statut</label>
+      <select id="f-statut" name="statut">
+        <option value="">Tous</option>
+        <option value="existant">Travail existant ({totaux.existants})</option>
+        <option value="nouveau">Idée nouvelle ({totaux.nouveaux})</option>
+      </select>
+    </div>
+    <div class="champ">
+      <label for="f-tech">Technologie</label>
+      <select id="f-tech" name="tech">
+        <option value="">Toutes</option>
+        <option value="ia">{TECH_TYPES['ia']} ({totaux.ia})</option>
+        <option value="application">{TECH_TYPES['application']} ({totaux.application})</option>
+        <option value="site-web">{TECH_TYPES['site-web']} ({totaux.siteWeb})</option>
+        <option value="aucune">Sans technologie ({totaux.sansTech})</option>
+      </select>
+    </div>
+    <div class="champ champ-case">
+      <input id="f-startup" name="startup" type="checkbox" value="1" />
+      <label for="f-startup">Projet startup seulement ({totaux.startup})</label>
+    </div>
+    <div class="champ champ-actions">
+      <button type="submit">Filtrer</button>
+      <a id="f-reset" href="index.html">Tout afficher</a>
+    </div>
+  </form>
+  <noscript><p class="avis">JavaScript est désactivé : les filtres ne fonctionnent pas, mais toutes les idées sont affichées ci-dessous.</p></noscript>
+
+  <p id="compte" class="compte" aria-live="polite"><strong>{totaux.total}</strong> idée(s)</p>
+  <p id="vide" class="avis" hidden>Aucune idée ne correspond à ces critères. <a href="index.html">Tout afficher</a></p>
+
+  <ul class="cartes" id="liste">
+    {idees.map((i) => <CarteIdee idee={i} attrs={attrs(i)} />)}
+  </ul>
+  <p><a href={lien(p, 'sous-domaines/')}>Parcourir par sous-domaine</a></p>
+</Base>
+
+<script is:inline>
+  (function () {
+    var form = document.getElementById('filtres');
+    var q = document.getElementById('f-q');
+    var sd = document.getElementById('f-sd');
+    var statut = document.getElementById('f-statut');
+    var tech = document.getElementById('f-tech');
+    var startup = document.getElementById('f-startup');
+    var compte = document.getElementById('compte');
+    var vide = document.getElementById('vide');
+    var cartes = Array.prototype.slice.call(document.querySelectorAll('#liste > .carte'));
+
+    function normaliser(s) {
+      return String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[’']/g, "'").toLowerCase();
+    }
+    function choisir(select, valeur) {
+      for (var k = 0; k < select.options.length; k++) if (select.options[k].value === valeur) { select.value = valeur; return; }
+      select.value = '';
+    }
+
+    // État initial depuis l'adresse (?sd=&statut=&tech=&q=&startup=)
+    var params = new URLSearchParams(location.search);
+    q.value = params.get('q') || '';
+    choisir(sd, params.get('sd') || '');
+    choisir(statut, params.get('statut') || '');
+    choisir(tech, params.get('tech') || '');
+    startup.checked = params.get('startup') === '1';
+
+    function appliquer(majAdresse) {
+      var mots = normaliser(q.value).split(/\s+/).filter(Boolean);
+      var n = 0;
+      cartes.forEach(function (c) {
+        var ok = (!sd.value || c.dataset.sd === sd.value)
+          && (!statut.value || c.dataset.statut === statut.value)
+          && (!tech.value || c.dataset.tech.split(' ').indexOf(tech.value) !== -1)
+          && (!startup.checked || c.dataset.startup === '1')
+          && mots.every(function (m) { return c.dataset.texte.indexOf(m) !== -1; });
+        c.hidden = !ok;
+        if (ok) n++;
+      });
+      compte.innerHTML = '<strong>' + n + '</strong> idée(s)' + (n !== cartes.length ? ' sur ' + cartes.length : '');
+      vide.hidden = n !== 0;
+      if (majAdresse) {
+        var p = new URLSearchParams();
+        if (sd.value) p.set('sd', sd.value);
+        if (statut.value) p.set('statut', statut.value);
+        if (tech.value) p.set('tech', tech.value);
+        if (q.value.trim()) p.set('q', q.value.trim());
+        if (startup.checked) p.set('startup', '1');
+        var s = p.toString();
+        try { history.replaceState(null, '', location.pathname + (s ? '?' + s : '')); } catch (e) { /* file:// strict : on ignore */ }
+      }
+    }
+
+    form.addEventListener('submit', function (e) { e.preventDefault(); appliquer(true); });
+    form.addEventListener('input', function () { appliquer(true); });
+    form.addEventListener('change', function () { appliquer(true); });
+    document.getElementById('f-reset').addEventListener('click', function (e) {
+      e.preventDefault();
+      q.value = ''; sd.value = ''; statut.value = ''; tech.value = ''; startup.checked = false;
+      appliquer(true);
+    });
+    appliquer(false);
+  })();
+</script>
+
+<style>
+  .filtres { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: 0.7rem 1rem; align-items: end; background: var(--carte); border: 1px solid var(--trait); border-radius: 10px; padding: 1rem; margin: 1rem 0; }
+  .champ { display: flex; flex-direction: column; gap: 0.25rem; min-width: 0; }
+  .champ-q { grid-column: 1 / -1; }
+  .champ label { font-size: 0.88rem; font-weight: 600; }
+  .champ input[type='search'], .champ select { font: inherit; font-size: 1rem; padding: 0.45rem 0.6rem; border: 1px solid #b8b2a3; border-radius: 6px; background: #fff; color: var(--encre); width: 100%; min-width: 0; }
+  .champ-case { flex-direction: row; align-items: center; gap: 0.5rem; }
+  .champ-case input { width: 1.15rem; height: 1.15rem; }
+  .champ-case label { font-weight: 500; }
+  .champ-actions { flex-direction: row; align-items: center; gap: 1rem; }
+  .champ-actions button { font: inherit; font-weight: 600; padding: 0.45rem 1rem; border-radius: 6px; border: 0; background: var(--accent); color: #fff; cursor: pointer; }
+  .compte { font-size: 1.05rem; margin: 0.5rem 0; }
+</style>
