@@ -40,7 +40,9 @@ export function normaliser(s) {
     .normalize('NFD')
     .replace(/[̀-ͯ]/g, '')
     .replace(/[’']/g, "'")
-    .toLowerCase();
+    .toLowerCase()
+    .replace(/œ/g, 'oe') // ligatures : « œuvre » = « oeuvre »
+    .replace(/æ/g, 'ae');
 }
 
 // Sigles courants et leur forme développée : chercher l'un trouve aussi l'autre.
@@ -59,12 +61,13 @@ export function mots(s) {
 
 /**
  * Index de recherche d'une idée : ses mots, séparés et entourés d'espaces (« ␣mot1␣mot2␣ »),
- * avec les libellés de technologie et de sous-domaine, et les sigles ↔ formes développées.
+ * avec les libellés de technologie, de sous-domaine et « Projet startup », et les sigles ↔ formes développées.
  * La page catalogue compare chaque mot cherché à cet index (mot entier si court, n'importe où dans un mot sinon).
  */
 export function indexRecherche(i) {
   const champs = [i.titre, i.question, i.resume, i.methode, i.corpus, ...(i.motsCles ?? []), i.source?.titre, i.source?.auteur,
-    SOUS_DOMAINES[i.sousDomaine], ...(i.technologie ?? []).map((t) => TECH_TYPES[t.type])];
+    SOUS_DOMAINES[i.sousDomaine], ...(i.technologie ?? []).map((t) => TECH_TYPES[t.type]),
+    i.startup ? 'Projet startup start-up' : null];
   const liste = mots(champs.filter(Boolean).join(' \n '));
   const suite = ` ${liste.join(' ')} `;
   const ens = new Set(liste);

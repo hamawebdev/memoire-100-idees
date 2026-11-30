@@ -9,7 +9,7 @@ const p = Astro.url.pathname;
 const compteSd = (sd: string) => idees.filter((i) => i.sousDomaine === sd).length;
 
 // Index de recherche (labels.mjs) : mots du titre, de la question, du résumé, de la méthode, du corpus, des mots-clés,
-// du titre et de l'auteur de la source, plus le sous-domaine et les technologies (IA, application, site web).
+// du titre et de l'auteur de la source, plus le sous-domaine, les technologies (IA, application, site web) et « Projet startup ».
 const attrs = (i: (typeof idees)[number]) => ({
   'data-sd': i.sousDomaine,
   'data-statut': i.statut,
@@ -86,7 +86,8 @@ const attrs = (i: (typeof idees)[number]) => ({
 
     // Même découpage que mots() dans src/lib/labels.mjs : sans accents, minuscules, apostrophes et tirets séparent les mots.
     function mots(s) {
-      return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+      return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+        .replace(/\u0153/g, 'oe').replace(/\u00e6/g, 'ae').split(/[^a-z0-9]+/).filter(Boolean);
     }
     // Un mot court (IA, TAL, FLE, app…) doit être un mot entier (ou son pluriel en -s) ; un mot plus long peut être n'importe où dans un mot
     // (« linguistique » trouve « sociolinguistique »).

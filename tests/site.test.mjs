@@ -8,7 +8,7 @@ import { createServer } from 'node:http';
 import { join, resolve, dirname, extname } from 'node:path';
 import { pathToFileURL, fileURLToPath } from 'node:url';
 import { chromium } from 'playwright-core';
-import { normaliser, SOUS_DOMAINES, indexRecherche, correspond } from '../src/lib/labels.mjs';
+import { normaliser, mots, SOUS_DOMAINES, indexRecherche, correspond } from '../src/lib/labels.mjs';
 
 const racine = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const dist = resolve(process.argv[2] ?? join(racine, 'dist'));
@@ -150,6 +150,21 @@ async function essai(nom, base) {
     verifier(await visibles() === att, t(`recherche « ${q} » : ${await visibles()} au lieu de ${att}`));
     verifier(await visibles() >= avecDedans, t(`recherche « ${q} » : les idées contenant « ${dedans} » doivent être trouvées`));
   }
+  // Ligatures : « œ » vaut « oe », « æ » vaut « ae », dans la requête comme dans le texte.
+  verifier(mots('Œuvre cœur Æ').join(' ') === 'oeuvre coeur ae', t('mots() : ligatures œ/æ non développées'));
+  await page.fill('#f-q', 'œ');
+  const avecOe = idees.filter((i) => indexRecherche(i).includes(' oe ') || indexRecherche(i).includes(' oes ')).length;
+  verifier(await visibles() === avecOe, t(`recherche « œ » seul : ${await visibles()} au lieu de ${avecOe} (la requête ne doit pas devenir vide)`));
+  for (const [a, b] of [['oeuvre', 'œuvre'], ['coeur', 'cœur'], ['OEUVRE', 'ŒUVRE']]) {
+    await page.fill('#f-q', a); const na = await visibles();
+    await page.fill('#f-q', b); const nb = await visibles();
+    const att = idees.filter((i) => correspond(indexRecherche(i), b)).length;
+    verifier(na === nb && nb === att, t(`recherche « ${a} » (${na}) et « ${b} » (${nb}) doivent donner ${att}`));
+  }
+  // « startup » trouve les idées marquées Projet startup.
+  await page.fill('#f-q', 'startup');
+  const startupsVues = await page.locator('#liste > .carte:visible').evaluateAll((cs) => cs.filter((c) => c.dataset.startup === '1').length);
+  verifier(startupsVues === attendu.startup(), t(`recherche « startup » : ${startupsVues} projets startup trouvés sur ${attendu.startup()}`));
   await page.fill('#f-q', 'zzzqqqxyz');
   verifier(await visibles() === 0 && await page.locator('#vide').isVisible(), t('recherche sans résultat : message absent'));
   await page.fill('#f-q', '');
