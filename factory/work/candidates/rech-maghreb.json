@@ -1,0 +1,154 @@
+[
+  {
+    "num": null,
+    "slug": "discours-darija-tamazight-presse-algerienne-francophone",
+    "titre": "Le discours sur la darija et le tamazight dans la presse algérienne francophone en ligne (2019-2025) : discours rapporté, éthos et postures énonciatives",
+    "question": "Comment la presse algérienne francophone en ligne met-elle en scène la darija et le tamazight, et quelles postures énonciatives les journalistes adoptent-ils à leur égard ?",
+    "sousDomaine": "analyse-du-discours",
+    "resume": "L'étudiant constitue un corpus d'articles de la presse algérienne francophone en ligne qui parlent de la darija et du tamazight (statut, école, publicité, réseaux sociaux) depuis 2019. Il repère les formes du discours rapporté (direct, indirect, îlots textuels), les marques de l'éthos du journaliste et les postures (co-énonciation, sur-énonciation, sous-énonciation) pour dégager les représentations des langues algériennes que la presse diffuse. Le travail reprend la grille d'une thèse marocaine sur la darija dans la presse francophone et l'applique à une situation où deux langues nationales non standardisées sont en jeu, ce qui permet une comparaison maghrébine.",
+    "methode": "Analyse du discours énonciative (discours rapporté, éthos, postures de Rabatel) assistée par un concordancier",
+    "corpus": "80 à 120 articles en ligne de TSA, El Watan, Le Soir d'Algérie, L'Expression et Liberté (archives), 2019-2025, collectés par mots-clés « darija », « tamazight », « arabe algérien »",
+    "faisabilite": "Les articles sont en accès libre et se collectent en deux à trois semaines ; l'analyse qualitative d'un échantillon raisonné de 80 articles, appuyée par AntConc pour les concordances, tient dans un semestre.",
+    "langues": ["francais", "arabe-algerien", "tamazight", "arabe-standard"],
+    "technologie": [
+      { "type": "site-web", "role": "objet", "detail": "Le corpus est tiré des sites de presse algérienne francophone en ligne." },
+      { "type": "application", "role": "outil", "detail": "Le concordancier AntConc sert à repérer les verbes introducteurs et les cooccurrences de « darija » et « tamazight »." }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Le discours sur la darija dans la presse marocaine francophone : discours rapporté, éthos et postures énonciatives",
+      "auteur": "Mohammed El-Idrissi",
+      "institution": "Université Sidi Mohamed Ben Abdellah, Faculté des Lettres et des Sciences Humaines Dhar El Mahraz, Fès",
+      "pays": "Maroc",
+      "annee": 2023,
+      "type": "these",
+      "url": "https://toubkal.imist.ma/handle/123456789/37876",
+      "verifie": "2026-11-30",
+      "preuve": "Page Toubkal (redirige vers /items/…): citation_title=Le discours sur la darija dans la presse marocaine francophone : discours rapporté, éthos et postures énonciatives; citation_author=Mohammed EL-IDRISSI; citation_publication_date=2023; citation_publisher=Faculté des Lettres et des Sciences Humaines - Dhar El Mahraz - Fès. PDF ouvert: « Thèse pour l'obtention du DOCTORAT », discipline Linguistique française, soutenue le 29 novembre 2023."
+    },
+    "angleOuvert": "La thèse ne traite que la darija marocaine dans la presse marocaine ; le mémoire transpose la grille à la presse algérienne en ligne, ajoute le tamazight (langue officielle en Algérie depuis 2016) et s'appuie sur un concordancier pour objectiver le repérage.",
+    "startup": null,
+    "motsCles": ["discours rapporté", "éthos", "postures énonciatives", "presse en ligne", "darija", "tamazight"]
+  },
+  {
+    "num": null,
+    "slug": "darija-algerienne-vue-par-chatgpt-representations",
+    "titre": "La darija algérienne vue par les agents conversationnels : représentations linguistiques dans les réponses de ChatGPT et de Gemini",
+    "question": "Quelles représentations de la darija algérienne les agents conversationnels construisent-ils dans leurs réponses en français, et rejoignent-elles celles des étudiants de Bordj Bou Arréridj ?",
+    "sousDomaine": "sociolinguistique",
+    "resume": "Les étudiants interrogent de plus en plus les IA génératives sur les langues qu'ils parlent. Le mémoire soumet une série de questions identiques à ChatGPT et à Gemini (la darija est-elle une langue, a-t-elle une grammaire, faut-il l'enseigner, comment l'écrire…) et analyse le discours épilinguistique produit : catégorisations (dialecte, patois, langue), jugements de valeur, stéréotypes. Ces représentations sont ensuite confrontées à celles d'étudiants de l'université de Bordj Bou Arréridj recueillies par questionnaire. Le travail prolonge une thèse marocaine sur la représentation de la darija dans le discours linguistique, en remplaçant le discours savant par celui des IA que les étudiants consultent.",
+    "methode": "Analyse de contenu thématique et lexicale des réponses d'IA + questionnaire de représentations (échelles d'attitudes et questions ouvertes)",
+    "corpus": "40 questions posées trois fois à ChatGPT et Gemini (240 réponses archivées) ; questionnaire auprès de 80 étudiants de licence et master de l'université de Bordj Bou Arréridj",
+    "faisabilite": "Les réponses se recueillent en quelques jours avec des comptes gratuits ; le questionnaire se diffuse au département. Les deux volets s'analysent en un semestre.",
+    "langues": ["francais", "arabe-algerien", "arabe-standard"],
+    "technologie": [
+      { "type": "ia", "role": "objet", "detail": "Les réponses de ChatGPT et de Gemini sur la darija constituent le corpus étudié." }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "La représentation du darija dans le discours linguistique marocain",
+      "auteur": "Anas Boukhari",
+      "institution": "Université Sidi Mohamed Ben Abdellah, Faculté des Lettres et des Sciences Humaines Dhar El Mahraz, Fès",
+      "pays": "Maroc",
+      "annee": 2020,
+      "type": "these",
+      "url": "https://toubkal.imist.ma/handle/123456789/34252",
+      "verifie": "2026-11-30",
+      "preuve": "Page Toubkal: citation_title=La représentation du darija dans le discours linguistique marocain; citation_author=Boukhari Anas; citation_publication_date=2020; citation_publisher=Faculté des Lettres et des Sciences Humaines, Dhar El Mehraz, Fès; dc.subject.specific=Linguistique. PDF ouvert: « Thèse pour l'obtention du Doctorat », option Linguistique, année universitaire 2020/2021."
+    },
+    "angleOuvert": "La thèse étudie le discours des linguistes marocains sur la darija ; le mémoire étudie un discours nouveau et massivement consulté, celui des IA génératives, sur la darija algérienne, et le confronte aux représentations d'étudiants algériens.",
+    "startup": null,
+    "motsCles": ["représentations linguistiques", "darija", "intelligence artificielle", "ChatGPT", "discours épilinguistique"]
+  },
+  {
+    "num": null,
+    "slug": "parlers-jeunes-bordj-bou-arreridj-tiktok",
+    "titre": "Les parlers jeunes de Bordj Bou Arréridj sur TikTok : procédés lexicaux et alternance français/darija chez les créateurs de contenu locaux",
+    "question": "Quels procédés lexicaux et quelles formes d'alternance codique caractérisent le parler des jeunes créateurs de contenu de Bordj Bou Arréridj sur TikTok ?",
+    "sousDomaine": "sociolinguistique",
+    "resume": "Le mémoire décrit le parler jeune tel qu'il se donne à voir dans des vidéos TikTok de créateurs de la région de Bordj Bou Arréridj. Après transcription des vidéos, l'étudiant relève les procédés de création lexicale (emprunts au français et à l'anglais, troncation, verlan, suffixations hybrides, mots-valises) et les types d'alternance codique (intra- et interphrastique) entre français, darija et anglais, puis les met en relation avec les thèmes et le public visé. Il reprend la démarche d'une thèse sur les parlers jeunes urbains de Fès, en passant de l'enquête de terrain à un corpus numérique public et en y ajoutant une transcription automatique corrigée.",
+    "methode": "Description sociolinguistique des procédés lexicaux + typologie de l'alternance codique (Poplack, Gumperz) sur corpus transcrit",
+    "corpus": "40 vidéos TikTok publiques (environ 2 heures) de 8 à 10 créateurs de contenu de la wilaya de Bordj Bou Arréridj, complétées par 6 entretiens courts avec des abonnés",
+    "faisabilite": "Les vidéos sont publiques et téléchargeables ; Whisper produit un premier jet de transcription que l'étudiant corrige, ce qui réduit fortement le temps de transcription.",
+    "langues": ["francais", "arabe-algerien", "anglais"],
+    "technologie": [
+      { "type": "application", "role": "objet", "detail": "Les vidéos de l'application TikTok forment le corpus." },
+      { "type": "ia", "role": "outil", "detail": "Le modèle de reconnaissance vocale Whisper fournit une première transcription, corrigée à la main." }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Les parlers jeunes en milieu urbain : Etude linguistique et sociolinguistique des parlers jeunes à Fès",
+      "auteur": "Laïla Ben Salah",
+      "institution": "Université Sidi Mohamed Ben Abdellah, Faculté des Lettres et Sciences Humaines Dhar El Mahraz, Fès",
+      "pays": "Maroc",
+      "annee": 2017,
+      "type": "these",
+      "url": "https://toubkal.imist.ma/handle/123456789/11264",
+      "verifie": "2026-11-30",
+      "preuve": "Page Toubkal: citation_title=Les parlers jeunes en milieu urbain : Etude linguistique et sociolinguistique des parlers jeunes à Fès; citation_author=Ben Salah Laïla; citation_publication_date=2017; citation_publisher=Université Sidi Mohamed Ben Abdellah, Faculté des Lettres et Sciences Humaines - Dhar El Merhaz, Fès. Toubkal est le catalogue national marocain des thèses (IMIST)."
+    },
+    "angleOuvert": "La thèse décrit les parlers jeunes de Fès à partir d'une enquête de terrain en milieu urbain ; le mémoire porte sur une ville moyenne algérienne et sur un parler jeune mis en scène sur TikTok, avec l'anglais comme troisième langue et une transcription assistée par IA.",
+    "startup": null,
+    "motsCles": ["parler jeune", "TikTok", "alternance codique", "création lexicale", "darija"]
+  },
+  {
+    "num": null,
+    "slug": "politesse-commerce-en-ligne-facebook-bordj-bou-arreridj",
+    "titre": "Formules de politesse et actes de langage dans les échanges commerciaux en ligne : le cas des pages Facebook de vente de Bordj Bou Arréridj",
+    "question": "Comment vendeurs et clients des pages Facebook de vente de Bordj Bou Arréridj réalisent-ils la politesse dans les demandes, les refus et les remerciements, et quel rôle joue l'alternance français/darija/arabe ?",
+    "sousDomaine": "pragmatique",
+    "resume": "Le commerce en ligne sur Facebook est très actif à Bordj Bou Arréridj, capitale de l'électronique. Le mémoire analyse les échanges publics entre vendeurs et clients (commentaires sous les publications) : formules d'adresse, salutations, formules religieuses, actes de demande de prix, de négociation, de refus et de remerciement. L'étudiant décrit les stratégies de politesse positive et négative et le rôle des changements de langue dans l'adoucissement ou le durcissement des actes. Le travail reprend l'approche sémantico-pragmatique d'une thèse marocaine sur les expressions de politesse et l'applique à un genre d'interaction numérique que la thèse n'abordait pas.",
+    "methode": "Analyse pragmatique des actes de langage et de la politesse (Brown et Levinson, Kerbrat-Orecchioni) sur corpus d'interactions écrites",
+    "corpus": "400 échanges (commentaires publics) relevés sur 10 pages Facebook de vente de téléphones, d'électroménager et de vêtements de la wilaya de Bordj Bou Arréridj, anonymisés",
+    "faisabilite": "Les commentaires publics se relèvent par captures d'écran en trois semaines ; l'annotation des actes et des formules dans un tableur et l'analyse tiennent dans le semestre.",
+    "langues": ["francais", "arabe-algerien", "arabe-standard"],
+    "technologie": [
+      { "type": "application", "role": "objet", "detail": "Les échanges étudiés se déroulent sur les pages commerciales de Facebook." }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Les expressions de politesse marocaines : Approche sémantico-pragmatique",
+      "auteur": "Hicham Dakak",
+      "institution": "Université Sidi Mohamed Ben Abdellah, Faculté des Lettres et des Sciences Humaines Dhar El Mahraz, Fès",
+      "pays": "Maroc",
+      "annee": 2020,
+      "type": "these",
+      "url": "https://toubkal.imist.ma/handle/123456789/34240",
+      "verifie": "2026-11-30",
+      "preuve": "Page Toubkal: citation_title=Les expressions de politesse marocaines : Approche sémantico-pragmatique; citation_author=Hicham Dakak; citation_publication_date=2020; citation_publisher=Faculté des Lettres et des Sciences Humaines, Dhar El Mehraz, Fès; mots-clés politesse; Maroc; sémantique; pragmatique."
+    },
+    "angleOuvert": "La thèse décrit le sens et l'emploi des expressions de politesse marocaines en général ; le mémoire étudie la politesse en acte dans un genre numérique précis (la vente sur Facebook) et dans une situation plurilingue algérienne où le changement de langue sert lui-même de procédé de politesse.",
+    "startup": null,
+    "motsCles": ["politesse", "actes de langage", "commerce en ligne", "Facebook", "alternance codique"]
+  },
+  {
+    "num": null,
+    "slug": "defigement-memes-publicites-algeriennes-facebook",
+    "titre": "Le défigement des expressions figées dans les mèmes et les publicités algériennes sur Facebook : approche lexico-pragmatique",
+    "question": "Par quels procédés les mèmes et les publicités algériennes diffusés sur Facebook défigent-ils proverbes et expressions figées du français et de la darija, et quels effets de sens produisent-ils ?",
+    "sousDomaine": "lexicologie",
+    "resume": "Proverbes, slogans, répliques de films et expressions figées sont détournés en permanence dans les mèmes et les publicités algériennes. Le mémoire relève ces défigements, identifie l'expression source (française, darija ou arabe standard), classe les procédés (substitution, ajout, suppression, permutation, traduction littérale, mélange de langues) et analyse les effets pragmatiques visés (humour, connivence, persuasion). Il s'inscrit dans le sillage d'une thèse marocaine sur le figement et le défigement de l'arabe marocain dans les médias et le multimédia, en déplaçant l'étude vers le contact du français et de la darija algérienne.",
+    "methode": "Analyse lexicologique du figement (Gross, Mejri) + analyse pragmatique des effets de sens, sur corpus annoté",
+    "corpus": "150 mèmes et 50 publicités (marques algériennes, opérateurs, agroalimentaire) publiés sur des pages Facebook algériennes populaires, 2022-2025",
+    "faisabilite": "Le corpus se constitue par captures d'écran en quelques semaines ; le classement des procédés se fait dans un tableur et l'analyse qualitative tient dans un semestre.",
+    "langues": ["francais", "arabe-algerien", "arabe-standard"],
+    "technologie": [
+      { "type": "application", "role": "objet", "detail": "Les mèmes et publicités étudiés circulent sur Facebook." }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Figement et défigement linguistiques : Cas de l'arabe marocain dans les médias et le multimédia. Approche linguistico-pragmatique",
+      "auteur": "Hassan Chbani",
+      "institution": "Université Sidi Mohamed Ben Abdellah, Faculté des Lettres et des Sciences Humaines Dhar El Mahraz, Fès",
+      "pays": "Maroc",
+      "annee": 2023,
+      "type": "these",
+      "url": "https://toubkal.imist.ma/handle/123456789/37864",
+      "verifie": "2026-11-30",
+      "preuve": "Page Toubkal: citation_title=Figement et défigement linguistiques : Cas de l'arabe marocain dans les médias et le multimédia. Approche linguistico-pragmatique; citation_author=Hassan CHBANI; citation_publication_date=2023; citation_publisher=Faculté des Lettres et des Sciences Humaines - Dhar El Mahraz - Fès."
+    },
+    "angleOuvert": "La thèse traite le défigement à l'intérieur de l'arabe marocain ; le mémoire étudie le défigement en situation de contact (français, darija algérienne, arabe standard) et dans le genre propre aux réseaux sociaux qu'est le mème.",
+    "startup": null,
+    "motsCles": ["figement", "défigement", "mèmes", "publicité", "Facebook", "darija"]
+  }
+]
