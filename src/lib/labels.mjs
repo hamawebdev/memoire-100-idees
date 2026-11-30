@@ -22,6 +22,16 @@ export const LANGUES = {
   'autre': 'Autre',
 };
 
+// Libellés de langue indexés pour la recherche : sans les exemples entre parenthèses (« kabyle, chaoui, mozabite… »),
+// qui feraient trouver toutes les idées tamazight en cherchant « chaoui ». « Autre » n'est pas indexé (mot courant).
+export const LANGUES_RECHERCHE = {
+  'francais': 'Français',
+  'arabe-standard': 'Arabe standard',
+  'arabe-algerien': 'Arabe algérien darija',
+  'tamazight': 'Tamazight',
+  'anglais': 'Anglais',
+};
+
 export const TECH_TYPES = { 'ia': 'IA', 'application': 'Application', 'site-web': 'Site web' };
 export const TECH_ROLES = { 'objet': "objet d'étude", 'outil': "outil d'analyse", 'livrable': 'livrable du mémoire' };
 
@@ -68,7 +78,7 @@ export function mots(s) {
 
 /**
  * Index de recherche d'une idée : ses mots, séparés et entourés d'espaces (« ␣mot1␣mot2␣ »),
- * avec les libellés de technologie, de sous-domaine, de langue (sauf « Autre ») et « Projet startup », les sigles ↔ formes développées
+ * avec les libellés de technologie, de sous-domaine, de langue (LANGUES_RECHERCHE) et « Projet startup », les sigles ↔ formes développées
  * et les formes courtes (ABREGES).
  * La page catalogue compare chaque mot cherché à cet index (mot entier si court, n'importe où dans un mot sinon).
  */
@@ -76,7 +86,7 @@ export function indexRecherche(i) {
   const champs = [i.titre, i.question, i.resume, i.methode, i.corpus, ...(i.motsCles ?? []), i.source?.titre, i.source?.auteur,
     SOUS_DOMAINES[i.sousDomaine], ...(i.technologie ?? []).map((t) => TECH_TYPES[t.type]),
     i.startup ? 'Projet startup start-up' : null,
-    ...(i.langues ?? []).filter((l) => l !== 'autre').map((l) => LANGUES[l])];
+    ...(i.langues ?? []).map((l) => LANGUES_RECHERCHE[l]).filter(Boolean)];
   const liste = mots(champs.filter(Boolean).join(' \n '));
   const suite = ` ${liste.join(' ')} `;
   const ens = new Set(liste);

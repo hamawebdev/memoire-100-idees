@@ -165,10 +165,17 @@ async function essai(nom, base) {
   await page.fill('#f-q', 'startup');
   const startupsVues = await page.locator('#liste > .carte:visible').evaluateAll((cs) => cs.filter((c) => c.dataset.startup === '1').length);
   verifier(startupsVues === attendu.startup(), t(`recherche « startup » : ${startupsVues} projets startup trouvés sur ${attendu.startup()}`));
-  // Langues : le libellé affiché sur la fiche (« Arabe algérien (darija) », « Tamazight (kabyle, chaoui, mozabite…) »…) est cherchable.
+  // Langues : le libellé de langue de la fiche est cherchable (« Arabe algérien », « darija », « Tamazight »…),
+  // mais pas ses exemples entre parenthèses : « chaoui », « kabyle », « mozabite » ne trouvent que les idées qui les nomment.
+  for (const q of ['chaoui', 'kabyle', 'mozabite']) {
+    const nomment = idees.filter((i) => normaliser([i.titre, i.question, i.resume, i.methode, i.corpus, ...i.motsCles, i.source?.titre, i.source?.auteur].filter(Boolean).join(' ')).includes(q)).map((i) => i.num);
+    await page.fill('#f-q', q);
+    const vus = await page.locator('#liste > .carte:visible .carte-num').evaluateAll((ns) => ns.map((n) => Number(n.textContent.replace(/\D+/g, ''))));
+    verifier(vus.length === nomment.length && nomment.every((n) => vus.includes(n)), t(`recherche « ${q} » : n° ${vus.join(', ')} au lieu des idées qui le nomment (n° ${nomment.join(', ')})`));
+  }
   const numsVus = () => page.locator('#liste > .carte:visible .carte-num').evaluateAll((ns) => ns.map((n) => Number(n.textContent.replace(/\D+/g, ''))));
-  for (const [q, l] of [['darija', 'arabe-algerien'], ['arabe algérien', 'arabe-algerien'], ['tamazight', 'tamazight'], ['kabyle', 'tamazight'],
-    ['chaoui', 'tamazight'], ['mozabite', 'tamazight'], ['anglais', 'anglais'], ['arabe standard', 'arabe-standard']]) {
+  for (const [q, l] of [['darija', 'arabe-algerien'], ['arabe algérien', 'arabe-algerien'], ['tamazight', 'tamazight'],
+    ['anglais', 'anglais'], ['arabe standard', 'arabe-standard']]) {
     const etiquetees = idees.filter((i) => i.langues.includes(l)).map((i) => i.num);
     if (etiquetees.length === 0) continue;
     await page.fill('#f-q', q);
