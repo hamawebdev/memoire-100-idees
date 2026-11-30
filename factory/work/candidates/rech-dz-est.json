@@ -312,7 +312,7 @@
       "preuve": "La notice (HTTP 200) s'affiche côté navigateur ; métadonnées lues via l'API https://dspace.univ-setif2.dz/server/api/core/items/0885833a-ad95-48de-b929-93ba737b5ac0 : dc.title=« Le parler de Jijel. Approche lexico-morphophonétique » ; dc.contributor.author=Kimouche Abdelkader ; dc.date.issued=2026 ; dc.publisher=Université Mohamed Lamine debaghine Setif2 ; handle 123456789/3105. Page de garde du PDF : « Université Mohamed Lamine Debaghine – Sétif 2 … Thèse DOCTORAT, Spécialité : Linguistique, Présentée par : KIMOUCHE Abdelkader »."
     },
     "angleOuvert": "La thèse porte sur la seule ville de Jijel et sa description reste imprimée. La wilaya de BBA, où parlers arabes et kabyles se côtoient, n'est pas décrite, et aucune ressource sonore consultable en ligne n'a été produite.",
-    "startup": "Un atlas sonore en ligne des parlers locaux peut devenir un produit de valorisation du patrimoine linguistique destiné aux écoles et aux collectivités.",
+    "startup": null,
     "motsCles": [
       "dialectologie",
       "phonétique",
@@ -783,6 +783,376 @@
       "discours scientifique",
       "ChatGPT",
       "lexicométrie"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "implicite-web-series-algeriennes-youtube",
+    "titre": "L'implicite et l'humour dans les web-séries algériennes sur YouTube : analyse pragmatique de l'alternance darija/français dans les sketchs de créateurs en ligne",
+    "question": "Comment l'alternance entre l'arabe algérien et le français sert-elle la construction de l'implicite et de l'effet humoristique dans les web-séries et sketchs algériens diffusés sur YouTube, et le public en saisit-il les sous-entendus ?",
+    "sousDomaine": "pragmatique",
+    "resume": "Chennouf (Batna 2, 2017) a montré que, dans la série télévisée « Nass Mlah City », l'alternance arabe dialectal/français porte une dimension pragmatique : elle sert l'implicite et l'intention communicative. La production humoristique algérienne s'est depuis déplacée vers YouTube, avec des web-séries et des sketchs de créateurs indépendants. L'étudiant transcrit des épisodes récents, repère les sous-entendus, présupposés et allusions qui reposent sur un changement de langue, et les analyse avec les outils de la pragmatique (Ducrot, Kerbrat-Orecchioni). Il teste ensuite la compréhension de ces implicites auprès de spectateurs de deux tranches d'âge. Le travail relie forme linguistique, humour et réception.",
+    "methode": "Pragmatique de l'implicite (présupposés, sous-entendus, Ducrot ; Kerbrat-Orecchioni) + analyse des alternances codiques + test de compréhension auprès de spectateurs",
+    "corpus": "6 épisodes (environ 90 minutes) de web-séries ou sketchs algériens publiés sur YouTube en 2023-2026, transcrits ; test de compréhension auprès de 30 spectateurs de BBA",
+    "faisabilite": "Les vidéos sont publiques. 90 minutes se transcrivent en quelques semaines, avec un premier jet automatique corrigé, et le test de compréhension se fait en une séance.",
+    "langues": [
+      "arabe-algerien",
+      "francais"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les web-séries diffusées sur YouTube constituent le corpus."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "L'implicite dans les pratiques langagières des locuteurs algériens dans la série télévisée « Nass Mlah City »",
+      "auteur": "Aicha Lilia Chennouf",
+      "institution": "Université de Batna 2",
+      "pays": "Algérie",
+      "annee": 2017,
+      "type": "these",
+      "url": "https://dspace.univ-batna2.dz/items/92579685-e3f0-45d7-88ca-a550aef06513",
+      "verifie": "2026-11-30",
+      "preuve": "Page de notice ouverte (HTTP 200, rendue côté serveur) : <title> et citation_title=« L'implicite dans les pratiques langagières des locuteurs algériens dans la série télévisée \"Nass Mlah City\". Doctorat thesis(2017), Université de Batna 2. » ; citation_author=CHENNOUF Aicha Lilia ; dc.publisher=University of Batna 2 ; handle 123456789/562."
+    },
+    "angleOuvert": "La thèse porte sur une série télévisée ancienne, diffusée sur une chaîne publique. Les productions humoristiques nées sur YouTube, leur public jeune et la vérification de la compréhension réelle des implicites par des spectateurs n'y sont pas traités.",
+    "startup": null,
+    "motsCles": [
+      "implicite",
+      "humour",
+      "alternance codique",
+      "YouTube",
+      "web-série"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "debat-politique-podcasts-youtube-strategies-discursives",
+    "titre": "Du plateau télévisé au podcast : stratégies discursives et gestion de la polémique dans les podcasts de débat algériens diffusés sur YouTube",
+    "question": "Quelles stratégies discursives (prise de parole, argumentation, gestion du désaccord, choix de langue) les animateurs et invités des podcasts de débat algériens mobilisent-ils, et en quoi diffèrent-elles du débat télévisé institutionnel ?",
+    "sousDomaine": "analyse-du-discours",
+    "resume": "Boubekri Bouchair (Batna 2, 2015) a défini le débat télévisé sociopolitique algérien à partir de l'émission « Questions d'actu » de Canal Algérie, en analysant ses stratégies discursives dans leur cadre institutionnel. Le débat public algérien se joue désormais aussi dans des podcasts vidéo indépendants diffusés sur YouTube, plus longs, plus informels et plurilingues. L'étudiant compare un petit corpus de ces podcasts avec le modèle télévisé décrit en 2015 : tours de parole, rôle de l'animateur, procédés argumentatifs, ethos des invités, alternance français/arabe. Il caractérise ainsi un genre discursif numérique émergent.",
+    "methode": "Analyse du discours et des interactions (Charaudeau, Kerbrat-Orecchioni : tours de parole, ethos, argumentation) + comparaison avec le modèle du débat télévisé",
+    "corpus": "4 épisodes de podcasts algériens de débat sur YouTube (environ 4 heures), transcrits par extraits ciblés (environ 60 minutes analysées en détail)",
+    "faisabilite": "Le corpus est en libre accès. L'analyse se limite à des séquences choisies (ouverture, désaccords, clôture), ce qui reste réaliste en un semestre.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les podcasts diffusés sur YouTube forment le corpus analysé."
+      },
+      {
+        "type": "ia",
+        "role": "outil",
+        "detail": "Un outil de transcription automatique fournit un premier jet, vérifié à la main."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Analyse des stratégies discursives dans le débat télévisé en Algérie, le cas de l’émission Questions d’actu diffusée sur Canal Algérie",
+      "auteur": "Bouba Boubekri Bouchair",
+      "institution": "Université de Batna 2",
+      "pays": "Algérie",
+      "annee": 2015,
+      "type": "these",
+      "url": "https://dspace.univ-batna2.dz/items/8541acd8-3d8a-4388-abe7-a8aac89ed8ea",
+      "verifie": "2026-11-30",
+      "preuve": "Notice (HTTP 200) et API https://dspace.univ-batna2.dz/server/api/core/items/8541acd8-3d8a-4388-abe7-a8aac89ed8ea : dc.title=« Analyse des stratégies discursives dans le débat télévisé en Algérie, le cas de l’émission Questions d’actu diffusée sur Canal Algérie. Doctorat thesis(2015), Université de Batna 2. » ; dc.contributor.author=Boubekri Bouchair Bouba ; dc.publisher=University of Batna 2 ; handle 123456789/595 ; résumé : analyse du discours institutionnel, débat sociopolitique d'une chaîne publique."
+    },
+    "angleOuvert": "La thèse décrit le débat sur une chaîne publique, encadré par l'institution. Le travail source ne traite ni le débat dans les podcasts indépendants en ligne, ni leur plurilinguisme, ni leur format long et informel.",
+    "startup": null,
+    "motsCles": [
+      "débat",
+      "podcast",
+      "stratégies discursives",
+      "ethos",
+      "YouTube"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "emojis-stickers-whatsapp-etudiants-algeriens",
+    "titre": "Des smileys aux stickers : fonctions pragmatiques et sémiotiques des émojis, stickers et GIF dans les conversations WhatsApp d'étudiants algériens",
+    "question": "Quelles fonctions (modalisation, atténuation, ironie, ponctuation, remplacement d'un énoncé) remplissent les émojis, stickers et GIF dans les conversations WhatsApp d'étudiants algériens, et varient-elles selon la langue du message ?",
+    "sousDomaine": "semiotique",
+    "resume": "Samai (Batna 2, 2019) a analysé le rôle des smileys dans la communication écrite médiatisée par ordinateur, et la frontière entre oral et écrit dans le tchat. Les messageries mobiles ont depuis multiplié les signes iconiques : émojis, stickers souvent créés localement avec des personnages et des répliques en darija, GIF. L'étudiant constitue un corpus de conversations WhatsApp d'étudiants, avec leur consentement. Il classe chaque signe selon sa fonction sémiotique et pragmatique (Halté, Dresner et Herring) et le croise avec la langue de l'énoncé qu'il accompagne. Le travail décrit une grammaire visuelle de la conversation algérienne en ligne.",
+    "methode": "Analyse sémio-pragmatique des signes iconiques (typologie fonctionnelle de Dresner et Herring, Halté) + comptages par fonction et par langue + entretiens d'explicitation",
+    "corpus": "10 conversations WhatsApp (amicales et de promotion) d'étudiants de BBA, environ 4 000 messages anonymisés comprenant environ 800 émojis, stickers ou GIF",
+    "faisabilite": "Les conversations sont exportables depuis WhatsApp avec accord des participants. Le codage d'environ 800 signes se fait dans un tableur.",
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les conversations sur l'application WhatsApp forment le terrain."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Pour une analyse linguistique du rôle des smileys dans la communication écrite médiatisée par ordinateur : un retour sur la question des frontières entre oral et écrit",
+      "auteur": "Dounia Samai",
+      "institution": "Université de Batna 2",
+      "pays": "Algérie",
+      "annee": 2019,
+      "type": "these",
+      "url": "https://dspace.univ-batna2.dz/items/d4bb2a1b-fbde-42e5-bc84-7d65bd155577",
+      "verifie": "2026-11-30",
+      "preuve": "Notice (HTTP 200) et API https://dspace.univ-batna2.dz/server/api/core/items/d4bb2a1b-fbde-42e5-bc84-7d65bd155577 : dc.title=« Pour une analyse linguistique du rôle des smileys dans la communication écrite médiatisée par ordinateur : Un retour sur la question des frontières entre oral et écrit. Doctorat thesis (2019), Université de Batna 2. » ; dc.contributor.author=Dounia SAMAI ; dc.publisher=University of Batna 2 ; handle 123456789/497 ; résumé : smileys dans le tchat."
+    },
+    "angleOuvert": "La thèse porte sur les smileys du tchat sur ordinateur. Les stickers et GIF des messageries mobiles, souvent porteurs de darija, et le lien entre signe iconique et langue du message n'y sont pas traités.",
+    "startup": null,
+    "motsCles": [
+      "émojis",
+      "stickers",
+      "WhatsApp",
+      "sémiotique",
+      "communication numérique"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "violence-verbale-commentaires-football-facebook-detection",
+    "titre": "Violence verbale dans les commentaires Facebook sur le football algérien : formes linguistiques, cibles et limites de la détection automatique",
+    "question": "Quelles formes linguistiques (insulte, dénigrement, menace, ironie) et quelles cibles (identité régionale, club, arbitre) prend la violence verbale dans les commentaires Facebook sur le football algérien, et un outil de détection automatique la repère-t-il en contexte plurilingue ?",
+    "sousDomaine": "analyse-du-discours",
+    "resume": "Tigani (Batna 2, 2019) a analysé l'usage de la violence verbale comme moyen de construction et d'affirmation identitaire en contexte multiculturel. Le sujet proposé applique cette question à un terrain où la violence verbale est massive et visible : les commentaires sous les publications des pages sportives algériennes. Le corpus mêle français, arabe et darija en écriture latine. L'étudiant constitue et annote ce corpus selon une typologie de la violence verbale (Laforest et Vincent, Moïse). Il soumet ensuite les commentaires à un classifieur automatique de discours toxique (API gratuite ou ChatGPT) pour mesurer ce qu'il manque, notamment en darija. Le travail intéresse aussi la modération des contenus.",
+    "methode": "Analyse du discours de la violence verbale (Laforest et Vincent, Moïse) + annotation manuelle + évaluation d'un classifieur automatique (accord humain/machine)",
+    "corpus": "1 000 commentaires publics sous 10 publications de pages Facebook sportives algériennes (derbys, matches de l'équipe nationale), 2025-2026",
+    "faisabilite": "Les commentaires sont publics et se copient sans outil spécial, et le corpus est plafonné à 1 000 unités. Les classifieurs sont accessibles gratuitement.",
+    "langues": [
+      "arabe-algerien",
+      "francais",
+      "arabe-standard"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les commentaires publiés sur Facebook forment le corpus."
+      },
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Un classifieur automatique de discours toxique est évalué sur ce corpus plurilingue."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "L’usage de la violence verbale en vue d’une construction / affirmation identitaire en contexte multiculturel",
+      "auteur": "Nouhad Tigani",
+      "institution": "Université de Batna 2",
+      "pays": "Algérie",
+      "annee": 2019,
+      "type": "these",
+      "url": "https://dspace.univ-batna2.dz/items/5e8fba95-1805-428c-ac0c-dd1a71e3f8b7",
+      "verifie": "2026-11-30",
+      "preuve": "Notice (HTTP 200) et API https://dspace.univ-batna2.dz/server/api/core/items/5e8fba95-1805-428c-ac0c-dd1a71e3f8b7 : dc.title=« L’USAGE DE LA VIOLENCE VERBALE EN VUE D’UNE CONSTRUCTION / AFFIRMATION IDENTITAIRE EN CONTEXTE MULTICULTUREL. Doctorat thesis(2019), Université de Batna 2. » ; dc.contributor.author=TIGANI Nouhad ; dc.publisher=University of Batna 2 ; handle 123456789/517 ; résumé : analyse de discours, argumentation rhétorique."
+    },
+    "angleOuvert": "La thèse analyse la violence verbale comme construction identitaire dans un contexte multiculturel. Le travail source n'étudie ni les commentaires des réseaux sociaux algériens sur le football, ni la capacité des outils automatiques de modération à la repérer en darija.",
+    "startup": null,
+    "motsCles": [
+      "violence verbale",
+      "commentaires",
+      "football",
+      "modération automatique",
+      "Facebook"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "paysage-linguistique-bba-enseignes-carte-en-ligne",
+    "titre": "Le paysage linguistique de Bordj Bou Arréridj : langues et écritures des enseignes commerciales, et carte interactive en ligne",
+    "question": "Quelle place occupent le français, l'arabe standard, la darija, le tamazight et l'anglais sur les enseignes commerciales de BBA, selon les quartiers et les secteurs d'activité, et que révèle ce paysage des hiérarchies entre langues ?",
+    "sousDomaine": "sociolinguistique",
+    "resume": "Aissaoui (Batna 2, 2018) a étudié l'écrit des affiches et des enseignes publicitaires de la ville de Sétif dans une optique de sociolinguistique urbaine, après un premier travail sur l'enseigne en 2009. Le sujet proposé applique la méthode du paysage linguistique (Landry et Bourhis, Backhaus) à BBA, ville commerçante et industrielle (électronique, électroménager). L'étudiant photographie les enseignes de trois artères, code chaque photo (langues, écritures, ordre, taille, translittération) et en tire une analyse quantitative et qualitative. Les photos sont ensuite publiées sur une carte interactive en ligne, outil réutilisable pour d'autres villes.",
+    "methode": "Méthode du paysage linguistique (relevé photographique géolocalisé, grille de codage de Backhaus) + statistiques descriptives + carte web interactive (uMap ou Leaflet)",
+    "corpus": "Environ 400 enseignes photographiées sur 3 artères de BBA (centre-ville, quartier commercial, zone d'électroménager), avec géolocalisation par smartphone",
+    "faisabilite": "Le relevé se fait à pied en quelques journées avec un smartphone, et uMap est gratuit et sans programmation. Le codage d'environ 400 photos tient en un mois.",
+    "langues": [
+      "francais",
+      "arabe-standard",
+      "arabe-algerien",
+      "tamazight",
+      "anglais"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "livrable",
+        "detail": "Une carte interactive en ligne localise les enseignes photographiées et leurs langues."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Pour une approche linguistique de l’écrit des affiches et des enseignes publicitaires dans un milieu urbain",
+      "auteur": "Abdelhafid Aissaoui",
+      "institution": "Université de Batna 2",
+      "pays": "Algérie",
+      "annee": 2018,
+      "type": "these",
+      "url": "https://dspace.univ-batna2.dz/items/b45e43e2-993d-4871-9f9f-4e3797ab60aa",
+      "verifie": "2026-11-30",
+      "preuve": "Notice (HTTP 200) et API https://dspace.univ-batna2.dz/server/api/core/items/b45e43e2-993d-4871-9f9f-4e3797ab60aa : dc.title=« Pour une approche linguistique de l’écrit des affiches et des enseignes publicitaires dans un milieu urbain. Doctorat thesis (2018), Université de Batna 2. » ; dc.contributor.author=AISSAOUI Abdelhafid ; dc.publisher=University of Batna 2 ; handle 123456789/520 ; résumé : affichage urbain de la ville de Sétif, sociolinguistique urbaine."
+    },
+    "angleOuvert": "La thèse porte sur Sétif et sur les stratégies de conviction de l'affichage. La ville de BBA, la méthode quantitative et géolocalisée du paysage linguistique, la place du tamazight et de l'anglais, et une restitution cartographique en ligne restent à faire.",
+    "startup": null,
+    "motsCles": [
+      "paysage linguistique",
+      "enseignes",
+      "Bordj Bou Arréridj",
+      "carte interactive",
+      "plurilinguisme urbain"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "voyelles-francais-reconnaissance-vocale-accent-algerien",
+    "titre": "La reconnaissance vocale comprend-elle l'accent algérien ? Voyelles du français produites par des étudiants de BBA et erreurs de transcription automatique",
+    "question": "Quelles réalisations des voyelles françaises (antérieures arrondies, nasales, e muet) par des étudiants algériens provoquent des erreurs de transcription chez les systèmes de reconnaissance vocale, et ces erreurs recoupent-elles les écarts mesurés acoustiquement ?",
+    "sousDomaine": "phonetique",
+    "resume": "Benkhelil (Batna 2, 2018) a étudié la production des voyelles du français par des étudiants du département de français de M'sila et le rôle de la langue maternelle dans les difficultés de prononciation. Le sujet proposé confronte ces écarts aux outils de reconnaissance vocale que les étudiants utilisent : dictée vocale du téléphone, Whisper, sous-titrage automatique. L'étudiant enregistre des étudiants de BBA lisant des phrases riches en voyelles difficiles. Il mesure les formants sous Praat, fait transcrire les enregistrements par deux systèmes et met en relation les erreurs de la machine avec les réalisations mesurées. Le travail a des retombées pour la correction phonétique assistée par ordinateur.",
+    "methode": "Phonétique acoustique (formants F1/F2 sous Praat) + évaluation de la reconnaissance vocale (taux d'erreur par mot, analyse des substitutions) + corrélation entre les deux",
+    "corpus": "20 étudiants de L1 de français à BBA lisant 30 phrases ciblées (600 énoncés) ; transcriptions par Whisper et par la dictée vocale Google",
+    "faisabilite": "Les enregistrements se font au département avec un smartphone et un micro-cravate. Praat et Whisper sont gratuits, et l'analyse se limite à 5 voyelles cibles.",
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les erreurs de deux systèmes de reconnaissance vocale sont analysées."
+      },
+      {
+        "type": "application",
+        "role": "outil",
+        "detail": "Le logiciel Praat sert aux mesures de formants."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Production des voyelles du français par des locuteurs algériens (Cas des étudiants du département de français - Université de M’sila)",
+      "auteur": "Rima Benkhelil",
+      "institution": "Université de Batna 2",
+      "pays": "Algérie",
+      "annee": 2018,
+      "type": "these",
+      "url": "https://dspace.univ-batna2.dz/items/de5f34f3-d0c3-4d0c-9dfc-97a1cbe64f62",
+      "verifie": "2026-11-30",
+      "preuve": "Notice (HTTP 200) et API https://dspace.univ-batna2.dz/server/api/core/items/de5f34f3-d0c3-4d0c-9dfc-97a1cbe64f62 : dc.title=« Production des voyelles du français par des locuteurs algériens (Cas des étudiants du département de français -Université de M’sila). Doctorat thesis(2018), Université de Batna 2. » ; dc.contributor.author=BENKHELIL Rima ; dc.publisher=University of Batna 2 ; handle 123456789/524."
+    },
+    "angleOuvert": "La thèse décrit la production des voyelles et le rôle de la langue maternelle. Le travail source ne met pas ces écarts en relation avec les erreurs des systèmes de reconnaissance vocale, et le public de BBA n'y est pas étudié.",
+    "startup": null,
+    "motsCles": [
+      "voyelles",
+      "accent",
+      "reconnaissance vocale",
+      "Whisper",
+      "Praat"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "kabyle-numerique-etudiants-berberophones-bba",
+    "titre": "Le kabyle sur les écrans : pratiques numériques, choix d'écriture (latin, tifinagh, arabe) et représentations chez les étudiants kabylophones de la wilaya de Bordj Bou Arréridj",
+    "question": "Comment les étudiants kabylophones originaires du nord de la wilaya de BBA (Djaâfra, Bordj Zemmoura, Tefreg) écrivent-ils et utilisent-ils le kabyle sur les réseaux sociaux et les messageries, face au français et à l'arabe, et que disent ces choix de leur sécurité linguistique ?",
+    "sousDomaine": "sociolinguistique",
+    "resume": "Ait Mohand Said (Batna, 2012) a étudié le kabyle face au français à Tizi Ouzou en termes de sécurité et d'insécurité linguistiques, de représentations et de maintien de la langue. Le sujet proposé déplace l'enquête vers une zone berbérophone moins étudiée, le nord de la wilaya de BBA, et vers les usages numériques apparus depuis l'officialisation de tamazight en 2016. L'étudiant combine un questionnaire auprès d'étudiants kabylophones de l'université de BBA et l'analyse d'un petit corpus de leurs publications et messages en kabyle : système d'écriture, alternances avec le français et la darija, fonctions. Le travail documente la vitalité numérique du kabyle hors de la Kabylie centrale.",
+    "methode": "Enquête sociolinguistique (questionnaire de représentations et de sécurité linguistique, Calvet et Francard) + analyse de corpus numérique (scripts, alternances) + entretiens",
+    "corpus": "60 étudiants kabylophones de l'Université de BBA (questionnaire), 300 messages ou publications en kabyle fournis volontairement, 8 entretiens",
+    "faisabilite": "Les étudiants kabylophones sont présents à l'université de BBA et l'étudiant peut les atteindre par les associations et le bouche-à-oreille. Le corpus est fourni volontairement et reste limité.",
+    "langues": [
+      "tamazight",
+      "francais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les usages du kabyle sur les messageries et réseaux sociaux constituent le terrain."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "La langue kabyle face à la langue française : sécurité / insécurité linguistique, représentation et maintien de la langue kabyle",
+      "auteur": "Thiziri Ait Mohand Said",
+      "institution": "Université El Hadj Lakhdar de Batna (dépôt de l'Université de Batna 2)",
+      "pays": "Algérie",
+      "annee": 2012,
+      "type": "memoire-autre",
+      "url": "https://dspace.univ-batna2.dz/items/4a4e71f4-ee59-4d05-9571-2814d63824e7",
+      "verifie": "2026-11-30",
+      "preuve": "Notice (HTTP 200) et API https://dspace.univ-batna2.dz/server/api/core/items/4a4e71f4-ee59-4d05-9571-2814d63824e7 : dc.title=« LA LANGUE KABYLE FACE A LA LANGUE FRANÇAISE : SECURITE /INSECURITE LINGUISTIQUE, REPRESENTATION ET MAINTIEN DE LA LANGUE KABYLE. Magister thesis (2012), Université de Batna 2. » ; dc.contributor.author=AIT MOHAND SAID THIZIRI ; handle 123456789/614. Page de garde du PDF : « Université El Hadj Lakhdar – Batna … École doctorale de français, Antenne de Batna, Mémoire … diplôme de magistère, Option : Sciences du langage », dir. Pr Manaa Gaouaou ; terrain : wilaya de Tizi Ouzou."
+    },
+    "angleOuvert": "Le mémoire de magister porte sur Tizi Ouzou avant l'officialisation de tamazight (2016) et avant l'essor des messageries. Le kabyle de la wilaya de BBA, son écriture numérique (latin, tifinagh, arabe) et son alternance avec le français en ligne restent à étudier.",
+    "startup": null,
+    "motsCles": [
+      "kabyle",
+      "tamazight",
+      "sécurité linguistique",
+      "écriture numérique",
+      "Bordj Bou Arréridj"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "algerianismes-modeles-de-langage-glossaire-en-ligne",
+    "titre": "Les particularités lexicales du français d'Algérie connues des modèles de langage ? Évaluation de ChatGPT sur un inventaire d'algérianismes et glossaire en ligne",
+    "question": "Les modèles de langage reconnaissent-ils, définissent-ils et emploient-ils correctement les particularités lexicales du français d'Algérie (emprunts, néologismes, glissements de sens), et quelles catégories leur échappent le plus ?",
+    "sousDomaine": "lexicologie",
+    "resume": "Chellouaï (Batna 2, 2023) a proposé un inventaire de particularités lexicales panmaghrébines du français, selon les principes de la lexicographie différentielle, avec un classement par domaine conceptuel. Le sujet proposé utilise ce type d'inventaire pour évaluer les modèles de langage, devenus des dictionnaires de fait pour les étudiants. L'étudiant sélectionne 100 algérianismes de domaines variés (« hittiste », « trabendo », « chaâbi », « dégoûtage », emplois particuliers de « wilaya », « chef »…). Il interroge ChatGPT sur leur sens et leur emploi et note chaque réponse selon une grille lexicographique. Il publie les définitions validées dans un petit glossaire en ligne.",
+    "methode": "Lexicographie différentielle (Queffélec, Poirier) + protocole d'évaluation d'un modèle de langage (définition, exemple, marque d'usage) + réalisation d'un glossaire web",
+    "corpus": "100 particularités lexicales du français d'Algérie relevées dans la presse algérienne en ligne et dans les inventaires existants ; réponses de ChatGPT et d'un second modèle",
+    "faisabilite": "Les inventaires et la presse sont en ligne, et les modèles sont gratuits. Évaluer 200 réponses et publier un glossaire statique simple tient en un semestre.",
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les définitions données par des modèles de langage sont évaluées."
+      },
+      {
+        "type": "site-web",
+        "role": "livrable",
+        "detail": "Un glossaire en ligne des algérianismes, avec définitions validées, accompagne le mémoire."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Le français au Maghreb : proposition d’un inventaire de particularités lexicales panmaghrébines",
+      "auteur": "Samir Chellouaï",
+      "institution": "Université Mostefa Ben Boulaïd – Batna 2",
+      "pays": "Algérie",
+      "annee": 2023,
+      "type": "these",
+      "url": "https://dspace.univ-batna2.dz/items/0a1c188b-72c5-4559-ade4-758011ff62f9",
+      "verifie": "2026-11-30",
+      "preuve": "Notice (HTTP 200) et API https://dspace.univ-batna2.dz/server/api/core/items/0a1c188b-72c5-4559-ade4-758011ff62f9 : dc.title=« Le français au Maghreb : proposition d’un inventaire de particularités lexicales panmaghrébines » ; dc.contributor.author=Samir CHELLOUAÏ ; dc.date.issued=2023 ; dc.publisher=University of Batna 2 ; handle 123456789/1802. Page de garde du PDF : « Université Mostefa Ben Boulaïd-Batna 2 … Département de Langue et Littérature Françaises … THÈSE pour obtenir le diplôme de DOCTORAT ÈS SCIENCES, Option : sciences du langage … Samir CHELLOUAÏ », année universitaire 2022/2023."
+    },
+    "angleOuvert": "La thèse établit un inventaire panmaghrébin par lexicographie classique. Le travail source n'évalue pas la connaissance de ces particularités par les outils d'IA que consultent les étudiants, et ne propose pas de glossaire algérien en ligne.",
+    "startup": null,
+    "motsCles": [
+      "algérianismes",
+      "lexicographie différentielle",
+      "ChatGPT",
+      "glossaire",
+      "français d'Algérie"
     ]
   }
 ]
