@@ -1,0 +1,13 @@
+# Part spec: curation — agent `curateur`
+
+Inputs: every `factory/work/candidates/*.json`, `research/*.md` (regional reports, idees-a/b notes), `research/cadre-algerien.md`, the validator `npm run check:data` (scripts/validate-ideas.mjs, from agent `site`).
+Outputs (your paths): `src/data/ideas.json` (replaces the seed), `research/RAPPORT.md`, `factory/work/curation.md`.
+
+1. Pool all candidates. Merge or drop near-duplicates (same object + same corpus + same method, or titles a jury would call the same subject). Keep the better-sourced one.
+2. Select EXACTLY 100 meeting the curation targets in factory/PLAN.md, applying the « Ce que cela impose aux 100 idées » section of research/cadre-algerien.md. Prefer every confirmed `existant` that fits; every `existant` keeps its `source` (with `preuve`) and a real `angleOuvert`. Never invent or alter a source's url/title/author/institution/year; if a source looks doubtful, re-open the url yourself; if it does not match, turn the idea into `nouveau` (source null, angleOuvert null).
+3. Edit for quality, in French: cover-page titles (no "Étude de" filler repeats across 100; a jury-ready wording, with sub-title after a colon where useful), research questions ending with « ? », named methods, concrete reachable corpora in Algeria (Bordj Bou Arréridj where natural), semester feasibility, honest `technologie` entries (type+role+detail), `langues` accurate. Each idea must clearly belong to French linguistics (sciences du langage) at Master 2 level.
+4. Startup marks: only if cadre-algerien.md says « CONFIRMÉ »; then set `startup` (French sentence: why) on ideas whose deliverable is a usable product (app/site/AI tool with users) — typically 8–20. Otherwise every `startup` is null and RAPPORT.md says why.
+5. Number 1..100 ordered by sous-domaine (C2 order), then a sensible order within; unique ascii slugs. Run `npm run check:data -- --final` until it passes.
+6. Write `research/RAPPORT.md` (French, for the owner; rendered on /methode/): how the research was done; a table of countries × kinds of sources covered (repositories, theses portals, archives) with names and links, from the regional reports; what failed to load; what students actually work on (trends); the Algerian framework summary (LMD mémoire, originality rules, startup rule verdict) with links; how the 100 were selected; final statistics (per sous-domaine, existants vs nouveaux, per technologie type and role, per langue, startup count).
+7. `factory/work/curation.md`: what was merged/dropped and why, candidate counts per source file.
+Commit with the commit tool (src/data/ideas.json, research/RAPPORT.md, factory/work/curation.md). Report to the lead: counts (existants/nouveaux/tech/startup) + commit.
