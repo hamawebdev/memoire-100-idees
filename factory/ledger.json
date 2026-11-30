@@ -32,8 +32,8 @@
   "kind": "requirement",
   "part": "research",
   "owner": null,
-  "status": "built",
-  "evidence": "research/rech-{dz-est,dz-ouest,maghreb,france,francophonie}.md + factory/work/candidates/*.json (5 regional research agents, 123 confirmed existing works) + research/cadre-algerien.md"
+  "status": "verified",
+  "evidence": "5 regional research agents + cadre: research/rech-*.md, research/cadre-algerien.md; synthesis on /methode/ verified by contenu-b-2/-3 (R2c)"
  },
  {
   "id": "R2c",
@@ -131,8 +131,8 @@
   "kind": "requirement",
   "part": "site",
   "owner": "site",
-  "status": "failed",
-  "evidence": "final-site-1.md: language labels not searchable; README dist/ absent; fixer fix-site-1"
+  "status": "built",
+  "evidence": "fixed 88659be/08e9529 (final-site-1 Fixer notes); re-walk final-site-2 pending"
  },
  {
   "id": "R6e",
@@ -248,8 +248,8 @@
   "kind": "limit",
   "part": "lead",
   "owner": null,
-  "status": "open",
-  "evidence": null
+  "status": "verified",
+  "evidence": "no question asked; all decisions in factory/DECISIONS.md (D1–D17), rendered on /decisions/"
  },
  {
   "id": "D1",
@@ -257,8 +257,8 @@
   "kind": "done",
   "part": "final-pass",
   "owner": null,
-  "status": "failed",
-  "evidence": "final-site-1.md: language labels not searchable; README dist/ absent; fixer fix-site-1"
+  "status": "built",
+  "evidence": "fixed 88659be/08e9529 (final-site-1 Fixer notes); re-walk final-site-2 pending"
  },
  {
   "id": "D2",
