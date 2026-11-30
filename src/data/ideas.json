@@ -326,6 +326,11 @@
     "type": "application",
     "role": "objet",
     "detail": "Les applications d'apprentissage des langues pour enfants choisies par les parents sont au centre de l'enquête."
+   },
+   {
+    "type": "site-web",
+    "role": "objet",
+    "detail": "Les chaînes YouTube éducatives citées par les parents entrent aussi dans l'inventaire analysé."
    }
   ],
   "statut": "existant",
@@ -1014,6 +1019,16 @@
     "type": "ia",
     "role": "objet",
     "detail": "Des publicités générées par modèles de langage forment l'un des deux corpus comparés."
+   },
+   {
+    "type": "site-web",
+    "role": "objet",
+    "detail": "Une partie des publicités réelles du corpus est publiée sur des pages Facebook de marques algériennes."
+   },
+   {
+    "type": "application",
+    "role": "objet",
+    "detail": "L'autre partie des publicités réelles du corpus est publiée sur Instagram."
    }
   ],
   "statut": "existant",
@@ -2345,7 +2360,7 @@
    {
     "type": "application",
     "role": "objet",
-    "detail": "Les commentaires de comptes TikTok algériens forment l'autre partie du corpus ; le concordancier AntConc sert en outre à extraire et compter les formes hybrides."
+    "detail": "Les commentaires de comptes TikTok algériens forment l'autre partie du corpus. Outil d'analyse : le concordancier AntConc extrait et compte les formes hybrides."
    }
   ],
   "statut": "existant",
@@ -2669,6 +2684,11 @@
     "type": "ia",
     "role": "objet",
     "detail": "Les systèmes de traduction automatique neuronale (Google Traduction, DeepL) et ChatGPT sont l'objet de l'évaluation."
+   },
+   {
+    "type": "site-web",
+    "role": "objet",
+    "detail": "Une moitié des énoncés traduits est tirée de commentaires Facebook publics."
    }
   ],
   "statut": "existant",
@@ -2718,8 +2738,8 @@
    },
    {
     "type": "site-web",
-    "role": "livrable",
-    "detail": "Le corpus annoté et son guide d'annotation sont mis à disposition en ligne avec le mémoire."
+    "role": "objet",
+    "detail": "Les commentaires annotés sont relevés sous des publications Facebook et YouTube ; le corpus annoté et son guide d'annotation sont aussi mis en ligne avec le mémoire (livrable)."
    }
   ],
   "statut": "existant",
@@ -2763,6 +2783,11 @@
     "type": "ia",
     "role": "objet",
     "detail": "La normalisation produite par un modèle de langue (ChatGPT ou équivalent) est évaluée."
+   },
+   {
+    "type": "site-web",
+    "role": "objet",
+    "detail": "Les messages normalisés sont des commentaires publics publiés sur Facebook et YouTube."
    }
   ],
   "statut": "existant",
@@ -3959,7 +3984,7 @@
    {
     "type": "application",
     "role": "objet",
-    "detail": "Les commentaires étudiés sont publiés sur TikTok ; un étiqueteur morphosyntaxique automatique aide en outre à repérer les constructions, vérifiées ensuite à la main."
+    "detail": "Les commentaires étudiés sont publiés sur TikTok. Outil d'analyse : un étiqueteur morphosyntaxique automatique (logiciel) aide à repérer les constructions, vérifiées ensuite à la main."
    }
   ],
   "statut": "existant",

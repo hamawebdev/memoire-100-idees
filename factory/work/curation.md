@@ -59,6 +59,8 @@ Constats : `factory/findings/contenu-a-1.md`, `contenu-b-1.md`, `liens-a-1.md`. 
 - **Retouches.** n° 13 : la question nomme la place du français ; n° 22 : « la darija » ; n° 40 : phrase ambiguë sur les langues des proverbes retirée ; n° 94 : l'angle ouvert ne promet plus la négation (objet du n° 95) ; n° 61 : résumé et angle alignés sur le corpus (kabyle, pas de terrain chaoui).
 - **Start-up (D10).** Le badge exige un produit qui a de vrais utilisateurs. L'archive des contes (n° 53) est, comme la carte du n° 1 et l'atlas sonore du n° 92, une ressource de recherche et de patrimoine ; sa justification reposait sur un produit futur (application, livres audio). Le badge du n° 53 est retiré pour que les trois soient traités de la même façon : 6 idées « start-up » (n° 54, 55, 58, 80, 81, 88).
 
+- **D17 étendue (décision du chef, 2e tour ; contenu-a-2, contenu-b-2).** Une plateforme d'où le corpus est tiré porte sa marque, rôle « objet d'étude », même quand l'analyse porte sur une IA. Ajoutés : n° 8 (chaînes YouTube, site web), n° 25 (Facebook, site web ; Instagram, application), n° 64 et n° 66 (commentaires Facebook/YouTube, site web). n° 65 : l'entrée « site web » passe au rôle « objet » (commentaires Facebook et YouTube) et nomme la mise en ligne du corpus comme livrable dans sa phrase. n° 56 et n° 94 : une seule entrée « application » (règle d'une entrée par type) ; le rôle principal reste « objet » et l'outil (AntConc, étiqueteur) est nommé « outil d'analyse » dans la phrase. Non marqués : n° 7 (plateformes seulement déclarées par les élèves) et n° 90 (YouTube est le corpus de la source, pas celui du mémoire).
+
 ## Correspondance n° → candidat
 
 
