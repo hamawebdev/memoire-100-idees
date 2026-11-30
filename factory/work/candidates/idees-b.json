@@ -375,12 +375,7 @@
       {
         "type": "ia",
         "role": "objet",
-        "detail": "Le modèle de reconnaissance automatique de la parole Whisper est évalué sur la parole alternée."
-      },
-      {
-        "type": "ia",
-        "role": "outil",
-        "detail": "Whisper fournit aussi une première transcription que l'étudiant corrige, ce qui accélère la constitution du corpus."
+        "detail": "Le modèle de reconnaissance de la parole Whisper est évalué sur la parole alternée ; sa transcription sert aussi de premier jet corrigé par l'étudiant."
       }
     ],
     "statut": "nouveau",
@@ -604,12 +599,7 @@
       {
         "type": "ia",
         "role": "outil",
-        "detail": "ChatGPT est utilisé par les étudiants comme relecteur qui commente leur texte, sous consigne de ne pas le réécrire."
-      },
-      {
-        "type": "ia",
-        "role": "objet",
-        "detail": "Les rétroactions produites par ChatGPT et leur réception sont analysées."
+        "detail": "ChatGPT sert de relecteur qui commente le texte des étudiants sans le réécrire ; ses commentaires et leur réception sont analysés."
       }
     ],
     "statut": "existant",
@@ -831,6 +821,245 @@
       "voyelles arrondies",
       "Praat",
       "expérimentation"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "voyelles-nasales-arabophones-kabylophones-praat",
+    "titre": "La réalisation des voyelles nasales du français par des étudiants arabophones et kabylophones de Bordj Bou Arréridj : étude acoustique",
+    "question": "Comment des étudiants arabophones et kabylophones réalisent-ils les voyelles nasales françaises [ɑ̃], [ɔ̃] et [ɛ̃], les distinguent-ils entre elles et des voyelles orales suivies d'une consonne nasale, et la langue première influence-t-elle ces réalisations ?",
+    "sousDomaine": "phonetique",
+    "resume": "Ni l'arabe ni le kabyle n'ont de voyelles nasales, et les apprenants algériens les réalisent souvent comme une voyelle orale suivie de [n] (« bon » prononcé [bɔn]) ou les confondent entre elles. Les travaux algériens sur ce sujet reposent surtout sur l'écoute ; l'étudiant propose une étude acoustique. Il enregistre des étudiants des deux groupes lisant une liste de mots et de phrases, mesure dans Praat les formants et la présence d'un appendice nasal, puis compare les deux groupes entre eux et à des valeurs de référence du français. Le mémoire objective une difficulté connue et en tire des conseils de correction ciblés selon la langue première.",
+    "methode": "Phonétique acoustique : enregistrement d'une liste de lecture contrôlée, segmentation et mesure des formants F1-F2 et de la durée de l'appendice consonantique dans Praat, comparaison statistique simple entre groupes",
+    "corpus": "20 étudiants de licence de français de l'université de Bordj Bou Arréridj (10 arabophones, 10 kabylophones), lisant 40 mots et 10 phrases ; environ 1 000 voyelles mesurées",
+    "faisabilite": "Les enregistrements se font au département avec un smartphone ou un micro simple en une semaine. Praat est gratuit, et la mesure de 1 000 voyelles est réaliste en six semaines.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "tamazight"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "outil",
+        "detail": "Le logiciel d'analyse acoustique Praat sert à segmenter et mesurer les voyelles."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "voyelles nasales",
+      "phonétique acoustique",
+      "Praat",
+      "kabyle",
+      "interférence"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "realisations-r-francais-parle-bordj-sociophonetique",
+    "titre": "Le /r/ du français parlé à Bordj Bou Arréridj : réalisations roulée, battue et uvulaire selon le sexe, l'âge et la situation de parole",
+    "question": "Quelles réalisations du /r/ (apicale roulée ou battue, uvulaire « à la française ») les locuteurs francophones de Bordj Bou Arréridj produisent-ils, et ces variantes dépendent-elles du sexe, de l'âge et du degré de formalité de la situation ?",
+    "sousDomaine": "phonetique",
+    "resume": "En Algérie, le r roulé passe pour l'accent « du pays » et le r uvulaire pour un signe de français soigné, parfois jugé affecté, surtout chez les hommes. Ces représentations n'ont guère été vérifiées par la mesure. L'étudiant enregistre des locuteurs de différents âges et des deux sexes dans deux tâches, lecture d'un texte et conversation libre, puis identifie chaque réalisation du /r/ à l'écoute et sur le spectrogramme dans Praat. Il croise ensuite les variantes avec les variables sociales et recueille les commentaires des locuteurs sur leur propre prononciation. Le mémoire relie un fait phonétique précis aux normes sociales du français en Algérie.",
+    "methode": "Sociophonétique variationniste : enregistrement en deux styles (lecture et conversation), identification des variantes sur spectrogramme dans Praat, comptages croisés avec les variables sociales + court entretien sur les représentations",
+    "corpus": "24 locuteurs francophones de Bordj Bou Arréridj (12 femmes, 12 hommes ; trois tranches d'âge : étudiants, 30-45 ans, plus de 50 ans), recrutés à l'université et dans l'entourage de l'étudiant ; environ 1 500 occurrences de /r/",
+    "faisabilite": "Chaque enregistrement dure 20 minutes ; la collecte se fait en trois semaines. L'identification des variantes sur spectrogramme s'apprend vite et l'analyse tient dans le semestre.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "tamazight"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "outil",
+        "detail": "Praat sert à identifier les réalisations du /r/ sur le spectrogramme."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "sociophonétique",
+      "rhotique",
+      "variation",
+      "français d'Algérie",
+      "Praat"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "prosodie-alternance-codique-vlogs-youtube-algeriens",
+    "titre": "L'intonation des énoncés mixtes arabe algérien-français dans les vlogs YouTube algériens : contours et registre de la voix aux points d'alternance",
+    "question": "Le passage de l'arabe algérien au français à l'intérieur d'un même énoncé s'accompagne-t-il d'un changement mesurable de la prosodie (hauteur moyenne, étendue de la voix, contour final), ou le locuteur garde-t-il une seule intonation pour les deux langues ?",
+    "sousDomaine": "phonetique",
+    "resume": "L'alternance codique a été beaucoup étudiée dans ses fonctions et sa syntaxe, beaucoup moins dans sa prosodie. Or un locuteur qui passe d'une langue à l'autre peut aussi changer de « musique ». L'étudiant sélectionne des vlogs de créateurs algériens qui alternent naturellement arabe algérien et français, extrait des énoncés mixtes et des énoncés unilingues, et mesure dans Praat la fréquence fondamentale (hauteur moyenne, étendue, contour final) de chaque segment. Il compare les segments français et arabes chez un même locuteur, en particulier autour du point d'alternance. Le mémoire apporte une description instrumentale d'un aspect peu exploré du parler bilingue algérien.",
+    "methode": "Analyse prosodique instrumentale : extraction de la F0 dans Praat, annotation des segments par langue dans un TextGrid, comparaison intra-locuteur des paramètres (moyenne, étendue, contour) de part et d'autre de l'alternance",
+    "corpus": "6 vlogueurs algériens (3 femmes, 3 hommes) ; 40 énoncés mixtes et 20 énoncés unilingues par locuteur, extraits de vidéos YouTube publiques au son propre",
+    "faisabilite": "Les vidéos sont publiques et l'audio s'extrait facilement. L'annotation de 360 énoncés courts dans Praat demande environ six semaines.",
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les vlogs publiés sur YouTube fournissent la parole spontanée analysée."
+      },
+      {
+        "type": "application",
+        "role": "outil",
+        "detail": "Praat sert à extraire et mesurer la fréquence fondamentale."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "prosodie",
+      "intonation",
+      "alternance codique",
+      "fréquence fondamentale",
+      "YouTube"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "synthese-vocale-toponymes-algeriens-evaluation",
+    "titre": "Comment les voix de synthèse prononcent-elles l'Algérie ? Les toponymes algériens lus en français par les systèmes de synthèse vocale et leur réception par des auditeurs locaux",
+    "question": "Comment les systèmes de synthèse vocale en français (Google, Microsoft, voix des assistants et des GPS) prononcent-ils les noms de lieux algériens d'origine arabe et amazighe, quelles erreurs de graphie-phonie commettent-ils, et comment des auditeurs de Bordj Bou Arréridj jugent-ils ces prononciations ?",
+    "sousDomaine": "phonetique",
+    "resume": "Les noms de lieux algériens s'écrivent en français selon une transcription héritée de la période coloniale (Bordj Bou Arréridj, Tizi Ouzou, Ghardaïa, Aïn Taghrout), que les voix de synthèse lisent avec les règles du français de France. Le GPS d'un téléphone ou un assistant vocal prononce ainsi souvent des noms méconnaissables. L'étudiant fait lire une liste de toponymes algériens par plusieurs systèmes, transcrit phonétiquement chaque prononciation, classe les erreurs (lecture de « ou », « kh », « gh », accentuation, voyelles) et fait juger l'intelligibilité et l'acceptabilité des prononciations par des auditeurs locaux. Le mémoire interroge la place des langues d'Algérie dans les technologies vocales.",
+    "methode": "Transcription phonétique en API des sorties de synthèse + typologie des erreurs de conversion graphie-phonie + test perceptif (échelle d'intelligibilité et d'acceptabilité)",
+    "corpus": "80 toponymes algériens (communes de la wilaya de Bordj Bou Arréridj et grandes villes, d'origine arabe et amazighe), lus par 4 systèmes de synthèse vocale en français ; 30 auditeurs de Bordj Bou Arréridj pour le test perceptif",
+    "faisabilite": "Les voix de synthèse sont accessibles gratuitement en ligne. Le test perceptif se fait avec un formulaire en ligne contenant les extraits audio.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "tamazight"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les systèmes de synthèse vocale (voix de Google, Microsoft, assistants, GPS) sont l'objet de l'analyse."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "synthèse vocale",
+      "toponymie",
+      "conversion graphie-phonie",
+      "perception",
+      "noms propres"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "adaptation-phonologique-emprunts-francais-darija-bordjienne",
+    "titre": "L'adaptation phonologique des emprunts au français dans l'arabe algérien de Bordj Bou Arréridj : voyelles arrondies, nasales et groupes consonantiques",
+    "question": "Comment les locuteurs de l'arabe algérien de Bordj Bou Arréridj adaptent-ils à l'oral les sons français absents de leur système (voyelles [y], [ø], nasales, [p], [v], groupes consonantiques) dans les mots empruntés, et cette adaptation varie-t-elle selon l'âge et le degré de connaissance du français ?",
+    "sousDomaine": "phonetique",
+    "resume": "Les mots français entrés dans l'arabe algérien sont prononcés de façon variable : « tomobil », « frijidir », « bantalon » chez certains, prononciation proche du français chez d'autres. L'étudiant fait nommer à des locuteurs, à partir d'images, une soixantaine d'objets courants dont le nom est emprunté au français, en arabe algérien. Il transcrit les réponses en alphabet phonétique, vérifie les cas douteux dans Praat, et décrit les règles d'adaptation : remplacement de [y] par [i], dénasalisation, [p] réalisé [b], insertion de voyelles dans les groupes consonantiques. Il croise ensuite ces adaptations avec l'âge et la scolarisation en français des locuteurs.",
+    "methode": "Enquête phonologique par dénomination d'images + transcription en API + vérification acoustique dans Praat + analyse des règles d'adaptation et de leur variation sociale",
+    "corpus": "30 locuteurs de Bordj Bou Arréridj de trois générations (étudiants, parents, grands-parents) et de niveaux de français variés ; 60 images d'objets courants ; environ 1 800 réponses",
+    "faisabilite": "L'enquête se fait au domicile ou au département en 15 minutes par personne. La transcription de 1 800 mots courts est réaliste en un mois.",
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "outil",
+        "detail": "Praat sert à vérifier acoustiquement les réalisations douteuses."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "emprunt",
+      "adaptation phonologique",
+      "arabe algérien",
+      "variation générationnelle",
+      "phonologie"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "liaison-lecture-voix-haute-etudiants-licence-master",
+    "titre": "La liaison en lecture à voix haute chez des étudiants de français de licence et de master : réalisation des liaisons obligatoires, facultatives et interdites",
+    "question": "Quelles liaisons les étudiants de français de l'université de Bordj Bou Arréridj réalisent-ils en lecture à voix haute, commettent-ils des liaisons interdites ou des liaisons fautives (« pataquès »), et leur maîtrise progresse-t-elle de la première année de licence au master ?",
+    "sousDomaine": "phonetique",
+    "resume": "La liaison est un point délicat de la phonologie du français et un marqueur fort de maîtrise de l'oral, surtout pour les futurs enseignants de français. L'étudiant fait lire à des étudiants de première année de licence et de master le texte et la liste de mots du protocole du projet Phonologie du français contemporain (PFC), conçus pour faire apparaître les liaisons. Il code chaque site de liaison (réalisée, non réalisée, fautive), en s'aidant du spectrogramme dans Praat pour les cas douteux, puis compare les deux niveaux et les types de liaison. Le mémoire mesure un aspect concret de la compétence orale des étudiants et propose des activités ciblées.",
+    "methode": "Protocole de lecture du projet PFC (texte et liste de mots) + codage des sites de liaison selon la grille PFC + vérification dans Praat + comparaison entre niveaux",
+    "corpus": "30 étudiants de français de l'université de Bordj Bou Arréridj (15 en première année de licence, 15 en master) ; environ 1 800 sites de liaison codés",
+    "faisabilite": "Le texte PFC se lit en cinq minutes ; les enregistrements se font en une semaine. Le codage suit une grille déjà établie, ce qui rend l'analyse réaliste en un mois.",
+    "langues": [
+      "francais"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "outil",
+        "detail": "Praat sert à vérifier sur le spectrogramme les liaisons dont la réalisation est douteuse à l'oreille."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "liaison",
+      "lecture à voix haute",
+      "protocole PFC",
+      "phonologie du français",
+      "étudiants"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "prosodie-messages-vocaux-operateurs-telephonie",
+    "titre": "La voix des opérateurs : débit, pauses et intonation des messages vocaux automatiques de Djezzy, Mobilis et Ooredoo en arabe et en français",
+    "question": "Les messages vocaux automatiques des opérateurs de téléphonie mobile algériens présentent-ils une prosodie différente selon qu'ils sont en arabe ou en français (débit, pauses, contours intonatifs), et ces différences influencent-elles leur compréhension par les abonnés ?",
+    "sousDomaine": "phonetique",
+    "resume": "Chaque Algérien entend plusieurs fois par semaine les messages automatiques des opérateurs : solde insuffisant, numéro indisponible, menus du service client. Ces messages sont souvent enregistrés en arabe puis en français, parfois en tamazight, avec une voix et un rythme propres. L'étudiant enregistre ces messages, mesure dans Praat le débit, la durée et la place des pauses et les contours intonatifs, et compare les versions arabe et française d'un même message. Il fait ensuite passer à des auditeurs un test de compréhension et de jugement (clarté, politesse, rapidité). Le mémoire décrit une parole publique quotidienne que personne n'étudie.",
+    "methode": "Analyse prosodique instrumentale dans Praat (débit en syllabes par seconde, pauses, F0) + comparaison des versions arabe et française + test de compréhension et d'appréciation auprès d'auditeurs",
+    "corpus": "40 messages vocaux automatiques des trois opérateurs (serveurs vocaux interactifs, messages d'erreur, publicités vocales), enregistrés par l'étudiant ; 30 auditeurs de Bordj Bou Arréridj",
+    "faisabilite": "Les messages s'enregistrent en appelant les numéros de service depuis trois puces. Le corpus est court et l'analyse dans Praat tient en un mois.",
+    "langues": [
+      "francais",
+      "arabe-standard",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les serveurs vocaux interactifs et les messages automatiques des opérateurs sont l'objet de l'étude ; le logiciel Praat sert à les mesurer."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "prosodie",
+      "débit",
+      "serveur vocal",
+      "téléphonie mobile",
+      "parole publique"
     ]
   }
 ]
