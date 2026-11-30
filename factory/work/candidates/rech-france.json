@@ -1,0 +1,328 @@
+[
+  {
+    "num": null,
+    "slug": "alternance-codique-publicite-numerique-operateurs-mobiles",
+    "titre": "L'alternance codique dans la publicité numérique des opérateurs de téléphonie mobile en Algérie : Djezzy, Mobilis et Ooredoo sur Facebook, Instagram et TikTok (2023-2025)",
+    "question": "Comment l'alternance entre français, arabe algérien, arabe standard, tamazight et anglais est-elle mise au service de la persuasion dans les publicités numériques des trois opérateurs algériens de téléphonie mobile, et varie-t-elle selon la plateforme ?",
+    "sousDomaine": "sociolinguistique",
+    "resume": "Les opérateurs de téléphonie mobile sont parmi les plus gros annonceurs d'Algérie et leur publicité a quitté l'affiche et la télévision pour les réseaux sociaux. L'étudiant constitue un corpus de publicités vidéo et visuelles publiées par Djezzy, Mobilis et Ooredoo sur trois plateformes, repère chaque passage d'une langue à l'autre, le classe (alternance intra- ou interphrastique, emprunt, slogan figé) et le met en relation avec la fonction persuasive du segment (accroche, argument, offre, appel à l'action) et avec le public visé. Le travail montre quelles langues portent l'affectif, l'humour, le technique et le prestige dans la communication commerciale algérienne d'aujourd'hui, et si l'anglais et le tamazight y gagnent du terrain.",
+    "methode": "Analyse sociolinguistique de l'alternance codique (typologie de Poplack, modèle de la langue matrice de Myers-Scotton) croisée avec une analyse fonctionnelle du discours publicitaire ; comptage des choix de langue par plateforme et par opérateur.",
+    "corpus": "Environ 120 publicités (vidéos courtes, visuels, stories) publiées entre 2023 et 2025 sur les pages officielles Facebook, Instagram et TikTok de Djezzy, Mobilis et Ooredoo Algérie, collectées par téléchargement et captures d'écran ; vidéos transcrites.",
+    "faisabilite": "Le corpus est public et se collecte en deux à trois semaines depuis Bordj Bou Arréridj ; la transcription automatique réduit le temps de saisie, et l'analyse tient dans un semestre.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard",
+      "tamazight",
+      "anglais"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les publicités étudiées sont celles diffusées dans les applications Facebook, Instagram et TikTok."
+      },
+      {
+        "type": "ia",
+        "role": "outil",
+        "detail": "Les spots vidéo sont transcrits automatiquement avec un modèle de reconnaissance vocale (Whisper), puis corrigés à la main."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "L'alternance codique dans la publicité de téléphonie mobile en Algérie. Cas de trois opérateurs : Djezzy, Nedjma, Mobilis",
+      "auteur": "Wissem Bounouala",
+      "institution": "Aix Marseille Université",
+      "pays": "France",
+      "annee": 2019,
+      "type": "memoire-master",
+      "url": "https://dumas.ccsd.cnrs.fr/dumas-04172958v1",
+      "verifie": "2026-11-30",
+      "preuve": "API HAL https://api.archives-ouvertes.fr/search/?q=halId_s:dumas-04172958 : title_s=« L'alternance codique dans la publicité de téléphonie mobile en Algérie. Cas de trois opérateurs : Djezzy, Nedjma, Mobilis » ; authFullName_s=Wissem Bounouala ; institution=Aix Marseille Université ; producedDateY_i=2019 ; docType_s=MEM (mémoire déposé sur DUMAS) ; director_s=Cyril Aslanov ; uri_s=https://dumas.ccsd.cnrs.fr/dumas-04172958v1. La page DUMAS elle-même renvoie un contrôle anti-robot depuis la machine de recherche (curl : « Making sure you're not a bot! » ; Chrome headless : « Access Denied ») ; l'enregistrement a donc été lu dans l'API officielle de HAL/DUMAS, dont uri_s est l'URL donnée."
+    },
+    "angleOuvert": "Le mémoire de 2019 décrit l'alternance codique dans la publicité des trois opérateurs de l'époque (Djezzy, Nedjma, Mobilis) ; il ne traite pas des formats propres aux réseaux sociaux (vidéo courte, story, publication sponsorisée), ni de Nedjma devenu Ooredoo, ni de la place de l'anglais et du tamazight depuis l'officialisation de ce dernier. Le nouveau mémoire compare les plateformes et suit ces deux langues.",
+    "startup": null,
+    "motsCles": [
+      "alternance codique",
+      "publicité numérique",
+      "réseaux sociaux",
+      "téléphonie mobile",
+      "contact de langues"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "francais-ou-anglais-discours-presse-algerienne-en-ligne",
+    "titre": "Le français ou l'anglais ? Le discours de la presse algérienne en ligne sur l'introduction de l'anglais à l'école primaire (2022-2025)",
+    "question": "Comment la presse algérienne en ligne, francophone et arabophone, construit-elle discursivement la concurrence entre le français et l'anglais depuis l'introduction de l'anglais en troisième année primaire en 2022, et quelles représentations des langues véhicule-t-elle ?",
+    "sousDomaine": "analyse-du-discours",
+    "resume": "Depuis la rentrée 2022, l'anglais est enseigné dès la troisième année primaire en Algérie, ce qui a relancé le débat sur la place du français. L'étudiant réunit les articles de presse en ligne consacrés à cette décision, francophones et arabophones, et analyse comment chaque titre nomme les langues, les qualifie (langue « du savoir », « coloniale », « internationale »), cite ou met en scène les acteurs (ministère, enseignants, parents, experts) et argumente. Une analyse lexicométrique repère les mots et cooccurrences qui distinguent les deux presses, puis une analyse qualitative d'articles choisis montre les argumentations. Le mémoire éclaire une politique linguistique en train de se faire, telle que la presse la donne à lire.",
+    "methode": "Analyse du discours (désignations, modalisation, discours rapporté, argumentation) outillée par la lexicométrie (spécificités et cooccurrences avec IRaMuTeQ ou TXM).",
+    "corpus": "Environ 150 articles publiés entre juin 2022 et 2025 sur les sites de presse algériens (APS, El Watan, TSA, L'Expression, Le Soir d'Algérie, et deux titres arabophones comme Echorouk et El Khabar), collectés par recherche sur les sites et archivés en PDF.",
+    "faisabilite": "Les articles sont en libre accès en ligne ; l'étudiant lit l'arabe et le français ; les logiciels de lexicométrie sont gratuits. Un semestre suffit pour la collecte, le traitement et l'analyse.",
+    "langues": [
+      "francais",
+      "arabe-standard",
+      "anglais"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Le corpus est formé d'articles publiés sur les sites de presse algériens."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Politiques linguistiques en Algérie, depuis l’indépendance jusqu’à l’après Hirak : convergences et divergences avec les réalités sociolinguistiques du pays. Pourquoi l’enseignement du français perdure dans le système scolaire arabisé ?",
+      "auteur": "Fabrice Ribert",
+      "institution": "Université de Rennes 2",
+      "pays": "France",
+      "annee": 2025,
+      "type": "memoire-master",
+      "url": "https://dumas.ccsd.cnrs.fr/dumas-05746436v1",
+      "verifie": "2026-11-30",
+      "preuve": "API HAL https://api.archives-ouvertes.fr/search/?q=halId_s:dumas-05746436 : title_s=« Politiques linguistiques en Algérie, depuis l’indépendance jusqu’à l’après Hirak : convergences et divergences avec les réalités sociolinguistiques du pays. Pourquoi l’enseignement du français perdure dans le système scolaire arabisé ? » ; authFullName_s=Fabrice Ribert ; institution=Université de Rennes 2 ; producedDateY_i=2025 ; docType_s=MEM (mémoire déposé sur DUMAS) ; director_s=Philippe Blanchet ; uri_s=https://dumas.ccsd.cnrs.fr/dumas-05746436v1. La page DUMAS elle-même renvoie un contrôle anti-robot depuis la machine de recherche (curl : « Making sure you're not a bot! » ; Chrome headless : « Access Denied ») ; l'enregistrement a donc été lu dans l'API officielle de HAL/DUMAS, dont uri_s est l'URL donnée."
+    },
+    "angleOuvert": "Le mémoire de 2025 retrace les politiques linguistiques algériennes de 1962 à l'après-Hirak et se demande pourquoi le français perdure dans un système scolaire arabisé ; il travaille à l'échelle des politiques et des pratiques. Reste ouverte l'analyse outillée d'un corpus de presse sur la décision de 2022 elle-même, et la comparaison des presses francophone et arabophone.",
+    "startup": null,
+    "motsCles": [
+      "politique linguistique",
+      "anglais",
+      "presse en ligne",
+      "représentations des langues",
+      "lexicométrie"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "chatgpt-preparation-cours-fle-documents-authentiques-algeriens",
+    "titre": "ChatGPT comme assistant de préparation des cours de FLE au secondaire algérien : évaluation de séquences construites à partir de documents authentiques algériens",
+    "question": "Les séquences didactiques et analyses pré-pédagogiques que produisent des IA génératives (ChatGPT, Gemini, Copilot) à partir de documents authentiques algériens sont-elles conformes au programme de français du secondaire et jugées utilisables par les enseignants de Bordj Bou Arréridj ?",
+    "sousDomaine": "didactique",
+    "resume": "Beaucoup d'enseignants de français utilisent déjà des IA génératives pour préparer leurs cours, sans savoir ce qu'elles valent pour le contexte algérien. L'étudiant choisit des documents authentiques algériens (article de presse, affiche, extrait d'émission) correspondant aux projets du programme de troisième année secondaire, demande à trois IA, avec les mêmes consignes, une analyse pré-pédagogique et une séquence, puis évalue les productions avec une grille (conformité au programme, exactitude, niveau de langue, adaptation culturelle). Des enseignants et un inspecteur de la wilaya notent les séquences à l'aveugle. Le mémoire dit ce que ces outils apportent et où ils trompent l'enseignant algérien.",
+    "methode": "Étude exploratoire comparative : production contrôlée par prompts identiques, grille d'évaluation critériée, évaluation à l'aveugle par des enseignants, entretiens courts.",
+    "corpus": "Six documents authentiques algériens, 18 productions d'IA (3 outils × 6 documents), évaluées par 8 à 10 enseignants de français de lycées de Bordj Bou Arréridj et un inspecteur.",
+    "faisabilite": "Les outils sont gratuits ou en version d'essai ; les enseignants sont joignables par le réseau du département et des stages ; l'ensemble tient dans un semestre.",
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les productions de ChatGPT, Gemini et Copilot sont l'objet évalué."
+      },
+      {
+        "type": "ia",
+        "role": "outil",
+        "detail": "Les IA servent aussi d'assistants de préparation dont le mémoire teste l'usage réel."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "La qualité des analyses pré-pédagogiques des documents authentiques écrits proposées par ChatGPT : une étude exploratoire",
+      "auteur": "Luis Iván Ramón Esponda",
+      "institution": "Université Sorbonne Nouvelle - Paris 3",
+      "pays": "France",
+      "annee": 2024,
+      "type": "memoire-master",
+      "url": "https://dumas.ccsd.cnrs.fr/dumas-04637968v1",
+      "verifie": "2026-11-30",
+      "preuve": "API HAL https://api.archives-ouvertes.fr/search/?q=halId_s:dumas-04637968 : title_s=« La qualité des analyses pré-pédagogiques des documents authentiques écrits proposées par ChatGPT : une étude exploratoire » ; authFullName_s=Luis Iván Ramón Esponda ; institution=Université Sorbonne Nouvelle - Paris 3 ; producedDateY_i=2024 ; docType_s=MEM (mémoire déposé sur DUMAS) ; director_s=Cristelle Cavalla ; uri_s=https://dumas.ccsd.cnrs.fr/dumas-04637968v1. La page DUMAS elle-même renvoie un contrôle anti-robot depuis la machine de recherche (curl : « Making sure you're not a bot! » ; Chrome headless : « Access Denied ») ; l'enregistrement a donc été lu dans l'API officielle de HAL/DUMAS, dont uri_s est l'URL donnée."
+    },
+    "angleOuvert": "Le mémoire de 2024 évalue la capacité de ChatGPT (GPT-4) à produire des analyses pré-pédagogiques de documents authentiques dans un contexte FLE général. Il ne confronte pas l'outil à un programme national précis, ni à des documents et à des enseignants algériens, ni à d'autres IA ; c'est ce que fait le nouveau mémoire.",
+    "startup": null,
+    "motsCles": [
+      "IA générative",
+      "ChatGPT",
+      "document authentique",
+      "FLE au secondaire",
+      "préparation de cours"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "reconnaissance-vocale-francais-parle-algerie-genre-profil",
+    "titre": "La reconnaissance automatique de la parole face au français parlé en Algérie : évaluation de Whisper sur des locuteurs de Bordj Bou Arréridj selon le genre et le profil linguistique",
+    "question": "Les systèmes actuels de reconnaissance automatique de la parole transcrivent-ils le français parlé par des étudiants algériens avec la même fiabilité selon le genre et la première langue (arabe algérien ou kabyle), et quels traits phonétiques expliquent leurs erreurs ?",
+    "sousDomaine": "linguistique-de-corpus-tal",
+    "resume": "Les assistants vocaux, sous-titres automatiques et outils de dictée sont entraînés surtout sur un français de France. L'étudiant enregistre une quarantaine d'étudiants de Bordj Bou Arréridj, femmes et hommes, arabophones et kabylophones, lisant un texte et parlant librement, fait transcrire ces enregistrements par deux systèmes (Whisper et la dictée de Google) et calcule le taux d'erreur par mot pour chaque groupe. Il classe ensuite les erreurs selon leur cause phonétique probable : voyelles antérieures arrondies, nasales, /r/ roulé, /p/-/b/, assimilation, mots darija insérés. Le mémoire mesure un biais technologique concret et le relie à la description du français parlé en Algérie.",
+    "methode": "Protocole expérimental de lecture et de parole spontanée ; transcription de référence manuelle ; mesure du taux d'erreur par mot (WER) par groupe ; typologie phonétique des erreurs avec Praat.",
+    "corpus": "40 étudiants volontaires du département de français de Bordj Bou Arréridj (20 femmes, 20 hommes, arabophones et kabylophones), 3 minutes chacun, enregistrés au téléphone dans une salle calme.",
+    "faisabilite": "L'enregistrement se fait en deux semaines à l'université ; Whisper fonctionne gratuitement (en ligne ou sur Google Colab) ; le calcul du WER se fait avec un script ou un tableur. Un semestre suffit.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "tamazight"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les performances de deux systèmes de reconnaissance de la parole (Whisper, dictée Google) sont l'objet mesuré."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Répartition hommes/femmes dans les systèmes d’IA : une étude pilote sur les grands corpus pour la transcription automatique de la parole",
+      "auteur": "Mahault Garnerin",
+      "institution": "Université Grenoble Alpes",
+      "pays": "France",
+      "annee": 2018,
+      "type": "memoire-master",
+      "url": "https://dumas.ccsd.cnrs.fr/dumas-01835333v1",
+      "verifie": "2026-11-30",
+      "preuve": "API HAL https://api.archives-ouvertes.fr/search/?q=halId_s:dumas-01835333 : title_s=« Répartition hommes/femmes dans les systèmes d’IA : une étude pilote sur les grands corpus pour la transcription automatique de la parole » ; authFullName_s=Mahault Garnerin ; institution=Institut polytechnique de Grenoble - Grenoble Institute of Technology, Université Grenoble Alpes [2016-2019] ; producedDateY_i=2018 ; docType_s=MEM (mémoire déposé sur DUMAS) ; director_s=Solange Rossato, Claudine Moïse, Laurent Besacier ; uri_s=https://dumas.ccsd.cnrs.fr/dumas-01835333v1. La page DUMAS elle-même renvoie un contrôle anti-robot depuis la machine de recherche (curl : « Making sure you're not a bot! » ; Chrome headless : « Access Denied ») ; l'enregistrement a donc été lu dans l'API officielle de HAL/DUMAS, dont uri_s est l'URL donnée."
+    },
+    "angleOuvert": "Le mémoire de 2018 étudie la répartition hommes/femmes dans les grands corpus d'apprentissage de la transcription automatique et son effet sur les performances, sur du français de France. Reste ouverte la mesure sur des systèmes actuels (Whisper) et sur un français non hexagonal, avec la première langue des locuteurs comme deuxième variable et une analyse phonétique des erreurs.",
+    "startup": null,
+    "motsCles": [
+      "reconnaissance de la parole",
+      "biais",
+      "français d'Algérie",
+      "Whisper",
+      "phonétique"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "normalisation-ecrit-numerique-algerien-francais-darija-latin",
+    "titre": "Normaliser l'écrit numérique algérien : typologie et normalisation automatique des messages mêlant français et arabe algérien en graphie latine",
+    "question": "Quels phénomènes graphiques et morphosyntaxiques caractérisent les messages numériques algériens mêlant français et arabe algérien en graphie latine, et un grand modèle de langage parvient-il à les normaliser aussi bien qu'un annotateur humain ?",
+    "sousDomaine": "linguistique-de-corpus-tal",
+    "resume": "Sur Facebook, Messenger ou en commentaire YouTube, beaucoup d'Algériens écrivent un mélange de français abrégé et d'arabe algérien noté en lettres latines et en chiffres (3, 7, 9). L'étudiant réunit et annote un corpus de ces messages selon une typologie des écarts (abréviations, phonétisation, chiffres-lettres, absence d'accents, alternance de langue par mot), puis demande à un grand modèle de langage de les normaliser (français standard d'un côté, arabe algérien translittéré de l'autre) et compare le résultat à une normalisation faite à la main. Le mémoire fournit une typologie de l'écrit numérique algérien et un premier corpus annoté réutilisable.",
+    "methode": "Constitution et annotation manuelle d'un corpus (typologie des phénomènes non standard), identification de la langue par mot, évaluation d'une normalisation automatique par LLM (précision par catégorie, accord inter-annotateurs sur un échantillon).",
+    "corpus": "1 000 commentaires publics collectés sur des pages Facebook et chaînes YouTube algériennes (sport, humour, actualité locale de Bordj Bou Arréridj), anonymisés.",
+    "faisabilite": "La collecte est manuelle ou semi-automatique sur des pages publiques ; l'annotation de 1 000 messages se fait en un mois dans un tableur ; l'évaluation du modèle demande seulement un accès gratuit à un LLM.",
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "outil",
+        "detail": "Un grand modèle de langage est testé comme outil de normalisation automatique."
+      },
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les messages étudiés sont produits dans Facebook et YouTube."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Normalisation des messages issus de la communication électronique médiée",
+      "auteur": "Louise Tarrade",
+      "institution": "Université Grenoble Alpes",
+      "pays": "France",
+      "annee": 2017,
+      "type": "memoire-master",
+      "url": "https://dumas.ccsd.cnrs.fr/dumas-01666146v1",
+      "verifie": "2026-11-30",
+      "preuve": "API HAL https://api.archives-ouvertes.fr/search/?q=halId_s:dumas-01666146 : title_s=« Normalisation des messages issus de la communication électronique médiée » ; authFullName_s=Louise Tarrade ; institution=Université Grenoble Alpes [2016-2019] ; producedDateY_i=2017 ; docType_s=MEM (mémoire déposé sur DUMAS) ; director_s=Georges Antoniadis, Cédric Lopez ; uri_s=https://dumas.ccsd.cnrs.fr/dumas-01666146v1. La page DUMAS elle-même renvoie un contrôle anti-robot depuis la machine de recherche (curl : « Making sure you're not a bot! » ; Chrome headless : « Access Denied ») ; l'enregistrement a donc été lu dans l'API officielle de HAL/DUMAS, dont uri_s est l'URL donnée."
+    },
+    "angleOuvert": "Le mémoire de 2017 construit un outil de normalisation de tweets et de SMS rédigés en français seul, à partir d'une typologie et d'un corpus annoté. Il laisse de côté l'écrit numérique plurilingue où une même phrase mêle français et arabe algérien en lettres latines et en chiffres, et ne connaissait pas les grands modèles de langage.",
+    "startup": null,
+    "motsCles": [
+      "écrit numérique",
+      "arabizi",
+      "normalisation",
+      "corpus annoté",
+      "grand modèle de langage"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "variation-graphique-kabyle-ecrit-reseaux-sociaux",
+    "titre": "La variation graphique du kabyle écrit sur les réseaux sociaux : entre habitudes orthographiques du français et notation usuelle du tamazight",
+    "question": "Comment les internautes kabylophones écrivent-ils le kabyle en lettres latines dans leurs commentaires en ligne, et dans quelle mesure leurs choix graphiques suivent-ils l'orthographe du français plutôt que la notation usuelle du tamazight ?",
+    "sousDomaine": "linguistique-de-corpus-tal",
+    "resume": "Le kabyle s'écrit en ligne sans norme partagée : un même mot peut être noté « ou » ou « u », « ch » ou « c », avec ou sans les lettres ɛ, ɣ et č de la notation usuelle. L'étudiant collecte des commentaires en kabyle sous des vidéos et publications publiques, établit pour une centaine de mots fréquents toutes leurs graphies attestées, puis repère de façon semi-automatique les règles de correspondance (par exemple ou → u, ch → c) avec un petit script ou un tableur. Il mesure la part des graphies calquées sur le français et la met en relation avec le type de page et l'âge apparent des scripteurs. Le mémoire documente l'écriture réelle d'une langue en contact avec le français.",
+    "methode": "Linguistique de corpus : relevé des variantes graphiques, alignement mot à mot, extraction semi-automatique de règles de variation (scripts simples ou expressions régulières), analyse quantitative et qualitative.",
+    "corpus": "3 000 commentaires publics en kabyle sur des chaînes YouTube et pages Facebook de musique, d'humour et d'actualité kabyles, collectés en 2025-2026.",
+    "faisabilite": "Le corpus est public ; un étudiant kabylophone ou aidé de locuteurs de la région (nord de la wilaya, Béjaïa voisine) traite une centaine de mots-types en un semestre.",
+    "langues": [
+      "francais",
+      "tamazight"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les commentaires sont écrits dans YouTube et Facebook."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Détection de la variation graphique dans une langue non standardisée : le cas des dialectes alsaciens",
+      "auteur": "Heng Yang",
+      "institution": "Université de Strasbourg",
+      "pays": "France",
+      "annee": 2022,
+      "type": "memoire-master",
+      "url": "https://dumas.ccsd.cnrs.fr/dumas-03794680v1",
+      "verifie": "2026-11-30",
+      "preuve": "API HAL https://api.archives-ouvertes.fr/search/?q=halId_s:dumas-03794680 : title_s=« Détection de la variation graphique dans une langue non standardisée : le cas des dialectes alsaciens » ; authFullName_s=Heng Yang ; institution=Université de Strasbourg ; producedDateY_i=2022 ; docType_s=MEM (mémoire déposé sur DUMAS) ; director_s=Claude Ponton, Pablo Ruiz Fabo ; uri_s=https://dumas.ccsd.cnrs.fr/dumas-03794680v1. La page DUMAS elle-même renvoie un contrôle anti-robot depuis la machine de recherche (curl : « Making sure you're not a bot! » ; Chrome headless : « Access Denied ») ; l'enregistrement a donc été lu dans l'API officielle de HAL/DUMAS, dont uri_s est l'URL donnée."
+    },
+    "angleOuvert": "Le mémoire de 2022 conçoit un système d'extraction de règles de variation graphique pour une langue non standardisée, les dialectes alsaciens, sur des pièces de théâtre historiques. La même démarche n'a pas été appliquée à une langue vivante du Maghreb écrite en ligne, ni à la question de l'influence de l'orthographe française sur la graphie du kabyle.",
+    "startup": null,
+    "motsCles": [
+      "kabyle",
+      "variation graphique",
+      "écrit numérique",
+      "orthographe",
+      "contact de langues"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "tiktok-createurs-algeriens-enseignement-francais-polyphonie",
+    "titre": "Enseigner le français sur TikTok depuis l'Algérie : marqueurs discursifs et stratégies polyphoniques des créateurs algériens de contenus d'apprentissage",
+    "question": "Quelles stratégies polyphoniques et quels marqueurs discursifs (approbation, reformulation, alternance vers l'arabe algérien) les créateurs algériens qui enseignent le français sur TikTok mobilisent-ils pour corriger, expliquer et capter leur public ?",
+    "sousDomaine": "pragmatique",
+    "resume": "De nombreux comptes TikTok algériens proposent de « parler français sans fautes » en vidéos d'une minute. L'étudiant constitue un corpus de vidéos de quatre ou cinq créateurs, les transcrit et repère comment ils font parler d'autres voix (l'élève fautif, le Français natif, le professeur, le « on dit »), avec quels marqueurs (oui, voilà, bien sûr, normalement, wesh, ya3ni) et à quel moment ils passent à l'arabe algérien. Il étudie aussi les commentaires pour voir comment le public reçoit ces corrections. Le mémoire décrit une forme nouvelle et massive d'enseignement informel du français en Algérie.",
+    "methode": "Analyse pragmatique et énonciative (polyphonie au sens de Ducrot, marqueurs discursifs), analyse de l'alternance codique comme ressource interactionnelle ; transcription assistée.",
+    "corpus": "60 à 80 vidéos TikTok publiques de 4 à 5 créateurs algériens d'apprentissage du français (2024-2026) et 500 commentaires associés.",
+    "faisabilite": "Les vidéos sont publiques et courtes ; la transcription automatique puis corrigée prend deux à trois semaines ; l'analyse tient dans un semestre.",
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "TikTok est le lieu et l'objet de l'étude."
+      },
+      {
+        "type": "ia",
+        "role": "outil",
+        "detail": "Les vidéos sont transcrites automatiquement puis corrigées à la main."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "La polyphonie sur TikTok : analyse des marqueurs d'approbation dans les stratégies polyphoniques chez les TikTokeurs de vulgarisation linguistique",
+      "auteur": "Julie Puyfagès",
+      "institution": "Université de Rennes 2",
+      "pays": "France",
+      "annee": 2025,
+      "type": "memoire-master",
+      "url": "https://dumas.ccsd.cnrs.fr/dumas-05148462v1",
+      "verifie": "2026-11-30",
+      "preuve": "API HAL https://api.archives-ouvertes.fr/search/?q=halId_s:dumas-05148462 : title_s=« La polyphonie sur TikTok : analyse des marqueurs d'approbation dans les stratégies polyphoniques chez les TikTokeurs de vulgarisation linguistique » ; authFullName_s=Julie Puyfagès ; institution=Université de Rennes 2 ; producedDateY_i=2025 ; docType_s=MEM (mémoire déposé sur DUMAS) ; director_s=Griselda Drouet, Clara Destais ; uri_s=https://dumas.ccsd.cnrs.fr/dumas-05148462v1. La page DUMAS elle-même renvoie un contrôle anti-robot depuis la machine de recherche (curl : « Making sure you're not a bot! » ; Chrome headless : « Access Denied ») ; l'enregistrement a donc été lu dans l'API officielle de HAL/DUMAS, dont uri_s est l'URL donnée."
+    },
+    "angleOuvert": "Le mémoire de 2025 analyse les marqueurs d'approbation dans les stratégies polyphoniques de TikTokeurs français qui vulgarisent la linguistique. Il ne traite ni de créateurs algériens qui enseignent le français à un public algérien, ni de l'alternance vers l'arabe algérien comme ressource polyphonique, ni de la réception dans les commentaires.",
+    "startup": null,
+    "motsCles": [
+      "TikTok",
+      "polyphonie",
+      "marqueurs discursifs",
+      "apprentissage informel",
+      "alternance codique"
+    ]
+  }
+]
