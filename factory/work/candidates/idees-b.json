@@ -272,5 +272,319 @@
       "lexique culinaire",
       "blogs"
     ]
+  },
+  {
+    "num": null,
+    "slug": "identification-automatique-langues-commentaires-youtube-algeriens",
+    "titre": "Identifier automatiquement les langues d'un commentaire algérien : évaluation d'outils de détection de langue sur un corpus YouTube plurilingue (français, darija, arabe, kabyle)",
+    "question": "Les outils automatiques de détection de langue et un modèle de langage comme ChatGPT reconnaissent-ils correctement le français, l'arabe standard, l'arabe algérien (en graphie arabe et en arabizi) et le kabyle dans des commentaires où ces langues se mêlent, et quelles configurations linguistiques les mettent en échec ?",
+    "sousDomaine": "linguistique-de-corpus-tal",
+    "resume": "Toute étude automatique des réseaux sociaux algériens commence par une question simple : en quelle langue est ce message ? Or les commentaires mêlent souvent plusieurs langues et plusieurs graphies, dont l'arabizi (darija en lettres latines et chiffres). L'étudiant annote à la main la langue de chaque commentaire et de chaque segment d'un corpus YouTube, puis soumet le même corpus à des détecteurs de langue en ligne et à ChatGPT. Il calcule la précision et le rappel par langue et analyse qualitativement les erreurs : arabizi pris pour du français, kabyle pris pour de l'arabizi, mots isolés. Le mémoire livre un corpus annoté réutilisable et un diagnostic linguistique des limites des outils.",
+    "methode": "Annotation manuelle de la langue (au niveau du commentaire et du segment) avec guide d'annotation + évaluation quantitative (précision, rappel, matrice de confusion) + analyse qualitative des erreurs",
+    "corpus": "1 000 commentaires relevés sous 20 vidéos YouTube de chaînes algériennes (actualité, humour, sport), dont une part en kabyle sous des vidéos de chaînes kabylophones",
+    "faisabilite": "Les commentaires sont publics et se copient en deux semaines ; l'annotation de 1 000 commentaires courts prend environ un mois. Les outils de détection en ligne et ChatGPT sont gratuits.",
+    "langues": [
+      "francais",
+      "arabe-standard",
+      "arabe-algerien",
+      "tamazight"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les détecteurs automatiques de langue et ChatGPT sont évalués sur leur capacité à reconnaître les langues en contact."
+      },
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les commentaires de YouTube constituent le corpus annoté."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "identification de langue",
+      "arabizi",
+      "alternance codique",
+      "annotation",
+      "évaluation"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "traduction-automatique-darija-francais-analyse-erreurs",
+    "titre": "La traduction automatique de l'arabe algérien vers le français par Google Traduction, DeepL et ChatGPT : typologie linguistique des erreurs",
+    "question": "Quelles erreurs lexicales, morphosyntaxiques et pragmatiques commettent les systèmes de traduction automatique grand public lorsqu'ils traduisent vers le français des énoncés en arabe algérien écrits en graphie arabe et en arabizi, et lesquelles tiennent aux propriétés de la darija ?",
+    "sousDomaine": "linguistique-de-corpus-tal",
+    "resume": "Un mémoire d'informatique soutenu à Bordj Bou Arréridj en 2025 a entraîné un modèle Transformer pour traduire la darija vers l'anglais et l'a évalué par des scores automatiques. Le regard du linguiste manque encore : quelles erreurs, et pourquoi ? L'étudiant réunit des énoncés authentiques en darija, les fait traduire vers le français par trois systèmes grand public et analyse chaque traduction avec une grille d'erreurs : contresens sur les emprunts français réintégrés, négation discontinue, expressions figées et formules religieuses, arabizi mal lu. Il compare les graphies arabe et latine. Le mémoire explique, du point de vue de la langue, pourquoi la darija reste difficile pour la machine.",
+    "methode": "Analyse d'erreurs de traduction automatique (grille adaptée de Vilar et al. : lexique, morphosyntaxe, sens, pragmatique) + comparaison entre systèmes et entre graphies",
+    "corpus": "200 énoncés en arabe algérien (100 en graphie arabe, 100 en arabizi) tirés de commentaires Facebook et de dialogues de séries algériennes, traduits par Google Traduction, DeepL et ChatGPT (600 traductions), avec une traduction de référence faite par l'étudiant",
+    "faisabilite": "Les trois systèmes sont gratuits et la collecte de 200 énoncés prend deux semaines. L'analyse de 600 traductions courtes tient dans le semestre.",
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les systèmes de traduction automatique neuronale (Google Traduction, DeepL) et ChatGPT sont l'objet de l'évaluation."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Traduction des documents arabes par les transformes",
+      "auteur": "Ilhem Metaai, Hadjer Yahiaoui",
+      "institution": "Université Mohamed El Bachir El Ibrahimi de Bordj Bou Arréridj, département d'informatique",
+      "pays": "Algérie",
+      "annee": 2025,
+      "type": "memoire-master",
+      "url": "https://dspace.univ-bba.dz/items/06404c4e-b244-4487-92cc-fe4b352a54c6",
+      "verifie": "2026-11-30",
+      "preuve": "Notice DSpace de l'université de BBA (handle 123456789/1027) : dc.title « Traduction des documents arabes par les transformes », auteurs metaai ilhem, Yahiaoui hadjer, date 2025, publisher university of bordj bou arreridj, type Thesis. PDF ouvert : page de garde « Université Mohamed El Bachir El Ibrahimi Bordj Bou Arréridj, Faculté des Mathématiques et d'Informatique, Mémoire de Projet de Fin d'Études, master en informatique, option TIC, promotion 2024/2025 » ; résumé : modèle Transformer de traduction darija algérienne vers l'anglais, évaluation BLEU."
+    },
+    "angleOuvert": "Le mémoire source, en informatique, construit un modèle darija-anglais et le juge par des scores automatiques (BLEU). Il ne traite ni la traduction vers le français ni les systèmes grand public, et ne propose aucune analyse linguistique des erreurs ; c'est ce que fait ce nouveau mémoire, en comparant aussi graphie arabe et arabizi.",
+    "startup": null,
+    "motsCles": [
+      "traduction automatique",
+      "arabe algérien",
+      "analyse d'erreurs",
+      "arabizi",
+      "ChatGPT"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "transcription-automatique-whisper-alternance-codique-radio",
+    "titre": "La transcription automatique de la parole radiophonique algérienne par Whisper : erreurs aux points d'alternance entre l'arabe algérien et le français",
+    "question": "Le système de reconnaissance de la parole Whisper transcrit-il fidèlement les émissions de radio où l'animateur alterne arabe algérien et français, et ses erreurs se concentrent-elles aux points de passage d'une langue à l'autre ?",
+    "sousDomaine": "linguistique-de-corpus-tal",
+    "resume": "Les radios algériennes, dont la radio locale de Bordj Bou Arréridj, parlent une langue où l'arabe algérien et le français alternent à chaque phrase. Les outils de transcription automatique comme Whisper promettent de transcrire n'importe quelle langue, mais ils ont été entraînés sur des langues standard. L'étudiant transcrit à la main des extraits d'émissions, les fait transcrire par Whisper, calcule le taux d'erreur par mot et localise chaque erreur : dans un segment français, dans un segment darija, ou au point d'alternance. Il décrit les erreurs typiques (traduction au lieu de transcription, darija rendue en arabe standard, emprunts mal découpés). Le mémoire mesure ce que l'IA fait réellement d'une parole algérienne ordinaire.",
+    "methode": "Transcription manuelle de référence (conventions ICOR adaptées) + calcul du taux d'erreur par mot (WER) + localisation et typologie des erreurs selon le type d'alternance (inter- ou intraphrastique)",
+    "corpus": "90 minutes d'émissions de radio (radio locale de Bordj Bou Arréridj et Chaîne 3), enregistrées depuis les flux en ligne, découpées en 30 extraits de 3 minutes",
+    "faisabilite": "Whisper s'utilise gratuitement (version en ligne ou Google Colab sans programmation avancée). La transcription manuelle de 90 minutes demande environ quatre semaines.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Le modèle de reconnaissance automatique de la parole Whisper est évalué sur la parole alternée."
+      },
+      {
+        "type": "ia",
+        "role": "outil",
+        "detail": "Whisper fournit aussi une première transcription que l'étudiant corrige, ce qui accélère la constitution du corpus."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "reconnaissance de la parole",
+      "Whisper",
+      "alternance codique",
+      "radio",
+      "taux d'erreur"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "annotation-polarite-commentaires-humain-llm-desaccords",
+    "titre": "Annoter l'opinion dans les commentaires algériens : accord entre annotateurs humains et ChatGPT et sources linguistiques des désaccords",
+    "question": "Dans quelle mesure ChatGPT s'accorde-t-il avec des annotateurs humains sur la polarité (positive, négative, neutre) de commentaires algériens plurilingues, et quels faits de langue (ironie, négation, alternance codique, émojis) expliquent les désaccords ?",
+    "sousDomaine": "linguistique-de-corpus-tal",
+    "resume": "Les mémoires d'informatique algériens sur l'analyse de sentiments entraînent des classifieurs, mais regardent rarement de près pourquoi un commentaire est mal classé. L'étudiant constitue un corpus de commentaires publiés sous les pages Facebook de journaux algériens, le fait annoter en polarité par trois annotateurs humains selon un guide qu'il rédige, mesure leur accord (kappa), puis fait annoter le même corpus par ChatGPT. Il étudie ensuite un à un les commentaires sur lesquels humains et machine divergent, et classe les causes linguistiques des désaccords. Le mémoire apporte un guide d'annotation, un petit corpus annoté et une explication linguistique des limites de l'annotation automatique.",
+    "methode": "Annotation multiple avec guide + mesure de l'accord inter-annotateurs (kappa de Cohen et de Fleiss) + analyse qualitative et typologie des désaccords",
+    "corpus": "1 200 commentaires publiés sous des publications Facebook d'El Watan, TSA et Ennahar sur la vie quotidienne (prix, transport, université), en français, darija et arabe ; trois étudiants volontaires comme annotateurs",
+    "faisabilite": "La collecte prend deux semaines et l'annotation par trois volontaires un mois. Le calcul du kappa se fait sur tableur.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "ChatGPT est comparé à des annotateurs humains pour juger l'opinion exprimée."
+      },
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les commentaires des pages Facebook de journaux forment le corpus."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "annotation de corpus",
+      "analyse d'opinion",
+      "accord inter-annotateurs",
+      "ChatGPT",
+      "ironie"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "textometrie-introductions-memoires-etudiants-vs-chatgpt",
+    "titre": "Écriture étudiante et écriture générée : étude textométrique comparée d'introductions de mémoires de master et de textes produits par ChatGPT",
+    "question": "Quelles différences lexicales, syntaxiques et énonciatives une analyse textométrique fait-elle apparaître entre des introductions de mémoires rédigées par des étudiants algériens avant 2022 et des introductions générées par ChatGPT sur les mêmes sujets ?",
+    "sousDomaine": "linguistique-de-corpus-tal",
+    "resume": "Depuis l'arrivée de ChatGPT, les enseignants se demandent comment reconnaître un texte généré. Plutôt que de faire confiance aux détecteurs commerciaux, l'étudiant compare deux corpus de même genre. Il réunit des introductions de mémoires de master en français soutenus avant 2022 (dépôt DSpace de l'université), puis demande à ChatGPT de rédiger des introductions sur les mêmes sujets. Avec un logiciel de textométrie, il compare richesse lexicale, longueur des phrases, spécificités lexicales, connecteurs, marques de la personne et formules d'annonce du plan. Le mémoire décrit les traits propres à chaque écriture et discute ce qu'ils permettent, ou non, de conclure.",
+    "methode": "Textométrie comparée avec TXM ou IRaMuTeQ (spécificités lexicales, analyse factorielle des correspondances, segments répétés) + analyse énonciative des marques de personne et des connecteurs",
+    "corpus": "40 introductions de mémoires de master en français soutenus entre 2015 et 2021, téléchargées depuis le dépôt DSpace de l'université de Bordj Bou Arréridj et d'autres universités algériennes ; 40 introductions générées par ChatGPT à partir des mêmes titres",
+    "faisabilite": "Les mémoires sont en libre accès et la génération des textes se fait en une journée. TXM et IRaMuTeQ sont gratuits et documentés en français.",
+    "langues": [
+      "francais"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les textes produits par ChatGPT sont décrits et comparés à l'écriture des étudiants."
+      },
+      {
+        "type": "application",
+        "role": "outil",
+        "detail": "Les logiciels de textométrie TXM ou IRaMuTeQ servent à l'analyse statistique des deux corpus."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "textométrie",
+      "écrit universitaire",
+      "ChatGPT",
+      "spécificités lexicales",
+      "énonciation"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "corpus-oral-en-ligne-marqueurs-discursifs-etudiants",
+    "titre": "Constitution et mise en ligne d'un corpus oral du français parlé par des étudiants de Bordj Bou Arréridj : les marqueurs discursifs (genre, bon, ya3ni, wallah)",
+    "question": "Quels marqueurs discursifs français et arabes les étudiants de Bordj Bou Arréridj emploient-ils lorsqu'ils parlent français entre eux, avec quelles fonctions, et comment rendre ce corpus consultable en ligne pour d'autres chercheurs ?",
+    "sousDomaine": "linguistique-de-corpus-tal",
+    "resume": "Il existe peu de corpus oraux du français parlé en Algérie qui soient transcrits, documentés et consultables. L'étudiant enregistre, avec leur accord écrit, des conversations libres entre étudiants, les transcrit selon des conventions établies (avec l'aide d'une transcription automatique corrigée), les anonymise et les publie sur un petit site web avec un concordancier simple. Il étudie ensuite dans ce corpus un phénomène précis : les marqueurs discursifs français (bon, genre, en fait, voilà) et arabes (ya3ni, wallah, safi) insérés dans le français, leur fréquence, leur position et leur fonction. Le mémoire livre à la fois une ressource et une analyse.",
+    "methode": "Linguistique de corpus oraux : enregistrement, transcription (conventions ICOR, alignement dans ELAN), anonymisation et documentation des métadonnées + analyse fonctionnelle des marqueurs discursifs",
+    "corpus": "3 heures de conversations entre 20 étudiants volontaires de l'université de Bordj Bou Arréridj (groupes de 2 à 3, 20 minutes chacun), avec formulaire de consentement",
+    "faisabilite": "Les enregistrements se font au smartphone en deux semaines ; la transcription assistée par Whisper puis corrigée prend un mois. Le site peut être une page statique gratuite (GitHub Pages ou Google Sites).",
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "livrable",
+        "detail": "Le corpus transcrit et anonymisé est publié sur un site web consultable, remis avec le mémoire."
+      },
+      {
+        "type": "ia",
+        "role": "outil",
+        "detail": "Une transcription automatique (Whisper) sert de premier jet, corrigé ensuite à la main."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "corpus oral",
+      "marqueurs discursifs",
+      "français parlé en Algérie",
+      "transcription",
+      "ressource en ligne"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "correcteurs-automatiques-erreurs-interference-etudiants",
+    "titre": "Les correcteurs automatiques face aux erreurs d'interférence des étudiants algériens : évaluation comparée de LanguageTool, Scribens et ChatGPT",
+    "question": "Quelle part des erreurs relevées dans des copies d'étudiants algériens de français les correcteurs LanguageTool et Scribens et ChatGPT détectent-ils et corrigent-ils, et les erreurs dues à l'interférence de l'arabe et du kabyle sont-elles plus souvent manquées ?",
+    "sousDomaine": "linguistique-de-corpus-tal",
+    "resume": "Les étudiants algériens utilisent de plus en plus les correcteurs automatiques et ChatGPT pour vérifier leurs écrits en français. Plusieurs mémoires ont étudié l'effet de ces outils sur l'apprentissage ; l'étudiant pose une autre question : que voient-ils réellement ? Il annote à la main toutes les erreurs d'un corpus de copies (orthographe, accord, genre, prépositions, calques), en distinguant celles qui viennent de l'interférence de l'arabe ou du kabyle. Il soumet les mêmes textes aux trois outils et calcule pour chaque type d'erreur le taux de détection et de bonne correction. Le mémoire montre quelles erreurs propres aux apprenants algériens échappent aux outils.",
+    "methode": "Analyse d'erreurs (typologie avec catégorie « interférence ») + évaluation des outils par taux de détection, de correction juste et de fausses alertes",
+    "corpus": "50 productions écrites d'étudiants de première année de licence de français de l'université de Bordj Bou Arréridj (examens ou travaux dirigés, anonymisés, avec accord de l'enseignant), saisies telles quelles",
+    "faisabilite": "Les copies sont accessibles dans le département ; leur saisie et leur annotation demandent un mois. Les trois outils ont des versions gratuites.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard",
+      "tamazight"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "ChatGPT est évalué comme correcteur, à côté de deux correcteurs automatiques."
+      },
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les correcteurs LanguageTool et Scribens sont évalués sur des erreurs réelles d'apprenants."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "correction automatique",
+      "analyse d'erreurs",
+      "interférence",
+      "LanguageTool",
+      "ChatGPT"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "etiquetage-morphosyntaxique-francais-forums-algeriens",
+    "titre": "L'étiquetage morphosyntaxique automatique du français écrit des internautes algériens : erreurs de TreeTagger sur les emprunts, l'arabizi et les graphies non standard",
+    "question": "Quelles unités du français écrit par des internautes algériens (emprunts à l'arabe, mots en arabizi, abréviations, graphies phonétiques) l'étiqueteur TreeTagger analyse-t-il mal, et quelles conséquences ces erreurs ont-elles pour une étude de corpus ?",
+    "sousDomaine": "linguistique-de-corpus-tal",
+    "resume": "Les logiciels de corpus comme TXM étiquettent automatiquement chaque mot (nom, verbe, adjectif) et donnent son lemme, ce qui permet les recherches grammaticales. Mais ces étiqueteurs ont été entraînés sur du français de presse hexagonal. L'étudiant constitue un corpus de messages en français publiés sur des forums et groupes Facebook algériens, le fait étiqueter par TreeTagger dans TXM, puis vérifie à la main un échantillon. Il classe les erreurs selon leur cause : emprunts à l'arabe (« wallah », « hogra »), arabizi, abréviations (« slt », « jsp »), graphies phonétiques, alternance. Le mémoire mesure la fiabilité des outils sur le français d'Algérie et propose des règles de pré-traitement.",
+    "methode": "Étiquetage automatique dans TXM (TreeTagger) + vérification manuelle d'un échantillon + calcul du taux d'exactitude + typologie des erreurs",
+    "corpus": "50 000 mots de messages en français tirés de groupes Facebook publics algériens (étudiants, bricolage, cuisine) et du forum de discussion d'un site algérien ; vérification manuelle de 3 000 mots",
+    "faisabilite": "TXM est gratuit et intègre TreeTagger sans programmation. La vérification de 3 000 mots se fait en trois semaines.",
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "L'étiqueteur TreeTagger intégré au logiciel TXM est évalué sur le français des internautes algériens."
+      },
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les messages de groupes Facebook et de forums algériens forment le corpus."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "étiquetage morphosyntaxique",
+      "TreeTagger",
+      "TXM",
+      "écrit numérique",
+      "français d'Algérie"
+    ]
   }
 ]
