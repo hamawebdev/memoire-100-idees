@@ -3,6 +3,7 @@ import Base from '../../../layouts/Base.astro';
 import { idees, type Idee } from '../../../lib/idees';
 import { SOUS_DOMAINES, LANGUES, TECH_TYPES, TECH_ROLES, STATUTS, SOURCE_TYPES } from '../../../lib/labels.mjs';
 import { lien } from '../../../lib/chemin.mjs';
+import Texte from '../../../components/Texte.astro';
 
 export function getStaticPaths() {
   return idees.map((idee, k) => ({
@@ -31,10 +32,10 @@ const dateFr = (iso: string) => {
         {i.technologie.map((t) => <li class="badge badge-tech">{TECH_TYPES[t.type]}</li>)}
         {i.startup && <li class="badge badge-startup">Projet startup</li>}
       </ul>
-      <h1>{i.titre}</h1>
+      <h1><Texte t={i.titre} /></h1>
       <div class="problematique">
         <p class="etiquette">Problématique</p>
-        <p>{i.question}</p>
+        <p><Texte t={i.question} /></p>
       </div>
     </header>
 
@@ -43,16 +44,16 @@ const dateFr = (iso: string) => {
       <dd>{SOUS_DOMAINES[i.sousDomaine]}</dd>
 
       <dt>Résumé</dt>
-      <dd>{i.resume}</dd>
+      <dd><Texte t={i.resume} /></dd>
 
       <dt>Méthode</dt>
-      <dd>{i.methode}</dd>
+      <dd><Texte t={i.methode} /></dd>
 
       <dt>Corpus ou terrain</dt>
-      <dd>{i.corpus}</dd>
+      <dd><Texte t={i.corpus} /></dd>
 
       <dt>Faisabilité en un semestre</dt>
-      <dd>{i.faisabilite}</dd>
+      <dd><Texte t={i.faisabilite} /></dd>
 
       <dt>Langues en jeu</dt>
       <dd>{i.langues.map((l) => LANGUES[l]).join(' · ')}</dd>
@@ -62,13 +63,13 @@ const dateFr = (iso: string) => {
         {i.technologie.length === 0
           ? <p>Aucune : sujet sans composante technologique.</p>
           : <ul class="techs">{i.technologie.map((t) => (
-              <li><strong>{TECH_TYPES[t.type]}</strong>, <em>{TECH_ROLES[t.role]}</em> : {t.detail}</li>
+              <li><strong>{TECH_TYPES[t.type]}</strong>, <em>{TECH_ROLES[t.role]}</em> : <Texte t={t.detail} /></li>
             ))}</ul>}
       </dd>
 
       {i.startup && <>
         <dt>Projet startup (« Un diplôme – Une startup »)</dt>
-        <dd>{i.startup}</dd>
+        <dd><Texte t={i.startup} /></dd>
       </>}
 
       <dt>Mots-clés</dt>
@@ -83,7 +84,7 @@ const dateFr = (iso: string) => {
       <section class="source" aria-labelledby="titre-source">
         <h2 id="titre-source">Travail existant sur lequel s’appuyer</h2>
         <dl class="champs">
-          <dt>Titre</dt><dd>{s.titre}</dd>
+          <dt>Titre</dt><dd><Texte t={s.titre} /></dd>
           <dt>Auteur</dt><dd>{s.auteur}</dd>
           <dt>Établissement</dt><dd>{s.institution} ({s.pays})</dd>
           <dt>Année</dt><dd>{s.annee}</dd>
@@ -96,7 +97,7 @@ const dateFr = (iso: string) => {
           </dd>
         </dl>
         <h3>Angle resté ouvert</h3>
-        <p>{i.angleOuvert}</p>
+        <p><Texte t={i.angleOuvert} /></p>
       </section>
     ) : (
       <section class="source source-nouveau" aria-labelledby="titre-source">
@@ -139,4 +140,6 @@ const dateFr = (iso: string) => {
   .suite a { display: block; padding: 0.7rem 0.9rem; border: 1px solid var(--trait); border-radius: 8px; background: var(--carte); text-decoration: none; font-weight: 600; min-width: 0; }
   .suite a span { display: block; font-weight: 400; font-size: 0.88rem; color: var(--encre-2); overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
   .suite .suiv { text-align: right; }
+  /* Chrome n'affiche pas les « … » de line-clamp sur une ligne alignée à droite : le titre reste aligné à gauche. */
+  .suite .suiv span { text-align: left; }
 </style>

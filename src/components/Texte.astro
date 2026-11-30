@@ -1,0 +1,7 @@
+---
+// Affiche un texte en isolant les passages en écriture arabe (voir src/lib/bidi.mjs).
+import { morceaux } from '../lib/bidi.mjs';
+interface Props { t: string | null | undefined }
+const parts = morceaux(Astro.props.t);
+---
+{parts.map((m) => (m.rtl ? <bdi dir="rtl" lang="ar">{m.texte}</bdi> : m.texte))}

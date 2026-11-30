@@ -2,6 +2,7 @@
 import type { Idee } from '../lib/idees';
 import { SOUS_DOMAINES, TECH_TYPES, STATUTS } from '../lib/labels.mjs';
 import { lien } from '../lib/chemin.mjs';
+import Texte from './Texte.astro';
 
 interface Props { idee: Idee; attrs?: Record<string, string> }
 const { idee: i, attrs = {} } = Astro.props;
@@ -9,8 +10,8 @@ const p = Astro.url.pathname;
 ---
 <li class="carte" {...attrs}>
   <p class="carte-num">N° {i.num}</p>
-  <h3 class="carte-titre"><a href={lien(p, `idees/${i.num}/`)}>{i.titre}</a></h3>
-  <p class="carte-q">{i.question}</p>
+  <h3 class="carte-titre"><a href={lien(p, `idees/${i.num}/`)}><Texte t={i.titre} /></a></h3>
+  <p class="carte-q"><Texte t={i.question} /></p>
   <ul class="badges" aria-label="Caractéristiques">
     <li class={`badge badge-${i.statut}`}>{STATUTS[i.statut]}</li>
     <li class="badge badge-sd">{SOUS_DOMAINES[i.sousDomaine]}</li>
