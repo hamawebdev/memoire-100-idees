@@ -840,5 +840,328 @@
       "politique linguistique familiale",
       "orthophonie"
     ]
+  },
+  {
+    "num": null,
+    "slug": "langue-des-prompts-etudiants-chatgpt-choix-linguistiques",
+    "titre": "Dans quelle langue parle-t-on à l'IA ? Choix linguistiques des étudiants algériens dans leurs requêtes (prompts) adressées aux assistants conversationnels",
+    "question": "En quelles langues (français, arabe standard, darija en caractères latins ou arabes, anglais, mélanges) les étudiants de Bordj Bou Arréridj rédigent-ils leurs requêtes à ChatGPT et aux autres assistants, et quelles représentations de ces langues et de l'IA expliquent ces choix ?",
+    "sousDomaine": "sociolinguistique",
+    "resume": "Les étudiants écrivent chaque jour à des assistants d'IA, mais personne n'a observé dans quelle langue ils le font. L'étudiant recueille, avec le consentement des participants, des historiques réels de requêtes (exportés ou capturés et anonymisés) d'étudiants de plusieurs filières de l'université de Bordj Bou Arréridj, puis classe chaque requête selon la langue, l'écriture, la tâche demandée et le registre. Un questionnaire et quelques entretiens expliquent ces choix : croyance que l'IA « comprend mieux » l'anglais ou le français, insécurité linguistique, place de la darija. Le mémoire ouvre un terrain neuf de la sociolinguistique : la communication humain–machine en contexte plurilingue.",
+    "methode": "Enquête sociolinguistique mixte : analyse quantitative d'un corpus de requêtes (langue, graphie, tâche) ; questionnaire sur les pratiques et représentations ; entretiens semi-directifs.",
+    "corpus": "500 à 800 requêtes anonymisées fournies volontairement par 30 à 40 étudiants de l'université de Bordj Bou Arréridj (lettres, sciences, informatique) ; questionnaire auprès d'environ 120 étudiants.",
+    "faisabilite": "Les étudiants sont sur place ; l'export d'un historique de conversation se fait en quelques clics ; le classement de quelques centaines de requêtes courtes tient en un mois.",
+    "langues": [
+      "francais",
+      "arabe-standard",
+      "arabe-algerien",
+      "anglais"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les échanges des étudiants avec les assistants d'IA générative sont l'objet d'étude."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Les pratiques langagières des jeunes utilisateurs à l'ère de l'intelligence artificielle",
+      "auteur": "Ould Amer, Sabrina ; Touhami, Khadidja",
+      "institution": "Université Ibn Khaldoun de Tiaret",
+      "pays": "Algérie",
+      "annee": 2026,
+      "type": "memoire-master",
+      "url": "https://dspace.univ-tiaret.dz/handle/123456789/18484",
+      "verifie": "2026-11-30",
+      "preuve": "Page handle ouverte (application DSpace 7 dont le contenu s'affiche par JavaScript) ; métadonnées lues via l'API du même dépôt (server/api/pid/find?id=hdl:123456789/18484) : dc.title=Les pratiques langagières des jeunes utilisateurs à l'ère de l'intelligence artificielle ; dc.contributor.author=Ould amer Sabrina ; Touhami Khadidja ; dc.publisher=Université Ibn Khaldoun –Tiaret ; dc.date.issued=2026-06 ; dc.type=Thesis ; collection=Master ماستر ; dc.subject=Sociolinguistique ; pratiques d'écriture ; intelligence artificielle."
+    },
+    "angleOuvert": "Le mémoire de Tiaret étudie, par questionnaire, l'effet de l'IA sur les pratiques d'écriture des jeunes et leur rapport à la norme. Restent ouverts l'observation directe de vraies requêtes adressées à l'IA, le choix de la langue de la requête comme objet sociolinguistique, et un autre terrain.",
+    "startup": null,
+    "motsCles": [
+      "intelligence artificielle",
+      "prompts",
+      "choix de langue",
+      "représentations",
+      "communication humain-machine"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "erreurs-syntaxiques-non-detectees-correcteurs-et-llm",
+    "titre": "Ce que les correcteurs ne voient pas : typologie des erreurs syntaxiques d'étudiants algériens non détectées par les correcteurs grammaticaux et les modèles de langage",
+    "question": "Quelles erreurs syntaxiques et sémantiques des étudiants algériens de français (accords à distance, choix du mode, prépositions, calques de l'arabe, anaphores ambiguës) échappent aux correcteurs grammaticaux et aux modèles de langage, et pourquoi ?",
+    "sousDomaine": "syntaxe-semantique",
+    "resume": "Les étudiants comptent de plus en plus sur les correcteurs automatiques. L'étudiant réunit des copies d'étudiants de licence de français de Bordj Bou Arréridj, y annote lui-même toutes les erreurs syntaxiques et sémantiques selon une typologie, puis soumet les textes à deux correcteurs grammaticaux en ligne et à un modèle de langage. Il compare ce que chaque outil signale, corrige à tort ou laisse passer, et explique les cas manqués par la structure de la phrase (distance entre accord et nom, ambiguïté, interférence de l'arabe ou de la darija). Le mémoire fournit une analyse linguistique des limites de ces outils et des pistes pour les enseignants.",
+    "methode": "Analyse d'erreurs (typologie syntaxique et sémantique) ; annotation manuelle d'un corpus d'apprenants ; comparaison avec les sorties de trois outils (taux de détection, faux positifs, faux négatifs).",
+    "corpus": "40 à 50 productions écrites d'étudiants de licence de français de l'université de Bordj Bou Arréridj, et les corrections proposées par deux correcteurs grammaticaux et un modèle de langage.",
+    "faisabilite": "Les copies s'obtiennent avec l'accord d'enseignants ; les outils sont gratuits ; annoter 50 textes et comparer trois sorties tient dans un semestre.",
+    "langues": [
+      "francais",
+      "arabe-standard",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les corrections proposées par un modèle de langage sont évaluées."
+      },
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Deux correcteurs grammaticaux en ligne sont évalués sur les mêmes textes."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "L'influence des correcteurs grammaticaux sur la maîtrise de la grammaire chez les apprenants du FLE : cas des étudiants de master 2 en sciences du langage",
+      "auteur": "Zergoune, Nesrine",
+      "institution": "Université Ibn Khaldoun de Tiaret",
+      "pays": "Algérie",
+      "annee": 2026,
+      "type": "memoire-master",
+      "url": "https://dspace.univ-tiaret.dz/handle/123456789/18496",
+      "verifie": "2026-11-30",
+      "preuve": "Page handle ouverte (application DSpace 7 dont le contenu s'affiche par JavaScript) ; métadonnées lues via l'API du même dépôt (server/api/pid/find?id=hdl:123456789/18496) : dc.title=L'influence des correcteurs grammaticaux sur la maîtrise de la grammaire chez les apprenants du FLE : cas des étudiants de master 2 en sciences du langage ; dc.contributor.author=ZERGOUNE Nesrine ; dc.publisher=Université Ibn Khaldoun –Tiaret ; dc.date.issued=2026-06 ; dc.type=Thesis ; collection=Master ماستر."
+    },
+    "angleOuvert": "Le mémoire de Tiaret mesure, par une démarche didactique, l'influence des correcteurs sur la compétence grammaticale des étudiants. Reste ouverte l'analyse linguistique des erreurs elles-mêmes : quelles structures syntaxiques et sémantiques échappent aux correcteurs et aux modèles de langage, et pourquoi.",
+    "startup": null,
+    "motsCles": [
+      "analyse d'erreurs",
+      "syntaxe",
+      "correcteurs grammaticaux",
+      "modèles de langage",
+      "interférences"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "memes-pages-amazighes-semiotique-multimodale",
+    "titre": "Les mèmes des pages Facebook et Instagram amazighes (kabyles et chaouies) : sémiotique d'un discours multimodal et plurilingue",
+    "question": "Comment les mèmes publiés par des pages amazighes associent-ils image, texte en tamazight (latin, tifinagh ou arabe), darija et français pour produire de l'humour et affirmer une identité ?",
+    "sousDomaine": "semiotique",
+    "resume": "Le mème associe une image connue et un texte court ; il est devenu un genre majeur de l'expression des jeunes. L'étudiant réunit un corpus de mèmes publiés par des pages Facebook et Instagram amazighes (kabyles et chaouies), puis analyse pour chacun la relation entre l'image et le texte, l'écriture choisie pour le tamazight (latin, tifinagh, arabe), les alternances avec la darija et le français, et les références culturelles mobilisées. Quelques entretiens avec des administrateurs de pages et des lecteurs complètent l'analyse. Le mémoire décrit comment une langue minorée se rend visible par un genre numérique populaire.",
+    "methode": "Sémiotique de l'image et analyse multimodale (Barthes, Kress et van Leeuwen) ; grille de description des mèmes ; entretiens courts avec administrateurs de pages et lecteurs.",
+    "corpus": "100 à 150 mèmes publiés en 2024-2026 par 5 ou 6 pages Facebook/Instagram amazighes publiques ; 6 à 10 entretiens.",
+    "faisabilite": "Les pages sont publiques ; la wilaya de Bordj Bou Arréridj compte des locuteurs kabylophones qui peuvent aider à la traduction ; le corpus se constitue en deux semaines.",
+    "langues": [
+      "francais",
+      "tamazight",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les mèmes étudiés circulent sur Facebook et Instagram."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "L'usage du bilinguisme chez les étudiants algériens dans les écrits numériques. Cas des mèmes internet",
+      "auteur": "Zeghlache, Lina",
+      "institution": "Université Ibn Khaldoun de Tiaret",
+      "pays": "Algérie",
+      "annee": 2024,
+      "type": "these",
+      "url": "https://dspace.univ-tiaret.dz/handle/123456789/14615",
+      "verifie": "2026-11-30",
+      "preuve": "Page handle ouverte (application DSpace 7 dont le contenu s'affiche par JavaScript) ; métadonnées lues via l'API du même dépôt (server/api/pid/find?id=hdl:123456789/14615) : dc.title=L'usage du bilinguisme chez les étudiants Algériens dans les écrits numériques. Cas des mèmes internet. ; dc.contributor.author=ZEGHLACHE, Lina ; dc.publisher=كلية الآداب و اللغات (faculté des lettres et langues) ; dc.date.issued=2024-06-12 ; dc.type=Thesis ; collection=Doctorat (dépôt de l'Université Ibn Khaldoun de Tiaret)."
+    },
+    "angleOuvert": "Le travail de Tiaret étudie le bilinguisme arabe/français et la créativité lexicale dans les mèmes d'étudiants. Restent ouverts les mèmes en tamazight, la question de l'écriture (latin, tifinagh, arabe) et une analyse sémiotique de la relation image-texte.",
+    "startup": null,
+    "motsCles": [
+      "mèmes",
+      "tamazight",
+      "multimodalité",
+      "sémiotique",
+      "identité"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "odonymes-bba-google-maps-usage-officiel",
+    "titre": "Les noms des rues et quartiers de Bordj Bou Arréridj : dénominations officielles, usages des habitants et noms affichés sur Google Maps",
+    "question": "Quels écarts existe-t-il entre les noms officiels des rues et quartiers de Bordj Bou Arréridj, les noms qu'emploient réellement les habitants et ceux qu'affichent les cartes numériques, et que disent ces écarts de la mémoire et de l'identité de la ville ?",
+    "sousDomaine": "lexicologie",
+    "resume": "Une même rue peut porter un nom de martyr sur la plaque, un ancien nom colonial dans la bouche des habitants et un troisième nom, ou une transcription fautive, sur Google Maps. L'étudiant relève les noms d'une soixantaine de rues, places et quartiers de Bordj Bou Arréridj sur trois sources : documents et plaques officielles, enquête auprès des habitants, cartes numériques (Google Maps, OpenStreetMap). Il analyse leur formation, leur origine linguistique (arabe, français, tamazight), leur motivation et les erreurs de transcription. Le mémoire peut aussi proposer des corrections aux cartes collaboratives.",
+    "methode": "Onomastique (odonymie, toponymie urbaine) : analyse morphologique et sémantique ; enquête par questionnaire et entretiens auprès d'habitants ; relevé comparatif sur cartes numériques.",
+    "corpus": "60 odonymes et noms de quartiers de Bordj Bou Arréridj relevés sur plaques, documents municipaux et cartes en ligne ; 60 à 80 habitants interrogés.",
+    "faisabilite": "Le terrain est la ville même ; les cartes en ligne sont gratuites ; l'enquête se fait dans la rue et au marché en deux ou trois semaines.",
+    "langues": [
+      "francais",
+      "arabe-standard",
+      "arabe-algerien",
+      "tamazight"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les noms affichés sur Google Maps et OpenStreetMap sont comparés aux noms officiels et usuels."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "L'onomastique urbaine de la ville de Tiaret : Étude sociolinguistique des noms propres entre mémoire collective, constructions identitaires et résistance toponymique coloniale",
+      "auteur": "Boufares, Ikram",
+      "institution": "Université Ibn Khaldoun de Tiaret",
+      "pays": "Algérie",
+      "annee": 2026,
+      "type": "memoire-master",
+      "url": "https://dspace.univ-tiaret.dz/handle/123456789/18486",
+      "verifie": "2026-11-30",
+      "preuve": "Page handle ouverte (application DSpace 7 dont le contenu s'affiche par JavaScript) ; métadonnées lues via l'API du même dépôt (server/api/pid/find?id=hdl:123456789/18486) : dc.title=L'onomastique urbaine de la ville de Tiaret : Etude sociolinguistique des noms propres entre mémoire collective, constructions identitaires et résistance toponymique coloniale ; dc.contributor.author=BOUFARES Ikram ; dc.publisher=Université Ibn Khaldoun – Tiaret ; dc.date.issued=2026-06 ; dc.type=Thesis ; collection=Master ماستر."
+    },
+    "angleOuvert": "Le mémoire de Tiaret étudie la persistance des noms coloniaux dans l'usage des habitants de Tiaret. Restent ouverts une autre ville (Bordj Bou Arréridj), la comparaison systématique de trois sources de noms, et le rôle nouveau des cartes numériques dans la fixation ou la déformation des toponymes.",
+    "startup": null,
+    "motsCles": [
+      "odonymie",
+      "toponymie urbaine",
+      "onomastique",
+      "Google Maps",
+      "Bordj Bou Arréridj"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "mozabite-transmission-numerique-whatsapp-youtube",
+    "titre": "Le mozabite à l'ère du numérique : pratiques en ligne et rôle des messages vocaux, vidéos et applications dans la transmission de la langue",
+    "question": "Comment les jeunes mozabitophones utilisent-ils leur langue sur les réseaux sociaux (messages vocaux, vidéos, écrits en latin, tifinagh ou arabe), et ces usages numériques soutiennent-ils ou non sa transmission ?",
+    "sousDomaine": "sociolinguistique",
+    "resume": "Le mozabite (tumẓabt), variété amazighe du M'zab, se transmet surtout en famille. L'étudiant étudie ce que deviennent ces pratiques en ligne : il inventorie les contenus publics en mozabite (chaînes YouTube, pages, comptes TikTok, éventuelles applications d'apprentissage), analyse les choix d'écriture et l'alternance avec l'arabe et le français, puis interroge à distance de jeunes mozabitophones (étudiants à Bordj Bou Arréridj, à Ghardaïa ou ailleurs) sur leurs pratiques et leur attachement à la langue. Le mémoire documente la vitalité numérique d'une langue minoritaire algérienne, sujet rarement traité en français.",
+    "methode": "Sociolinguistique des langues minoritaires (vitalité ethnolinguistique, transmission) ; inventaire et analyse de contenus en ligne ; questionnaire en ligne et entretiens à distance.",
+    "corpus": "Inventaire de contenus publics en mozabite (2023-2026) ; 40 à 60 questionnaires et 8 à 10 entretiens en visioconférence avec de jeunes mozabitophones.",
+    "faisabilite": "Les contenus sont en ligne ; les informateurs se joignent par les réseaux sociaux et les associations d'étudiants mozabites ; aucun déplacement n'est indispensable.",
+    "langues": [
+      "francais",
+      "tamazight",
+      "arabe-standard",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les usages du mozabite sur WhatsApp, YouTube et TikTok sont étudiés."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Héritage et conservation linguistiques. Cas du mozabite",
+      "auteur": "Ramdani, Ahmed",
+      "institution": "Université Kasdi Merbah de Ouargla",
+      "pays": "Algérie",
+      "annee": 2022,
+      "type": "these",
+      "url": "https://dspace.univ-ouargla.dz/jspui/handle/123456789/30849",
+      "verifie": "2026-11-30",
+      "preuve": "Notice DSpace (mode=full) ouverte : dc.title=HÉRITAGE ET CONSERVATION LINGUISTIQUES Cas du mozabite ; dc.contributor.author=RAMDANI, Ahmed ; dc.contributor.advisor=KHENNOUR, Salah ; dc.publisher=Université Kasdi Merbah Ouargla ; dc.date.issued=2022 ; dc.description=Sciences du langage ; PDF joint nommé Ahmed_RAMDANI_Doctorat.pdf."
+    },
+    "angleOuvert": "La thèse de Ouargla étudie les causes de la conservation du mozabite dans la société (famille, représentations, pratiques). Restent ouverts les usages numériques de la langue par les jeunes et le rôle des réseaux sociaux et applications dans sa transmission.",
+    "startup": null,
+    "motsCles": [
+      "mozabite",
+      "tamazight",
+      "transmission",
+      "langue minoritaire",
+      "réseaux sociaux"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "corpus-annote-commentaires-darija-francais-identification-langue",
+    "titre": "Construire un petit corpus annoté de commentaires algériens plurilingues : identification de la langue mot à mot et évaluation d'un modèle de langage",
+    "question": "Comment annoter mot à mot la langue (français, darija en latin ou en arabe, arabe standard, tamazight, anglais) dans des commentaires algériens en ligne, et un modèle de langage peut-il reproduire cette annotation de manière fiable ?",
+    "sousDomaine": "linguistique-de-corpus-tal",
+    "resume": "Les outils de traitement automatique des langues échouent sur les textes algériens parce qu'il manque des corpus annotés. L'étudiant constitue un corpus de commentaires publics (Facebook, YouTube), rédige un guide d'annotation qui règle les cas difficiles (emprunts intégrés, arabizi, noms propres, mots mixtes), annote lui-même chaque mot avec sa langue, et fait annoter une partie par un second annotateur pour mesurer l'accord. Il demande ensuite à un modèle de langage la même annotation et calcule ses performances par langue. Le livrable est un corpus annoté et son guide, réutilisables par d'autres chercheurs.",
+    "methode": "Linguistique de corpus et TAL : constitution de corpus, guide d'annotation, annotation manuelle, accord inter-annotateurs (kappa), évaluation d'un modèle (précision, rappel par langue).",
+    "corpus": "1 500 à 2 000 commentaires publics (environ 20 000 mots) relevés sous des publications algériennes sur Facebook et YouTube (2025-2026).",
+    "faisabilite": "Le corpus est public ; l'annotation peut se faire dans un tableur ; l'évaluation du modèle se fait par lots ; le volume reste à la mesure d'un semestre.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard",
+      "tamazight",
+      "anglais"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Un modèle de langage est évalué sur l'identification de la langue mot à mot."
+      },
+      {
+        "type": "site-web",
+        "role": "livrable",
+        "detail": "Le corpus annoté et son guide d'annotation sont mis à disposition en ligne avec le mémoire."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Prétraitement automatique des textes écrits dialecte algérien",
+      "auteur": "Khazene, Mabrouka ; Smahi, Hadje",
+      "institution": "Université Kasdi Merbah de Ouargla",
+      "pays": "Algérie",
+      "annee": 2024,
+      "type": "memoire-master",
+      "url": "https://dspace.univ-ouargla.dz/jspui/handle/123456789/36804",
+      "verifie": "2026-11-30",
+      "preuve": "Notice DSpace (mode=full) ouverte : dc.title=Prétraitement automatique des textes écrits dialecte Algérien ; dc.contributor.author=KHAZENE, Mabrouka ; SMAHI r, Hadje ; dc.contributor.advisor=Benkhelifa randa ; dc.publisher=KASDI MERBAH UNIVERSITY OUARGLA ; dc.date.issued=2024 ; dc.description=Informatique Industrielle ; dc.description.sponsorship=Département d'informatique et technologie de l'information ; PDF joint."
+    },
+    "angleOuvert": "Le mémoire de Ouargla, en informatique, construit une chaîne de prétraitement automatique de textes en darija. Restent ouverts le point de vue linguistique : les choix d'annotation des langues mêlées (emprunts, arabizi, mots mixtes), un corpus annoté et documenté, et l'évaluation des modèles de langage actuels sur ce mélange de langues.",
+    "startup": null,
+    "motsCles": [
+      "corpus annoté",
+      "identification de la langue",
+      "darija",
+      "arabizi",
+      "TAL"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "commentaires-lecteurs-chroniques-presse-en-ligne-argumentation",
+    "titre": "De l'éditorial au fil de commentaires : argumentation et contre-argumentation des lecteurs sous les chroniques de la presse algérienne en ligne",
+    "question": "Comment les lecteurs de la presse algérienne en ligne d'expression française reprennent-ils, contestent-ils ou détournent-ils l'argumentation des chroniques et éditoriaux dans leurs commentaires ?",
+    "sousDomaine": "analyse-du-discours",
+    "resume": "Sur un site d'information, l'éditorial n'est plus un discours à sens unique : les lecteurs répondent aussitôt. L'étudiant sélectionne une vingtaine de chroniques et éditoriaux publiés en ligne par des titres algériens d'expression française, puis analyse leur argumentation et celle des commentaires qui les suivent : thèses reprises ou rejetées, types d'arguments, attaques contre la personne, ironie, passage au darija ou à l'arabe. Le mémoire décrit comment se construit un débat public numérique autour de la presse francophone algérienne.",
+    "methode": "Analyse du discours argumentatif (Amossy, Plantin : argumentation dans les interactions polémiques) ; analyse des fils de commentaires ; comptages des types d'arguments.",
+    "corpus": "20 chroniques ou éditoriaux publiés en 2025-2026 sur deux ou trois sites de presse algérienne d'expression française et 400 à 600 commentaires de lecteurs.",
+    "faisabilite": "Les textes et commentaires sont publics ; le corpus se constitue en deux semaines ; l'analyse est qualitative et quantitative à une échelle raisonnable.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les chroniques et commentaires étudiés sont publiés sur des sites de presse en ligne."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Analyse des stratégies argumentatives dans les éditoriaux de la presse écrite d'expression française en Algérie. Cas des journaux d'El Watan et du Quotidien d'Oran",
+      "auteur": "Samadi, Ahlem",
+      "institution": "Université Hassiba Benbouali de Chlef",
+      "pays": "Algérie",
+      "annee": 2025,
+      "type": "these",
+      "url": "https://dspace.univ-chlef.dz/handle/123456789/2093",
+      "verifie": "2026-11-30",
+      "preuve": "Page handle ouverte (DSpace 7) ; métadonnées via l'API du dépôt (server/api/pid/find?id=hdl:123456789/2093) : dc.title=ANALYSE DES STRATÉGIES ARGUMENTATIVES DANS LES ÉDITORIAUX DE LA PRESSE ÉCRITE D'EXPRESSION FRANÇAISE EN ALGÉRIE. CAS DES JOURNAUX D'EL WATAN ET DU QUOTIDIEN D'ORAN ; dc.contributor.author=SAMADI, Ahlem ; dc.date.issued=2025-02-05 ; dc.description=THÈSE … DOCTORAT, Filière : Langue française, Spécialité : Sciences du langage ; texte intégral (bitstream .txt) : « Université Hassiba Benbouali de Chlef … Soutenue le 05/02/2025 »."
+    },
+    "angleOuvert": "La thèse de Chlef analyse l'argumentation des éditoriaux de deux quotidiens dans leur version imprimée. Restent ouverts la presse en ligne et, surtout, la réponse argumentative des lecteurs dans les commentaires, qui transforme l'éditorial en débat.",
+    "startup": null,
+    "motsCles": [
+      "argumentation",
+      "éditorial",
+      "presse en ligne",
+      "commentaires de lecteurs",
+      "polémique"
+    ]
   }
 ]
