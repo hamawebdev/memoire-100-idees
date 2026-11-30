@@ -1,6 +1,7 @@
 # State (lead: this session; agents reach it via SendMessage to `main`)
 
 Started 2026-11-30. Machine: 8 cores, Chrome at /usr/bin/google-chrome, Node 24, 545 GB free.
+Interruptions: 1 network outage (all 10 agents stopped); all resumed by name with next step.
 Agents: have WebSearch, WebFetch, SendMessage, Agent. WebFetch refused by DUMAS (use curl/API).
 
 ## Parts
@@ -21,3 +22,14 @@ Agents: have WebSearch, WebFetch, SendMessage, Agent. WebFetch refused by DUMAS 
 
 ## Agents
 (name — id — role — status)
+- probe — a21804f42c58c3ebf — probe — finished
+- site — af737e2f1724870b1 — builder site — running
+- run — a7256db547cfae31c — builder run — running
+- rech-dz-est — a2353545047b78b1c — research — running
+- rech-dz-ouest — a516d2b18b211d67a — research — running
+- rech-maghreb — a8e897a9408f1424b — research — running
+- rech-france — a940a0b53a9e0f894 — research — running
+- rech-francophonie — ad2e22e90fae8470d — research — running
+- rech-cadre — a444cebc11c1fa224 — cadre — running
+- idees-a — a60059417ac948d64 — ideas A — running
+- idees-b — a25d6f59b3115376b — ideas B — running
