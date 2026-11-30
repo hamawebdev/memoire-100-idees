@@ -1,0 +1,604 @@
+{
+  "id" : null,
+  "scope" : null,
+  "query" : "rétroaction corrective",
+  "appliedFilters" : null,
+  "sort" : null,
+  "configuration" : null,
+  "type" : "discover",
+  "_links" : {
+    "self" : {
+      "href" : "https://dspace.univ-bba.dz/server/api/discover/search/objects?query=r%25C3%25A9troaction%2520corrective&dsoType=ITEM"
+    }
+  },
+  "_embedded" : {
+    "searchResult" : {
+      "_embedded" : {
+        "objects" : [ {
+          "hitHighlights" : {
+            "dc.description.abstract" : [ "Ce mémoire propose une étude approfondie de la <em>rétroaction</em> <em>corrective</em> à l’écrit dans le cadre de l’enseignement/apprentissage du français langue étrangère (FLE) au niveau du cycle secondaire. Il met l’accent sur les différentes formes de <em>rétroaction</em>", " les finalités pédagogiques qui y sont associées, tout en présentant les principaux types de <em>rétroaction</em> <em>corrective</em> utilisé en classe. La seconde partie pratique, s’attache à observer les pratiques réelles des enseignants en matière de <em>rétroaction</em>, afin" ]
+          },
+          "type" : "discover",
+          "_links" : {
+            "indexableObject" : {
+              "href" : "https://dspace.univ-bba.dz/server/api/core/items/cd1ad11a-5dd7-483a-a554-396c81e7bc70"
+            }
+          },
+          "_embedded" : {
+            "indexableObject" : {
+              "id" : "cd1ad11a-5dd7-483a-a554-396c81e7bc70",
+              "uuid" : "cd1ad11a-5dd7-483a-a554-396c81e7bc70",
+              "name" : "LARETROACTIONCORRECTIVEAL’ECRIT DANSL’ENSEIGNEMENT/APPRENTISSAGEDU FLE :   CAS DES APPRENANTS DU 3ANNEE                                      SECONDAIRE",
+              "handle" : "123456789/786",
+              "metadata" : {
+                "dc.contributor.advisor" : [ {
+                  "value" : "",
+                  "language" : "",
+                  "authority" : null,
+                  "confidence" : -1,
+                  "place" : 0
+                } ],
+                "dc.contributor.author" : [ {
+                  "value" : "Ben herira Djamel Abdenacer  Adjil Sami  Benkhrefallah Abdelhalim",
+                  "language" : null,
+                  "authority" : null,
+                  "confidence" : -1,
+                  "place" : 0
+                } ],
+                "dc.date.accessioned" : [ {
+                  "value" : "2025-09-24T08:01:16Z",
+                  "language" : null,
+                  "authority" : null,
+                  "confidence" : -1,
+                  "place" : 0
+                } ],
+                "dc.date.issued" : [ {
+                  "value" : "2025",
+                  "language" : null,
+                  "authority" : null,
+                  "confidence" : -1,
+                  "place" : 0
+                } ],
+                "dc.description.abstract" : [ {
+                  "value" : "Ce mémoire propose une étude approfondie de la rétroaction corrective à l’écrit dans le cadre de l’enseignement/apprentissage du français langue étrangère (FLE) au niveau du cycle secondaire. Il met l’accent sur les différentes formes de rétroaction utilisées par les enseignants lors de l’évaluation des productions écrites des apprenants. Ce travail est divisé en deux parties : une première partie théorique qui examine la place accordée à l’écrit dans l’enseignement du FLE au cycle secondaire, ainsi que les finalités pédagogiques qui y sont associées, tout en présentant les principaux types de rétroaction corrective utilisé en classe. La seconde partie pratique, s’attache à observer les pratiques réelles des enseignants en matière de rétroaction, afin d’identifier les types de rétroaction corrective les plus fréquemment utilisés et d’évaluer leur efficacité sur le développement des compétences rédactionnelles des élèves.\nMots clés :\nLa rétroaction corrective, enseignement /apprentissage du FLE, Production écrite, la correction, la production écrite, Correction des erreurs.\n\n\n \n\nThis thesis presents an in-depth study of written corrective feedback within the context of teaching and learning French as a Foreign Language (FFL) at the secondary school level. It focuses on the various forms of feedback used by teachers when assessing students' written productions. The work is divided into two main parts: a theoretical part, which explores the role of writing in FFL instruction at the secondary level and the associated pedagogical objectives, while also presenting the main types of corrective feedback used in the classroom; and a practical part, which aims to observe teachers’ actual feedback practices in order to identify the most frequently used types of corrective feedback and assess their effectiveness in developing students’ writing skills.\nKeywords:\nCorrective feedback, FFL teaching/learning, Written production, Correction, Writing skills, Error correction.",
+                  "language" : null,
+                  "authority" : null,
+                  "confidence" : -1,
+                  "place" : 0
+                } ],
+                "dc.identifier.uri" : [ {
+                  "value" : "https://dspace.univ-bba.dz/handle/123456789/786",
+                  "language" : null,
+                  "authority" : null,
+                  "confidence" : -1,
+                  "place" : 0
+                } ],
+                "dc.publisher" : [ {
+                  "value" : "جامعة محمد البشير الابراهمي برج يوعريريج",
+                  "language" : null,
+                  "authority" : null,
+                  "confidence" : -1,
+                  "place" : 0
+                } ],
+                "dc.title" : [ {
+                  "value" : "LARETROACTIONCORRECTIVEAL’ECRIT DANSL’ENSEIGNEMENT/APPRENTISSAGEDU FLE :   CAS DES APPRENANTS DU 3ANNEE                                      SECONDAIRE",
+                  "language" : null,
+                  "authority" : null,
+                  "confidence" : -1,
+                  "place" : 0
+                } ],
+                "dc.type" : [ {
+                  "value" : "Thesis",
+                  "language" : null,
+                  "authority" : null,
+                  "confidence" : -1,
+                  "place" : 0
+                } ]
+              },
+              "inArchive" : true,
+              "discoverable" : true,
+              "withdrawn" : false,
+              "lastModified" : "2025-09-24T11:03:41.991+00:00",
+              "entityType" : null,
+              "type" : "item",
+              "_links" : {
+                "accessStatus" : {
+                  "href" : "https://dspace.univ-bba.dz/server/api/core/items/cd1ad11a-5dd7-483a-a554-396c81e7bc70/accessStatus"
+                },
+                "bundles" : {
+                  "href" : "https://dspace.univ-bba.dz/server/api/core/items/cd1ad11a-5dd7-483a-a554-396c81e7bc70/bundles"
+                },
+                "identifiers" : {
+                  "href" : "https://dspace.univ-bba.dz/server/api/core/items/cd1ad11a-5dd7-483a-a554-396c81e7bc70/identifiers"
+                },
+                "mappedCollections" : {
+                  "href" : "https://dspace.univ-bba.dz/server/api/core/items/cd1ad11a-5dd7-483a-a554-396c81e7bc70/mappedCollections"
+                },
+                "owningCollection" : {
+                  "href" : "https://dspace.univ-bba.dz/server/api/core/items/cd1ad11a-5dd7-483a-a554-396c81e7bc70/owningCollection"
+                },
+                "relationships" : {
+                  "href" : "https://dspace.univ-bba.dz/server/api/core/items/cd1ad11a-5dd7-483a-a554-396c81e7bc70/relationships"
+                },
+                "version" : {
+                  "href" : "https://dspace.univ-bba.dz/server/api/core/items/cd1ad11a-5dd7-483a-a554-396c81e7bc70/version"
+                },
+                "templateItemOf" : {
+                  "href" : "https://dspace.univ-bba.dz/server/api/core/items/cd1ad11a-5dd7-483a-a554-396c81e7bc70/templateItemOf"
+                },
+                "thumbnail" : {
+                  "href" : "https://dspace.univ-bba.dz/server/api/core/items/cd1ad11a-5dd7-483a-a554-396c81e7bc70/thumbnail"
+                },
+                "self" : {
+                  "href" : "https://dspace.univ-bba.dz/server/api/core/items/cd1ad11a-5dd7-483a-a554-396c81e7bc70"
+                }
+              }
+            }
+          }
+        }, {
+          "hitHighlights" : null,
+          "type" : "discover",
+          "_links" : {
+            "indexableObject" : {
+              "href" : "https://dspace.univ-bba.dz/server/api/core/items/f4403f45-39dc-4a8b-bd0a-452ed4ad07cc"
+            }
+          },
+          "_embedded" : {
+            "indexableObject" : {
+              "id" : "f4403f45-39dc-4a8b-bd0a-452ed4ad07cc",
+              "uuid" : "f4403f45-39dc-4a8b-bd0a-452ed4ad07cc",
+              "name" : "L’impact du recours à l’intelligence artificielle sur la compétence rédactionnelle.  Cas des étudiants de 1ère année au département du français, université de BBA",
+              "handle" : "123456789/782",
+              "metadata" : {
+                "dc.contributor.advisor" : [ {
+                  "value" : "",
+                  "language" : "",
+                  "authority" : null,
+                  "confidence" : -1,
+                  "place" : 0
+                } ],
+                "dc.contributor.author" : [ {
+                  "value" : "CHAHD CHOUGUI  IKRAM MOUHOUBI  SAADAOUI SOUAD",
+                  "language" : null,
+                  "authority" : null,
+                  "confidence" : -1,
+                  "place" : 0
+                } ],
+                "dc.date.accessioned" : [ {
+                  "value" : "2025-09-24T07:55:07Z",
+                  "language" : null,
+                  "authority" : null,
+                  "confidence" : -1,
+                  "place" : 0
+                } ],
+                "dc.date.issued" : [ {
+                  "value" : "2025",
+                  "language" : null,
+                  "authority" : null,
+                  "confidence" : -1,
+                  "place" : 0
+                } ],
+                "dc.description.abstract" : [ {
+                  "value" : "Ce mémoire s’intéresse à l’impact du recours à l’intelligence artificielle (IA) sur la compétence rédactionnelle des étudiants universitaires. Il examine, à travers une étude quasi-expérimentale menée auprès des étudiants de première année du département de français à l’université de BBA, comment l’IA, notamment les outils d’assistance à l’écriture, influence les capacités linguistiques, stylistiques et organisationnelles des apprenants. Les résultats révèlent que l’utilisation de l’IA peut, lorsqu’elle est bien encadrée, favoriser l’amélioration des compétences rédactionnelles, tout en soulevant des défis liés à la dépendance technologique et à la perte d’autonomie cognitive. \nMots clé: Intelligence artificielle, didactique de l’écrit, enseignement-apprentissage du français, apprenant de 1ere année universitaire\n________________________________________\nRésumé en arabe\nيتناول هذا البحث تأثير استخدام الذكاء الاصطناعي على الكفاءة الكتابية لدى طلاب الجامعة، من خلال دراسة تجريبية أجريت على طلاب السنة الأولى بقسم اللغة الفرنسية في جامعة ببا. وتُركّز الدراسة على كيفية تأثير أدوات الذكاء الاصطناعي، خاصة تلك المخصصة للمساعدة في الكتابة، على المهارات اللغوية والأسلوبية والتنظيمية للمتعلمين. وقد أظهرت النتائج أن استخدام الذكاء الاصطناعي، عندما يكون تحت إشراف تربوي مناسب، يمكن أن يُحسّن من المهارات الكتابية لدى الطلبة، مع الإشارة إلى بعض التحديات مثل الاعتماد المفرط على التكنولوجيا وفقدان الاستقلالية الفكرية. \n\n________________________________________\nSummary in English\nThis thesis explores the impact of artificial intelligence (AI) on university students’ writing proficiency. Through an experimental study conducted with first-year students from the French department at BBA University, it analyzes how AI writing tools influence learners’ linguistic, stylistic, and organizational skills. The findings indicate that, when used under proper guidance, AI can enhance writing competence, while also raising concerns about overreliance on technology and the loss of cognitive autonomy. \nKeywords: \nArtificial intelligence, Writing didactics, Teaching-learning French, 1st year university learner",
+                  "language" : null,
+                  "authority" : null,
+                  "confidence" : -1,
+                  "place" : 0
+                } ],
+                "dc.identifier.uri" : [ {
+                  "value" : "https://dspace.univ-bba.dz/handle/123456789/782",
+                  "language" : null,
+                  "authority" : null,
+                  "confidence" : -1,
+                  "place" : 0
+                } ],
+                "dc.publisher" : [ {
+                  "value" : "جامعة محمد البشير الابراهمي برج يوعريريج",
+                  "language" : null,
+                  "authority" : null,
+                  "confidence" : -1,
+                  "place" : 0
+                } ],
+                "dc.title" : [ {
+                  "value" : "L’impact du recours à l’intelligence artificielle sur la compétence rédactionnelle.  Cas des étudiants de 1ère année au département du français, université de BBA",
+                  "language" : null,
+                  "authority" : null,
+                  "confidence" : -1,
+                  "place" : 0
+                } ],
+                "dc.type" : [ {
+                  "value" : "Thesis",
+                  "language" : null,
+                  "authority" : null,
+                  "confidence" : -1,
+                  "place" : 0
+                } ]
+              },
+              "inArchive" : true,
+              "discoverable" : true,
+              "withdrawn" : false,
+              "lastModified" : "2025-09-24T11:04:18.833+00:00",
+              "entityType" : null,
+              "type" : "item",
+              "_links" : {
+                "accessStatus" : {
+                  "href" : "https://dspace.univ-bba.dz/server/api/core/items/f4403f45-39dc-4a8b-bd0a-452ed4ad07cc/accessStatus"
+                },
+                "bundles" : {
+                  "href" : "https://dspace.univ-bba.dz/server/api/core/items/f4403f45-39dc-4a8b-bd0a-452ed4ad07cc/bundles"
+                },
+                "identifiers" : {
+                  "href" : "https://dspace.univ-bba.dz/server/api/core/items/f4403f45-39dc-4a8b-bd0a-452ed4ad07cc/identifiers"
+                },
+                "mappedCollections" : {
+                  "href" : "https://dspace.univ-bba.dz/server/api/core/items/f4403f45-39dc-4a8b-bd0a-452ed4ad07cc/mappedCollections"
+                },
+                "owningCollection" : {
+                  "href" : "https://dspace.univ-bba.dz/server/api/core/items/f4403f45-39dc-4a8b-bd0a-452ed4ad07cc/owningCollection"
+                },
+                "relationships" : {
+                  "href" : "https://dspace.univ-bba.dz/server/api/core/items/f4403f45-39dc-4a8b-bd0a-452ed4ad07cc/relationships"
+                },
+                "version" : {
+                  "href" : "https://dspace.univ-bba.dz/server/api/core/items/f4403f45-39dc-4a8b-bd0a-452ed4ad07cc/version"
+                },
+                "templateItemOf" : {
+                  "href" : "https://dspace.univ-bba.dz/server/api/core/items/f4403f45-39dc-4a8b-bd0a-452ed4ad07cc/templateItemOf"
+                },
+                "thumbnail" : {
+                  "href" : "https://dspace.univ-bba.dz/server/api/core/items/f4403f45-39dc-4a8b-bd0a-452ed4ad07cc/thumbnail"
+                },
+                "self" : {
+                  "href" : "https://dspace.univ-bba.dz/server/api/core/items/f4403f45-39dc-4a8b-bd0a-452ed4ad07cc"
+                }
+              }
+            }
+          }
+        }, {
+          "hitHighlights" : null,
+          "type" : "discover",
+          "_links" : {
+            "indexableObject" : {
+              "href" : "https://dspace.univ-bba.dz/server/api/core/items/17b647e5-4ceb-4763-8511-a3a9cbd5589e"
+            }
+          },
+          "_embedded" : {
+            "indexableObject" : {
+              "id" : "17b647e5-4ceb-4763-8511-a3a9cbd5589e",
+              "uuid" : "17b647e5-4ceb-4763-8511-a3a9cbd5589e",
+              "name" : "Les difficultés de la production écrites chez les apprenants de 5ème année primaire",
+              "handle" : null,
+              "metadata" : {
+                "dc.contributor.advisor" : [ {
+                  "value" : "",
+                  "language" : "",
+                  "authority" : null,
+                  "confidence" : -1,
+                  "place" : 0
+                } ],
+                "dc.contributor.author" : [ {
+                  "value" : "Merdji Zineb, Hamdini Rania",
+                  "language" : null,
+                  "authority" : null,
+                  "confidence" : -1,
+                  "place" : 0
+                } ],
+                "dc.date.accessioned" : [ {
+                  "value" : "2023-10-29T08:39:02Z",
+                  "language" : null,
+                  "authority" : null,
+                  "confidence" : -1,
+                  "place" : 0
+                } ],
+                "dc.date.available" : [ {
+                  "value" : "2023-10-29T08:39:02Z",
+                  "language" : null,
+                  "authority" : null,
+                  "confidence" : -1,
+                  "place" : 0
+                } ],
+                "dc.date.issued" : [ {
+                  "value" : "2022",
+                  "language" : null,
+                  "authority" : null,
+                  "confidence" : -1,
+                  "place" : 0
+                } ],
+                "dc.identifier.uri" : [ {
+                  "value" : "http://10.10.1.6:4000/handle/123456789/4411",
+                  "language" : null,
+                  "authority" : null,
+                  "confidence" : -1,
+                  "place" : 0
+                } ],
+                "dc.publisher" : [ {
+                  "value" : "جامعة محمد البشير الابراهيمي - برج بوعريريج -",
+                  "language" : "en_US",
+                  "authority" : null,
+                  "confidence" : -1,
+                  "place" : 0
+                } ],
+                "dc.title" : [ {
+                  "value" : "Les difficultés de la production écrites chez les apprenants de 5ème année primaire",
+                  "language" : "en_US",
+                  "authority" : null,
+                  "confidence" : -1,
+                  "place" : 0
+                } ],
+                "dc.type" : [ {
+                  "value" : "Thesis",
+                  "language" : "en_US",
+                  "authority" : null,
+                  "confidence" : -1,
+                  "place" : 0
+                } ]
+              },
+              "inArchive" : true,
+              "discoverable" : true,
+              "withdrawn" : false,
+              "lastModified" : "2025-01-10T20:15:50.541+00:00",
+              "entityType" : null,
+              "type" : "item",
+              "_links" : {
+                "accessStatus" : {
+                  "href" : "https://dspace.univ-bba.dz/server/api/core/items/17b647e5-4ceb-4763-8511-a3a9cbd5589e/accessStatus"
+                },
+                "bundles" : {
+                  "href" : "https://dspace.univ-bba.dz/server/api/core/items/17b647e5-4ceb-4763-8511-a3a9cbd5589e/bundles"
+                },
+                "identifiers" : {
+                  "href" : "https://dspace.univ-bba.dz/server/api/core/items/17b647e5-4ceb-4763-8511-a3a9cbd5589e/identifiers"
+                },
+                "mappedCollections" : {
+                  "href" : "https://dspace.univ-bba.dz/server/api/core/items/17b647e5-4ceb-4763-8511-a3a9cbd5589e/mappedCollections"
+                },
+                "owningCollection" : {
+                  "href" : "https://dspace.univ-bba.dz/server/api/core/items/17b647e5-4ceb-4763-8511-a3a9cbd5589e/owningCollection"
+                },
+                "relationships" : {
+                  "href" : "https://dspace.univ-bba.dz/server/api/core/items/17b647e5-4ceb-4763-8511-a3a9cbd5589e/relationships"
+                },
+                "version" : {
+                  "href" : "https://dspace.univ-bba.dz/server/api/core/items/17b647e5-4ceb-4763-8511-a3a9cbd5589e/version"
+                },
+                "templateItemOf" : {
+                  "href" : "https://dspace.univ-bba.dz/server/api/core/items/17b647e5-4ceb-4763-8511-a3a9cbd5589e/templateItemOf"
+                },
+                "thumbnail" : {
+                  "href" : "https://dspace.univ-bba.dz/server/api/core/items/17b647e5-4ceb-4763-8511-a3a9cbd5589e/thumbnail"
+                },
+                "self" : {
+                  "href" : "https://dspace.univ-bba.dz/server/api/core/items/17b647e5-4ceb-4763-8511-a3a9cbd5589e"
+                }
+              }
+            }
+          }
+        } ]
+      },
+      "page" : {
+        "number" : 0,
+        "size" : 3,
+        "totalPages" : 10,
+        "totalElements" : 29
+      },
+      "_links" : {
+        "next" : {
+          "href" : "https://dspace.univ-bba.dz/server/api/discover/search/objects?query=r%C3%A9troaction%20corrective&dsoType=ITEM&page=1&size=3"
+        },
+        "last" : {
+          "href" : "https://dspace.univ-bba.dz/server/api/discover/search/objects?query=r%C3%A9troaction%20corrective&dsoType=ITEM&page=9&size=3"
+        },
+        "self" : {
+          "href" : "https://dspace.univ-bba.dz/server/api/discover/search/objects?query=r%C3%A9troaction%20corrective&dsoType=ITEM&size=3"
+        }
+      }
+    },
+    "facets" : [ {
+      "name" : "author",
+      "facetType" : "text",
+      "facetLimit" : 5,
+      "minValue" : "* BOUGEURRA HADIL",
+      "maxValue" : "\tبورحلي خليصة              \tبوهالي رنــــدة",
+      "page" : {
+        "number" : 0,
+        "size" : 5
+      },
+      "_links" : {
+        "next" : {
+          "href" : "https://dspace.univ-bba.dz/server/api/discover/facets/author?query=r%C3%A9troaction%20corrective&dsoType=ITEM&page=1&size=5"
+        },
+        "self" : {
+          "href" : "https://dspace.univ-bba.dz/server/api/discover/facets/author?query=r%C3%A9troaction%20corrective&dsoType=ITEM&size=5"
+        }
+      },
+      "_embedded" : {
+        "values" : [ {
+          "label" : "- Babouche Wahid.",
+          "count" : 1,
+          "authorityKey" : null,
+          "type" : "discover",
+          "_links" : {
+            "search" : {
+              "href" : "https://dspace.univ-bba.dz/server/api/discover/search/objects?query=r%25C3%25A9troaction%2520corrective&dsoType=ITEM&f.author=-%20Babouche%20Wahid.,equals"
+            }
+          }
+        }, {
+          "label" : "- NASRI Hassina, BENGASSMIA Yasmine",
+          "count" : 1,
+          "authorityKey" : null,
+          "type" : "discover",
+          "_links" : {
+            "search" : {
+              "href" : "https://dspace.univ-bba.dz/server/api/discover/search/objects?query=r%25C3%25A9troaction%2520corrective&dsoType=ITEM&f.author=-%20NASRI%20Hassina,%20BENGASSMIA%20Yasmine,equals"
+            }
+          }
+        }, {
+          "label" : "-Hammouche Oussama",
+          "count" : 1,
+          "authorityKey" : null,
+          "type" : "discover",
+          "_links" : {
+            "search" : {
+              "href" : "https://dspace.univ-bba.dz/server/api/discover/search/objects?query=r%25C3%25A9troaction%2520corrective&dsoType=ITEM&f.author=-Hammouche%20Oussama,equals"
+            }
+          }
+        }, {
+          "label" : "-Meddas Hanane",
+          "count" : 1,
+          "authorityKey" : null,
+          "type" : "discover",
+          "_links" : {
+            "search" : {
+              "href" : "https://dspace.univ-bba.dz/server/api/discover/search/objects?query=r%25C3%25A9troaction%2520corrective&dsoType=ITEM&f.author=-Meddas%20Hanane,equals"
+            }
+          }
+        }, {
+          "label" : "-Messagier Mohamed Yanis",
+          "count" : 1,
+          "authorityKey" : null,
+          "type" : "discover",
+          "_links" : {
+            "search" : {
+              "href" : "https://dspace.univ-bba.dz/server/api/discover/search/objects?query=r%25C3%25A9troaction%2520corrective&dsoType=ITEM&f.author=-Messagier%20Mohamed%20Yanis,equals"
+            }
+          }
+        } ]
+      }
+    }, {
+      "name" : "subject",
+      "facetType" : "hierarchical",
+      "facetLimit" : 5,
+      "page" : {
+        "number" : 0,
+        "size" : 5
+      },
+      "_links" : {
+        "next" : {
+          "href" : "https://dspace.univ-bba.dz/server/api/discover/facets/subject?query=r%C3%A9troaction%20corrective&dsoType=ITEM&page=1&size=5"
+        },
+        "self" : {
+          "href" : "https://dspace.univ-bba.dz/server/api/discover/facets/subject?query=r%C3%A9troaction%20corrective&dsoType=ITEM&size=5"
+        }
+      },
+      "_embedded" : {
+        "values" : [ {
+          "label" : "Apprentissage par transfert",
+          "count" : 1,
+          "authorityKey" : null,
+          "type" : "discover",
+          "_links" : {
+            "search" : {
+              "href" : "https://dspace.univ-bba.dz/server/api/discover/search/objects?query=r%25C3%25A9troaction%2520corrective&dsoType=ITEM&f.subject=Apprentissage%20par%20transfert,equals"
+            }
+          }
+        }, {
+          "label" : "Apprentissage profond",
+          "count" : 1,
+          "authorityKey" : null,
+          "type" : "discover",
+          "_links" : {
+            "search" : {
+              "href" : "https://dspace.univ-bba.dz/server/api/discover/search/objects?query=r%25C3%25A9troaction%2520corrective&dsoType=ITEM&f.subject=Apprentissage%20profond,equals"
+            }
+          }
+        }, {
+          "label" : "apprentissage profond, débruitage, réseau de neurones profonds, Dncnn ,CNN, PSNR, SSIM",
+          "count" : 1,
+          "authorityKey" : null,
+          "type" : "discover",
+          "_links" : {
+            "search" : {
+              "href" : "https://dspace.univ-bba.dz/server/api/discover/search/objects?query=r%25C3%25A9troaction%2520corrective&dsoType=ITEM&f.subject=apprentissage%20profond,%20d%C3%A9bruitage,%20r%C3%A9seau%20de%20neurones%20profonds,%20Dncnn%20,CNN,%20PSNR,%20SSIM,equals"
+            }
+          }
+        }, {
+          "label" : "Arduino",
+          "count" : 1,
+          "authorityKey" : null,
+          "type" : "discover",
+          "_links" : {
+            "search" : {
+              "href" : "https://dspace.univ-bba.dz/server/api/discover/search/objects?query=r%25C3%25A9troaction%2520corrective&dsoType=ITEM&f.subject=Arduino,equals"
+            }
+          }
+        }, {
+          "label" : "Aviculture",
+          "count" : 1,
+          "authorityKey" : null,
+          "type" : "discover",
+          "_links" : {
+            "search" : {
+              "href" : "https://dspace.univ-bba.dz/server/api/discover/search/objects?query=r%25C3%25A9troaction%2520corrective&dsoType=ITEM&f.subject=Aviculture,equals"
+            }
+          }
+        } ]
+      }
+    }, {
+      "name" : "dateIssued",
+      "facetType" : "date",
+      "facetLimit" : 5,
+      "minValue" : "0021-05-26",
+      "maxValue" : "مطبوعة موجهة لطلبة السنة الثانية علوم تجارية ",
+      "page" : {
+        "number" : 0,
+        "size" : 5
+      },
+      "_links" : {
+        "self" : {
+          "href" : "https://dspace.univ-bba.dz/server/api/discover/facets/dateIssued?query=r%C3%A9troaction%20corrective&dsoType=ITEM&size=5"
+        }
+      },
+      "_embedded" : {
+        "values" : [ {
+          "label" : "1640 - 2026",
+          "count" : 29,
+          "authorityKey" : null,
+          "type" : "discover",
+          "_links" : {
+            "search" : {
+              "href" : "https://dspace.univ-bba.dz/server/api/discover/search/objects?query=r%25C3%25A9troaction%2520corrective&dsoType=ITEM&f.dateIssued=%5B1640%20TO%202026%5D,equals"
+            }
+          }
+        } ]
+      }
+    }, {
+      "name" : "has_content_in_original_bundle",
+      "facetType" : "standard",
+      "facetLimit" : 2,
+      "page" : {
+        "number" : 0,
+        "size" : 2
+      },
+      "_links" : {
+        "self" : {
+          "href" : "https://dspace.univ-bba.dz/server/api/discover/facets/has_content_in_original_bundle?query=r%C3%A9troaction%20corrective&dsoType=ITEM&size=2"
+        }
+      },
+      "_embedded" : {
+        "values" : [ {
+          "label" : "true",
+          "count" : 29,
+          "authorityKey" : null,
+          "type" : "discover",
+          "_links" : {
+            "search" : {
+              "href" : "https://dspace.univ-bba.dz/server/api/discover/search/objects?query=r%25C3%25A9troaction%2520corrective&dsoType=ITEM&f.has_content_in_original_bundle=true,equals"
+            }
+          }
+        } ]
+      }
+    }, {
+      "name" : "entityType",
+      "facetType" : "text",
+      "facetLimit" : 5,
+      "_links" : {
+        "self" : {
+          "href" : "https://dspace.univ-bba.dz/server/api/discover/facets/entityType?query=r%C3%A9troaction%20corrective&dsoType=ITEM"
+        }
+      },
+      "_embedded" : {
+        "values" : [ ]
+      }
+    } ]
+  }
+}

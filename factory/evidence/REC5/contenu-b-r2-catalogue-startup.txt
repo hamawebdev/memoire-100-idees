@@ -1,0 +1,114 @@
+Aller au contenu
+100
+idées de mémoire
+Master 2 · Sciences du langage · Français
+Accueil
+Les 100 idées
+Sous-domaines
+Méthode
+Décisions
+Les 100 idées
+
+Filtrez par sous-domaine, par statut (travail existant ou idée nouvelle) et par technologie, ou cherchez un mot. Cliquez sur un titre pour lire la fiche complète.
+
+Rechercher
+Sous-domaine
+Tous les sous-domaines
+Sociolinguistique (17)
+Analyse du discours (14)
+Pragmatique et interactions (10)
+Sémiotique (12)
+Lexicologie, terminologie et néologie (10)
+Linguistique de corpus et TAL (10)
+Didactique du FLE (9)
+Phonétique et phonologie (10)
+Syntaxe et sémantique (8)
+Statut
+Tous
+Travail existant (67)
+Idée nouvelle (33)
+Technologie
+Toutes
+IA (42)
+Application (45)
+Site web (51)
+Sans technologie (7)
+Projet startup seulement (6)
+Filtrer
+Tout afficher
+
+6 idée(s) sur 100
+
+N° 54
+
+Repérer les néologismes de la presse algérienne en ligne : extraction semi-automatique et observatoire numérique des créations lexicales (TSA, El Watan, Liberté)
+
+Quels néologismes formels et sémantiques la presse algérienne francophone en ligne a-t-elle produits récemment, et une méthode d'extraction semi-automatique par comparaison à un dictionnaire de référence permet-elle de les repérer de façon fiable ?
+
+Travail existant
+Lexicologie, terminologie et néologie
+Site web
+Application
+Projet startup
+
+N° 55
+
+Les particularités lexicales du français d'Algérie connues des modèles de langage ? Évaluation de ChatGPT sur un inventaire d'algérianismes et glossaire en ligne
+
+Les modèles de langage reconnaissent-ils, définissent-ils et emploient-ils correctement les particularités lexicales du français d'Algérie (emprunts, néologismes, glissements de sens), et quelles catégories leur échappent le plus ?
+
+Travail existant
+Lexicologie, terminologie et néologie
+IA
+Site web
+Projet startup
+
+N° 58
+
+Le lexique de l'université LMD dans le parler des étudiants de Bordj Bou Arréridj : description et élaboration d'un glossaire en ligne
+
+Quels termes de l'organisation LMD (crédit, dette, rattrapage, unité d'enseignement, soutenance) les étudiants emploient-ils en arabe algérien, sous quelle forme les empruntent-ils au français, et comment les définir dans un glossaire en ligne utile aux nouveaux bacheliers ?
+
+Idée nouvelle
+Lexicologie, terminologie et néologie
+Site web
+Projet startup
+
+N° 80
+
+Concevoir un module de français médical en ligne pour les étudiants de première année de médecine : analyse des besoins et apport de l'IA générative
+
+Quelles difficultés linguistiques (termes médicaux de formation savante, structures du discours des cours) les supports de première année de médecine posent-ils à des étudiants algériens formés en arabe au lycée, et comment un module en ligne appuyé sur l'IA générative peut-il y répondre ?
+
+Travail existant
+Didactique du FLE
+Site web
+IA
+Projet startup
+
+N° 81
+
+Conception et expérimentation d'une application mobile d'entraînement aux homophones grammaticaux (a/à, et/est, son/sont, ces/ses) auprès d'élèves de quatrième année moyenne
+
+Une courte application d'exercices, conçue d'après les erreurs réelles des élèves et utilisée pendant quatre semaines, réduit-elle la confusion des homophones grammaticaux dans les écrits d'élèves de 4AM de Bordj Bou Arréridj ?
+
+Idée nouvelle
+Didactique du FLE
+Application
+Projet startup
+
+N° 88
+
+Perception et production des voyelles orales du français par des élèves algériens de quatrième année primaire : étude acoustique et pistes de remédiation numérique
+
+Quelles voyelles orales du français (notamment /y/, /ø/, /œ/, /e/-/ɛ/) les élèves de quatrième année primaire de Bordj Bou Arréridj perçoivent-ils et produisent-ils mal, et pourquoi au regard de la darija et de l'arabe standard ?
+
+Travail existant
+Phonétique et phonologie
+Application
+Site web
+Projet startup
+
+Parcourir par sous-domaine
+
+Site personnel de consultation, sans compte ni administration. Les titres et problématiques sont rédigés pour une page de garde de mémoire.
