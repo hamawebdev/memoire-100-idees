@@ -586,5 +586,251 @@
       "écrit numérique",
       "français d'Algérie"
     ]
+  },
+  {
+    "num": null,
+    "slug": "chatgpt-retroaction-revision-texte-argumentatif-etudiants",
+    "titre": "ChatGPT comme source de rétroaction et non comme rédacteur : analyse des révisions de textes argumentatifs chez des étudiants de licence de français",
+    "question": "Lorsque des étudiants de licence de français utilisent ChatGPT uniquement pour obtenir des commentaires sur leur texte argumentatif, quelles suggestions acceptent-ils ou rejettent-ils, et quels types de révisions (de surface ou de sens) en résultent ?",
+    "sousDomaine": "didactique",
+    "resume": "Un mémoire soutenu à Ouargla en 2025 a montré, par questionnaire et expérimentation comparative, que ChatGPT peut améliorer la qualité, l'organisation et l'autonomie rédactionnelles des étudiants de FLE. Il reste à observer de près le processus : que fait l'étudiant des remarques de l'IA ? Ici, ChatGPT n'écrit pas à la place de l'étudiant ; il commente seulement. L'étudiant recueille les premiers jets, les échanges avec ChatGPT et les versions révisées, puis classe chaque modification selon une taxonomie des révisions (ajout, suppression, substitution, déplacement ; surface ou sens) et relève les suggestions ignorées. Le mémoire montre quel apprentissage de l'écrit se produit réellement quand l'IA sert de relecteur.",
+    "methode": "Étude de cas multiple : analyse des brouillons successifs selon la taxonomie des révisions de Faigley et Witte + analyse des échanges étudiant-ChatGPT + entretiens d'explicitation",
+    "corpus": "15 étudiants volontaires de deuxième année de licence de français de l'université de Bordj Bou Arréridj ; pour chacun un texte argumentatif en deux versions, l'historique de la conversation avec ChatGPT et un entretien de 15 minutes",
+    "faisabilite": "Le dispositif tient en deux séances de travaux dirigés et quelques entretiens. L'analyse porte sur 30 textes courts et 15 conversations, ce qui est réaliste en un semestre.",
+    "langues": [
+      "francais"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "outil",
+        "detail": "ChatGPT est utilisé par les étudiants comme relecteur qui commente leur texte, sous consigne de ne pas le réécrire."
+      },
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les rétroactions produites par ChatGPT et leur réception sont analysées."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "L'apport de l'Intelligence Artificielle dans l'apprentissage de la production écrite. Cas de ChatGPT en classe de FLE à l'université de Ouargla",
+      "auteur": "Djilani Lemkeddem",
+      "institution": "Université Kasdi Merbah Ouargla, département de lettres et langue française",
+      "pays": "Algérie",
+      "annee": 2025,
+      "type": "memoire-master",
+      "url": "https://dspace.univ-ouargla.dz/jspui/handle/123456789/38554",
+      "verifie": "2026-11-30",
+      "preuve": "Notice DSpace d'Ouargla (handle 123456789/38554) : titre « L'apport de l'Intelligence Artificielle dans l'apprentissage de la production écrite », auteur Djilani LEMKEDDEM, directeur Mohammed DRIDI, Université KASDI MERBAH-OUARGLA, date 2025, type Master. PDF ouvert : « Mémoire présenté en vue de l'obtention du Master », département de lettres et langue française, sous-titre « Cas de ChatGPT en classe de FLE à l'université de Ouargla », année universitaire 2024-2025. Résumé : méthodologie mixte, questionnaire + expérimentation comparative sur les productions écrites."
+    },
+    "angleOuvert": "Le mémoire d'Ouargla mesure l'effet global de ChatGPT (qualité, organisation, créativité, autonomie) par questionnaire et comparaison de productions. Il n'observe pas le processus de révision : la nature des commentaires de l'IA, ceux que l'étudiant retient ou rejette, et le type de modifications apportées au texte argumentatif. C'est l'objet de ce nouveau mémoire.",
+    "startup": null,
+    "motsCles": [
+      "ChatGPT",
+      "rétroaction",
+      "révision",
+      "texte argumentatif",
+      "production écrite"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "application-quiz-homophones-grammaticaux-collegiens",
+    "titre": "Conception et expérimentation d'une application mobile d'entraînement aux homophones grammaticaux (a/à, et/est, son/sont, ces/ses) auprès d'élèves de quatrième année moyenne",
+    "question": "Une courte application d'exercices, conçue d'après les erreurs réelles des élèves et utilisée pendant quatre semaines, réduit-elle la confusion des homophones grammaticaux dans les écrits d'élèves de 4AM de Bordj Bou Arréridj ?",
+    "sousDomaine": "didactique",
+    "resume": "La confusion des homophones grammaticaux est l'une des erreurs les plus fréquentes dans les copies du BEM. L'étudiant relève d'abord ces erreurs dans des copies d'élèves de quatrième année moyenne, puis conçoit sans programmation une petite application d'exercices (phrases à compléter, explications courtes, rétroaction immédiate) fondée sur ces erreurs. Il mène ensuite une expérimentation avec un groupe qui utilise l'application et un groupe témoin, avec un pré-test et un post-test, et recueille l'avis des élèves et de l'enseignant. Le mémoire livre l'application et une mesure honnête de ses effets dans une classe algérienne réelle.",
+    "methode": "Analyse d'erreurs préalable + conception didactique de l'application + expérimentation quasi-expérimentale (groupe expérimental et groupe témoin, pré-test et post-test) + questionnaire de satisfaction",
+    "corpus": "Deux classes de 4AM d'un collège (CEM) de Bordj Bou Arréridj, environ 60 élèves, avec l'accord du directeur et de l'enseignant de français ; 60 copies pour l'analyse d'erreurs initiale",
+    "faisabilite": "L'application se construit en deux à trois semaines avec un outil sans code (MIT App Inventor, Glide ou LearningApps). L'expérimentation dure quatre semaines au rythme d'une séance par semaine.",
+    "langues": [
+      "francais"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "livrable",
+        "detail": "Une application mobile d'exercices sur les homophones grammaticaux est conçue par l'étudiant et remise avec le mémoire."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "homophones grammaticaux",
+      "orthographe",
+      "application mobile",
+      "expérimentation",
+      "cycle moyen"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "duolingo-cours-francais-arabophones-programme-algerien",
+    "titre": "Le cours de français de Duolingo pour arabophones face au programme du cycle moyen algérien : analyse de contenu et usages chez des collégiens",
+    "question": "Le contenu linguistique (lexique, grammaire, actes de parole) du cours de français de Duolingo proposé à partir de l'arabe correspond-il aux objectifs du programme algérien de français du cycle moyen, et comment des collégiens de Bordj Bou Arréridj s'en servent-ils ?",
+    "sousDomaine": "didactique",
+    "resume": "Duolingo propose un cours de français à partir de l'arabe, utilisé par des élèves algériens en dehors de l'école. Ce cours a été conçu sans référence au programme algérien. L'étudiant parcourt les premières unités du cours et en relève le lexique, les structures grammaticales, les actes de parole et les choix de traduction vers l'arabe standard. Il les compare aux contenus des manuels de français de première et deuxième année moyenne. Il interroge ensuite des collégiens sur leur usage de l'application. Le mémoire dit ce que l'application peut apporter en complément de la classe et ce qu'elle ne couvre pas.",
+    "methode": "Analyse de contenu comparée (grille : lexique, grammaire, actes de parole, culture) entre l'application et les manuels officiels + questionnaire auprès d'élèves",
+    "corpus": "Les 5 premières sections du cours de français de Duolingo pour arabophones, parcourues et relevées par l'étudiant ; manuels de français de 1AM et 2AM ; questionnaire auprès de 100 élèves de deux CEM de la wilaya",
+    "faisabilite": "L'application est gratuite ; le relevé des unités prend trois à quatre semaines. Les manuels sont disponibles en ligne et le questionnaire se passe en une séance.",
+    "langues": [
+      "francais",
+      "arabe-standard"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "L'application d'apprentissage Duolingo et son cours de français pour arabophones sont l'objet de l'analyse."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "Duolingo",
+      "apprentissage mobile",
+      "programme officiel",
+      "cycle moyen",
+      "analyse de contenu"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "erreurs-genre-grammatical-arabophones-kabylophones",
+    "titre": "Les erreurs d'attribution du genre grammatical en français chez des lycéens arabophones et kabylophones de la wilaya de Bordj Bou Arréridj : le rôle du transfert",
+    "question": "Les erreurs de genre commises en français par des lycéens arabophones et kabylophones s'expliquent-elles par le genre du nom équivalent dans leur langue première, et les deux groupes se trompent-ils sur les mêmes noms ?",
+    "sousDomaine": "didactique",
+    "resume": "L'arabe, le kabyle et le français ont tous deux genres, mais ne les attribuent pas aux mêmes noms : le soleil est féminin en arabe, la lune masculine. L'étudiant fait passer à des lycéens de deux zones de la wilaya, l'une arabophone et l'autre kabylophone, une production écrite guidée et un test de choix du déterminant portant sur 60 noms choisis selon que leur genre concorde ou non avec l'arabe et le kabyle. Il compare les taux d'erreurs par nom et par groupe pour tester l'hypothèse du transfert. Le mémoire propose ensuite des pistes de remédiation fondées sur ces résultats.",
+    "methode": "Analyse contrastive (genre en français, en arabe et en kabyle) + test de choix du déterminant et production écrite + analyse statistique simple des erreurs par nom et par groupe",
+    "corpus": "80 lycéens de deuxième année secondaire : 40 dans un lycée de Bordj Bou Arréridj ville (arabophones) et 40 dans un lycée d'une commune kabylophone du nord de la wilaya (Djaafra ou El Main) ; 60 noms tests",
+    "faisabilite": "Le test se passe en une séance de 45 minutes dans chaque lycée avec l'accord de la direction. La correction et les comptages se font sur tableur.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard",
+      "tamazight"
+    ],
+    "technologie": [],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "genre grammatical",
+      "transfert",
+      "kabyle",
+      "arabe",
+      "analyse d'erreurs"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "chaines-youtube-preparation-bem-francais-langues",
+    "titre": "Les chaînes YouTube algériennes de préparation à l'épreuve de français du BEM : discours didactique et place de l'arabe dans les explications",
+    "question": "Comment les enseignants algériens qui préparent au BEM sur YouTube expliquent-ils la langue française, quelle place laissent-ils à l'arabe algérien et à l'arabe standard dans leurs explications, et comment les collégiens jugent-ils ces vidéos ?",
+    "sousDomaine": "didactique",
+    "resume": "Des milliers de collégiens algériens révisent l'épreuve de français du BEM avec des vidéos YouTube d'enseignants algériens. Ces vidéos forment un enseignement parallèle peu étudié. L'étudiant sélectionne des vidéos de plusieurs chaînes, transcrit les explications et analyse leur démarche didactique (règle puis exemple, méthode de type « astuce », exercices corrigés), les langues employées et leurs fonctions (traduction, explication, encouragement), ainsi que la conformité aux attentes de l'examen. Il complète l'analyse par un questionnaire auprès d'élèves de 4AM. Le mémoire décrit cette école numérique informelle et ce qu'elle dit des besoins des élèves.",
+    "methode": "Analyse de contenu des vidéos (grille didactique) + analyse des alternances de langues et de leurs fonctions + questionnaire auprès d'élèves",
+    "corpus": "30 vidéos de 5 chaînes YouTube algériennes consacrées au français du BEM, transcrites ; questionnaire auprès de 80 élèves de 4AM de deux collèges de Bordj Bou Arréridj",
+    "faisabilite": "Les vidéos sont publiques ; la transcription peut être accélérée par les sous-titres automatiques puis corrigée. Le questionnaire se passe en une séance.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les vidéos de révision publiées sur YouTube sont le corpus étudié."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "YouTube",
+      "BEM",
+      "discours didactique",
+      "alternance codique",
+      "apprentissage informel"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "plateforme-moodle-universite-enseignement-francais",
+    "titre": "La plateforme Moodle de l'université de Bordj Bou Arréridj dans l'enseignement du français : contenus déposés, usages réels et représentations des étudiants",
+    "question": "Quels contenus les enseignants du département de français déposent-ils sur la plateforme Moodle de l'université, quels usages les étudiants en font-ils réellement, et la plateforme est-elle un lieu d'apprentissage ou seulement un dépôt de documents ?",
+    "sousDomaine": "didactique",
+    "resume": "Depuis 2020, les universités algériennes ont généralisé les plateformes Moodle pour l'enseignement à distance, en particulier pour les unités transversales. Leur usage réel reste mal connu. L'étudiant dresse l'inventaire des espaces de cours du département de français sur la plateforme de l'université : types de ressources (PDF, vidéos, quiz, forums), activités interactives, fréquence de mise à jour. Il interroge ensuite étudiants et enseignants sur leurs usages et leurs représentations. Le mémoire caractérise le modèle pédagogique effectivement à l'œuvre (transmission ou interaction) et formule des propositions réalistes pour le département.",
+    "methode": "Analyse de contenu des espaces de cours (grille de typologie des ressources et des activités) + questionnaire étudiant + entretiens semi-directifs avec des enseignants",
+    "corpus": "Espaces de cours en français sur la plateforme Moodle de l'université Mohamed El Bachir El Ibrahimi (accès étudiant) ; questionnaire auprès de 100 étudiants de licence et master ; 6 entretiens d'enseignants",
+    "faisabilite": "L'accès étudiant à la plateforme suffit pour l'inventaire. Le questionnaire se diffuse en ligne et les entretiens se font au département.",
+    "langues": [
+      "francais"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "La plateforme d'enseignement en ligne Moodle de l'université est l'objet de l'étude."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "Moodle",
+      "enseignement à distance",
+      "plateforme numérique",
+      "usages",
+      "université algérienne"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "reconnaissance-vocale-correction-voyelles-arrondies-lyceens",
+    "titre": "La reconnaissance vocale comme rétroaction pour corriger la prononciation des voyelles antérieures arrondies [y] et [ø] : expérimentation auprès de lycéens",
+    "question": "Un entraînement où les élèves dictent des paires minimales (dessus/dessous, vu/vie, peu/pis) à la saisie vocale de leur téléphone, qui transcrit ce qu'elle entend, améliore-t-il leur production des voyelles [y] et [ø] ?",
+    "sousDomaine": "didactique",
+    "resume": "Les apprenants algériens prononcent souvent [i] ou [u] à la place de [y], et [e] ou [o] à la place de [ø], parce que ces voyelles n'existent ni en arabe ni en kabyle. La saisie vocale des smartphones, qui écrit ce qu'elle croit entendre, peut servir de miroir : si l'élève dit « vie » au lieu de « vu », le téléphone l'écrit. L'étudiant conçoit une série d'exercices de paires minimales, les fait pratiquer à un groupe d'élèves avec la saisie vocale pendant quatre semaines, et compare leurs productions avant et après à celles d'un groupe témoin, jugées par deux auditeurs et mesurées avec Praat. Le mémoire évalue un outil gratuit déjà dans la poche de chaque élève.",
+    "methode": "Expérimentation avec pré-test et post-test (groupe expérimental et groupe témoin) + jugement perceptif par deux auditeurs + mesures acoustiques des formants avec Praat",
+    "corpus": "40 élèves de première année secondaire d'un lycée de Bordj Bou Arréridj (deux groupes de 20) ; liste de 30 paires minimales ; enregistrements avant et après l'entraînement",
+    "faisabilite": "La saisie vocale est gratuite sur tout smartphone ; les enregistrements se font au téléphone dans une salle calme. L'expérimentation dure quatre semaines et l'analyse porte sur environ 2 400 voyelles.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "tamazight"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "outil",
+        "detail": "La reconnaissance vocale du téléphone sert de rétroaction automatique sur la prononciation des élèves."
+      },
+      {
+        "type": "application",
+        "role": "outil",
+        "detail": "Le logiciel Praat sert à mesurer les formants des voyelles avant et après l'entraînement."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "correction phonétique",
+      "reconnaissance vocale",
+      "voyelles arrondies",
+      "Praat",
+      "expérimentation"
+    ]
   }
 ]
