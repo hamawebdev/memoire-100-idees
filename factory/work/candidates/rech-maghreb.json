@@ -9,10 +9,23 @@
     "methode": "Analyse du discours énonciative (discours rapporté, éthos, postures de Rabatel) assistée par un concordancier",
     "corpus": "80 à 120 articles en ligne de TSA, El Watan, Le Soir d'Algérie, L'Expression et Liberté (archives), 2019-2025, collectés par mots-clés « darija », « tamazight », « arabe algérien »",
     "faisabilite": "Les articles sont en accès libre et se collectent en deux à trois semaines ; l'analyse qualitative d'un échantillon raisonné de 80 articles, appuyée par AntConc pour les concordances, tient dans un semestre.",
-    "langues": ["francais", "arabe-algerien", "tamazight", "arabe-standard"],
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "tamazight",
+      "arabe-standard"
+    ],
     "technologie": [
-      { "type": "site-web", "role": "objet", "detail": "Le corpus est tiré des sites de presse algérienne francophone en ligne." },
-      { "type": "application", "role": "outil", "detail": "Le concordancier AntConc sert à repérer les verbes introducteurs et les cooccurrences de « darija » et « tamazight »." }
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Le corpus est tiré des sites de presse algérienne francophone en ligne."
+      },
+      {
+        "type": "application",
+        "role": "outil",
+        "detail": "Le concordancier AntConc sert à repérer les verbes introducteurs et les cooccurrences de « darija » et « tamazight »."
+      }
     ],
     "statut": "existant",
     "source": {
@@ -28,7 +41,14 @@
     },
     "angleOuvert": "La thèse ne traite que la darija marocaine dans la presse marocaine ; le mémoire transpose la grille à la presse algérienne en ligne, ajoute le tamazight (langue officielle en Algérie depuis 2016) et s'appuie sur un concordancier pour objectiver le repérage.",
     "startup": null,
-    "motsCles": ["discours rapporté", "éthos", "postures énonciatives", "presse en ligne", "darija", "tamazight"]
+    "motsCles": [
+      "discours rapporté",
+      "éthos",
+      "postures énonciatives",
+      "presse en ligne",
+      "darija",
+      "tamazight"
+    ]
   },
   {
     "num": null,
@@ -40,9 +60,17 @@
     "methode": "Analyse de contenu thématique et lexicale des réponses d'IA + questionnaire de représentations (échelles d'attitudes et questions ouvertes)",
     "corpus": "40 questions posées trois fois à ChatGPT et Gemini (240 réponses archivées) ; questionnaire auprès de 80 étudiants de licence et master de l'université de Bordj Bou Arréridj",
     "faisabilite": "Les réponses se recueillent en quelques jours avec des comptes gratuits ; le questionnaire se diffuse au département. Les deux volets s'analysent en un semestre.",
-    "langues": ["francais", "arabe-algerien", "arabe-standard"],
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard"
+    ],
     "technologie": [
-      { "type": "ia", "role": "objet", "detail": "Les réponses de ChatGPT et de Gemini sur la darija constituent le corpus étudié." }
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les réponses de ChatGPT et de Gemini sur la darija constituent le corpus étudié."
+      }
     ],
     "statut": "existant",
     "source": {
@@ -58,7 +86,13 @@
     },
     "angleOuvert": "La thèse étudie le discours des linguistes marocains sur la darija ; le mémoire étudie un discours nouveau et massivement consulté, celui des IA génératives, sur la darija algérienne, et le confronte aux représentations d'étudiants algériens.",
     "startup": null,
-    "motsCles": ["représentations linguistiques", "darija", "intelligence artificielle", "ChatGPT", "discours épilinguistique"]
+    "motsCles": [
+      "représentations linguistiques",
+      "darija",
+      "intelligence artificielle",
+      "ChatGPT",
+      "discours épilinguistique"
+    ]
   },
   {
     "num": null,
@@ -70,10 +104,22 @@
     "methode": "Description sociolinguistique des procédés lexicaux + typologie de l'alternance codique (Poplack, Gumperz) sur corpus transcrit",
     "corpus": "40 vidéos TikTok publiques (environ 2 heures) de 8 à 10 créateurs de contenu de la wilaya de Bordj Bou Arréridj, complétées par 6 entretiens courts avec des abonnés",
     "faisabilite": "Les vidéos sont publiques et téléchargeables ; Whisper produit un premier jet de transcription que l'étudiant corrige, ce qui réduit fortement le temps de transcription.",
-    "langues": ["francais", "arabe-algerien", "anglais"],
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "anglais"
+    ],
     "technologie": [
-      { "type": "application", "role": "objet", "detail": "Les vidéos de l'application TikTok forment le corpus." },
-      { "type": "ia", "role": "outil", "detail": "Le modèle de reconnaissance vocale Whisper fournit une première transcription, corrigée à la main." }
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les vidéos de l'application TikTok forment le corpus."
+      },
+      {
+        "type": "ia",
+        "role": "outil",
+        "detail": "Le modèle de reconnaissance vocale Whisper fournit une première transcription, corrigée à la main."
+      }
     ],
     "statut": "existant",
     "source": {
@@ -85,11 +131,17 @@
       "type": "these",
       "url": "https://toubkal.imist.ma/handle/123456789/11264",
       "verifie": "2026-11-30",
-      "preuve": "Page Toubkal: citation_title=Les parlers jeunes en milieu urbain : Etude linguistique et sociolinguistique des parlers jeunes à Fès; citation_author=Ben Salah Laïla; citation_publication_date=2017; citation_publisher=Université Sidi Mohamed Ben Abdellah, Faculté des Lettres et Sciences Humaines - Dhar El Merhaz, Fès. Toubkal est le catalogue national marocain des thèses (IMIST)."
+      "preuve": "Page Toubkal: citation_title=Les parlers jeunes en milieu urbain : Etude linguistique et sociolinguistique des parlers jeunes à Fès; citation_author=Ben Salah Laïla; citation_publication_date=2017; citation_publisher=Université Sidi Mohamed Ben Abdellah, Faculté des Lettres et Sciences Humaines - Dhar El Merhaz, Fès. Toubkal est le catalogue national marocain des thèses (IMIST). PDF ouvert: « Thèse pour l'obtention du doctorat en sciences du langage »."
     },
     "angleOuvert": "La thèse décrit les parlers jeunes de Fès à partir d'une enquête de terrain en milieu urbain ; le mémoire porte sur une ville moyenne algérienne et sur un parler jeune mis en scène sur TikTok, avec l'anglais comme troisième langue et une transcription assistée par IA.",
     "startup": null,
-    "motsCles": ["parler jeune", "TikTok", "alternance codique", "création lexicale", "darija"]
+    "motsCles": [
+      "parler jeune",
+      "TikTok",
+      "alternance codique",
+      "création lexicale",
+      "darija"
+    ]
   },
   {
     "num": null,
@@ -101,9 +153,17 @@
     "methode": "Analyse pragmatique des actes de langage et de la politesse (Brown et Levinson, Kerbrat-Orecchioni) sur corpus d'interactions écrites",
     "corpus": "400 échanges (commentaires publics) relevés sur 10 pages Facebook de vente de téléphones, d'électroménager et de vêtements de la wilaya de Bordj Bou Arréridj, anonymisés",
     "faisabilite": "Les commentaires publics se relèvent par captures d'écran en trois semaines ; l'annotation des actes et des formules dans un tableur et l'analyse tiennent dans le semestre.",
-    "langues": ["francais", "arabe-algerien", "arabe-standard"],
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard"
+    ],
     "technologie": [
-      { "type": "application", "role": "objet", "detail": "Les échanges étudiés se déroulent sur les pages commerciales de Facebook." }
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les échanges étudiés se déroulent sur les pages commerciales de Facebook."
+      }
     ],
     "statut": "existant",
     "source": {
@@ -115,11 +175,17 @@
       "type": "these",
       "url": "https://toubkal.imist.ma/handle/123456789/34240",
       "verifie": "2026-11-30",
-      "preuve": "Page Toubkal: citation_title=Les expressions de politesse marocaines : Approche sémantico-pragmatique; citation_author=Hicham Dakak; citation_publication_date=2020; citation_publisher=Faculté des Lettres et des Sciences Humaines, Dhar El Mehraz, Fès; mots-clés politesse; Maroc; sémantique; pragmatique."
+      "preuve": "Page Toubkal: citation_title=Les expressions de politesse marocaines : Approche sémantico-pragmatique; citation_author=Hicham Dakak; citation_publication_date=2020; citation_publisher=Faculté des Lettres et des Sciences Humaines, Dhar El Mehraz, Fès; mots-clés politesse; Maroc; sémantique; pragmatique. PDF ouvert: « Thèse pour l'obtention du Doctorat », année universitaire 2020/2021."
     },
     "angleOuvert": "La thèse décrit le sens et l'emploi des expressions de politesse marocaines en général ; le mémoire étudie la politesse en acte dans un genre numérique précis (la vente sur Facebook) et dans une situation plurilingue algérienne où le changement de langue sert lui-même de procédé de politesse.",
     "startup": null,
-    "motsCles": ["politesse", "actes de langage", "commerce en ligne", "Facebook", "alternance codique"]
+    "motsCles": [
+      "politesse",
+      "actes de langage",
+      "commerce en ligne",
+      "Facebook",
+      "alternance codique"
+    ]
   },
   {
     "num": null,
@@ -131,9 +197,17 @@
     "methode": "Analyse lexicologique du figement (Gross, Mejri) + analyse pragmatique des effets de sens, sur corpus annoté",
     "corpus": "150 mèmes et 50 publicités (marques algériennes, opérateurs, agroalimentaire) publiés sur des pages Facebook algériennes populaires, 2022-2025",
     "faisabilite": "Le corpus se constitue par captures d'écran en quelques semaines ; le classement des procédés se fait dans un tableur et l'analyse qualitative tient dans un semestre.",
-    "langues": ["francais", "arabe-algerien", "arabe-standard"],
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard"
+    ],
     "technologie": [
-      { "type": "application", "role": "objet", "detail": "Les mèmes et publicités étudiés circulent sur Facebook." }
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les mèmes et publicités étudiés circulent sur Facebook."
+      }
     ],
     "statut": "existant",
     "source": {
@@ -145,11 +219,18 @@
       "type": "these",
       "url": "https://toubkal.imist.ma/handle/123456789/37864",
       "verifie": "2026-11-30",
-      "preuve": "Page Toubkal: citation_title=Figement et défigement linguistiques : Cas de l'arabe marocain dans les médias et le multimédia. Approche linguistico-pragmatique; citation_author=Hassan CHBANI; citation_publication_date=2023; citation_publisher=Faculté des Lettres et des Sciences Humaines - Dhar El Mahraz - Fès."
+      "preuve": "Page Toubkal: citation_title=Figement et défigement linguistiques : Cas de l'arabe marocain dans les médias et le multimédia. Approche linguistico-pragmatique; citation_author=Hassan CHBANI; citation_publication_date=2023; citation_publisher=Faculté des Lettres et des Sciences Humaines - Dhar El Mahraz - Fès. PDF ouvert: « Thèse pour l'obtention de DOCTORAT », soutenue publiquement le 17 mars 2023."
     },
     "angleOuvert": "La thèse traite le défigement à l'intérieur de l'arabe marocain ; le mémoire étudie le défigement en situation de contact (français, darija algérienne, arabe standard) et dans le genre propre aux réseaux sociaux qu'est le mème.",
     "startup": null,
-    "motsCles": ["figement", "défigement", "mèmes", "publicité", "Facebook", "darija"]
+    "motsCles": [
+      "figement",
+      "défigement",
+      "mèmes",
+      "publicité",
+      "Facebook",
+      "darija"
+    ]
   },
   {
     "num": null,
@@ -161,9 +242,16 @@
     "methode": "Analyse sémantico-syntaxique des séquences figées + évaluation humaine de traductions automatiques avec une grille de typologie d'erreurs",
     "corpus": "120 expressions somatiques de la darija recueillies auprès de 15 locuteurs de Bordj Bou Arréridj et vérifiées dans des sources écrites, chacune insérée dans une phrase, traduites vers le français par trois systèmes (360 traductions)",
     "faisabilite": "Le recueil se fait auprès de l'entourage et d'étudiants ; les traductions s'obtiennent en ligne gratuitement. L'évaluation par l'étudiant et deux juges bilingues tient dans un semestre.",
-    "langues": ["francais", "arabe-algerien"],
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
     "technologie": [
-      { "type": "ia", "role": "objet", "detail": "Les traductions produites par Google Traduction, DeepL et ChatGPT sont évaluées." }
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les traductions produites par Google Traduction, DeepL et ChatGPT sont évaluées."
+      }
     ],
     "statut": "existant",
     "source": {
@@ -179,7 +267,13 @@
     },
     "angleOuvert": "La thèse décrit les séquences figées somatiques de l'arabe marocain ; le mémoire porte sur la darija algérienne, met ces expressions en regard du français et teste ce que la traduction automatique et l'IA générative font du sens figé.",
     "startup": null,
-    "motsCles": ["figement", "expressions somatiques", "traduction automatique", "sémantique", "darija"]
+    "motsCles": [
+      "figement",
+      "expressions somatiques",
+      "traduction automatique",
+      "sémantique",
+      "darija"
+    ]
   },
   {
     "num": null,
@@ -191,9 +285,17 @@
     "methode": "Analyse du discours publicitaire d'orientation énonciative et pragmatique (Benveniste, Kerbrat-Orecchioni, Adam et Bonhomme) + comptage des choix de langue",
     "corpus": "150 publications publicitaires (texte et vidéo courte) des pages officielles de Djezzy, Mobilis et Ooredoo Algérie, 2023-2025",
     "faisabilite": "Les publications sont publiques et archivables ; 50 par opérateur suffisent pour une analyse qualitative et quantitative simple dans le semestre.",
-    "langues": ["francais", "arabe-algerien", "arabe-standard"],
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard"
+    ],
     "technologie": [
-      { "type": "application", "role": "objet", "detail": "Les publicités étudiées sont publiées sur Facebook, Instagram et YouTube." }
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les publicités étudiées sont publiées sur Facebook, Instagram et YouTube."
+      }
     ],
     "statut": "existant",
     "source": {
@@ -209,7 +311,13 @@
     },
     "angleOuvert": "La thèse porte sur la publicité marocaine en général ; le mémoire se concentre sur un secteur algérien (la téléphonie mobile), sur la seule publicité numérique et sur le rôle du choix de langue dans la stratégie persuasive.",
     "startup": null,
-    "motsCles": ["discours publicitaire", "énonciation", "persuasion", "téléphonie mobile", "réseaux sociaux"]
+    "motsCles": [
+      "discours publicitaire",
+      "énonciation",
+      "persuasion",
+      "téléphonie mobile",
+      "réseaux sociaux"
+    ]
   },
   {
     "num": null,
@@ -221,10 +329,21 @@
     "methode": "Analyse sémiotique de l'image (Barthes, Groupe µ) et analyse linguistique de l'implicite + comparaison avec des interprétations produites par une IA multimodale",
     "corpus": "60 caricatures de dessinateurs algériens publiées sur des sites de presse et des pages Facebook de presse algériennes, 2019-2025, et 60 interprétations générées par IA",
     "faisabilite": "Les dessins sont accessibles en ligne et le corpus reste de taille modeste ; la comparaison avec l'IA se fait avec un protocole de questions fixe en quelques jours.",
-    "langues": ["francais", "arabe-algerien"],
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
     "technologie": [
-      { "type": "site-web", "role": "objet", "detail": "Les caricatures sont tirées des sites et pages de presse algérienne en ligne." },
-      { "type": "ia", "role": "objet", "detail": "Les interprétations d'une IA multimodale sont comparées à l'analyse sémiotique humaine." }
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les caricatures sont tirées des sites et pages de presse algérienne en ligne."
+      },
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les interprétations d'une IA multimodale sont comparées à l'analyse sémiotique humaine."
+      }
     ],
     "statut": "existant",
     "source": {
@@ -240,7 +359,13 @@
     },
     "angleOuvert": "La thèse étudie la caricature politique d'un site marocain ; le mémoire porte sur la caricature algérienne, au plurilinguisme français/darija plus marqué, et ajoute la question nouvelle de la lecture des implicites culturels par une IA multimodale.",
     "startup": null,
-    "motsCles": ["caricature", "stéréotype", "sémiotique de l'image", "implicite", "IA multimodale"]
+    "motsCles": [
+      "caricature",
+      "stéréotype",
+      "sémiotique de l'image",
+      "implicite",
+      "IA multimodale"
+    ]
   },
   {
     "num": null,
@@ -252,10 +377,23 @@
     "methode": "Annotation manuelle de corpus au niveau du mot + évaluation d'outils d'identification automatique des langues (précision, rappel, matrice de confusion)",
     "corpus": "1 500 commentaires publics sous des publications de pages d'étudiants et de clubs universitaires algériens sur Instagram, anonymisés (environ 15 000 mots)",
     "faisabilite": "L'annotation de 15 000 mots dans un tableur prend environ un mois ; fastText s'utilise sans programmation avancée via un carnet Colab fourni en ligne, et ChatGPT via l'interface gratuite.",
-    "langues": ["francais", "arabe-algerien", "arabe-standard", "anglais"],
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard",
+      "anglais"
+    ],
     "technologie": [
-      { "type": "ia", "role": "outil", "detail": "Des outils d'identification automatique des langues (fastText, ChatGPT) sont évalués sur le corpus annoté." },
-      { "type": "application", "role": "objet", "detail": "Les commentaires proviennent de l'application Instagram." }
+      {
+        "type": "ia",
+        "role": "outil",
+        "detail": "Des outils d'identification automatique des langues (fastText, ChatGPT) sont évalués sur le corpus annoté."
+      },
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les commentaires proviennent de l'application Instagram."
+      }
     ],
     "statut": "existant",
     "source": {
@@ -271,7 +409,13 @@
     },
     "angleOuvert": "La thèse décrit attitudes, schémas et motivations du code-switching des jeunes Marocains sur Facebook ; le mémoire porte sur des étudiants algériens sur Instagram, intègre l'arabizi et teste ce que les outils automatiques d'identification des langues savent faire de ce plurilinguisme.",
     "startup": null,
-    "motsCles": ["alternance codique", "arabizi", "identification automatique des langues", "Instagram", "annotation de corpus"]
+    "motsCles": [
+      "alternance codique",
+      "arabizi",
+      "identification automatique des langues",
+      "Instagram",
+      "annotation de corpus"
+    ]
   },
   {
     "num": null,
@@ -283,9 +427,17 @@
     "methode": "Relevé et classement lexicologique des néologismes (Sablayrolles) + test de compréhension et d'acceptabilité auprès de locuteurs",
     "corpus": "200 néologismes relevés dans 40 articles de Wikipédia en kabyle (kab.wikipedia.org) et 10 pages Facebook amazighes algériennes ; 10 à 15 locuteurs de Bordj Bou Arréridj (communes berbérophones des Bibans) ou de Béjaïa",
     "faisabilite": "Les sources sont en ligne et la wilaya voisine de Béjaïa comme le nord de la wilaya offrent des locuteurs ; l'étudiant doit lire le kabyle en graphie latine ou travailler avec un informateur.",
-    "langues": ["tamazight", "francais", "arabe-standard"],
+    "langues": [
+      "tamazight",
+      "francais",
+      "arabe-standard"
+    ],
     "technologie": [
-      { "type": "site-web", "role": "objet", "detail": "Les néologismes sont relevés sur Wikipédia en kabyle et sur des pages amazighes en ligne." }
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les néologismes sont relevés sur Wikipédia en kabyle et sur des pages amazighes en ligne."
+      }
     ],
     "statut": "existant",
     "source": {
@@ -301,7 +453,13 @@
     },
     "angleOuvert": "La thèse étudie la néologie de l'amazighe du Maroc ; le mémoire porte sur le kabyle et le chaoui d'Algérie, sur la néologie spontanée des contributeurs en ligne et sur la réception de ces mots par les locuteurs.",
     "startup": null,
-    "motsCles": ["néologie", "tamazight", "kabyle", "Wikipédia", "emprunt"]
+    "motsCles": [
+      "néologie",
+      "tamazight",
+      "kabyle",
+      "Wikipédia",
+      "emprunt"
+    ]
   },
   {
     "num": null,
@@ -313,9 +471,17 @@
     "methode": "Enquête de terrain (enregistrement de contes) + analyse sémio-narrative (Propp, Greimas) et pragmatique de l'interaction conteur/auditoire",
     "corpus": "12 à 15 contes enregistrés auprès de 5 à 8 conteurs des communes berbérophones des Bibans (nord de la wilaya de Bordj Bou Arréridj), transcrits en kabyle (graphie latine) et traduits en français",
     "faisabilite": "Les enregistrements se font au téléphone en quelques visites ; la transcription s'appuie sur un informateur bilingue. Le site est une page statique simple (Google Sites ou GitHub Pages) réalisable sans compétences avancées.",
-    "langues": ["tamazight", "francais", "arabe-algerien"],
+    "langues": [
+      "tamazight",
+      "francais",
+      "arabe-algerien"
+    ],
     "technologie": [
-      { "type": "site-web", "role": "livrable", "detail": "Une archive en ligne présente chaque conte avec l'enregistrement, la transcription et la traduction française." }
+      {
+        "type": "site-web",
+        "role": "livrable",
+        "detail": "Une archive en ligne présente chaque conte avec l'enregistrement, la transcription et la traduction française."
+      }
     ],
     "statut": "existant",
     "source": {
@@ -331,7 +497,13 @@
     },
     "angleOuvert": "La thèse analyse des contes amazighs du Maroc ; le mémoire collecte un patrimoine algérien encore non documenté (les Bibans), l'analyse en regard de sa traduction française et le rend accessible par une archive numérique.",
     "startup": null,
-    "motsCles": ["conte populaire", "tamazight", "sémio-pragmatique", "patrimoine oral", "archive numérique"]
+    "motsCles": [
+      "conte populaire",
+      "tamazight",
+      "sémio-pragmatique",
+      "patrimoine oral",
+      "archive numérique"
+    ]
   },
   {
     "num": null,
@@ -343,9 +515,16 @@
     "methode": "Analyse phonétique acoustique (Praat) des segments mal transcrits + calcul du taux d'erreur de mots (WER) et typologie des erreurs",
     "corpus": "20 locuteurs (étudiants et enseignants de l'université de Bordj Bou Arréridj), 3 minutes de lecture et 5 minutes de parole libre chacun, soit environ 2 h 40 d'enregistrements",
     "faisabilite": "Les enregistrements se font au smartphone ; Whisper s'utilise gratuitement via un carnet en ligne et le WER se calcule dans un tableur ou avec un outil en ligne.",
-    "langues": ["francais", "arabe-algerien"],
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
     "technologie": [
-      { "type": "ia", "role": "objet", "detail": "Le modèle de reconnaissance vocale Whisper est évalué sur le français parlé en Algérie." }
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Le modèle de reconnaissance vocale Whisper est évalué sur le français parlé en Algérie."
+      }
     ],
     "statut": "existant",
     "source": {
@@ -361,7 +540,13 @@
     },
     "angleOuvert": "La thèse construit un système de reconnaissance pour les dialectes marocains et le tamazight du point de vue informatique ; le mémoire évalue un système grand public existant sur le français parlé par des Algériens et explique ses échecs par la phonétique.",
     "startup": null,
-    "motsCles": ["reconnaissance automatique de la parole", "Whisper", "accent", "phonétique acoustique", "français d'Algérie"]
+    "motsCles": [
+      "reconnaissance automatique de la parole",
+      "Whisper",
+      "accent",
+      "phonétique acoustique",
+      "français d'Algérie"
+    ]
   },
   {
     "num": null,
@@ -373,10 +558,22 @@
     "methode": "Analyse pragmatique de la violence verbale (Laforest et Vincent, Moïse) + annotation de corpus et comparaison avec deux détecteurs automatiques (accord, faux positifs, faux négatifs)",
     "corpus": "1 000 commentaires publics relevés sous des publications de pages Facebook et de chaînes YouTube algériennes d'information et de sport, anonymisés",
     "faisabilite": "Le relevé et l'annotation de 1 000 commentaires prennent environ six semaines ; l'outil de détection se teste via une démonstration en ligne gratuite et ChatGPT par l'interface.",
-    "langues": ["francais", "arabe-algerien", "arabe-standard"],
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard"
+    ],
     "technologie": [
-      { "type": "ia", "role": "objet", "detail": "Les décisions d'un détecteur automatique de toxicité et de ChatGPT sont comparées à l'annotation humaine." },
-      { "type": "application", "role": "objet", "detail": "Les commentaires viennent de Facebook et de YouTube." }
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les décisions d'un détecteur automatique de toxicité et de ChatGPT sont comparées à l'annotation humaine."
+      },
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les commentaires viennent de Facebook et de YouTube."
+      }
     ],
     "statut": "existant",
     "source": {
@@ -392,7 +589,13 @@
     },
     "angleOuvert": "La thèse conçoit des systèmes de détection de la cyberviolence du point de vue informatique ; le mémoire apporte le regard du linguiste : une typologie pragmatique de la violence verbale dans le plurilinguisme algérien et une analyse des cas où la détection automatique échoue.",
     "startup": null,
-    "motsCles": ["violence verbale", "cyberviolence", "modération automatique", "arabizi", "pragmatique"]
+    "motsCles": [
+      "violence verbale",
+      "cyberviolence",
+      "modération automatique",
+      "arabizi",
+      "pragmatique"
+    ]
   },
   {
     "num": null,
@@ -404,11 +607,26 @@
     "methode": "Lexicométrie (spécificités, cooccurrences, classification de Reinert) avec IRaMuTeQ + analyse qualitative des contextes",
     "corpus": "300 à 400 articles en ligne (TSA, El Watan, L'Expression, APS, Le Soir d'Algérie) contenant « intelligence artificielle » ou « ChatGPT », novembre 2022 - 2025, environ 250 000 mots",
     "faisabilite": "La collecte se fait par recherche sur les sites des journaux ; IRaMuTeQ est gratuit et documenté en français. Le traitement et l'interprétation tiennent dans un semestre.",
-    "langues": ["francais", "anglais"],
+    "langues": [
+      "francais",
+      "anglais"
+    ],
     "technologie": [
-      { "type": "ia", "role": "objet", "detail": "Le discours de presse sur l'intelligence artificielle est l'objet étudié." },
-      { "type": "site-web", "role": "objet", "detail": "Le corpus est collecté sur les sites de presse en ligne." },
-      { "type": "application", "role": "outil", "detail": "Le logiciel IRaMuTeQ sert à l'analyse lexicométrique." }
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Le discours de presse sur l'intelligence artificielle est l'objet étudié."
+      },
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Le corpus est collecté sur les sites de presse en ligne."
+      },
+      {
+        "type": "application",
+        "role": "outil",
+        "detail": "Le logiciel IRaMuTeQ sert à l'analyse lexicométrique."
+      }
     ],
     "statut": "existant",
     "source": {
@@ -424,7 +642,13 @@
     },
     "angleOuvert": "La thèse applique la statistique lexicale à l'œuvre d'un écrivain marocain ; le mémoire applique ces outils à un corpus médiatique algérien récent et à un thème neuf, l'IA, en suivant l'entrée de ses termes et emprunts dans le français d'Algérie.",
     "startup": null,
-    "motsCles": ["lexicométrie", "IRaMuTeQ", "intelligence artificielle", "presse en ligne", "néologie"]
+    "motsCles": [
+      "lexicométrie",
+      "IRaMuTeQ",
+      "intelligence artificielle",
+      "presse en ligne",
+      "néologie"
+    ]
   },
   {
     "num": null,
@@ -436,9 +660,15 @@
     "methode": "Analyse syntaxico-sémantique et énonciative des emplois de « on » (Atlani, Rabatel) + comparaison quantitative de deux corpus",
     "corpus": "40 articles de vulgarisation de la presse algérienne francophone en ligne (environ 30 000 mots) et 40 textes générés par ChatGPT sur les mêmes sujets (environ 30 000 mots)",
     "faisabilite": "Les deux corpus se constituent en deux semaines ; le relevé de « on » se fait avec un concordancier gratuit et l'annotation des valeurs dans un tableur.",
-    "langues": ["francais"],
+    "langues": [
+      "francais"
+    ],
     "technologie": [
-      { "type": "ia", "role": "objet", "detail": "Les textes de vulgarisation générés par ChatGPT forment l'un des deux corpus comparés." }
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les textes de vulgarisation générés par ChatGPT forment l'un des deux corpus comparés."
+      }
     ],
     "statut": "existant",
     "source": {
@@ -454,7 +684,13 @@
     },
     "angleOuvert": "La thèse étudie « on » dans une revue française de vulgarisation ; le mémoire compare des textes de journalistes algériens à des textes produits par une IA générative, question que la thèse ne pouvait pas poser.",
     "startup": null,
-    "motsCles": ["pronom on", "énonciation", "vulgarisation scientifique", "ChatGPT", "texte généré"]
+    "motsCles": [
+      "pronom on",
+      "énonciation",
+      "vulgarisation scientifique",
+      "ChatGPT",
+      "texte généré"
+    ]
   },
   {
     "num": null,
@@ -466,10 +702,21 @@
     "methode": "Démarche FOS (Mangiante et Parpette) : analyse des besoins par questionnaire et entretiens, conception d'un module, mise à l'essai et questionnaire de satisfaction",
     "corpus": "60 à 80 étudiants de première année de médecine (faculté de médecine de Sétif, voisine de Bordj Bou Arréridj) ; 4 enseignants ; 10 supports de cours",
     "faisabilite": "La faculté de médecine de Sétif est à 70 km ; le module se construit sur Moodle ou Google Classroom, gratuits. L'expérimentation se limite à trois ou quatre séances.",
-    "langues": ["francais", "arabe-standard"],
+    "langues": [
+      "francais",
+      "arabe-standard"
+    ],
     "technologie": [
-      { "type": "site-web", "role": "livrable", "detail": "Un module de français médical en ligne (Moodle ou Google Classroom) est livré avec le mémoire." },
-      { "type": "ia", "role": "outil", "detail": "Une IA générative sert à produire des exercices terminologiques dont la fiabilité est vérifiée." }
+      {
+        "type": "site-web",
+        "role": "livrable",
+        "detail": "Un module de français médical en ligne (Moodle ou Google Classroom) est livré avec le mémoire."
+      },
+      {
+        "type": "ia",
+        "role": "outil",
+        "detail": "Une IA générative sert à produire des exercices terminologiques dont la fiabilité est vérifiée."
+      }
     ],
     "statut": "existant",
     "source": {
@@ -485,7 +732,13 @@
     },
     "angleOuvert": "La thèse traite le e-learning en français médical au Maroc ; le mémoire part des besoins d'étudiants algériens passés d'un baccalauréat arabisé à des études médicales en français, et évalue l'apport et les limites de l'IA générative dans un tel module.",
     "startup": null,
-    "motsCles": ["français sur objectif spécifique", "français médical", "e-learning", "IA générative", "analyse des besoins"]
+    "motsCles": [
+      "français sur objectif spécifique",
+      "français médical",
+      "e-learning",
+      "IA générative",
+      "analyse des besoins"
+    ]
   },
   {
     "num": null,
@@ -497,9 +750,17 @@
     "methode": "Analyse sociolinguistique et lexicale d'un corpus numérique + questionnaire de pratiques et de représentations",
     "corpus": "800 messages publics de 5 groupes Facebook et de 2 serveurs Discord d'étudiants algériens en informatique ; questionnaire auprès de 70 étudiants en informatique de l'université de Bordj Bou Arréridj",
     "faisabilite": "Les groupes sont accessibles avec un compte ; le département d'informatique de l'université est sur place pour le questionnaire. Le tout tient dans un semestre.",
-    "langues": ["francais", "anglais", "arabe-algerien"],
+    "langues": [
+      "francais",
+      "anglais",
+      "arabe-algerien"
+    ],
     "technologie": [
-      { "type": "application", "role": "objet", "detail": "Les échanges étudiés se tiennent sur Facebook, Discord et LinkedIn." }
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les échanges étudiés se tiennent sur Facebook, Discord et LinkedIn."
+      }
     ],
     "statut": "existant",
     "source": {
@@ -515,7 +776,13 @@
     },
     "angleOuvert": "La thèse décrit le technolecte d'ingénieurs tunisiens ; le mémoire porte sur des étudiants algériens, ajoute Discord et interroge la concurrence nouvelle entre l'anglais et le français dans la langue technique en Algérie.",
     "startup": null,
-    "motsCles": ["technolecte", "emprunt", "anglais", "réseaux sociaux", "informatique"]
+    "motsCles": [
+      "technolecte",
+      "emprunt",
+      "anglais",
+      "réseaux sociaux",
+      "informatique"
+    ]
   },
   {
     "num": null,
@@ -527,10 +794,21 @@
     "methode": "Linguistique de corpus oral : enregistrement, convention de transcription, annotation (ELAN), lexique fréquentiel ; évaluation d'une pré-transcription automatique",
     "corpus": "2 heures de conversations spontanées entre 16 locuteurs de Bordj Bou Arréridj (âges, sexes et quartiers variés), avec consentement écrit",
     "faisabilite": "L'enregistrement se fait au smartphone dans l'entourage ; ELAN est gratuit. Deux heures de transcription représentent environ six semaines de travail, et le site est une page statique simple.",
-    "langues": ["arabe-algerien", "francais"],
+    "langues": [
+      "arabe-algerien",
+      "francais"
+    ],
     "technologie": [
-      { "type": "site-web", "role": "livrable", "detail": "Le corpus transcrit et le lexique sont publiés sur un site consultable." },
-      { "type": "ia", "role": "outil", "detail": "Une pré-transcription automatique est testée pour mesurer le gain de temps." }
+      {
+        "type": "site-web",
+        "role": "livrable",
+        "detail": "Le corpus transcrit et le lexique sont publiés sur un site consultable."
+      },
+      {
+        "type": "ia",
+        "role": "outil",
+        "detail": "Une pré-transcription automatique est testée pour mesurer le gain de temps."
+      }
     ],
     "statut": "existant",
     "source": {
@@ -546,7 +824,13 @@
     },
     "angleOuvert": "La thèse construit des ressources pour le dialecte tunisien dans une visée informatique ; le mémoire documente une variété algérienne précise (Bordj Bou Arréridj), traite explicitement les emprunts au français et rend le corpus consultable en ligne.",
     "startup": null,
-    "motsCles": ["corpus oral", "darija", "convention de transcription", "ressources linguistiques", "TAL"]
+    "motsCles": [
+      "corpus oral",
+      "darija",
+      "convention de transcription",
+      "ressources linguistiques",
+      "TAL"
+    ]
   },
   {
     "num": null,
@@ -558,10 +842,20 @@
     "methode": "Phonétique expérimentale : analyse acoustique sous Praat + test de perception auprès d'auditeurs",
     "corpus": "Un texte dialogué de 150 mots lu avec 3 émotions par 12 étudiants (36 enregistrements) et par 2 voix de synthèse (6 enregistrements) ; 30 auditeurs pour le test de perception",
     "faisabilite": "Enregistrements au smartphone en salle calme, Praat gratuit, voix de synthèse accessibles en ligne gratuitement ; le test de perception se fait avec un formulaire en ligne.",
-    "langues": ["francais"],
+    "langues": [
+      "francais"
+    ],
     "technologie": [
-      { "type": "ia", "role": "objet", "detail": "Des voix de synthèse générées par IA sont analysées et comparées aux voix humaines." },
-      { "type": "application", "role": "outil", "detail": "Le logiciel Praat sert aux mesures acoustiques." }
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Des voix de synthèse générées par IA sont analysées et comparées aux voix humaines."
+      },
+      {
+        "type": "application",
+        "role": "outil",
+        "detail": "Le logiciel Praat sert aux mesures acoustiques."
+      }
     ],
     "statut": "existant",
     "source": {
@@ -577,7 +871,13 @@
     },
     "angleOuvert": "La thèse compare des réalisations théâtrales professionnelles en français et en arabe tunisien ; le mémoire applique la démarche isotextuelle à des lecteurs algériens non professionnels et à des voix de synthèse, et y ajoute un test de perception.",
     "startup": null,
-    "motsCles": ["prosodie", "émotions", "synthèse vocale", "Praat", "perception"]
+    "motsCles": [
+      "prosodie",
+      "émotions",
+      "synthèse vocale",
+      "Praat",
+      "perception"
+    ]
   },
   {
     "num": null,
@@ -589,10 +889,22 @@
     "methode": "Description sociolinguistique de la variation graphique sur corpus + questionnaire de représentations + évaluation de la translittération automatique (taux d'erreur par caractère)",
     "corpus": "1 200 messages de groupes WhatsApp et Messenger d'étudiants de Bordj Bou Arréridj, transmis avec leur accord et anonymisés ; questionnaire auprès de 60 scripteurs ; 200 messages soumis à trois outils",
     "faisabilite": "Les messages s'obtiennent auprès de camarades volontaires ; l'analyse se fait dans un tableur et les outils de translittération sont gratuits.",
-    "langues": ["arabe-algerien", "francais", "arabe-standard"],
+    "langues": [
+      "arabe-algerien",
+      "francais",
+      "arabe-standard"
+    ],
     "technologie": [
-      { "type": "application", "role": "objet", "detail": "Les messages proviennent de WhatsApp et Messenger." },
-      { "type": "ia", "role": "objet", "detail": "La conversion automatique de l'arabizi vers la graphie arabe par trois outils est évaluée." }
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les messages proviennent de WhatsApp et Messenger."
+      },
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "La conversion automatique de l'arabizi vers la graphie arabe par trois outils est évaluée."
+      }
     ],
     "statut": "existant",
     "source": {
@@ -608,6 +920,245 @@
     },
     "angleOuvert": "La thèse décrit les graphies numériques de l'arabe libanais ; le mémoire porte sur la darija algérienne, où l'influence de l'orthographe française est plus forte, et ajoute l'évaluation des outils de translittération automatique.",
     "startup": null,
-    "motsCles": ["arabizi", "variation graphique", "translittération", "messagerie", "darija"]
+    "motsCles": [
+      "arabizi",
+      "variation graphique",
+      "translittération",
+      "messagerie",
+      "darija"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "paysage-linguistique-odonymie-bordj-bou-arreridj-cartographie",
+    "titre": "Noms de rues et enseignes de Bordj Bou Arréridj : paysage linguistique, odonymie et cartographie numérique",
+    "question": "Quelles langues et quelles graphies (arabe, français, tamazight en tifinagh ou en latin, anglais) se partagent les plaques de rues et les enseignes du centre-ville de Bordj Bou Arréridj, et que révèlent-elles des politiques linguistiques et des usages ?",
+    "sousDomaine": "sociolinguistique",
+    "resume": "Le paysage linguistique d'une ville rend visible la place officielle et réelle des langues. L'étudiant photographie les plaques de rues, les panneaux officiels et les enseignes commerciales de plusieurs artères de Bordj Bou Arréridj, puis code chaque signe : langues, ordre et taille des écritures, traductions ou translittérations, erreurs, noms de rues (martyrs, dates, lieux) et décalage entre nom officiel et nom d'usage. Les données sont géolocalisées et présentées sur une carte en ligne interactive. Le mémoire prolonge une thèse sur les noms de rues de Tunis et les actions glottopolitiques qui les ont modifiés.",
+    "methode": "Enquête de paysage linguistique (Landry et Bourhis, Backhaus) : relevé photographique, grille de codage, analyse quantitative et qualitative ; courts entretiens avec des commerçants",
+    "corpus": "400 à 500 signes photographiés dans 6 artères et 2 quartiers de Bordj Bou Arréridj ; 10 entretiens avec des commerçants sur le choix de la langue de leur enseigne",
+    "faisabilite": "Le relevé se fait à pied avec un smartphone en deux à trois semaines ; la carte se réalise gratuitement avec uMap (OpenStreetMap) ou Google My Maps.",
+    "langues": [
+      "francais",
+      "arabe-standard",
+      "arabe-algerien",
+      "tamazight",
+      "anglais"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "livrable",
+        "detail": "Une carte en ligne interactive géolocalise les signes photographiés."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Les noms de rues de la ville de Tunis : actions glottopolitiques et réappropriation du paysage odonymique",
+      "auteur": "Hasna Ghoul",
+      "institution": "Normandie Université",
+      "pays": "France",
+      "annee": 2023,
+      "type": "these",
+      "url": "https://theses.hal.science/tel-04967686v1",
+      "verifie": "2026-11-30",
+      "preuve": "Page HAL TEL: citation_title=Les noms de rues de la ville de Tunis : actions glottopolitiques et réappropriation du paysage odonymique.; citation_author=Hasna Ghoul; citation_publication_date=2023/12/05; citation_dissertation_institution=Normandie Université. Thèse française portant sur un terrain tunisien."
+    },
+    "angleOuvert": "La thèse étudie l'odonymie de la capitale tunisienne ; le mémoire porte sur une ville moyenne algérienne, élargit l'objet aux enseignes commerciales et à la place du tamazight officialisé, et livre une cartographie numérique.",
+    "startup": null,
+    "motsCles": [
+      "paysage linguistique",
+      "odonymie",
+      "enseignes",
+      "politique linguistique",
+      "cartographie"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "emprunts-francais-darija-commerce-electronique-bordj-bou-arreridj",
+    "titre": "L'intégration des emprunts au français dans la darija des commerçants en électronique et téléphonie de Bordj Bou Arréridj",
+    "question": "Comment les emprunts au français du domaine de l'électronique et de la téléphonie s'intègrent-ils phonologiquement, morphologiquement et sémantiquement dans la darija des commerçants de Bordj Bou Arréridj ?",
+    "sousDomaine": "lexicologie",
+    "resume": "Bordj Bou Arréridj est connue comme capitale algérienne de l'électronique, et son commerce parle une darija truffée de mots français et anglais (« chargeur », « l'écran », « tablette », « la puce », « flashi »). Le mémoire recueille ce vocabulaire auprès de commerçants et de réparateurs, ainsi que dans les annonces Facebook et Ouedkniss, puis décrit l'intégration des emprunts : adaptations phonologiques, genre et nombre, dérivation verbale à la darija, glissements de sens, concurrence avec l'anglais et l'arabe standard. Il en tire un petit lexique commenté. La grille d'analyse vient d'une thèse sur l'intégration des emprunts au français en arabe dialectal tunisien.",
+    "methode": "Enquête lexicale par entretiens semi-directifs et observation + analyse de l'intégration phonologique, morphosyntaxique et sémantique des emprunts",
+    "corpus": "15 commerçants et réparateurs du marché de l'électronique de Bordj Bou Arréridj (entretiens enregistrés) ; 300 annonces publiées sur Facebook et Ouedkniss par des vendeurs de la wilaya",
+    "faisabilite": "Le terrain est sur place et les annonces sont en ligne ; 150 à 200 emprunts suffisent pour une analyse complète dans un semestre.",
+    "langues": [
+      "arabe-algerien",
+      "francais",
+      "anglais"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Une partie du corpus vient des annonces du site Ouedkniss."
+      },
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Une partie du corpus vient des annonces publiées sur Facebook."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Intégration des emprunts lexicaux au français en arabe dialectal tunisien",
+      "auteur": "Inès Mzoughi",
+      "institution": "Université de Cergy-Pontoise",
+      "pays": "France",
+      "annee": 2015,
+      "type": "these",
+      "url": "https://theses.hal.science/tel-01220289v1",
+      "verifie": "2026-11-30",
+      "preuve": "Page HAL TEL: citation_title=Intégration des emprunts lexicaux au français en arabe dialectal tunisien; citation_author=Inès Mzoughi; citation_publication_date=2015/06/01; citation_dissertation_institution=Université de Cergy Pontoise. Thèse française portant sur l'arabe tunisien."
+    },
+    "angleOuvert": "La thèse étudie l'intégration des emprunts au français en arabe tunisien en général ; le mémoire se concentre sur un technolecte commercial algérien précis, où l'anglais concurrence désormais le français, et sur ses traces écrites en ligne.",
+    "startup": null,
+    "motsCles": [
+      "emprunt",
+      "intégration",
+      "darija",
+      "électronique",
+      "Ouedkniss"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "voyelles-orales-francaises-eleves-primaire-algeriens",
+    "titre": "Perception et production des voyelles orales du français par des élèves algériens de troisième année primaire : étude acoustique et pistes de remédiation numérique",
+    "question": "Quelles voyelles orales du français (notamment /y/, /ø/, /œ/, /e/-/ɛ/) les élèves de troisième année primaire de Bordj Bou Arréridj perçoivent-ils et produisent-ils mal, et pourquoi au regard de la darija et de l'arabe standard ?",
+    "sousDomaine": "phonetique",
+    "resume": "En Algérie, le français commence en troisième année primaire chez des enfants dont les langues (darija, arabe standard, parfois tamazight) n'ont que trois timbres vocaliques de base. Le mémoire fait passer à des élèves un test de discrimination auditive de paires minimales et un test de production (dénomination d'images) ; les productions sont analysées sous Praat (formants F1, F2) et comparées à des locuteurs de référence. L'étudiant explique les confusions par le système vocalique des langues premières et propose une courte série d'exercices audio en ligne pour les enseignants. Il reprend le protocole d'une thèse sur les voyelles françaises chez des enfants tunisiens néo-apprenants.",
+    "methode": "Phonétique expérimentale : test de perception (discrimination AX) + test de production analysé acoustiquement sous Praat",
+    "corpus": "30 élèves de troisième année primaire de deux écoles de Bordj Bou Arréridj (avec autorisation de la direction de l'éducation et des parents) ; 4 locuteurs de référence",
+    "faisabilite": "Les tests durent 10 minutes par élève ; Praat est gratuit. Les autorisations sont à demander dès le début du semestre.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "outil",
+        "detail": "Le logiciel Praat sert à mesurer les formants des voyelles produites."
+      },
+      {
+        "type": "site-web",
+        "role": "livrable",
+        "detail": "Une courte série d'exercices audio de discrimination est mise en ligne pour les enseignants."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Perception et production des voyelles orales françaises par des enfants tunisiens néo-apprenants du français",
+      "auteur": "Zeineb Ammar",
+      "institution": "Université Sorbonne Paris Cité",
+      "pays": "France",
+      "annee": 2018,
+      "type": "these",
+      "url": "https://theses.hal.science/tel-02149376v1",
+      "verifie": "2026-11-30",
+      "preuve": "Page HAL TEL: citation_title=Perception et production des voyelles orales françaises par des enfants tunisiens néo-apprenants du français; citation_author=Zeineb Ammar; citation_publication_date=2018/11/22; citation_dissertation_institution=Université Sorbonne Paris Cité. Thèse française portant sur des enfants tunisiens."
+    },
+    "angleOuvert": "La thèse étudie des enfants tunisiens ; le mémoire applique le protocole à des enfants algériens au moment exact où commence l'apprentissage du français, et ajoute une remédiation numérique simple.",
+    "startup": null,
+    "motsCles": [
+      "voyelles orales",
+      "perception",
+      "production",
+      "Praat",
+      "école primaire"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "insecurite-linguistique-etudiants-francais-recours-ia",
+    "titre": "Insécurité linguistique et recours aux outils d'IA chez les étudiants de français de l'université de Bordj Bou Arréridj",
+    "question": "Comment se manifeste l'insécurité linguistique des étudiants de français de Bordj Bou Arréridj, et le recours aux correcteurs et aux IA génératives la réduit-il ou la déplace-t-il ?",
+    "sousDomaine": "sociolinguistique",
+    "resume": "Beaucoup d'étudiants de français hésitent à prendre la parole ou à écrire sans vérifier chaque phrase. Le mémoire mesure leur insécurité linguistique (auto-évaluation, hypercorrection, silence, comparaison avec une norme « de France ») et étudie la place que prennent désormais les correcteurs automatiques et les IA génératives dans leurs pratiques d'écriture : quand, pour quoi, avec quel sentiment. Il croise questionnaire, entretiens et observation de productions écrites avant et après passage par l'IA. Le cadre vient d'une thèse sur la dynamique de l'insécurité linguistique de jeunes Mauritaniens, autre contexte plurilingue où le français est langue seconde.",
+    "methode": "Questionnaire (échelle d'insécurité linguistique) + entretiens semi-directifs + analyse comparée de productions écrites avant et après correction par IA",
+    "corpus": "100 étudiants de licence et master de français de l'université de Bordj Bou Arréridj (questionnaire), 12 entretiens, 24 productions écrites",
+    "faisabilite": "La population est sur place et l'enquête se diffuse par formulaire en ligne ; les entretiens et l'analyse tiennent dans un semestre.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les usages des correcteurs automatiques et des IA génératives par les étudiants sont étudiés."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Dynamique de l'(in)sécurité linguistique de jeunes Mauritaniens : représentations et pratiques",
+      "auteur": "Isabelle Boudart",
+      "institution": "Université de Rouen",
+      "pays": "France",
+      "annee": 2013,
+      "type": "these",
+      "url": "https://hal.science/tel-02108103v1",
+      "verifie": "2026-11-30",
+      "preuve": "Page HAL: citation_title=DYNAMIQUE DE L'(IN)SECURITE LINGUISTIQUE DE JEUNES MAURITANIENS : REPRESENTATIONS ET PRATIQUES; citation_author=Isabelle Boudart; citation_publication_date=2013/11/14; citation_dissertation_institution=Université de Rouen. Thèse française portant sur un terrain mauritanien."
+    },
+    "angleOuvert": "La thèse décrit l'insécurité linguistique de jeunes Mauritaniens avant l'ère de l'IA générative ; le mémoire l'étudie chez des étudiants algériens spécialistes du français et interroge l'effet des outils d'IA sur ce sentiment.",
+    "startup": null,
+    "motsCles": [
+      "insécurité linguistique",
+      "représentations",
+      "IA générative",
+      "correcteur automatique",
+      "étudiants"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "semiotique-campagnes-sensibilisation-algeriennes-facebook",
+    "titre": "Connotation, dénotation et stéréotypes dans les campagnes de sensibilisation publique algériennes sur Facebook (sécurité routière, santé, environnement)",
+    "question": "Comment les affiches et les spots des campagnes de sensibilisation publique algériennes articulent-ils image, texte et choix de langue pour persuader, et quels stéréotypes mobilisent-ils ?",
+    "sousDomaine": "semiotique",
+    "resume": "Institutions et associations algériennes diffusent sur Facebook des affiches et de courts spots de sensibilisation : sécurité routière, dons de sang, vaccination, gaspillage pendant le Ramadan, propreté. Le mémoire analyse un corpus de ces messages selon la sémiotique de l'image (niveaux dénotatif et connotatif, codes plastiques et iconiques, ancrage et relais du texte), relève les choix de langue (arabe standard, darija, français, tamazight) et les figures humaines stéréotypées (la mère, le jeune conducteur, le médecin). Il compare enfin campagnes institutionnelles et associatives. Le cadre est celui d'une thèse sur la connotation et la stéréotypie dans l'affiche et le spot publicitaires au Liban.",
+    "methode": "Analyse sémiotique de l'image fixe et animée (Barthes, Joly) + analyse des choix de langue",
+    "corpus": "60 affiches et 20 spots de campagnes de sensibilisation publiés sur les pages Facebook de la Protection civile, de la Délégation nationale à la sécurité routière, de directions de santé et d'associations algériennes, 2020-2025",
+    "faisabilite": "Les documents sont publics et téléchargeables ; un corpus de 80 documents permet une analyse fine dans un semestre.",
+    "langues": [
+      "arabe-standard",
+      "arabe-algerien",
+      "francais",
+      "tamazight"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les campagnes étudiées sont diffusées sur Facebook."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Connotations, dénotations et stéréotypie dans l'affiche et le spot publicitaires au Liban : campagne électorale de 2009",
+      "auteur": "Zeina Dagher",
+      "institution": "Université Sorbonne Paris Cité",
+      "pays": "France",
+      "annee": 2016,
+      "type": "these",
+      "url": "https://theses.hal.science/tel-01542511v1",
+      "verifie": "2026-11-30",
+      "preuve": "Page HAL TEL: citation_title=Connotations, dénotations et stéréotypie dans l'affiche et le spot publicitaires au Liban : campagne électorale de 2009; citation_author=Zeina Dagher; citation_publication_date=2016/11/14; citation_dissertation_institution=Université Sorbonne Paris Cité. Thèse française portant sur un terrain libanais."
+    },
+    "angleOuvert": "La thèse étudie des affiches et spots électoraux libanais ; le mémoire applique la même grille à la communication publique non politique en Algérie, diffusée sur les réseaux sociaux, et y ajoute l'analyse des choix de langue.",
+    "startup": null,
+    "motsCles": [
+      "sémiotique de l'image",
+      "connotation",
+      "stéréotype",
+      "campagne de sensibilisation",
+      "Facebook"
+    ]
   }
 ]
