@@ -1,0 +1,14 @@
+---
+// Page « introuvable », servie par le serveur (npm start) pour toute adresse inconnue.
+// Ouvert depuis le disque (file://), c'est le navigateur qui affiche sa propre erreur : cette page n'y sert pas.
+import Base from '../layouts/Base.astro';
+---
+<Base titre="Page introuvable" liensAbsolus description="Cette page n’existe pas.">
+  <h1>Page introuvable</h1>
+  <p class="chapeau">L’adresse demandée ne correspond à aucune page de ce site. Elle a peut-être été mal recopiée.</p>
+  <ul>
+    <li><a href="/idees/">Voir le catalogue des idées</a></li>
+    <li><a href="/sous-domaines/">Parcourir par sous-domaine</a></li>
+    <li><a href="/">Revenir à l’accueil</a></li>
+  </ul>
+</Base>
