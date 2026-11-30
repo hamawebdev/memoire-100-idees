@@ -39,3 +39,18 @@ None. The source links are still example.org placeholders in the seed, so whethe
 - A search made only of « œ » shows all ideas. The search splits words on any character other than a–z and 0–9, and « œ » is not reduced to « oe », so the query becomes empty. A word containing it, such as « œuvre », is searched as « uvre », which still finds « œuvre », but « oeuvre » typed with « oe » would not find « œuvre ». This is minor and only matters if the real ideas use œ.
 - « startup » typed as a search finds nothing, because the startup label is not searchable. The « Projet startup seulement » filter covers this, so I do not count it as a failure.
 - Back after changing filters still goes to the page before the catalogue, not to the previous filter. This is unchanged from round 1 and was judged acceptable then.
+
+## Fixer round 2
+
+### Search: « œ » / « æ » ligatures. Fixed (commit bf45a87)
+- Cause: the search split words on any character outside a–z and 0–9, and NFD normalisation does not decompose « œ » or « æ ». So « œ » alone became an empty query, and « oeuvre » did not find « œuvre ».
+- Fix: `normaliser()` in `src/lib/labels.mjs` (used to build the index) and `mots()` in the catalogue script (used on the query) both turn « œ » into « oe » and « æ » into « ae ».
+- Test (`tests/site.test.mjs`): `mots('Œuvre cœur Æ')` must give `oeuvre coeur ae`. « œ » alone must give only the ideas containing the word « œ » (the phoneme /œ/). « oeuvre »/« œuvre », « coeur »/« cœur » and « OEUVRE »/« ŒUVRE » must give the same count. These were checked against the build before the fix, with the current 100-idea data: « œ » gave 100 instead of 2, « oeuvre » gave 0 against 4 for « œuvre », and « coeur » gave 0 against 1.
+- After the fix: « œ » gives 2, « oeuvre » and « œuvre » give 2 each, and « coeur » and « cœur » give 1 each.
+
+### Search: « startup » found nothing. Fixed (commit bf45a87)
+- Cause: the « Projet startup » label was not in the searchable text.
+- Fix: an idea with a non-null `startup` gets « Projet startup start-up » added to its index, so « startup », « start-up » and « projet startup » all find it.
+- Test: typing « startup » must show every idea marked startup. Before the fix it found 0 of 7; after, it finds 7 of 7.
+
+Full suite on the fixed build with the current working-tree data (100 ideas, 105 pages): 4324 checks, 0 failures, over HTTP and file://. `src/data/ideas.json` was not touched.
