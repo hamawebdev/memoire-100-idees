@@ -4,9 +4,7 @@ Site statique (Astro) qui présente 100 idées de mémoire de fin d’études, a
 
 ## Ouvrir le site
 
-**Le plus simple :** ouvrez le fichier `dist/index.html` dans votre navigateur (double-clic). Tout fonctionne sans connexion ni serveur : filtres, recherche, fiches.
-
-**Avec Node.js (version 22 ou plus récente) :**
+Il faut Node.js (version 22 ou plus récente). Dans le dossier du projet :
 
 ```
 npm install
@@ -22,6 +20,15 @@ npx astro preview stop
 ```
 
 (`npx astro preview status` indique s’il tourne encore. S’il est resté au premier plan dans le terminal, Ctrl+C suffit.)
+
+**Sans serveur, depuis le disque :** le dossier `dist/` n’est pas livré avec le projet ; il se fabrique une fois avec
+
+```
+npm install
+npm run build
+```
+
+Ensuite, ouvrez le fichier `dist/index.html` dans votre navigateur (double-clic). Tout fonctionne sans connexion ni serveur : filtres, recherche, fiches. (`npm start` fabrique aussi ce dossier : après un premier `npm start`, `dist/index.html` existe déjà.)
 
 ## Ce que contient le site
 
