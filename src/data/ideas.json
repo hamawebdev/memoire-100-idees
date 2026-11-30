@@ -2217,7 +2217,7 @@
    "preuve": "Page Toubkal: citation_title=Analyse sémio-pragmatique d'un corpus de contes populaires amazighs collectés dans la région de Guerrouane du Sud : Meknès-Maroc; citation_author=Driss AHAJJI; citation_publication_date=2023; citation_publisher=Faculté des Lettres et des Sciences Humaines - Dhar El Mahraz - Fès. Pas de PDF sur la notice : type « thèse » déduit du catalogue national des thèses Toubkal."
   },
   "angleOuvert": "La thèse analyse des contes amazighs du Maroc ; le mémoire collecte un patrimoine algérien encore non documenté (les Bibans), l'analyse en regard de sa traduction française et le rend accessible par une archive numérique.",
-  "startup": "L'archive numérique des contes des Bibans peut être prolongée en produit culturel et éducatif (application ou livres audio bilingues pour les écoles et les associations), présentable à l'incubateur (arrêté 008 de 2025).",
+  "startup": null,
   "motsCles": [
    "conte populaire",
    "tamazight",
@@ -2524,7 +2524,7 @@
   "titre": "La néologie dans le tamazight numérique : création lexicale sur Wikipédia en kabyle et sur les pages Facebook amazighes",
   "question": "Quels procédés de création lexicale les contributeurs amazighophones emploient-ils pour dire les réalités modernes et numériques, et quelle place y tiennent les emprunts au français ?",
   "sousDomaine": "lexicologie",
-  "resume": "Le tamazight, langue nationale et officielle en Algérie, se dote d'un vocabulaire moderne largement fabriqué en ligne. Le mémoire relève les néologismes du domaine numérique, scolaire et administratif dans les articles de Wikipédia en kabyle et sur des pages Facebook amazighes algériennes, puis les classe selon leur procédé (dérivation, composition, emprunt au français ou à l'arabe, calque, réactivation de mots anciens, emprunt panberbère). L'étudiant interroge aussi 10 à 15 locuteurs kabylophones ou chaouiphones sur la compréhension et l'acceptation de ces mots. Le travail part d'une thèse marocaine sur la néologie amazighe et l'applique aux variétés algériennes et au support numérique.",
+  "resume": "Le tamazight, langue nationale et officielle en Algérie, se dote d'un vocabulaire moderne largement fabriqué en ligne. Le mémoire relève les néologismes du domaine numérique, scolaire et administratif dans les articles de Wikipédia en kabyle et sur des pages Facebook amazighes algériennes, puis les classe selon leur procédé (dérivation, composition, emprunt au français ou à l'arabe, calque, réactivation de mots anciens, emprunt panberbère). L'étudiant interroge aussi 10 à 15 locuteurs kabylophones sur la compréhension et l'acceptation de ces mots. Le travail part d'une thèse marocaine sur la néologie amazighe et l'applique aux variétés algériennes et au support numérique.",
   "methode": "Relevé et classement lexicologique des néologismes (Sablayrolles) + test de compréhension et d'acceptabilité auprès de locuteurs",
   "corpus": "200 néologismes relevés dans 40 articles de Wikipédia en kabyle (kab.wikipedia.org) et 10 pages Facebook amazighes algériennes ; 10 à 15 locuteurs de Bordj Bou Arréridj (communes berbérophones des Bibans) ou de Béjaïa",
   "faisabilite": "Les sources sont en ligne et la wilaya voisine de Béjaïa comme le nord de la wilaya offrent des locuteurs ; l'étudiant doit lire le kabyle en graphie latine ou travailler avec un informateur.",
@@ -2552,7 +2552,7 @@
    "verifie": "2026-11-30",
    "preuve": "Page Toubkal: citation_title=LA NÉOLOGIE DANS LA LANGUE AMAZIGHE; citation_author=Hassana BOULAHFA; citation_publication_date=2019; citation_publisher=Faculté des Lettres et des Sciences Humaines - Saïs - Fès; mots-clés Néologie; langue amazighe; création lexicale. Pas de PDF en ligne sur la notice : type « thèse » déduit du catalogue national des thèses Toubkal."
   },
-  "angleOuvert": "La thèse étudie la néologie de l'amazighe du Maroc ; le mémoire porte sur le kabyle et le chaoui d'Algérie, sur la néologie spontanée des contributeurs en ligne et sur la réception de ces mots par les locuteurs.",
+  "angleOuvert": "La thèse étudie la néologie de l'amazighe du Maroc ; le mémoire porte sur le kabyle d'Algérie, sur la néologie spontanée des contributeurs en ligne et sur la réception de ces mots par les locuteurs.",
   "startup": null,
   "motsCles": [
    "néologie",
@@ -3135,14 +3135,14 @@
  },
  {
   "num": 75,
-  "slug": "chatgpt-sequences-fle-cycle-moyen-algerien-enseignants",
-  "titre": "ChatGPT, assistant de l'enseignant de FLE ? Analyse de séquences générées pour le cycle moyen algérien et des usages déclarés des enseignants de Bordj Bou Arréridj",
-  "question": "Les séquences didactiques produites par ChatGPT sont-elles conformes au programme de français du cycle moyen algérien et exploitables en classe, et comment les enseignants de la wilaya de Bordj Bou Arréridj s'en servent-ils ?",
+  "slug": "chatgpt-points-de-langue-cycle-moyen-analyse-linguistique",
+  "titre": "ChatGPT, assistant de l'enseignant de FLE ? Analyse linguistique des points de langue générés pour le cycle moyen algérien : règles, métalangage et exemples",
+  "question": "Les explications grammaticales (points de langue) que ChatGPT produit pour le programme de français du cycle moyen algérien sont-elles exactes, conformes au métalangage du manuel et adaptées au niveau des élèves, et comment les enseignants de Bordj Bou Arréridj jugent-ils ces explications ?",
   "sousDomaine": "didactique",
-  "resume": "Un mémoire liégeois a évalué la qualité de séquences didactiques produites par ChatGPT et interrogé 102 (futurs) enseignants de langues. L'étudiant transpose ce double dispositif au contexte algérien : il demande à ChatGPT des séquences pour des projets du programme de français du cycle moyen (1re à 4e AM), les évalue avec une grille (conformité au programme et au manuel, progression, adéquation au niveau, exactitude linguistique) puis interroge par questionnaire les enseignants de français de la wilaya sur leurs usages et leurs réserves.",
-  "methode": "Analyse de contenu de documents générés (grille d'évaluation didactique) + enquête par questionnaire auprès d'enseignants",
-  "corpus": "10 à 12 séquences générées par ChatGPT à partir du programme officiel du cycle moyen ; questionnaire en ligne auprès de 50 à 80 enseignants de français des CEM de la wilaya de BBA",
-  "faisabilite": "Les séquences se génèrent en quelques jours ; le questionnaire se diffuse par les groupes d'enseignants et l'inspection ; l'ensemble tient dans un semestre.",
+  "resume": "Un mémoire liégeois a évalué la qualité de séquences didactiques produites par ChatGPT et interrogé 102 (futurs) enseignants de langues. L'étudiant reprend ce dispositif au cycle moyen algérien, sous un angle linguistique : il demande à ChatGPT les points de langue du programme de français (1re à 4e AM) et analyse les explications produites : exactitude des règles, terminologie grammaticale comparée à celle du manuel, exemples (justes, naturels, adaptés au niveau), complexité des phrases d'explication. Un questionnaire recueille ensuite le jugement des enseignants de français de la wilaya sur ces explications. Le mémoire décrit la grammaire pédagogique que produit l'IA et ses écarts avec la norme scolaire algérienne.",
+  "methode": "Analyse linguistique des explications générées (grammaire pédagogique : exactitude des règles, métalangage comparé au manuel, typologie des erreurs, complexité syntaxique des explications) + questionnaire auprès d'enseignants",
+  "corpus": "Les explications de ChatGPT pour 20 à 25 points de langue du programme officiel du cycle moyen (grammaire, conjugaison, orthographe) et les pages correspondantes des manuels ; questionnaire en ligne auprès de 50 à 80 enseignants de français des CEM de la wilaya de BBA",
+  "faisabilite": "Les explications se génèrent en quelques jours et se comparent aux manuels disponibles ; le questionnaire se diffuse par les groupes d'enseignants et l'inspection ; l'ensemble tient dans un semestre.",
   "langues": [
    "francais"
   ],
@@ -3150,7 +3150,7 @@
    {
     "type": "ia",
     "role": "objet",
-    "detail": "Les séquences didactiques générées par ChatGPT et les usages qu'en font les enseignants sont étudiés."
+    "detail": "Les explications grammaticales générées par ChatGPT sont l'objet de l'analyse linguistique."
    }
   ],
   "statut": "existant",
@@ -3165,25 +3165,25 @@
    "verifie": "2026-11-30",
    "preuve": "Notice MatheO (mode=full) : dc.title=A critical study of ChatGPT's potential to support (novice) language teachers in the Wallonia-Brussels Federation ; dc.creator=Kokkinis, Konstantina ; dc.publisher=Université de Liège, Liège, Belgique ; dc.date.issued=2025-06-15 ; collection Master en langues et lettres modernes, finalité didactique. Résumé : analyse de séquences créées par ChatGPT + enquête auprès de 102 (futurs) enseignants."
   },
-  "angleOuvert": "Le mémoire source concerne l'enseignement des langues modernes en Belgique ; la conformité de ChatGPT à un programme national précis (cycle moyen algérien) et les pratiques d'enseignants de français en Algérie n'ont pas été évaluées.",
+  "angleOuvert": "Le mémoire source concerne l'enseignement des langues modernes en Belgique. Restent ouverts un programme national précis (cycle moyen algérien), l'analyse linguistique du français que ChatGPT produit pour ce niveau (règles, métalangage, exemples) et le jugement d'enseignants de français en Algérie.",
   "startup": null,
   "motsCles": [
    "ChatGPT",
-   "séquence didactique",
+   "grammaire pédagogique",
+   "métalangage",
    "cycle moyen",
-   "enseignants de FLE",
    "IA générative"
   ]
  },
  {
   "num": 76,
-  "slug": "evaluation-productions-ecrites-cycle-moyen-ia-vs-enseignants",
-  "titre": "Évaluer les productions écrites en FLE au cycle moyen algérien avec l'IA : comparaison des notes et des commentaires de ChatGPT et des enseignants",
-  "question": "Lorsqu'on lui fournit la grille officielle d'évaluation, un grand modèle de langage note-t-il les productions écrites d'élèves de quatrième année moyenne comme les enseignants de français, et ses commentaires sont-ils exploitables pour l'évaluation formative ?",
+  "slug": "retroaction-corrective-ia-enseignants-productions-ecrites-4am",
+  "titre": "La rétroaction corrective de l'IA et des enseignants : analyse linguistique des commentaires portés sur des productions écrites d'élèves de 4e année moyenne",
+  "question": "Quelles formes de rétroaction corrective (correction directe, indication de l'erreur, explication métalinguistique, reformulation) et quel métalangage un grand modèle de langage emploie-t-il sur des productions écrites d'élèves de quatrième année moyenne, comparés aux commentaires des enseignants de français, et quelles erreurs relève-t-il ou laisse-t-il passer ?",
   "sousDomaine": "didactique",
-  "resume": "La correction des productions écrites pèse lourd sur les enseignants de français du cycle moyen, et l'IA générative leur est proposée comme aide. L'étudiant recueille, avec autorisation, des copies anonymes d'élèves de quatrième année moyenne, les fait noter par plusieurs enseignants avec la grille officielle, puis par un grand modèle de langage avec la même grille et la même consigne. Il compare les notes (écarts, corrélations, accord entre correcteurs) et analyse la qualité des commentaires produits. Le mémoire mesure ce qu'une IA apporte réellement à l'évaluation au collège algérien et où elle échoue.",
-  "methode": "Étude comparative quantitative (corrélation, écarts moyens, accord inter-correcteurs) et qualitative (analyse des commentaires selon les critères de l'évaluation formative) ; entretiens avec les enseignants.",
-  "corpus": "60 productions écrites anonymes d'élèves de 4e année moyenne de deux collèges de Bordj Bou Arréridj, notées par 4 enseignants et par un LLM.",
+  "resume": "La correction des productions écrites pèse lourd sur les enseignants de français du cycle moyen, et l'IA générative leur est proposée comme aide. L'étudiant recueille, avec autorisation, des copies anonymes d'élèves de quatrième année moyenne, corrigées par des enseignants, puis les soumet à un grand modèle de langage avec la grille officielle. Il analyse la langue des deux séries de commentaires : types de rétroaction corrective, métalangage grammatical, modalisation et ménagement de l'élève, et les erreurs relevées ou manquées (orthographe, morphosyntaxe, lexique, interférences de l'arabe). Les notes sont comparées en complément. Le mémoire décrit ce que l'IA dit des erreurs des élèves, et comment elle le dit.",
+  "methode": "Typologie de la rétroaction corrective écrite (Ellis ; Lyster et Ranta) et analyse du métalangage et de la modalisation des commentaires ; analyse des erreurs relevées ou manquées ; comparaison complémentaire des notes (écarts, accord entre correcteurs).",
+  "corpus": "60 productions écrites anonymes d'élèves de 4e année moyenne de deux collèges de Bordj Bou Arréridj, avec les corrections et commentaires de 4 enseignants et ceux d'un grand modèle de langage.",
   "faisabilite": "L'accès aux copies passe par un stage ou un enseignant partenaire ; la saisie de 60 copies et leur double notation tiennent en un mois ; le reste du semestre sert à l'analyse.",
   "langues": [
    "francais",
@@ -3193,7 +3193,7 @@
    {
     "type": "ia",
     "role": "objet",
-    "detail": "Un grand modèle de langage note et commente les copies avec la grille officielle ; la fiabilité de cette notation, comparée à celle des enseignants, est l'objet de l'étude."
+    "detail": "Les commentaires et les corrections produits par un grand modèle de langage sur les copies sont l'objet de l'analyse linguistique."
    }
   ],
   "statut": "existant",
@@ -3208,14 +3208,14 @@
    "verifie": "2026-11-30",
    "preuve": "API HAL https://api.archives-ouvertes.fr/search/?q=halId_s:dumas-01078272 : title_s=« L’évaluation en FLE à l’école primaire publique en Algérie : formations, représentations et pratiques » ; authFullName_s=Mohamed Mehdi Aoudache ; institution=Université Grenoble Alpes [2016-2019], Université Stendhal - Grenoble 3 ; producedDateY_i=2014 ; docType_s=MEM (mémoire déposé sur DUMAS) ; director_s=Laura Abou Haidar ; uri_s=https://dumas.ccsd.cnrs.fr/dumas-01078272v1. La page DUMAS elle-même renvoie un contrôle anti-robot depuis la machine de recherche (curl : « Making sure you're not a bot! » ; Chrome headless : « Access Denied ») ; l'enregistrement a donc été lu dans l'API officielle de HAL/DUMAS, dont uri_s est l'URL donnée."
   },
-  "angleOuvert": "Le mémoire de 2014 analyse, par questionnaire auprès de 82 enseignants du primaire de la circonscription d'Azzaba, l'écart entre les pratiques d'évaluation en FLE et les recommandations officielles. Restent ouverts le cycle moyen, l'évaluation réelle de copies d'élèves plutôt que les déclarations, et l'arrivée de l'IA comme correcteur.",
+  "angleOuvert": "Le mémoire de 2014 analyse, par questionnaire auprès de 82 enseignants du primaire de la circonscription d'Azzaba, l'écart entre les pratiques d'évaluation en FLE et les recommandations officielles. Restent ouverts le cycle moyen, l'analyse des corrections réellement portées sur des copies plutôt que des déclarations, et l'arrivée de l'IA comme correcteur.",
   "startup": null,
   "motsCles": [
-   "évaluation",
+   "rétroaction corrective",
+   "métalangage",
    "production écrite",
    "cycle moyen",
-   "IA générative",
-   "FLE"
+   "IA générative"
   ]
  },
  {
@@ -3352,10 +3352,10 @@
   "num": 80,
   "slug": "module-francais-medical-en-ligne-ia-generative",
   "titre": "Concevoir un module de français médical en ligne pour les étudiants de première année de médecine : analyse des besoins et apport de l'IA générative",
-  "question": "Quels sont les besoins langagiers des étudiants algériens de première année de médecine, formés en français, et comment un module en ligne appuyé sur l'IA générative peut-il y répondre ?",
+  "question": "Quelles difficultés linguistiques (termes médicaux de formation savante, structures du discours des cours) les supports de première année de médecine posent-ils à des étudiants algériens formés en arabe au lycée, et comment un module en ligne appuyé sur l'IA générative peut-il y répondre ?",
   "sousDomaine": "didactique",
-  "resume": "En Algérie, les études de médecine se font en français alors que les bacheliers ont suivi un enseignement scientifique en arabe. Le mémoire mène une analyse des besoins (questionnaire aux étudiants, entretiens avec des enseignants, analyse de supports de cours) selon la démarche du français sur objectif spécifique, puis conçoit un module en ligne de quelques séances : terminologie médicale, compréhension de cours magistraux, rédaction d'une observation. L'étudiant teste aussi l'usage encadré d'une IA générative pour produire exercices et explications terminologiques, et en évalue la fiabilité. Il prolonge une thèse marocaine sur le e-learning au service du français médical.",
-  "methode": "Démarche FOS (Mangiante et Parpette) : analyse des besoins par questionnaire et entretiens, conception d'un module, mise à l'essai et questionnaire de satisfaction",
+  "resume": "En Algérie, les études de médecine se font en français alors que les bacheliers ont suivi un enseignement scientifique en arabe. Le mémoire mène une analyse des besoins (questionnaire aux étudiants, entretiens avec des enseignants, analyse linguistique de supports de cours : termes de formation savante, nominalisations, passif, connecteurs) selon la démarche du français sur objectif spécifique, puis conçoit un module en ligne de quelques séances : terminologie médicale, compréhension de cours magistraux, rédaction d'une observation. L'étudiant teste aussi l'usage encadré d'une IA générative pour produire exercices et explications terminologiques, et en évalue la fiabilité. Il prolonge une thèse marocaine sur le e-learning au service du français médical.",
+  "methode": "Démarche FOS (Mangiante et Parpette) : analyse des besoins par questionnaire et entretiens, analyse linguistique des supports de cours (terminologie et formation savante des termes, structures syntaxiques du discours médical), conception d'un module, mise à l'essai et questionnaire de satisfaction",
   "corpus": "60 à 80 étudiants de première année de médecine (faculté de médecine de Sétif, voisine de Bordj Bou Arréridj) ; 4 enseignants ; 10 supports de cours",
   "faisabilite": "La faculté de médecine de Sétif est à 70 km ; le module se construit sur Moodle ou Google Classroom, gratuits. L'expérimentation se limite à trois ou quatre séances.",
   "langues": [
@@ -3672,13 +3672,13 @@
  },
  {
   "num": 88,
-  "slug": "voyelles-orales-francaises-eleves-primaire-algeriens",
-  "titre": "Perception et production des voyelles orales du français par des élèves algériens de troisième année primaire : étude acoustique et pistes de remédiation numérique",
-  "question": "Quelles voyelles orales du français (notamment /y/, /ø/, /œ/, /e/-/ɛ/) les élèves de troisième année primaire de Bordj Bou Arréridj perçoivent-ils et produisent-ils mal, et pourquoi au regard de la darija et de l'arabe standard ?",
+  "slug": "voyelles-orales-francaises-eleves-4ap-algeriens",
+  "titre": "Perception et production des voyelles orales du français par des élèves algériens de quatrième année primaire : étude acoustique et pistes de remédiation numérique",
+  "question": "Quelles voyelles orales du français (notamment /y/, /ø/, /œ/, /e/-/ɛ/) les élèves de quatrième année primaire de Bordj Bou Arréridj perçoivent-ils et produisent-ils mal, et pourquoi au regard de la darija et de l'arabe standard ?",
   "sousDomaine": "phonetique",
-  "resume": "En Algérie, le français commence en troisième année primaire chez des enfants dont les langues (darija, arabe standard, parfois tamazight) n'ont que trois timbres vocaliques de base. Le mémoire fait passer à des élèves un test de discrimination auditive de paires minimales et un test de production (dénomination d'images) ; les productions sont analysées sous Praat (formants F1, F2) et comparées à des locuteurs de référence. L'étudiant explique les confusions par le système vocalique des langues premières et propose une courte série d'exercices audio en ligne pour les enseignants. Il reprend le protocole d'une thèse sur les voyelles françaises chez des enfants tunisiens néo-apprenants.",
+  "resume": "En Algérie, le français est enseigné à partir de la quatrième année primaire depuis la rentrée 2026-2027, à des enfants dont les langues (darija, arabe standard, parfois tamazight) n'ont que trois timbres vocaliques de base. Le mémoire fait passer à des élèves un test de discrimination auditive de paires minimales et un test de production (dénomination d'images) ; les productions sont analysées sous Praat (formants F1, F2) et comparées à des locuteurs de référence. L'étudiant explique les confusions par le système vocalique des langues premières et propose une courte série d'exercices audio en ligne pour les enseignants. Il reprend le protocole d'une thèse sur les voyelles françaises chez des enfants tunisiens néo-apprenants.",
   "methode": "Phonétique expérimentale : test de perception (discrimination AX) + test de production analysé acoustiquement sous Praat",
-  "corpus": "30 élèves de troisième année primaire de deux écoles de Bordj Bou Arréridj (avec autorisation de la direction de l'éducation et des parents) ; 4 locuteurs de référence",
+  "corpus": "30 élèves de quatrième année primaire de deux écoles de Bordj Bou Arréridj (avec autorisation de la direction de l'éducation et des parents) ; 4 locuteurs de référence",
   "faisabilite": "Les tests durent 10 minutes par élève ; Praat est gratuit. Les autorisations sont à demander dès le début du semestre.",
   "langues": [
    "francais",
@@ -3709,7 +3709,7 @@
    "verifie": "2026-11-30",
    "preuve": "Page HAL TEL: citation_title=Perception et production des voyelles orales françaises par des enfants tunisiens néo-apprenants du français; citation_author=Zeineb Ammar; citation_publication_date=2018/11/22; citation_dissertation_institution=Université Sorbonne Paris Cité. Thèse française portant sur des enfants tunisiens."
   },
-  "angleOuvert": "La thèse étudie des enfants tunisiens ; le mémoire applique le protocole à des enfants algériens au moment exact où commence l'apprentissage du français, et ajoute une remédiation numérique simple.",
+  "angleOuvert": "La thèse étudie des enfants tunisiens ; le mémoire applique le protocole à des enfants algériens dans leurs premières années d'apprentissage du français, et ajoute une remédiation numérique simple.",
   "startup": "Les exercices audio de discrimination des voyelles peuvent devenir une ressource en ligne pour les enseignants et les parents d'élèves du primaire, avec un modèle économique de ressource éducative (arrêté 008 de 2025).",
   "motsCles": [
    "voyelles orales",
@@ -3974,7 +3974,7 @@
    "verifie": "2026-11-30",
    "preuve": "Page handle ouverte (titre de page = titre du travail) et métadonnées via l'API du dépôt : dc.title=L'émergence de l'oralité dans les commentaires publiés sur TikTok. Etude quantitative et qualitative ; dc.contributor.author=Djerdi, Nour El Kouloub ; Chenika, Inesse ; dc.publisher=University of Tlemcen ; dc.date.issued=2024-01-21 ; dc.type=Thesis ; collection=Master en Français ; dc.subject=étude lexico-sémantique, oralité, commentaires, TikTok."
   },
-  "angleOuvert": "Le mémoire de Tlemcen étudie les traces d'oralité dans les commentaires TikTok sous un angle lexico-sémantique. Reste ouverte l'analyse proprement syntaxique (négation, interrogation, dislocation) sur un corpus plus large et outillé.",
+  "angleOuvert": "Le mémoire de Tlemcen étudie les traces d'oralité dans les commentaires TikTok sous un angle lexico-sémantique. Reste ouverte l'analyse proprement syntaxique (interrogation, dislocation, ellipse) sur un corpus plus large et outillé.",
   "startup": null,
   "motsCles": [
    "syntaxe de l'oral",
