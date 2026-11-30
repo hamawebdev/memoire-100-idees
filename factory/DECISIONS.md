@@ -90,3 +90,8 @@ Ce travail a été mené sans pouvoir vous poser de questions. Chaque point lais
 **Pourquoi :** GitHub Pages est gratuit pour un dépôt public. Publier le site déjà construit garantit que la version en ligne est exactement celle qui a été testée, sans dépendre d'une compilation sur les serveurs de GitHub.
 **Écarté :** un dépôt privé (Pages n'y est pas gratuit) ; une compilation par GitHub Actions (une étape de plus qui pourrait échouer sans que personne ne la surveille).
 **À savoir :** le dépôt public contient aussi les fichiers de travail de l'équipe (`factory/`, `research/`), dont votre demande initiale (université et spécialité). Aucune adresse e-mail n'y figure : les commits utilisent l'adresse anonyme de GitHub.
+
+## D19. La recherche « kabyle », « chaoui », « mozabite » ne trouve que les idées qui les nomment
+**Constat :** sur chaque fiche concernée, la langue s'affiche « Tamazight (kabyle, chaoui, mozabite…) ». Les variétés entre parenthèses ne sont que des exemples de ce que recouvre le tamazight.
+**Décision :** rechercher « tamazight » trouve toutes les idées qui touchent cette langue. En revanche, rechercher « chaoui » (ou « kabyle », « mozabite ») ne trouve que les idées qui parlent vraiment de cette variété : 3 pour le chaoui, 17 pour le kabyle.
+**Écarté :** faire remonter les 29 idées amazighes pour chaque variété. La recherche « chaoui » afficherait alors surtout des sujets sur le kabyle, ce qui vous induirait en erreur.
