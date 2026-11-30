@@ -455,5 +455,159 @@
     "angleOuvert": "La thèse étudie « on » dans une revue française de vulgarisation ; le mémoire compare des textes de journalistes algériens à des textes produits par une IA générative, question que la thèse ne pouvait pas poser.",
     "startup": null,
     "motsCles": ["pronom on", "énonciation", "vulgarisation scientifique", "ChatGPT", "texte généré"]
+  },
+  {
+    "num": null,
+    "slug": "module-francais-medical-en-ligne-ia-generative",
+    "titre": "Concevoir un module de français médical en ligne pour les étudiants de première année de médecine : analyse des besoins et apport de l'IA générative",
+    "question": "Quels sont les besoins langagiers des étudiants algériens de première année de médecine, formés en français, et comment un module en ligne appuyé sur l'IA générative peut-il y répondre ?",
+    "sousDomaine": "didactique",
+    "resume": "En Algérie, les études de médecine se font en français alors que les bacheliers ont suivi un enseignement scientifique en arabe. Le mémoire mène une analyse des besoins (questionnaire aux étudiants, entretiens avec des enseignants, analyse de supports de cours) selon la démarche du français sur objectif spécifique, puis conçoit un module en ligne de quelques séances : terminologie médicale, compréhension de cours magistraux, rédaction d'une observation. L'étudiant teste aussi l'usage encadré d'une IA générative pour produire exercices et explications terminologiques, et en évalue la fiabilité. Il prolonge une thèse marocaine sur le e-learning au service du français médical.",
+    "methode": "Démarche FOS (Mangiante et Parpette) : analyse des besoins par questionnaire et entretiens, conception d'un module, mise à l'essai et questionnaire de satisfaction",
+    "corpus": "60 à 80 étudiants de première année de médecine (faculté de médecine de Sétif, voisine de Bordj Bou Arréridj) ; 4 enseignants ; 10 supports de cours",
+    "faisabilite": "La faculté de médecine de Sétif est à 70 km ; le module se construit sur Moodle ou Google Classroom, gratuits. L'expérimentation se limite à trois ou quatre séances.",
+    "langues": ["francais", "arabe-standard"],
+    "technologie": [
+      { "type": "site-web", "role": "livrable", "detail": "Un module de français médical en ligne (Moodle ou Google Classroom) est livré avec le mémoire." },
+      { "type": "ia", "role": "outil", "detail": "Une IA générative sert à produire des exercices terminologiques dont la fiabilité est vérifiée." }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Le E-Learning au service du FOS et de l'enseignement : Cas du Français Médical",
+      "auteur": "Meriyem Addad",
+      "institution": "Université Sidi Mohamed Ben Abdellah, Faculté des Sciences Dhar El Mahraz, Fès",
+      "pays": "Maroc",
+      "annee": 2021,
+      "type": "these",
+      "url": "https://toubkal.imist.ma/handle/123456789/15008",
+      "verifie": "2026-11-30",
+      "preuve": "Page Toubkal: citation_title=Le E-Learning au service du FOS et de l'enseignement : Cas du Français Médical; citation_author=Addad Meriyem; citation_publication_date=2021; citation_publisher=Université Sidi Mohamed Ben Abdellah, Faculté des Sciences - Dhar El Mahraz -, Fès. PDF ouvert: « Thèse pour l'Obtention du Doctorat », année universitaire 2020/2021."
+    },
+    "angleOuvert": "La thèse traite le e-learning en français médical au Maroc ; le mémoire part des besoins d'étudiants algériens passés d'un baccalauréat arabisé à des études médicales en français, et évalue l'apport et les limites de l'IA générative dans un tel module.",
+    "startup": null,
+    "motsCles": ["français sur objectif spécifique", "français médical", "e-learning", "IA générative", "analyse des besoins"]
+  },
+  {
+    "num": null,
+    "slug": "technolecte-etudiants-informatique-algeriens-reseaux-sociaux",
+    "titre": "Le technolecte des étudiants en informatique algériens sur les réseaux sociaux numériques : emprunts, abréviations et alternance français/anglais/darija",
+    "question": "Comment les étudiants algériens en informatique construisent-ils leur vocabulaire technique sur les réseaux sociaux, et quelle place y occupent respectivement le français, l'anglais et la darija ?",
+    "sousDomaine": "sociolinguistique",
+    "resume": "Les étudiants en informatique échangent sur des groupes Facebook, des serveurs Discord et LinkedIn dans un mélange de français, d'anglais et de darija. Le mémoire relève leur vocabulaire technique (programmation, réseaux, IA) et décrit les procédés : emprunts à l'anglais intégrés ou non, calques, abréviations, verbes hybrides (« déployer », « pusher », « debugger » conjugués en darija). Un questionnaire auprès d'étudiants du département d'informatique de l'université de Bordj Bou Arréridj complète l'analyse par leurs représentations : l'anglais remplace-t-il le français comme langue de la technique ? Le travail prolonge une thèse tunisienne en cotutelle sur le technolecte des ingénieurs tunisiens sur les réseaux sociaux.",
+    "methode": "Analyse sociolinguistique et lexicale d'un corpus numérique + questionnaire de pratiques et de représentations",
+    "corpus": "800 messages publics de 5 groupes Facebook et de 2 serveurs Discord d'étudiants algériens en informatique ; questionnaire auprès de 70 étudiants en informatique de l'université de Bordj Bou Arréridj",
+    "faisabilite": "Les groupes sont accessibles avec un compte ; le département d'informatique de l'université est sur place pour le questionnaire. Le tout tient dans un semestre.",
+    "langues": ["francais", "anglais", "arabe-algerien"],
+    "technologie": [
+      { "type": "application", "role": "objet", "detail": "Les échanges étudiés se tiennent sur Facebook, Discord et LinkedIn." }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Le technolecte des ingénieurs tunisiens sur les réseaux sociaux numériques",
+      "auteur": "Mouna Cherni",
+      "institution": "Université d'Orléans et Université de Carthage (cotutelle)",
+      "pays": "France et Tunisie (cotutelle)",
+      "annee": 2025,
+      "type": "these",
+      "url": "https://theses.hal.science/tel-05567124v1",
+      "verifie": "2026-11-30",
+      "preuve": "Page HAL TEL: citation_title=Le technolecte des ingénieurs tunisiens sur les réseaux sociaux numériques; citation_author=Mouna Cherni; citation_publication_date=2025/12/18; citation_dissertation_institution=Université d'Orléans ; Université de Carthage (Tunisie). Résumé: pratiques linguistiques d'élèves-ingénieurs et ingénieurs informaticiens tunisiens sur trois réseaux sociaux dont LinkedIn."
+    },
+    "angleOuvert": "La thèse décrit le technolecte d'ingénieurs tunisiens ; le mémoire porte sur des étudiants algériens, ajoute Discord et interroge la concurrence nouvelle entre l'anglais et le français dans la langue technique en Algérie.",
+    "startup": null,
+    "motsCles": ["technolecte", "emprunt", "anglais", "réseaux sociaux", "informatique"]
+  },
+  {
+    "num": null,
+    "slug": "corpus-oral-transcrit-darija-bordj-bou-arreridj-en-ligne",
+    "titre": "Constituer un corpus oral transcrit et annoté de la darija de Bordj Bou Arréridj : convention de transcription, lexique et mise en ligne",
+    "question": "Quelle convention de transcription permet d'écrire de façon cohérente la darija de Bordj Bou Arréridj, avec ses emprunts au français, et quelles ressources un petit corpus oral annoté peut-il offrir aux chercheurs et aux outils de TAL ?",
+    "sousDomaine": "linguistique-de-corpus-tal",
+    "resume": "La darija algérienne manque de ressources linguistiques ouvertes. Le mémoire enregistre des conversations spontanées entre locuteurs de Bordj Bou Arréridj, propose une convention de transcription orthographique (en graphie arabe et en translittération latine) qui traite les emprunts au français et les phénomènes de l'oral (hésitations, chevauchements), transcrit environ deux heures de parole et en tire un lexique fréquentiel. Le corpus et le lexique sont publiés sur un petit site consultable, avec une recherche simple. L'étudiant teste aussi une première transcription automatique pour mesurer le gain de temps. Le travail s'inspire d'une thèse de l'Université de Sfax qui a construit le corpus oral STAC pour le dialecte tunisien.",
+    "methode": "Linguistique de corpus oral : enregistrement, convention de transcription, annotation (ELAN), lexique fréquentiel ; évaluation d'une pré-transcription automatique",
+    "corpus": "2 heures de conversations spontanées entre 16 locuteurs de Bordj Bou Arréridj (âges, sexes et quartiers variés), avec consentement écrit",
+    "faisabilite": "L'enregistrement se fait au smartphone dans l'entourage ; ELAN est gratuit. Deux heures de transcription représentent environ six semaines de travail, et le site est une page statique simple.",
+    "langues": ["arabe-algerien", "francais"],
+    "technologie": [
+      { "type": "site-web", "role": "livrable", "detail": "Le corpus transcrit et le lexique sont publiés sur un site consultable." },
+      { "type": "ia", "role": "outil", "detail": "Une pré-transcription automatique est testée pour mesurer le gain de temps." }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Traitement automatique du dialecte tunisien : construction de ressources linguistiques",
+      "auteur": "Inès Zribi",
+      "institution": "Université de Sfax",
+      "pays": "Tunisie",
+      "annee": 2016,
+      "type": "these",
+      "url": "https://hal.science/tel-02869866v1",
+      "verifie": "2026-11-30",
+      "preuve": "Page HAL: citation_title=TRAITEMENT AUTOMATIQUE DU DIALECTE TUNISIEN : CONSTRUCTION DE RESSOURCES LINGUISTIQUES; citation_author=Inès Zribi; citation_publication_date=2016/12/05; citation_dissertation_institution=Université de Sfax (Tunisie). Résumé: création du corpus STAC (Spoken Tunisian Arabic Corpus), conventions de transcription, lexique du dialecte tunisien."
+    },
+    "angleOuvert": "La thèse construit des ressources pour le dialecte tunisien dans une visée informatique ; le mémoire documente une variété algérienne précise (Bordj Bou Arréridj), traite explicitement les emprunts au français et rend le corpus consultable en ligne.",
+    "startup": null,
+    "motsCles": ["corpus oral", "darija", "convention de transcription", "ressources linguistiques", "TAL"]
+  },
+  {
+    "num": null,
+    "slug": "prosodie-emotions-voix-humaine-voix-synthese-ia",
+    "titre": "La prosodie des émotions dans la lecture expressive en français : voix d'étudiants algériens et voix de synthèse générées par IA",
+    "question": "Par quels paramètres prosodiques (fréquence fondamentale, intensité, débit, pauses) la joie, la colère et la tristesse sont-elles réalisées par des lecteurs algériens et par des voix de synthèse, et les auditeurs les reconnaissent-ils de la même manière ?",
+    "sousDomaine": "phonetique",
+    "resume": "Les voix de synthèse produites par IA lisent désormais des textes avec une intonation « expressive ». Le mémoire fait lire un même court texte dialogué, avec trois consignes émotionnelles, par des étudiants de français de Bordj Bou Arréridj et par deux voix de synthèse gratuites. L'étudiant mesure avec Praat la fréquence fondamentale, son étendue, l'intensité, le débit et les pauses, puis fait écouter les enregistrements à un jury d'auditeurs chargé de reconnaître l'émotion. La comparaison montre ce que la machine imite et ce qui lui manque. La démarche « isotextuelle » (plusieurs réalisations d'un même texte) vient d'une thèse en cotutelle avec l'Université de Tunis El Manar.",
+    "methode": "Phonétique expérimentale : analyse acoustique sous Praat + test de perception auprès d'auditeurs",
+    "corpus": "Un texte dialogué de 150 mots lu avec 3 émotions par 12 étudiants (36 enregistrements) et par 2 voix de synthèse (6 enregistrements) ; 30 auditeurs pour le test de perception",
+    "faisabilite": "Enregistrements au smartphone en salle calme, Praat gratuit, voix de synthèse accessibles en ligne gratuitement ; le test de perception se fait avec un formulaire en ligne.",
+    "langues": ["francais"],
+    "technologie": [
+      { "type": "ia", "role": "objet", "detail": "Des voix de synthèse générées par IA sont analysées et comparées aux voix humaines." },
+      { "type": "application", "role": "outil", "detail": "Le logiciel Praat sert aux mesures acoustiques." }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Analyse prosodique et sémantique des formes de réalisation prosodique des émotions dans des œuvres théâtrales en français et en arabe tunisien : approches isotextuelle, allotextuelle et isosegmentale",
+      "auteur": "Zaineb Bouzayenne",
+      "institution": "Université d'Orléans et Université de Tunis El Manar (cotutelle)",
+      "pays": "France et Tunisie (cotutelle)",
+      "annee": 2021,
+      "type": "these",
+      "url": "https://theses.hal.science/tel-03510429v1",
+      "verifie": "2026-11-30",
+      "preuve": "Page HAL TEL: citation_title=Analyse prosodique et sémantique des formes de réalisation prosodique des émotions dans des œuvres théâtrales en français et en arabe tunisien : approches isotextuelle, allotextuelle et isosegmentale; citation_author=Zaineb Bouzayenne; citation_publication_date=2021/03/29; citation_dissertation_institution=Université d'Orléans ; Université de Tunis El Manar."
+    },
+    "angleOuvert": "La thèse compare des réalisations théâtrales professionnelles en français et en arabe tunisien ; le mémoire applique la démarche isotextuelle à des lecteurs algériens non professionnels et à des voix de synthèse, et y ajoute un test de perception.",
+    "startup": null,
+    "motsCles": ["prosodie", "émotions", "synthèse vocale", "Praat", "perception"]
+  },
+  {
+    "num": null,
+    "slug": "variation-graphique-darija-latine-translitteration-automatique",
+    "titre": "Écrire la darija en caractères latins : variation graphique dans les messages d'étudiants et fiabilité de la translittération automatique",
+    "question": "Quelles conventions graphiques (chiffres, digrammes, orthographe française) les étudiants algériens utilisent-ils pour écrire la darija en caractères latins, et les outils automatiques parviennent-ils à convertir ces écrits en graphie arabe ?",
+    "sousDomaine": "linguistique-de-corpus-tal",
+    "resume": "Dans les messageries, la darija s'écrit souvent en caractères latins avec des chiffres (3, 7, 9) et des graphies empruntées au français. Le mémoire décrit cette variation : pour chaque son de la darija sans équivalent en français, quelles graphies concurrentes sont employées, par qui et dans quels contextes, et quelles représentations les scripteurs ont de ces choix. L'étudiant soumet ensuite un échantillon de messages à des outils de translittération automatique (clavier Gboard, Google Traduction, ChatGPT) et mesure les erreurs de conversion vers la graphie arabe. Le travail s'inspire d'une thèse en cotutelle franco-libanaise sur les variantes graphiques numériques au Liban.",
+    "methode": "Description sociolinguistique de la variation graphique sur corpus + questionnaire de représentations + évaluation de la translittération automatique (taux d'erreur par caractère)",
+    "corpus": "1 200 messages de groupes WhatsApp et Messenger d'étudiants de Bordj Bou Arréridj, transmis avec leur accord et anonymisés ; questionnaire auprès de 60 scripteurs ; 200 messages soumis à trois outils",
+    "faisabilite": "Les messages s'obtiennent auprès de camarades volontaires ; l'analyse se fait dans un tableur et les outils de translittération sont gratuits.",
+    "langues": ["arabe-algerien", "francais", "arabe-standard"],
+    "technologie": [
+      { "type": "application", "role": "objet", "detail": "Les messages proviennent de WhatsApp et Messenger." },
+      { "type": "ia", "role": "objet", "detail": "La conversion automatique de l'arabizi vers la graphie arabe par trois outils est évaluée." }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Variantes graphiques numériques dans le contexte libanais : description sociolinguistique des pratiques et des représentations",
+      "auteur": "Bariaa Skaf",
+      "institution": "Université Grenoble Alpes et Université de Balamand, Tripoli (cotutelle)",
+      "pays": "France et Liban (cotutelle)",
+      "annee": 2018,
+      "type": "these",
+      "url": "https://theses.hal.science/tel-01871863v1",
+      "verifie": "2026-11-30",
+      "preuve": "Page HAL TEL: citation_title=Variantes graphiques numériques dans le contexte libanais : Description sociolinguistique des pratiques et des représentations; citation_author=Bariaa Skaf; citation_publication_date=2018/07/11; citation_dissertation_institution=Université Grenoble Alpes ; Université de Balamand (Tripoli, Liban)."
+    },
+    "angleOuvert": "La thèse décrit les graphies numériques de l'arabe libanais ; le mémoire porte sur la darija algérienne, où l'influence de l'orthographe française est plus forte, et ajoute l'évaluation des outils de translittération automatique.",
+    "startup": null,
+    "motsCles": ["arabizi", "variation graphique", "translittération", "messagerie", "darija"]
   }
 ]
