@@ -1,0 +1,330 @@
+Aller au contenu
+100
+idées de mémoire
+Master 2 · Sciences du langage · Français
+Accueil
+Les 100 idées
+Sous-domaines
+Méthode
+Décisions
+Les 100 idées
+
+Filtrez par sous-domaine, par statut (travail existant ou idée nouvelle) et par technologie, ou cherchez un mot. Cliquez sur un titre pour lire la fiche complète.
+
+Rechercher
+Sous-domaine
+Tous les sous-domaines
+Sociolinguistique (17)
+Analyse du discours (14)
+Pragmatique et interactions (10)
+Sémiotique (12)
+Lexicologie, terminologie et néologie (10)
+Linguistique de corpus et TAL (10)
+Didactique du FLE (9)
+Phonétique et phonologie (10)
+Syntaxe et sémantique (8)
+Statut
+Tous
+Travail existant (67)
+Idée nouvelle (33)
+Technologie
+Toutes
+IA (42)
+Application (45)
+Site web (51)
+Sans technologie (7)
+Projet startup seulement (6)
+Filtrer
+Tout afficher
+
+27 idée(s) sur 100
+
+N° 6
+
+Le technolecte des étudiants en informatique algériens sur les réseaux sociaux numériques : emprunts, abréviations et alternance français/anglais/darija
+
+Comment les étudiants algériens en informatique construisent-ils leur vocabulaire technique sur les réseaux sociaux, et quelle place y occupent respectivement le français, l'anglais et la darija ?
+
+Travail existant
+Sociolinguistique
+Site web
+Application
+
+N° 13
+
+Tifinagh, latin ou arabe ? Les choix graphiques pour écrire le tamazight sur les pages Facebook kabyles et chaouies autour de Yennayer
+
+Quelles graphies les pages Facebook associatives kabyles et chaouies utilisent-elles pour écrire le tamazight à l'occasion de Yennayer, quelle place le français y occupe-t-il face au tamazight et à l'arabe, et ces choix diffèrent-ils entre les deux aires ?
+
+Idée nouvelle
+Sociolinguistique
+Site web
+
+N° 15
+
+« Il ne sait même pas parler français ! » : discours puristes et insécurité linguistique dans les pages Facebook algériennes qui épinglent les fautes de français
+
+Quelles représentations de la norme du français et de ses locuteurs légitimes expriment les publications et commentaires algériens qui se moquent des fautes de français de personnalités publiques, et comment des étudiants de français de Bordj Bou Arréridj se situent-ils face à ce purisme ?
+
+Travail existant
+Sociolinguistique
+Site web
+Application
+
+N° 21
+
+Couper Internet pour sauver le baccalauréat ? Légitimation et contestation dans le discours de la presse et des internautes algériens
+
+Par quels arguments et quelles désignations la presse algérienne et les internautes justifient-ils ou contestent-ils les coupures et restrictions d'Internet pendant le baccalauréat ?
+
+Idée nouvelle
+Analyse du discours
+Site web
+
+N° 23
+
+L'ethos numérique de l'université algérienne : discours et langues de la page Facebook officielle de l'université de Bordj Bou Arréridj
+
+Quelle image d'elle-même l'université de Bordj Bou Arréridj construit-elle dans les publications de sa page Facebook officielle, et quelle place y donne-t-elle à l'arabe, au français et à l'anglais ?
+
+Idée nouvelle
+Analyse du discours
+Site web
+
+N° 25
+
+Publicités algériennes rédigées par des humains et publicités générées par l'IA : étude comparative des stratégies argumentatives
+
+Les textes publicitaires générés par un modèle de langage pour des produits algériens mobilisent-ils les mêmes stratégies argumentatives (ethos, pathos, logos, références culturelles, alternance de langues) que les publicités conçues par des agences algériennes ?
+
+Travail existant
+Analyse du discours
+IA
+
+N° 28
+
+La violence verbale envers les femmes dans les commentaires Facebook algériens : annotation humaine et détection automatique par l'intelligence artificielle
+
+Dans quelle mesure un outil d'intelligence artificielle repère-t-il les formes de violence verbale (insulte, mépris, menace, ironie) que l'analyse du discours identifie dans des commentaires plurilingues algériens, et quelles formes lui échappent ?
+
+Travail existant
+Analyse du discours
+IA
+Site web
+
+N° 29
+
+Vrai ou généré ? Discours de croyance et de dévoilement face aux images produites par l'intelligence artificielle dans les commentaires Facebook algériens
+
+Comment les internautes algériens réagissent-ils, dans leurs commentaires, à des images ou vidéos générées par l'intelligence artificielle publiées comme vraies, et par quels marqueurs discursifs expriment-ils la croyance, le doute ou le dévoilement ?
+
+Idée nouvelle
+Analyse du discours
+IA
+Site web
+
+N° 30
+
+ChatGPT et la peur d'être « détecté » : discours d'étudiants et d'enseignants algériens sur l'usage et la détection de l'IA dans les écrits universitaires
+
+Comment les étudiants et les enseignants de français d'une université algérienne parlent-ils de l'usage de l'IA générative dans les écrits universitaires et de sa détection, et quelles figures (le tricheur, la victime, le contrôleur) construisent-ils dans leurs discours ?
+
+Travail existant
+Analyse du discours
+IA
+Site web
+
+N° 34
+
+Se plaindre en ligne : actes de réclamation des clients et réponses des gestionnaires de pages Facebook d'Algérie Télécom et de Sonelgaz
+
+Comment les clients formulent-ils leurs réclamations sous les publications Facebook d'Algérie Télécom et de Sonelgaz, et par quelles stratégies de politesse et de réparation les gestionnaires de ces pages y répondent-ils ?
+
+Idée nouvelle
+Pragmatique et interactions
+Site web
+
+N° 41
+
+L'ironie dans les commentaires Facebook algériens sur l'actualité : repérage par des lecteurs humains et par un modèle de langue
+
+Quels indices linguistiques et contextuels permettent de reconnaître l'ironie dans les commentaires Facebook algériens sur l'actualité, et un modèle de langue parvient-il à la repérer aussi bien que des lecteurs humains ?
+
+Idée nouvelle
+Pragmatique et interactions
+IA
+Site web
+
+N° 43
+
+De l'affiche au reel Instagram : approche sémio-pragmatique des publicités numériques des opérateurs de téléphonie mobile en Algérie (Mobilis, Djezzy, Ooredoo)
+
+Comment les opérateurs de téléphonie mobile algériens combinent-ils image, texte multilingue (arabe, darija, français, tamazight) et format vidéo dans leurs publicités sur Instagram et Facebook, et quelles stratégies de persuasion en résultent ?
+
+Travail existant
+Sémiotique
+Application
+Site web
+
+N° 46
+
+Rire du baccalauréat : étude sémio-linguistique des mèmes algériens en darija et en français sur Facebook
+
+Comment les mèmes algériens consacrés au baccalauréat articulent-ils l'image et le texte en darija et en français pour produire l'humour, et quelles références culturelles partagées supposent-ils chez le lecteur ?
+
+Travail existant
+Sémiotique
+Site web
+
+N° 47
+
+Mèmes et caricatures générées par l'IA sur les pages Facebook algériennes : analyse sémiotique d'un nouveau genre satirique
+
+Quels procédés sémiotiques (détournement, intertexte, rapport texte/image) caractérisent les mèmes et caricatures produits avec des générateurs d'images par IA sur les pages Facebook algériennes, et en quoi diffèrent-ils de la caricature dessinée ?
+
+Travail existant
+Sémiotique
+IA
+Site web
+
+N° 48
+
+Les mèmes des pages Facebook et Instagram amazighes (kabyles et chaouies) : sémiotique d'un discours multimodal et plurilingue
+
+Comment les mèmes publiés par des pages amazighes associent-ils image, texte en tamazight (latin, tifinagh ou arabe), darija et français pour produire de l'humour et affirmer une identité ?
+
+Travail existant
+Sémiotique
+Site web
+Application
+
+N° 50
+
+Les tifos des ultras algériens, du stade aux réseaux sociaux : langues, images et réception en ligne
+
+Quelles langues et quels signes visuels composent les tifos des ultras algériens, notamment ceux de l'Entente de Sétif et du CA Bordj Bou Arréridj, et comment ces tifos sont-ils commentés lorsqu'ils circulent sur les pages Facebook et Instagram des groupes ?
+
+Travail existant
+Sémiotique
+Site web
+Application
+
+N° 51
+
+Yennayer dans la publicité : signes amazighs (tifinagh, motifs, bijoux, costumes) dans les publications des marques algériennes sur les réseaux sociaux
+
+Quels signes de l'amazighité les marques algériennes mobilisent-elles dans leurs publications de Yennayer sur les réseaux sociaux, et ces signes sont-ils employés comme marqueurs identitaires ou comme simple décor festif ?
+
+Idée nouvelle
+Sémiotique
+Site web
+Application
+
+N° 56
+
+L'hybridation lexicale français-darija dans le discours numérique algérien : formation et circulation des mots hybrides sur Facebook et TikTok
+
+Par quels procédés morphologiques se forment les mots hybrides français-darija (verbes en « -i », dérivés, troncations, mots-valises) dans les publications numériques algériennes, et lesquels se stabilisent ?
+
+Travail existant
+Lexicologie, terminologie et néologie
+Site web
+Application
+
+N° 61
+
+La néologie dans le tamazight numérique : création lexicale sur Wikipédia en kabyle et sur les pages Facebook amazighes
+
+Quels procédés de création lexicale les contributeurs amazighophones emploient-ils pour dire les réalités modernes et numériques, et quelle place y tiennent les emprunts au français ?
+
+Travail existant
+Lexicologie, terminologie et néologie
+Site web
+
+N° 62
+
+Le défigement des expressions figées dans les mèmes et les publicités algériennes sur Facebook : approche lexico-pragmatique
+
+Par quels procédés les mèmes et les publicités algériennes diffusés sur Facebook défigent-ils proverbes et expressions figées du français et de la darija, et quels effets de sens produisent-ils ?
+
+Travail existant
+Lexicologie, terminologie et néologie
+Site web
+
+N° 64
+
+La traduction automatique de l'arabe algérien vers le français par Google Traduction, DeepL et ChatGPT : typologie linguistique des erreurs
+
+Quelles erreurs lexicales, morphosyntaxiques et pragmatiques commettent les systèmes de traduction automatique grand public lorsqu'ils traduisent vers le français des énoncés en arabe algérien écrits en graphie arabe et en arabizi, et lesquelles tiennent aux propriétés de la darija ?
+
+Travail existant
+Linguistique de corpus et TAL
+IA
+
+N° 65
+
+Construire un petit corpus annoté de commentaires algériens plurilingues : identification de la langue mot à mot et évaluation d'un modèle de langage
+
+Comment annoter mot à mot la langue (français, darija en latin ou en arabe, arabe standard, tamazight, anglais) dans des commentaires algériens en ligne, et un modèle de langage peut-il reproduire cette annotation de manière fiable ?
+
+Travail existant
+Linguistique de corpus et TAL
+IA
+Site web
+
+N° 66
+
+Du message numérique algérien à l'écrit normé : normalisation automatique d'un corpus français-arabizi par un modèle de langue
+
+Un modèle de langue comme ChatGPT peut-il normaliser des messages numériques algériens mêlant français abrégé et darija en arabizi, et quels phénomènes (abréviations, graphies phonétiques, chiffres-lettres, alternance codique) lui résistent ?
+
+Travail existant
+Linguistique de corpus et TAL
+IA
+
+N° 67
+
+L'étiquetage morphosyntaxique automatique du français écrit des internautes algériens : erreurs de TreeTagger sur les emprunts, l'arabizi et les graphies non standard
+
+Quelles unités du français écrit par des internautes algériens (emprunts à l'arabe, mots en arabizi, abréviations, graphies phonétiques) l'étiqueteur TreeTagger analyse-t-il mal, et quelles conséquences ces erreurs ont-elles pour une étude de corpus ?
+
+Idée nouvelle
+Linguistique de corpus et TAL
+Application
+Site web
+
+N° 68
+
+Annoter l'opinion dans les commentaires algériens : accord entre annotateurs humains et ChatGPT et sources linguistiques des désaccords
+
+Dans quelle mesure ChatGPT s'accorde-t-il avec des annotateurs humains sur la polarité (positive, négative, neutre) de commentaires algériens plurilingues, et quels faits de langue (ironie, négation, alternance codique, émojis) expliquent les désaccords ?
+
+Idée nouvelle
+Linguistique de corpus et TAL
+IA
+Site web
+
+N° 69
+
+Les grands modèles de langage peuvent-ils repérer les stratégies de persuasion de la désinformation de santé ? Le cas des pages Facebook algériennes de remèdes « miracles »
+
+Quelles stratégies discursives de persuasion emploient les publications algériennes de remèdes et traitements « miracles » sur Facebook, et un grand modèle de langage les annote-t-il de façon fiable par rapport à une annotation humaine ?
+
+Travail existant
+Linguistique de corpus et TAL
+IA
+Site web
+
+N° 98
+
+La syntaxe des titres de l'information algérienne en ligne : structures des titres de TSA et d'Algérie 360 sur le site et sur Facebook
+
+Quelles structures syntaxiques (phrase nominale, phrase verbale, interrogation, deux-points, annonce cataphorique du type « voici… ») les sites d'information algériens en ligne emploient-ils dans leurs titres, et ces structures changent-elles entre le titre de l'article et sa publication sur Facebook ?
+
+Travail existant
+Syntaxe et sémantique
+Site web
+
+Parcourir par sous-domaine
+
+Site personnel de consultation, sans compte ni administration. Les titres et problématiques sont rédigés pour une page de garde de mémoire.
