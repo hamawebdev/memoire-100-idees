@@ -302,5 +302,158 @@
     "angleOuvert": "La thèse étudie la néologie de l'amazighe du Maroc ; le mémoire porte sur le kabyle et le chaoui d'Algérie, sur la néologie spontanée des contributeurs en ligne et sur la réception de ces mots par les locuteurs.",
     "startup": null,
     "motsCles": ["néologie", "tamazight", "kabyle", "Wikipédia", "emprunt"]
+  },
+  {
+    "num": null,
+    "slug": "contes-amazighs-bibans-archive-numerique-semio-pragmatique",
+    "titre": "Contes populaires amazighs des Bibans (Bordj Bou Arréridj) : collecte, archive numérique et analyse sémio-pragmatique",
+    "question": "Quelles structures narratives, quels symboles et quelles formules d'interaction caractérisent les contes amazighs encore racontés dans les Bibans, et comment une archive en ligne peut-elle les préserver et les rendre lisibles en français ?",
+    "sousDomaine": "semiotique",
+    "resume": "Le conte oral amazigh se transmet de moins en moins. L'étudiant enregistre une quinzaine de contes auprès de conteuses et conteurs âgés des communes berbérophones du nord de la wilaya de Bordj Bou Arréridj, les transcrit et les traduit en français, puis en propose une analyse sémio-pragmatique : schéma narratif, symboles (animaux, nombres, espaces), formules d'ouverture et de clôture, interpellation de l'auditoire. Le mémoire livre aussi une petite archive en ligne (site statique) présentant chaque conte avec l'audio, la transcription et la traduction. Il prolonge une thèse marocaine sur un corpus de contes amazighs du Moyen Atlas.",
+    "methode": "Enquête de terrain (enregistrement de contes) + analyse sémio-narrative (Propp, Greimas) et pragmatique de l'interaction conteur/auditoire",
+    "corpus": "12 à 15 contes enregistrés auprès de 5 à 8 conteurs des communes berbérophones des Bibans (nord de la wilaya de Bordj Bou Arréridj), transcrits en kabyle (graphie latine) et traduits en français",
+    "faisabilite": "Les enregistrements se font au téléphone en quelques visites ; la transcription s'appuie sur un informateur bilingue. Le site est une page statique simple (Google Sites ou GitHub Pages) réalisable sans compétences avancées.",
+    "langues": ["tamazight", "francais", "arabe-algerien"],
+    "technologie": [
+      { "type": "site-web", "role": "livrable", "detail": "Une archive en ligne présente chaque conte avec l'enregistrement, la transcription et la traduction française." }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Analyse sémio-pragmatique d'un corpus de contes populaires amazighs collectés dans la région de Guerrouane du Sud : Meknès-Maroc",
+      "auteur": "Driss Ahajji",
+      "institution": "Université Sidi Mohamed Ben Abdellah, Faculté des Lettres et des Sciences Humaines Dhar El Mahraz, Fès",
+      "pays": "Maroc",
+      "annee": 2023,
+      "type": "these",
+      "url": "https://toubkal.imist.ma/handle/123456789/37848",
+      "verifie": "2026-11-30",
+      "preuve": "Page Toubkal: citation_title=Analyse sémio-pragmatique d'un corpus de contes populaires amazighs collectés dans la région de Guerrouane du Sud : Meknès-Maroc; citation_author=Driss AHAJJI; citation_publication_date=2023; citation_publisher=Faculté des Lettres et des Sciences Humaines - Dhar El Mahraz - Fès. Pas de PDF sur la notice : type « thèse » déduit du catalogue national des thèses Toubkal."
+    },
+    "angleOuvert": "La thèse analyse des contes amazighs du Maroc ; le mémoire collecte un patrimoine algérien encore non documenté (les Bibans), l'analyse en regard de sa traduction française et le rend accessible par une archive numérique.",
+    "startup": null,
+    "motsCles": ["conte populaire", "tamazight", "sémio-pragmatique", "patrimoine oral", "archive numérique"]
+  },
+  {
+    "num": null,
+    "slug": "reconnaissance-vocale-whisper-francais-parle-algerie",
+    "titre": "La reconnaissance automatique de la parole face au français parlé en Algérie : évaluation de Whisper sur l'accent algérien et l'alternance français/darija",
+    "question": "Quels traits phonétiques du français parlé par des Algériens et quels passages à la darija font échouer la transcription automatique de Whisper, et dans quelle proportion ?",
+    "sousDomaine": "phonetique",
+    "resume": "Les outils de transcription automatique sont désormais utilisés par les étudiants et les médias, mais ils sont entraînés surtout sur le français de France. Le mémoire enregistre des locuteurs de Bordj Bou Arréridj lisant un texte et parlant librement, fait transcrire ces enregistrements par Whisper et calcule le taux d'erreur de mots. L'étudiant analyse ensuite chaque erreur pour la relier à un trait phonétique (réalisation du /r/, voyelles antérieures arrondies, nasales, gémination, accentuation) ou à une alternance vers la darija. Le travail reprend, du côté de la linguistique, la question qu'une thèse marocaine d'informatique a traitée pour les dialectes marocains.",
+    "methode": "Analyse phonétique acoustique (Praat) des segments mal transcrits + calcul du taux d'erreur de mots (WER) et typologie des erreurs",
+    "corpus": "20 locuteurs (étudiants et enseignants de l'université de Bordj Bou Arréridj), 3 minutes de lecture et 5 minutes de parole libre chacun, soit environ 2 h 40 d'enregistrements",
+    "faisabilite": "Les enregistrements se font au smartphone ; Whisper s'utilise gratuitement via un carnet en ligne et le WER se calcule dans un tableur ou avec un outil en ligne.",
+    "langues": ["francais", "arabe-algerien"],
+    "technologie": [
+      { "type": "ia", "role": "objet", "detail": "Le modèle de reconnaissance vocale Whisper est évalué sur le français parlé en Algérie." }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Reconnaissance automatique de la parole : application aux dialectes marocains",
+      "auteur": "Ahmed El Ghazi",
+      "institution": "Université Sultan Moulay Slimane, Faculté des Sciences et Techniques, Béni Mellal",
+      "pays": "Maroc",
+      "annee": 2015,
+      "type": "these",
+      "url": "https://toubkal.imist.ma/handle/123456789/25856",
+      "verifie": "2026-11-30",
+      "preuve": "Page Toubkal: citation_title=reconnaissance automatique de la parole : application aux dialectes marocains; citation_author=AHMED EL GHAZI; citation_publication_date=2015; citation_publisher=Faculté des Sciences et des Techniques, Béni Mellal - Doctorat ou Doctorat National. PDF ouvert: « THÈSE », soutenue publiquement le 14 mars 2015. Le nom de l'université de rattachement (Sultan Moulay Slimane) est déduit de la FST de Béni Mellal."
+    },
+    "angleOuvert": "La thèse construit un système de reconnaissance pour les dialectes marocains et le tamazight du point de vue informatique ; le mémoire évalue un système grand public existant sur le français parlé par des Algériens et explique ses échecs par la phonétique.",
+    "startup": null,
+    "motsCles": ["reconnaissance automatique de la parole", "Whisper", "accent", "phonétique acoustique", "français d'Algérie"]
+  },
+  {
+    "num": null,
+    "slug": "violence-verbale-commentaires-algeriens-annotation-detection",
+    "titre": "La violence verbale dans les commentaires en ligne algériens en français et en arabizi : annotation d'un corpus et confrontation à la détection automatique",
+    "question": "Quelles formes linguistiques prend la violence verbale dans les commentaires algériens en ligne, et quelles formes échappent aux outils automatiques de modération ?",
+    "sousDomaine": "pragmatique",
+    "resume": "Insultes, menaces, moqueries et discours de mépris envahissent les commentaires des pages d'information et de football algériennes. Le mémoire constitue un corpus de commentaires, l'annote selon une typologie pragmatique de la violence verbale (insulte directe, disqualification, menace, ironie, violence implicite) et selon la langue (français, darija en arabizi ou en graphie arabe). Il soumet ensuite le corpus à un outil automatique de détection de la toxicité et à ChatGPT, et compare leurs décisions à l'annotation humaine pour montrer ce que l'implicite, l'ironie et le mélange des langues font perdre à la machine. Le travail part d'une thèse marocaine de TAL sur la détection de la cyberviolence dans les textes bruités.",
+    "methode": "Analyse pragmatique de la violence verbale (Laforest et Vincent, Moïse) + annotation de corpus et comparaison avec deux détecteurs automatiques (accord, faux positifs, faux négatifs)",
+    "corpus": "1 000 commentaires publics relevés sous des publications de pages Facebook et de chaînes YouTube algériennes d'information et de sport, anonymisés",
+    "faisabilite": "Le relevé et l'annotation de 1 000 commentaires prennent environ six semaines ; l'outil de détection se teste via une démonstration en ligne gratuite et ChatGPT par l'interface.",
+    "langues": ["francais", "arabe-algerien", "arabe-standard"],
+    "technologie": [
+      { "type": "ia", "role": "objet", "detail": "Les décisions d'un détecteur automatique de toxicité et de ChatGPT sont comparées à l'annotation humaine." },
+      { "type": "application", "role": "objet", "detail": "Les commentaires viennent de Facebook et de YouTube." }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Techniques NLP génériques et systèmes d'apprentissage automatiques pour l'analyse du texte bruité : cas de la détection de la cyberviolence",
+      "auteur": "Randa Zarnoufi",
+      "institution": "Université Mohammed V, Faculté des Sciences de Rabat",
+      "pays": "Maroc",
+      "annee": 2021,
+      "type": "these",
+      "url": "https://toubkal.imist.ma/handle/123456789/33467",
+      "verifie": "2026-11-30",
+      "preuve": "Page Toubkal: citation_title=Techniques NLP Génériques et Systèmes D'apprentissage Automatiques pour l'Analyse du Texte Bruité : Cas de la Détection de la Cyberviolence.; citation_author=ZARNOUFI Randa; citation_publication_date=2021; citation_publisher=Faculté des Sciences de Rabat. PDF ouvert: « En vue de l'obtention du : DOCTORAT », présentée et soutenue le 30/12/2021."
+    },
+    "angleOuvert": "La thèse conçoit des systèmes de détection de la cyberviolence du point de vue informatique ; le mémoire apporte le regard du linguiste : une typologie pragmatique de la violence verbale dans le plurilinguisme algérien et une analyse des cas où la détection automatique échoue.",
+    "startup": null,
+    "motsCles": ["violence verbale", "cyberviolence", "modération automatique", "arabizi", "pragmatique"]
+  },
+  {
+    "num": null,
+    "slug": "vocabulaire-ia-presse-algerienne-lexicometrie",
+    "titre": "Le vocabulaire de l'intelligence artificielle dans la presse algérienne francophone en ligne (2022-2025) : étude lexicométrique",
+    "question": "Quel vocabulaire la presse algérienne francophone mobilise-t-elle pour parler de l'intelligence artificielle depuis l'arrivée de ChatGPT, et quelles thématiques et évaluations ce vocabulaire révèle-t-il ?",
+    "sousDomaine": "linguistique-de-corpus-tal",
+    "resume": "Depuis fin 2022, l'intelligence artificielle est devenue un thème quotidien de la presse algérienne. Le mémoire constitue un corpus d'articles francophones en ligne consacrés à l'IA et l'analyse avec les outils de la statistique lexicale : fréquences, spécificités par année et par journal, cooccurrences, classification descendante hiérarchique des mondes lexicaux, repérage des emprunts anglais et des néologismes (IA générative, prompt, chatbot…). L'étudiant en tire une description des représentations médiatiques de l'IA (promesse, menace, souveraineté, école). La méthode est celle d'une thèse marocaine de statistique lexicale appliquée au vocabulaire d'un écrivain, transposée à un corpus de presse actuel.",
+    "methode": "Lexicométrie (spécificités, cooccurrences, classification de Reinert) avec IRaMuTeQ + analyse qualitative des contextes",
+    "corpus": "300 à 400 articles en ligne (TSA, El Watan, L'Expression, APS, Le Soir d'Algérie) contenant « intelligence artificielle » ou « ChatGPT », novembre 2022 - 2025, environ 250 000 mots",
+    "faisabilite": "La collecte se fait par recherche sur les sites des journaux ; IRaMuTeQ est gratuit et documenté en français. Le traitement et l'interprétation tiennent dans un semestre.",
+    "langues": ["francais", "anglais"],
+    "technologie": [
+      { "type": "ia", "role": "objet", "detail": "Le discours de presse sur l'intelligence artificielle est l'objet étudié." },
+      { "type": "site-web", "role": "objet", "detail": "Le corpus est collecté sur les sites de presse en ligne." },
+      { "type": "application", "role": "outil", "detail": "Le logiciel IRaMuTeQ sert à l'analyse lexicométrique." }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Statistique lexicale : Le vocabulaire d'Edmond Amran El Maleh : Étude quantitative et sémantique",
+      "auteur": "Hajar Dahma",
+      "institution": "Université Sidi Mohamed Ben Abdellah, Faculté des Lettres et des Sciences Humaines Dhar El Mahraz, Fès",
+      "pays": "Maroc",
+      "annee": 2020,
+      "type": "these",
+      "url": "https://toubkal.imist.ma/handle/123456789/34261",
+      "verifie": "2026-11-30",
+      "preuve": "Page Toubkal: citation_title=Statistique lexicale : Le vocabulaire d'Edmond Amran El Maleh : Étude quantitative et sémantique; citation_author=Hajar Dahma; citation_publication_date=2020; citation_publisher=Faculté des Lettres et des Sciences Humaines, Dhar El Mehraz, Fès. PDF ouvert: « Thèse pour l'obtention du Doctorat », année universitaire 2019-2020."
+    },
+    "angleOuvert": "La thèse applique la statistique lexicale à l'œuvre d'un écrivain marocain ; le mémoire applique ces outils à un corpus médiatique algérien récent et à un thème neuf, l'IA, en suivant l'entrée de ses termes et emprunts dans le français d'Algérie.",
+    "startup": null,
+    "motsCles": ["lexicométrie", "IRaMuTeQ", "intelligence artificielle", "presse en ligne", "néologie"]
+  },
+  {
+    "num": null,
+    "slug": "pronom-on-vulgarisation-scientifique-chatgpt-journalistes",
+    "titre": "Le pronom « on » et l'effacement énonciatif dans la vulgarisation scientifique : textes générés par ChatGPT et articles de journalistes algériens",
+    "question": "Les textes de vulgarisation scientifique générés par ChatGPT emploient-ils le pronom « on » et les marques d'effacement énonciatif de la même façon que les articles de vulgarisation rédigés par des journalistes algériens ?",
+    "sousDomaine": "syntaxe-semantique",
+    "resume": "Le pronom « on » a des valeurs multiples (nous inclusif, nous exclusif, eux, les gens, l'énonciateur seul) et joue un rôle central dans la vulgarisation scientifique. Le mémoire compare deux corpus de vulgarisation sur les mêmes sujets (santé, climat, technologie) : des articles de journalistes algériens francophones et des textes générés par ChatGPT à partir de consignes équivalentes. L'étudiant relève toutes les occurrences de « on », en identifie la valeur référentielle et les compare aux autres marques d'effacement énonciatif (passif, tournures impersonnelles, nominalisations). Il prolonge une thèse marocaine sur l'emploi de « on » dans la revue Science et Vie en y ajoutant la comparaison humain/machine.",
+    "methode": "Analyse syntaxico-sémantique et énonciative des emplois de « on » (Atlani, Rabatel) + comparaison quantitative de deux corpus",
+    "corpus": "40 articles de vulgarisation de la presse algérienne francophone en ligne (environ 30 000 mots) et 40 textes générés par ChatGPT sur les mêmes sujets (environ 30 000 mots)",
+    "faisabilite": "Les deux corpus se constituent en deux semaines ; le relevé de « on » se fait avec un concordancier gratuit et l'annotation des valeurs dans un tableur.",
+    "langues": ["francais"],
+    "technologie": [
+      { "type": "ia", "role": "objet", "detail": "Les textes de vulgarisation générés par ChatGPT forment l'un des deux corpus comparés." }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "De quelques aspects énonciatifs dans le discours de vulgarisation scientifique : emploi du pronom « ON » dans certains articles de la revue Science et vie",
+      "auteur": "Majda Berrada",
+      "institution": "Université Sidi Mohamed Ben Abdellah, Faculté des Lettres et des Sciences Humaines Dhar El Mahraz, Fès",
+      "pays": "Maroc",
+      "annee": 2021,
+      "type": "these",
+      "url": "https://toubkal.imist.ma/handle/123456789/34258",
+      "verifie": "2026-11-30",
+      "preuve": "Page Toubkal: citation_title=De quelques aspects énonciatifs dans le discours de vulgarisation scientifique : emploi du pronom « ON » dans certains articles de la revue Science et vie; citation_author=Majda Berrada; citation_publication_date=2021; citation_publisher=Faculté des Lettres et des Sciences Humaines, Dhar El Mehraz, Fès. PDF ouvert: « Thèse pour l'obtention du Doctorat », année universitaire 2020-2021."
+    },
+    "angleOuvert": "La thèse étudie « on » dans une revue française de vulgarisation ; le mémoire compare des textes de journalistes algériens à des textes produits par une IA générative, question que la thèse ne pouvait pas poser.",
+    "startup": null,
+    "motsCles": ["pronom on", "énonciation", "vulgarisation scientifique", "ChatGPT", "texte généré"]
   }
 ]
