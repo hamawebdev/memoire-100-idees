@@ -1,0 +1,70 @@
+Aller au contenu
+100
+idées de mémoire
+Master 2 · Sciences du langage · Français
+Accueil
+Les 100 idées
+Sous-domaines
+Méthode
+Décisions
+
+← Les 100 idées
+
+IDÉE N° 94
+
+Travail existant
+Syntaxe et sémantique
+Application
+La syntaxe de l'oral dans les commentaires TikTok en français d'internautes algériens : interrogation, dislocation et ellipse
+
+PROBLÉMATIQUE
+
+Quelles constructions syntaxiques propres au français parlé (interrogation par intonation ou par « est-ce que », dislocations à gauche et à droite, ellipses, présentatifs) apparaissent dans les commentaires écrits des internautes algériens sur TikTok, et avec quelle fréquence par rapport à la norme écrite ?
+
+SOUS-DOMAINE
+Syntaxe et sémantique
+RÉSUMÉ
+Les commentaires sur les réseaux sociaux s'écrivent « comme on parle ». L'étudiant constitue un corpus de commentaires rédigés en français par des internautes algériens sous des vidéos TikTok d'influenceurs algériens, puis y relève systématiquement trois phénomènes syntaxiques de l'oral : la construction des questions, les dislocations à gauche ou à droite (« moi, je… », « il est beau, ton pull ») et les ellipses. Un étiqueteur grammatical automatique aide au repérage, vérifié ensuite à la main. Le mémoire décrit précisément la grammaire de l'écrit numérique algérien et la compare à celle du français parlé de France.
+MÉTHODE
+Syntaxe descriptive du français parlé (Blanche-Benveniste, Gadet) ; linguistique de corpus : étiquetage morphosyntaxique automatique, requêtes, comptages et vérification manuelle.
+CORPUS OU TERRAIN
+2 000 à 3 000 commentaires en français relevés sous des vidéos TikTok d'une dizaine d'influenceurs algériens (2025-2026).
+FAISABILITÉ EN UN SEMESTRE
+Le corpus est public ; l'étiquetage automatique et les requêtes accélèrent le relevé ; l'analyse de trois phénomènes ciblés reste à la mesure d'un semestre.
+LANGUES EN JEU
+Français · Arabe algérien (darija)
+IA, APPLICATION OU SITE WEB
+Application, objet d'étude : Les commentaires étudiés sont publiés sur TikTok. Outil d'analyse : un étiqueteur morphosyntaxique automatique (logiciel) aide à repérer les constructions, vérifiées ensuite à la main.
+MOTS-CLÉS
+syntaxe de l'oral
+interrogation
+dislocation
+TikTok
+écrit numérique
+Travail existant sur lequel s’appuyer
+TITRE
+L'émergence de l'oralité dans les commentaires publiés sur TikTok. Étude quantitative et qualitative
+AUTEUR
+Djerdi, Nour El Kouloub ; Chenika, Inesse
+ÉTABLISSEMENT
+Université Abou Bekr Belkaïd de Tlemcen (Algérie)
+ANNÉE
+2024
+TYPE DE TRAVAIL
+Mémoire de master
+LIEN
+Ouvrir le travail (nouvel onglet)
+https://dspace.univ-tlemcen.dz/handle/112/21504
+Lien ouvert et vérifié le 30 novembre 2026.
+Angle resté ouvert
+
+Le mémoire de Tlemcen étudie les traces d'oralité dans les commentaires TikTok sous un angle lexico-sémantique. Reste ouverte l'analyse proprement syntaxique (interrogation, dislocation, ellipse) sur un corpus plus large et outillé.
+
+← N° 93
+Où peut-on changer de langue dans une phrase ? Contraintes syntaxiques de l'alternance intraphrastique dans les messages WhatsApp d'étudiants arabophones et kabylophones
+N° 95 →
+La particule « ne » dans la négation en français parlé algérien : variation selon les locuteurs et les situations, d'après un corpus de vidéos en ligne
+
+Retour au catalogue
+
+Site personnel de consultation, sans compte ni administration. Les titres et problématiques sont rédigés pour une page de garde de mémoire.

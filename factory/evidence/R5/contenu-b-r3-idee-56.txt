@@ -1,0 +1,72 @@
+Aller au contenu
+100
+idées de mémoire
+Master 2 · Sciences du langage · Français
+Accueil
+Les 100 idées
+Sous-domaines
+Méthode
+Décisions
+
+← Les 100 idées
+
+IDÉE N° 56
+
+Travail existant
+Lexicologie, terminologie et néologie
+Site web
+Application
+L'hybridation lexicale français-darija dans le discours numérique algérien : formation et circulation des mots hybrides sur Facebook et TikTok
+
+PROBLÉMATIQUE
+
+Par quels procédés morphologiques se forment les mots hybrides français-darija (verbes en « -i », dérivés, troncations, mots-valises) dans les publications numériques algériennes, et lesquels se stabilisent ?
+
+SOUS-DOMAINE
+Lexicologie, terminologie et néologie
+RÉSUMÉ
+À partir du constat d'un mémoire liégeois sur l'hybridation lexicale dans un sociolecte de Twitter, l'étudiant constitue un corpus de publications et commentaires algériens où des bases françaises reçoivent une morphologie arabe (ex. « ychargi », « tbloka », « mfaxi ») ou l'inverse. Il classe les procédés de formation, mesure leur fréquence et leur dispersion avec un concordancier, et vérifie lesquels figurent déjà dans des ressources lexicographiques en ligne. Le travail apporte un inventaire raisonné de néologismes hybrides algériens.
+MÉTHODE
+Lexicologie de corpus : extraction semi-automatique (AntConc), typologie morphologique des procédés de néologie, analyse de fréquence et de dispersion
+CORPUS OU TERRAIN
+Corpus de 30 000 à 50 000 mots de commentaires publics sur des pages Facebook et comptes TikTok algériens (humour, sport, téléphonie), collectés manuellement ou par export
+FAISABILITÉ EN UN SEMESTRE
+Le corpus se collecte en ligne depuis l'Algérie en trois à quatre semaines ; l'outil AntConc est gratuit et l'analyse d'un inventaire de quelques centaines de formes tient dans un semestre.
+LANGUES EN JEU
+Français · Arabe algérien (darija)
+IA, APPLICATION OU SITE WEB
+Site web, objet d'étude : Les commentaires publics de pages Facebook algériennes fournissent une partie du corpus de mots hybrides.
+Application, objet d'étude : Les commentaires de comptes TikTok algériens forment l'autre partie du corpus. Outil d'analyse : le concordancier AntConc extrait et compte les formes hybrides.
+MOTS-CLÉS
+néologie
+hybridation lexicale
+darija
+discours numérique
+morphologie
+Travail existant sur lequel s’appuyer
+TITRE
+L'oiseau aux mille couleurs. Hybridation lexicale dans le discours numérique. Le cas du sociolecte dans l'écologie de Twitter
+AUTEUR
+Stéphane Dubois
+ÉTABLISSEMENT
+Université de Liège (ULiège), Master en langues et lettres françaises et romanes (Belgique)
+ANNÉE
+2021
+TYPE DE TRAVAIL
+Mémoire de master
+LIEN
+Ouvrir le travail (nouvel onglet)
+https://matheo.uliege.be/handle/2268.2/13895
+Lien ouvert et vérifié le 30 novembre 2026.
+Angle resté ouvert
+
+Le mémoire source traite l'hybridation lexicale dans un sociolecte francophone de Twitter ; l'hybridation entre deux langues en contact (français et darija), sur les plateformes réellement utilisées en Algérie, reste à décrire.
+
+← N° 55
+Les particularités lexicales du français d'Algérie connues des modèles de langage ? Évaluation de ChatGPT sur un inventaire d'algérianismes et glossaire en ligne
+N° 57 →
+Les noms des applications et des start-up algériennes (Yassir, Temtem, Ouedkniss…) : procédés de formation et choix des langues
+
+Retour au catalogue
+
+Site personnel de consultation, sans compte ni administration. Les titres et problématiques sont rédigés pour une page de garde de mémoire.

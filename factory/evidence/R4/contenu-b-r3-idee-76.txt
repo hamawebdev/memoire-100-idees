@@ -1,0 +1,70 @@
+Aller au contenu
+100
+idées de mémoire
+Master 2 · Sciences du langage · Français
+Accueil
+Les 100 idées
+Sous-domaines
+Méthode
+Décisions
+
+← Les 100 idées
+
+IDÉE N° 76
+
+Travail existant
+Didactique du FLE
+IA
+La rétroaction corrective écrite produite par l'IA : analyse linguistique des commentaires d'un grand modèle de langage sur des productions d'élèves de 4e année moyenne, comparés à ceux des enseignants
+
+PROBLÉMATIQUE
+
+Quelles formes de rétroaction corrective (correction directe, indication de l'erreur, explication métalinguistique, reformulation) et quel métalangage un grand modèle de langage emploie-t-il sur des productions écrites d'élèves de quatrième année moyenne, comparés aux commentaires des enseignants de français, et quelles erreurs relève-t-il ou laisse-t-il passer ?
+
+SOUS-DOMAINE
+Didactique du FLE
+RÉSUMÉ
+Ben Herira, Adjil et Benkhrefallah (BBA, 2025) ont observé les formes de rétroaction corrective écrite qu'emploient les enseignants de français de 3e année secondaire et leur efficacité. Depuis, l'IA générative est proposée aux enseignants comme correcteur. L'étudiant recueille, avec autorisation, des copies anonymes d'élèves de quatrième année moyenne, corrigées par des enseignants, puis les soumet à un grand modèle de langage avec la grille officielle. Il analyse la langue des commentaires de l'IA, comparés à ceux des enseignants : types de rétroaction, métalangage grammatical, modalisation et ménagement de l'élève, erreurs relevées ou manquées (orthographe, morphosyntaxe, lexique, interférences de l'arabe). Le mémoire décrit ce que l'IA dit des erreurs des élèves, et comment elle le dit.
+MÉTHODE
+Typologie de la rétroaction corrective écrite (Ellis ; Lyster et Ranta) et analyse du métalangage et de la modalisation des commentaires ; analyse des erreurs relevées ou manquées ; comparaison complémentaire des notes (écarts, accord entre correcteurs).
+CORPUS OU TERRAIN
+60 productions écrites anonymes d'élèves de 4e année moyenne de deux collèges de Bordj Bou Arréridj, avec les corrections et commentaires de 4 enseignants et ceux d'un grand modèle de langage.
+FAISABILITÉ EN UN SEMESTRE
+L'accès aux copies passe par un stage ou un enseignant partenaire ; la saisie de 60 copies et leur double notation tiennent en un mois ; le reste du semestre sert à l'analyse.
+LANGUES EN JEU
+Français · Arabe algérien (darija)
+IA, APPLICATION OU SITE WEB
+IA, objet d'étude : Les commentaires et les corrections produits par un grand modèle de langage sur les copies sont l'objet de l'analyse linguistique.
+MOTS-CLÉS
+rétroaction corrective
+métalangage
+production écrite
+cycle moyen
+IA générative
+Travail existant sur lequel s’appuyer
+TITRE
+La rétroaction corrective à l'écrit dans l'enseignement/apprentissage du FLE : cas des apprenants de 3e année secondaire
+AUTEUR
+Djamel Abdenacer Ben Herira, Sami Adjil, Abdelhalim Benkhrefallah
+ÉTABLISSEMENT
+Université Mohamed El Bachir El Ibrahimi de Bordj Bou Arréridj (Algérie)
+ANNÉE
+2025
+TYPE DE TRAVAIL
+Mémoire de master
+LIEN
+Ouvrir le travail (nouvel onglet)
+https://dspace.univ-bba.dz/items/cd1ad11a-5dd7-483a-a554-396c81e7bc70
+Lien ouvert et vérifié le 30 novembre 2026.
+Angle resté ouvert
+
+Le mémoire de 2025 observe les formes de rétroaction corrective écrite des enseignants de 3e année secondaire et leur effet sur les compétences rédactionnelles. Restent ouverts la rétroaction produite par une IA générative, son analyse proprement linguistique (métalangage, modalisation, erreurs relevées ou manquées) et le cycle moyen ; les commentaires des enseignants n'y servent que de point de comparaison.
+
+← N° 75
+ChatGPT, assistant de l'enseignant de FLE ? Analyse linguistique des points de langue générés pour le cycle moyen algérien : règles, métalangage et exemples
+N° 77 →
+Simplifier un texte littéraire pour la classe de français avec ChatGPT : comparaison avec les adaptations des manuels algériens
+
+Retour au catalogue
+
+Site personnel de consultation, sans compte ni administration. Les titres et problématiques sont rédigés pour une page de garde de mémoire.
