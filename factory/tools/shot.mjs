@@ -54,7 +54,7 @@ try {
     locale: 'fr-FR', deviceScaleFactor: 1,
   });
   const page = await ctx.newPage();
-  page.on('console', m => { if (m.type() === 'error' || m.type() === 'warning') problems.push(`console.${m.type()}: ${m.text()}`); });
+  page.on('console', m => { if (m.type() === 'error' || m.type() === 'warning') problems.push(`console.${m.type()}: ${m.text()}${m.location()?.url ? ` (${m.location().url})` : ''}`); });
   page.on('pageerror', e => problems.push(`pageerror: ${e.message}`));
   page.on('requestfailed', r => problems.push(`requestfailed: ${r.url()} ${r.failure()?.errorText ?? ''}`));
   page.on('response', r => { if (r.status() >= 400) problems.push(`http ${r.status()}: ${r.url()}`); });

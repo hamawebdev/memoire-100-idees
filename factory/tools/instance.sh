@@ -64,13 +64,23 @@ cmd_start() {
   mkdir -p "$TMP/nm-cache"
   (
     flock -w 900 9 || exit 1
-    if [ ! -f "$cache/.done" ]; then
+    # npm skips an optional dependency silently when its download fails (npm/cli#4828),
+    # which leaves the bundler without its native binding; so load it before trusting the cache.
+    local try ok=""
+    for try in 1 2 3; do
+      [ -f "$cache/.done" ] && { ok=1; break; }
       rm -rf "$cache"; mkdir -p "$cache"
       cp "$dir/package.json" "$lock" "$cache/"
-      (cd "$cache" && "$SLOT" -t 900 -- npm ci --no-audit --no-fund --prefer-offline) > "$TMP/nm-cache/$key.log" 2>&1 \
-        || { tail -20 "$TMP/nm-cache/$key.log" >&2; exit 1; }
-      touch "$cache/.done"
-    fi
+      (cd "$cache" && "$SLOT" -t 900 -- npm ci --no-audit --no-fund) > "$TMP/nm-cache/$key.log" 2>&1 \
+        || { tail -20 "$TMP/nm-cache/$key.log" >&2; continue; }
+      if [ ! -d "$cache/node_modules/rolldown" ] \
+         || (cd "$cache" && node --input-type=module -e "await import('rolldown')") >> "$TMP/nm-cache/$key.log" 2>&1; then
+        touch "$cache/.done"
+      else
+        echo "instance: native binding missing after npm ci (try $try), reinstalling" >&2
+      fi
+    done
+    [ -n "$ok" ] || [ -f "$cache/.done" ]
   ) 9>"$TMP/nm-cache/$key.lock" || die "npm ci failed (log: $TMP/nm-cache/$key.log)"
   cp -al "$cache/node_modules" "$dir/node_modules" || die "could not link node_modules"
 
