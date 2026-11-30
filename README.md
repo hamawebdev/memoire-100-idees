@@ -15,6 +15,14 @@ npm start
 
 puis ouvrez l’adresse affichée (en général http://localhost:4321/).
 
+Le serveur peut continuer à tourner en arrière-plan après la fin de la commande (Astro affiche alors « Stop: astro preview stop »). Pour l’arrêter, tapez dans le même dossier :
+
+```
+npx astro preview stop
+```
+
+(`npx astro preview status` indique s’il tourne encore. S’il est resté au premier plan dans le terminal, Ctrl+C suffit.)
+
 ## Ce que contient le site
 
 - **Accueil** : les chiffres clés, une recherche, des entrées par statut, par technologie et par sous-domaine.
