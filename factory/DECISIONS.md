@@ -74,3 +74,12 @@ Ce travail a été mené sans pouvoir vous poser de questions. Chaque point lais
 ## D16. Terrain accessible depuis Bordj Bou Arréridj
 **Décision :** les idées qui exigeaient un terrain trop éloigné de Bordj Bou Arréridj ont été écartées ; c'est le cas d'une enquête auprès de locuteurs mozabites du M'zab. Les sources étrangères sont toujours transposées sur un terrain algérien : la région, les réseaux sociaux ou la presse algérienne, les écoles de la wilaya.
 **Pourquoi :** les données doivent pouvoir être recueillies en un semestre.
+
+## D17. Une règle unique pour classer les plateformes : « application » ou « site web »
+**Décision :**
+- **« Application »** désigne un logiciel ou une application mobile : TikTok, Instagram, WhatsApp, Snapchat, Telegram, Duolingo, Praat, AntConc, TXM, IRaMuTeQ, une application que l'étudiant développe.
+- **« Site web »** désigne ce que l'on consulte dans un navigateur : pages et groupes Facebook, YouTube, journaux en ligne, forums, Ouedkniss, Wikipédia, dépôts universitaires, un site que l'étudiant met en ligne.
+- **« IA »** désigne un modèle d'intelligence artificielle : ChatGPT et les autres modèles de langue, la traduction automatique, la reconnaissance de la parole (Whisper).
+- Le rôle précise la place de la technologie dans le mémoire : objet étudié, outil d'analyse ou livrable remis avec le mémoire.
+
+**Pourquoi :** une même plateforme doit recevoir la même étiquette partout, sinon les filtres du site trompent.
