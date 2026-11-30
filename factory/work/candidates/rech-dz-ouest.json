@@ -563,5 +563,282 @@
       "applications éducatives",
       "politique linguistique familiale"
     ]
+  },
+  {
+    "num": null,
+    "slug": "createurs-contenu-kabylophones-tiktok-alternance-trilingue",
+    "titre": "Kabyle, darija et français chez les créateurs de contenu kabylophones sur TikTok : formes et fonctions de l'alternance codique trilingue",
+    "question": "Comment les créateurs de contenu kabylophones sur TikTok alternent-ils entre kabyle, darija et français, et quelles fonctions (identitaire, humoristique, expressive, d'élargissement du public) cette alternance remplit-elle selon le type de vidéo ?",
+    "sousDomaine": "sociolinguistique",
+    "resume": "La plupart des études sur l'alternance codique en ligne portent sur le couple arabe/français. L'étudiant choisit cinq ou six créateurs de contenu kabylophones suivis sur TikTok (humour, cuisine, vie quotidienne, beauté), transcrit une quarantaine de vidéos courtes et repère chaque passage d'une langue à l'autre. Il classe les alternances selon leur forme et leur fonction, observe si elles changent avec le thème ou l'audience visée, et complète par une analyse des commentaires (dans quelle langue répond le public ?). Le mémoire décrit la place réelle du tamazight dans la création numérique, à l'heure où la langue cherche sa visibilité.",
+    "methode": "Sociolinguistique interactionnelle : typologie formelle (Poplack) et fonctionnelle (Gumperz) de l'alternance codique ; transcription de vidéos ; analyse quantitative des langues des commentaires.",
+    "corpus": "40 vidéos de 5 ou 6 créateurs kabylophones algériens sur TikTok (2025-2026) et environ 400 commentaires associés.",
+    "faisabilite": "Les vidéos sont publiques ; un étudiant kabylophone ou aidé d'un informateur kabylophone (nombreux à Bordj Bou Arréridj) transcrit 40 vidéos courtes en un mois.",
+    "langues": [
+      "francais",
+      "tamazight",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les vidéos et commentaires étudiés sont publiés sur TikTok."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Alternance codique chez les créateurs de contenu algériens sur Tiktok : Étude sociolinguistique",
+      "auteur": "Houalef, Fatima Zohra",
+      "institution": "Université Abou Bekr Belkaïd de Tlemcen",
+      "pays": "Algérie",
+      "annee": 2025,
+      "type": "memoire-master",
+      "url": "https://dspace.univ-tlemcen.dz/handle/112/24040",
+      "verifie": "2026-11-30",
+      "preuve": "Page handle ouverte (titre de page = titre du travail) et métadonnées lues via l'API du dépôt (server/api/pid/find?id=hdl:112/24040) : dc.title=Alternance codique chez les créateurs de contenu algériens sur Tiktok : Étude sociolinguistique ; dc.contributor.author=Houalef, Fatima Zohra ; dc.publisher=University of Tlemcen ; dc.date.issued=2025-01-13 ; dc.type=Thesis ; collection=Master en Français."
+    },
+    "angleOuvert": "Le mémoire de Tlemcen étudie l'alternance codique arabe/français chez des créateurs de contenu algériens en général. Restent ouverts les créateurs kabylophones et l'alternance trilingue kabyle–darija–français, ainsi que la langue dans laquelle le public leur répond.",
+    "startup": null,
+    "motsCles": [
+      "alternance codique",
+      "kabyle",
+      "TikTok",
+      "créateurs de contenu",
+      "plurilinguisme"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "syntaxe-oral-commentaires-tiktok-negation-dislocation",
+    "titre": "La syntaxe de l'oral dans les commentaires TikTok en français d'internautes algériens : négation, interrogation et dislocation",
+    "question": "Quelles constructions syntaxiques propres au français parlé (négation sans « ne », interrogation par intonation ou « est-ce que », dislocations, ellipses) apparaissent dans les commentaires écrits des internautes algériens sur TikTok, et avec quelle fréquence par rapport à la norme écrite ?",
+    "sousDomaine": "syntaxe-semantique",
+    "resume": "Les commentaires sur les réseaux sociaux s'écrivent « comme on parle ». L'étudiant constitue un corpus de commentaires rédigés en français par des internautes algériens sous des vidéos TikTok d'influenceurs algériens, puis y relève systématiquement trois phénomènes syntaxiques de l'oral : la négation (avec ou sans « ne »), la construction des questions et les dislocations à gauche ou à droite (« moi, je… », « il est beau, ton pull »). Un étiqueteur grammatical automatique aide au repérage, vérifié ensuite à la main. Le mémoire décrit précisément la grammaire de l'écrit numérique algérien et la compare à celle du français parlé de France.",
+    "methode": "Syntaxe descriptive du français parlé (Blanche-Benveniste, Gadet) ; linguistique de corpus : étiquetage morphosyntaxique automatique, requêtes, comptages et vérification manuelle.",
+    "corpus": "2 000 à 3 000 commentaires en français relevés sous des vidéos TikTok d'une dizaine d'influenceurs algériens (2025-2026).",
+    "faisabilite": "Le corpus est public ; l'étiquetage automatique et les requêtes accélèrent le relevé ; l'analyse de trois phénomènes ciblés reste à la mesure d'un semestre.",
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les commentaires étudiés sont publiés sur TikTok."
+      },
+      {
+        "type": "ia",
+        "role": "outil",
+        "detail": "Un étiqueteur morphosyntaxique automatique aide à repérer les constructions, vérifiées ensuite à la main."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "L'émergence de l'oralité dans les commentaires publiés sur TikTok. Étude quantitative et qualitative",
+      "auteur": "Djerdi, Nour El Kouloub ; Chenika, Inesse",
+      "institution": "Université Abou Bekr Belkaïd de Tlemcen",
+      "pays": "Algérie",
+      "annee": 2024,
+      "type": "memoire-master",
+      "url": "https://dspace.univ-tlemcen.dz/handle/112/21504",
+      "verifie": "2026-11-30",
+      "preuve": "Page handle ouverte (titre de page = titre du travail) et métadonnées via l'API du dépôt : dc.title=L'émergence de l'oralité dans les commentaires publiés sur TikTok. Etude quantitative et qualitative ; dc.contributor.author=Djerdi, Nour El Kouloub ; Chenika, Inesse ; dc.publisher=University of Tlemcen ; dc.date.issued=2024-01-21 ; dc.type=Thesis ; collection=Master en Français ; dc.subject=étude lexico-sémantique, oralité, commentaires, TikTok."
+    },
+    "angleOuvert": "Le mémoire de Tlemcen étudie les traces d'oralité dans les commentaires TikTok sous un angle lexico-sémantique. Reste ouverte l'analyse proprement syntaxique (négation, interrogation, dislocation) sur un corpus plus large et outillé.",
+    "startup": null,
+    "motsCles": [
+      "syntaxe de l'oral",
+      "négation",
+      "dislocation",
+      "TikTok",
+      "écrit numérique"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "accent-francais-etudiants-bba-praat-test-perception-en-ligne",
+    "titre": "L'accent en français des étudiants de Bordj Bou Arréridj : analyse acoustique de quelques voyelles et test de perception en ligne",
+    "question": "Quels traits acoustiques (réalisation des voyelles antérieures arrondies /y/, /ø/, des nasales, du /r/) caractérisent le français des étudiants de Bordj Bou Arréridj, et des auditeurs algériens identifient-ils ces traits comme un « accent » régional ou social ?",
+    "sousDomaine": "phonetique",
+    "resume": "On parle souvent d'« accent » algérien en français sans le décrire précisément. L'étudiant enregistre des étudiants arabophones et kabylophones de Bordj Bou Arréridj lisant une liste de mots et un court texte, puis mesure avec Praat les formants de quelques voyelles difficiles et la réalisation du /r/ et des nasales. Il construit ensuite un test de perception diffusé en ligne : des auditeurs écoutent les extraits et disent d'où vient le locuteur et ce qu'ils pensent de son accent. Le mémoire relie la description acoustique aux représentations, et fournit un protocole réutilisable.",
+    "methode": "Phonétique acoustique (mesure des formants F1/F2, durée, avec Praat) ; test de perception et d'attitudes (questionnaire en ligne avec extraits sonores).",
+    "corpus": "Enregistrements de 12 à 16 étudiants de l'université de Bordj Bou Arréridj (lecture de mots et d'un texte) ; 60 à 100 auditeurs pour le test de perception.",
+    "faisabilite": "L'enregistrement se fait au téléphone dans une salle calme ; Praat est gratuit ; un formulaire en ligne gratuit suffit pour le test de perception.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "tamazight"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "outil",
+        "detail": "Le test de perception est diffusé en ligne avec des extraits sonores."
+      },
+      {
+        "type": "application",
+        "role": "outil",
+        "detail": "Le logiciel Praat sert aux mesures acoustiques."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Accent en français parlé en Algérie. Étude des pratiques et représentations auprès de jeunes filles et garçons témouchentois",
+      "auteur": "Mengouchi, Sihem",
+      "institution": "Université Abou Bekr Belkaïd de Tlemcen",
+      "pays": "Algérie",
+      "annee": 2026,
+      "type": "these",
+      "url": "https://dspace.univ-tlemcen.dz/handle/112/25750",
+      "verifie": "2026-11-30",
+      "preuve": "Page handle ouverte (titre de page = titre du travail) et métadonnées via l'API du dépôt : dc.title=Accent en français parlé en Algérie. Etude des pratiques et représentations auprès de jeunes filles et garçons témouchentois. ; dc.contributor.author=MENGOUCHI Sihem ; dc.publisher=University of Tlemcen ; dc.date.issued=2026-02-25 ; dc.type=Thesis ; collection=Doctorat en Français."
+    },
+    "angleOuvert": "La thèse de Tlemcen étudie les pratiques et représentations de l'accent chez des jeunes de Témouchent, sous un angle sociolinguistique. Restent ouverts la mesure acoustique des traits d'accent, un autre terrain (Bordj Bou Arréridj, avec locuteurs kabylophones et arabophones) et un test de perception expérimental.",
+    "startup": null,
+    "motsCles": [
+      "accent",
+      "phonétique acoustique",
+      "Praat",
+      "test de perception",
+      "français d'Algérie"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "humour-algerien-instagram-compris-traduit-par-ia",
+    "titre": "L'IA comprend-elle l'humour algérien ? Explication et traduction de sketchs d'humoristes algériens sur Instagram par des modèles de langage",
+    "question": "Les modèles de langage parviennent-ils à expliquer et à traduire les ressorts pragmatiques de l'humour algérien (implicite, sous-entendus culturels, jeux sur les langues, ironie) dans des sketchs publiés sur Instagram, et où échouent-ils ?",
+    "sousDomaine": "pragmatique",
+    "resume": "L'humour repose sur l'implicite et sur une culture partagée : c'est un test difficile pour l'intelligence artificielle. L'étudiant sélectionne une vingtaine de courts sketchs d'humoristes algériens publiés sur Instagram, les transcrit et en analyse les mécanismes humoristiques (présupposés, sous-entendus, ironie, stéréotypes, jeux entre darija et français). Il demande ensuite à deux modèles de langage d'expliquer la chute et de traduire le sketch en français standard, puis compare leurs réponses à son analyse et à celle d'étudiants algériens. Le mémoire décrit précisément ce qui, dans l'humour algérien, résiste à la machine.",
+    "methode": "Pragmatique de l'humour (implicite, Ducrot ; ironie, Sperber et Wilson ; script-based theory, Raskin) ; protocole de test d'IA ; questionnaire de comparaison auprès d'étudiants.",
+    "corpus": "20 sketchs courts d'humoristes algériens publiés sur Instagram (2024-2026), leurs transcriptions, les réponses de deux modèles de langage et les explications de 30 à 40 étudiants.",
+    "faisabilite": "Les sketchs sont publics et courts ; les tests d'IA sont gratuits ; le questionnaire se fait en classe ; l'ensemble tient en un semestre.",
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les explications et traductions produites par des modèles de langage sont évaluées."
+      },
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les sketchs étudiés sont publiés sur Instagram."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Stratégies humoristiques et enjeux identitaires sur Instagram : Analyse des sketchs de Réda Seddiki, Amine Radi et Ilyes Djadel",
+      "auteur": "Merad Boudia, Djazila",
+      "institution": "Université Abou Bekr Belkaïd de Tlemcen",
+      "pays": "Algérie",
+      "annee": 2026,
+      "type": "memoire-master",
+      "url": "https://dspace.univ-tlemcen.dz/handle/112/25821",
+      "verifie": "2026-11-30",
+      "preuve": "Page handle ouverte (titre de page = titre du travail) et métadonnées via l'API du dépôt : dc.title=Stratégies humoristiques et enjeux identitaires sur Instagram : Analyse des sketchs de Réda SEDDIKI, Amine RADI et Ilyes DJADEL ; dc.contributor.author=MERAD BOUDIA Djazila ; dc.publisher=University of Tlemcen ; dc.date.issued=2026-03-15 ; dc.type=Thesis ; collection=Master en Français ; résumé : « Ce Projet de Fin d'Étude… »."
+    },
+    "angleOuvert": "Le mémoire de Tlemcen analyse les stratégies humoristiques et identitaires de trois humoristes franco-maghrébins. Restent ouverts des humoristes algériens s'exprimant en darija, l'analyse pragmatique fine de l'implicite, et la confrontation avec l'interprétation qu'en donne l'intelligence artificielle.",
+    "startup": null,
+    "motsCles": [
+      "humour",
+      "implicite",
+      "ironie",
+      "intelligence artificielle",
+      "Instagram"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "chatgpt-retroaction-ecrite-production-ecrite-fle-universite",
+    "titre": "ChatGPT comme correcteur de productions écrites en FLE : effets de la rétroaction automatique sur la révision des textes d'étudiants de licence",
+    "question": "La rétroaction écrite fournie par ChatGPT sur des productions d'étudiants de licence de français améliore-t-elle leurs révisions, et quels types d'erreurs (orthographe, syntaxe, cohérence, argumentation) corrige-t-elle bien ou mal par rapport à l'enseignant ?",
+    "sousDomaine": "didactique",
+    "resume": "Les étudiants utilisent déjà ChatGPT pour « corriger » leurs textes, souvent sans méthode. L'étudiant mène une petite expérimentation avec deux groupes d'étudiants de 1re ou 2e année licence de français à Bordj Bou Arréridj : chacun écrit un texte argumentatif ; un groupe reçoit une rétroaction de ChatGPT selon une consigne contrôlée, l'autre celle de l'enseignant ; tous révisent ensuite leur texte. L'analyse compare la qualité des rétroactions, les révisions effectivement faites et les erreurs restantes, et recueille l'avis des étudiants. Le mémoire propose des conditions d'usage raisonnées de l'IA dans l'atelier d'écriture.",
+    "methode": "Didactique de l'écrit (rétroaction corrective, révision) ; quasi-expérimentation à deux groupes, pré-test et post-test ; grille d'évaluation des textes ; questionnaire.",
+    "corpus": "40 à 60 productions écrites (versions initiales et révisées) d'étudiants de licence de français de l'université de Bordj Bou Arréridj et les rétroactions correspondantes.",
+    "faisabilite": "L'expérimentation se déroule en deux ou trois séances de TD avec l'accord d'un enseignant ; ChatGPT est gratuit ; l'analyse de 50 textes tient dans le semestre.",
+    "langues": [
+      "francais"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "outil",
+        "detail": "ChatGPT fournit la rétroaction écrite à l'un des deux groupes."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Intégration des nouvelles technologies numériques en classe de FLE. Expérimentation de Wattpad pour le développement de la compétence rédactionnelle",
+      "auteur": "Moulay Boudkhili, Rania Nor El Houda",
+      "institution": "Université Abou Bekr Belkaïd de Tlemcen",
+      "pays": "Algérie",
+      "annee": 2024,
+      "type": "memoire-master",
+      "url": "https://dspace.univ-tlemcen.dz/handle/112/21889",
+      "verifie": "2026-11-30",
+      "preuve": "Page handle ouverte (titre de page = titre du travail) et métadonnées via l'API du dépôt : dc.title=Intégration des nouvelles technologies numériques en classe de FLE. Expérimentation de Wattpad pour le développement de la compétence rédactionnelle ; dc.contributor.author=Moulay Boudkhili, Rania Nor El Houda ; dc.publisher=University of Tlemcen ; dc.date.issued=2024-02-15 ; dc.type=Thesis ; collection=Master en Français."
+    },
+    "angleOuvert": "Le mémoire de Tlemcen expérimente l'application Wattpad avec un seul apprenant pour l'écriture collaborative. Restent ouverts un dispositif à deux groupes comparables, l'outil qui s'est imposé depuis (l'IA générative) et la question précise de la rétroaction corrective automatique.",
+    "startup": null,
+    "motsCles": [
+      "production écrite",
+      "rétroaction corrective",
+      "ChatGPT",
+      "FLE",
+      "révision"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "applications-communication-enfants-autistes-langues-proposees",
+    "titre": "Quelles langues pour l'enfant autiste ? Les applications d'aide à la communication utilisées en Algérie et les choix linguistiques des familles et des orthophonistes",
+    "question": "Dans quelles langues sont proposées les applications d'aide à la communication et d'apprentissage utilisées avec les enfants autistes en Algérie, et comment parents et orthophonistes de Bordj Bou Arréridj arbitrent-ils entre arabe, darija, français et tamazight ?",
+    "sousDomaine": "sociolinguistique",
+    "resume": "Les enfants autistes sont souvent accompagnés par des applications à pictogrammes ou de communication alternative, presque toutes conçues en français ou en anglais. L'étudiant inventorie les applications utilisées en Algérie (via des associations, groupes de parents, orthophonistes), décrit les langues et voix qu'elles proposent, puis interroge des parents et des orthophonistes de Bordj Bou Arréridj : quelle langue choisissent-ils pour l'enfant, pourquoi, et quelles difficultés posent ces outils. Le mémoire documente une question de politique linguistique familiale peu étudiée et peut déboucher sur une liste de besoins pour une application adaptée au contexte algérien.",
+    "methode": "Enquête sociolinguistique (entretiens semi-directifs et questionnaire) ; analyse de contenu des applications (langues, voix, vocabulaire de base).",
+    "corpus": "Inventaire de 8 à 12 applications ; 10 à 15 entretiens avec parents et orthophonistes de Bordj Bou Arréridj (centres psychopédagogiques, associations, cabinets).",
+    "faisabilite": "Les associations et cabinets d'orthophonie de la wilaya sont accessibles ; les entretiens et l'analyse des applications tiennent en deux mois ; aucune observation d'enfant n'est requise.",
+    "langues": [
+      "francais",
+      "arabe-standard",
+      "arabe-algerien",
+      "tamazight",
+      "anglais"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les applications d'aide à la communication et d'apprentissage pour enfants autistes sont analysées."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "L'usage des langues par les enfants autistes : enquête sociolinguistique sur les représentations de leurs parents et leurs enseignants",
+      "auteur": "Ghanama, Wided Soumia",
+      "institution": "Université Abou Bekr Belkaïd de Tlemcen",
+      "pays": "Algérie",
+      "annee": 2025,
+      "type": "memoire-master",
+      "url": "https://dspace.univ-tlemcen.dz/handle/112/24403",
+      "verifie": "2026-11-30",
+      "preuve": "Page handle ouverte (titre de page = titre du travail) et métadonnées via l'API du dépôt : dc.title=L'usage des langues par les enfants autistes: enquête sociolinguistique sur les représentations de leurs parents et leurs enseignants. ; dc.contributor.author=Ghanama, Wided Soumia ; dc.publisher=University of Tlemcen ; dc.date.issued=2025-01-27 ; dc.type=Thesis ; collection=Master en Français."
+    },
+    "angleOuvert": "Le mémoire de Tlemcen recueille les représentations des parents et enseignants sur les langues des enfants autistes. Restent ouverts le rôle des applications numériques dans ces choix, le point de vue des orthophonistes, un autre terrain, et la place du tamazight et de la darija dans ces outils.",
+    "startup": null,
+    "motsCles": [
+      "autisme",
+      "applications",
+      "représentations",
+      "politique linguistique familiale",
+      "orthophonie"
+    ]
   }
 ]
