@@ -20,9 +20,10 @@ const chiffres = [
     <form class="recherche" method="get" action={lien(p, 'idees/')} role="search">
       <label for="q">Chercher une idée</label>
       <div class="recherche-ligne">
-        <input id="q" name="q" type="search" placeholder="ex. darija, publicité, IA, Praat, tamazight…" />
+        <input id="q" name="q" type="search" placeholder="ex. darija, IA, Praat…" aria-describedby="q-aide" />
         <button type="submit">Chercher</button>
       </div>
+      <p id="q-aide" class="recherche-aide">Par exemple : darija, publicité, IA, Praat, tamazight, ou le nom d’un auteur.</p>
     </form>
   </section>
 
@@ -82,6 +83,7 @@ const chiffres = [
   .recherche { margin: 1.4rem 0 0.5rem; }
   .recherche label { display: block; font-weight: 600; margin-bottom: 0.3rem; }
   .recherche-ligne { display: flex; gap: 0.5rem; }
+  .recherche-aide { margin: 0.35rem 0 0; font-size: 0.88rem; color: var(--encre-2); }
   .recherche input { flex: 1; min-width: 0; font: inherit; padding: 0.55rem 0.75rem; border: 1px solid #b8b2a3; border-radius: 6px; background: #fff; color: var(--encre); }
   .recherche button { font: inherit; font-weight: 600; padding: 0.55rem 1.1rem; border-radius: 6px; border: 0; background: var(--accent); color: #fff; cursor: pointer; }
   .chiffres { list-style: none; padding: 0; margin: 1.8rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: 0.8rem; }

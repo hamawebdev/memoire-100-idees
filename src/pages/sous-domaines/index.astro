@@ -27,8 +27,7 @@ const groupes = Object.entries(SOUS_DOMAINES).map(([cle, libelle]) => {
     <section id={g.cle} class="groupe">
       <h2>{g.libelle} <span class="nb">{g.liste.length} idée(s)</span></h2>
       <p class="detail">
-        {g.existants} travail(aux) existant(s), {g.liste.length - g.existants} idée(s) nouvelle(s) ·
-        <a href={lien(p, `idees/?sd=${g.cle}`)}>Ouvrir dans le catalogue</a>
+        <span class="nowrap">{g.existants} travail(aux) existant(s),</span>{' '}<span class="nowrap">{g.liste.length - g.existants} idée(s) nouvelle(s) ·</span>{' '}<a href={lien(p, `idees/?sd=${g.cle}`)}>Ouvrir dans le catalogue</a>
       </p>
       {g.liste.length > 0 ? (
         <ol class="titres">
@@ -56,6 +55,7 @@ const groupes = Object.entries(SOUS_DOMAINES).map(([cle, libelle]) => {
   .groupe { border-top: 1px solid var(--trait); margin-top: 1.5rem; }
   .groupe h2 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.6rem; }
   .detail { margin-top: -0.3rem; color: var(--encre-2); font-size: 0.95rem; }
+  .detail .nowrap { white-space: nowrap; }
   .titres { list-style: none; padding: 0; margin: 0; }
   .titres li { padding: 0.55rem 0; border-bottom: 1px dashed var(--trait); }
   .titres .n { display: inline-block; min-width: 3.6rem; font-size: 0.8rem; font-weight: 700; color: var(--encre-2); }
