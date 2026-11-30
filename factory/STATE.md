@@ -14,7 +14,7 @@ Agents: have WebSearch, WebFetch, SendMessage, Agent. WebFetch refused by DUMAS 
 | rech-maghreb | rech-maghreb | finished e262a68 (25 cand.) | — |
 | rech-france | rech-france | finished e3902f1 (23 cand.) | — |
 | rech-francophonie | rech-francophonie | finished 83e4596 (25 cand.) | — |
-| cadre | rech-cadre | researching | factory/parts/cadre.md |
+| cadre | rech-cadre | finished 6ef600d (startup CONFIRMÉ) | — |
 | idees-a | idees-a | finished d5f237b (40 cand.) | — |
 | idees-b | idees-b | finished 1fb5286 (37 cand.) | — |
 | curation | curateur | running (pool of 7 files; waits rech-dz-est + cadre s5) | lead messages it when rech-dz-est lands |
@@ -35,3 +35,5 @@ Agents: have WebSearch, WebFetch, SendMessage, Agent. WebFetch refused by DUMAS 
 - idees-a — a60059417ac948d64 — ideas A — running
 - idees-b — a25d6f59b3115376b — ideas B — running
 - curateur — a15b12aaae9e9a418 — curation — running
+- test-site — aa55f624fdba90853 — tester site r1 — done (8 ok, 1 failed)
+- fix-site-1 — (spawned) — fixer R6d — running

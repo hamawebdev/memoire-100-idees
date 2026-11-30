@@ -44,3 +44,16 @@ Ce travail a été mené sans pouvoir vous poser de questions. Chaque point lais
 **Constat :** les pages DUMAS et hal.science opposent désormais une vérification anti-robot aux programmes : un navigateur ordinaire, comme le vôtre, les ouvre normalement, mais nos agents automatiques sont refusés.
 **Décision :** pour ces dépôts, la correspondance entre le lien et le travail (titre, auteur, établissement, année) est confirmée par l'API publique de HAL (`api.archives-ouvertes.fr`), qui renvoie la notice exacte de l'adresse citée. La méthode employée est indiquée pour chaque lien.
 **Écarté :** retirer tous les mémoires français de DUMAS (on perdrait la principale archive de mémoires de master en France) ; considérer ces liens comme confirmés sans aucune vérification.
+
+## D10. Les idées « startup » sont signalées
+**Constat :** l'arrêté ministériel n° 1275 du 27 septembre 2022, modifié par l'arrêté n° 008 du 23 février 2025, permet de soutenir un mémoire de fin d'études sous la forme d'un projet d'entreprise. Il ne réserve ce dispositif à aucune filière, et des facultés de lettres l'appliquent déjà. Le département de français de Bordj Bou Arréridj a même accueilli en 2024-2025 un mémoire de didactique soutenu devant un jury comprenant une représentante de l'incubateur. Le détail et les liens figurent dans la page Méthode.
+**Décision :** une idée porte le badge « Startup » lorsque son livrable est un produit utilisable (application, site, outil d'IA) qui a de vrais utilisateurs. Le mémoire reste alors un travail de linguistique, complété par un volet appliqué (modèle d'affaires).
+**Écarté :** signaler toutes les idées comportant une technologie. Une simple analyse de tweets, par exemple, n'est pas un projet d'entreprise.
+
+## D11. Les règles d'originalité appliquées sont celles de l'arrêté 1082 (2020)
+**Constat :** l'arrêté 933 de 2016 a été abrogé par l'arrêté n° 1082 du 27 décembre 2020. Celui-ci prévoit que tout sujet de mémoire soit vérifié par rapport aux titres déjà soutenus (art. 5), et que le plagiat puisse entraîner l'annulation de la soutenance (art. 27).
+**Décision :** chaque idée tirée d'un travail existant précise l'angle qui reste ouvert (nouveau corpus, nouvelle langue en contact, dimension numérique, autre terrain), afin de ne pas reprendre un sujet déjà soutenu.
+
+## D12. La didactique reste minoritaire
+**Constat :** le département de français de Bordj Bou Arréridj propose deux masters distincts : « linguistique » et « didactique des langues étrangères ».
+**Décision :** au plus 12 idées sur 100 relèvent de la didactique, et toujours avec un angle linguistique (erreurs, interlangue, discours de classe). Les autres relèvent des sciences du langage.
