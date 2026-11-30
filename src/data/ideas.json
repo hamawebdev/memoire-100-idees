@@ -1,0 +1,227 @@
+[
+  {
+    "num": 1,
+    "slug": "exemple-alternance-codique-tiktok",
+    "titre": "[EXEMPLE] L'alternance codique français / darija dans les vidéos TikTok d'influenceurs algériens",
+    "question": "Quelles fonctions discursives l'alternance codique remplit-elle dans les vidéos TikTok d'influenceurs algériens ?",
+    "sousDomaine": "sociolinguistique",
+    "resume": "Fiche d'exemple, remplacée par le curateur. L'étudiant constitue un corpus de vidéos TikTok publiées par des influenceurs algériens, transcrit les passages où le français et la darija alternent, puis classe chaque alternance selon sa fonction (citation, emphase, connivence, réitération). Le travail montre comment une jeune génération construit son identité linguistique en ligne, et fournit une grille d'analyse réutilisable pour d'autres plateformes et d'autres régions du pays.",
+    "methode": "Analyse conversationnelle et typologie fonctionnelle de Gumperz",
+    "corpus": "40 vidéos TikTok publiques de 8 influenceurs algériens, transcrites à la main",
+    "faisabilite": "Corpus accessible en ligne gratuitement ; la transcription de 40 vidéos courtes tient en trois semaines, l'analyse en deux mois.",
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "TikTok est le terrain d'observation du discours étudié."
+      },
+      {
+        "type": "ia",
+        "role": "outil",
+        "detail": "Une transcription automatique (Whisper) sert de premier jet, corrigé à la main."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "[EXEMPLE] L'alternance codique chez les étudiants algériens",
+      "auteur": "Auteur Exemple",
+      "institution": "Université Exemple",
+      "pays": "Algérie",
+      "annee": 2021,
+      "type": "memoire-master",
+      "url": "https://example.org/memoire-exemple-1",
+      "verifie": "2026-11-30",
+      "preuve": "Exemple : aucune vérification réelle."
+    },
+    "angleOuvert": "Le travail source portait sur des conversations orales en face à face ; les vidéos courtes en ligne, et leur public, restent à étudier.",
+    "startup": null,
+    "motsCles": [
+      "alternance codique",
+      "TikTok",
+      "darija",
+      "identité"
+    ]
+  },
+  {
+    "num": 2,
+    "slug": "exemple-chatbot-fle-oral",
+    "titre": "[EXEMPLE] Un agent conversationnel pour l'entraînement à l'oral en FLE : conception et évaluation",
+    "question": "Un agent conversationnel peut-il améliorer l'aisance orale d'apprenants algériens de FLE en première année universitaire ?",
+    "sousDomaine": "didactique",
+    "resume": "Fiche d'exemple, remplacée par le curateur. L'étudiant conçoit un petit agent conversationnel qui propose des situations de communication orale, le fait utiliser pendant six semaines par un groupe d'étudiants de licence, puis compare leurs productions orales avant et après avec celles d'un groupe témoin. Le mémoire mesure l'apport réel de l'outil et en décrit les limites, ce qui intéresse directement les enseignants du département.",
+    "methode": "Quasi-expérimentation pré-test / post-test avec groupe témoin, grille d'évaluation du CECRL",
+    "corpus": "Deux groupes de 15 étudiants de L1 français, productions orales enregistrées",
+    "faisabilite": "Les étudiants sont accessibles au département ; l'agent repose sur un service existant configuré, sans programmation lourde.",
+    "langues": [
+      "francais"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "livrable",
+        "detail": "Un agent conversationnel configuré est remis avec le mémoire."
+      },
+      {
+        "type": "site-web",
+        "role": "livrable",
+        "detail": "Une page web simple donne accès à l'agent."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": "[EXEMPLE] Le livrable est un service utilisable par des apprenants, qui peut devenir un produit.",
+    "motsCles": [
+      "FLE",
+      "oral",
+      "agent conversationnel",
+      "IA"
+    ]
+  },
+  {
+    "num": 3,
+    "slug": "exemple-neologismes-presse-electronique",
+    "titre": "[EXEMPLE] Les néologismes dans la presse électronique algérienne d'expression française",
+    "question": "Quels procédés de formation produisent les néologismes de la presse électronique algérienne francophone ?",
+    "sousDomaine": "lexicologie",
+    "resume": "Fiche d'exemple, remplacée par le curateur. L'étudiant relève les mots nouveaux dans les articles d'un journal en ligne algérien sur une année, les classe selon leur procédé de formation (emprunt, dérivation, composition, troncation) et observe la part des emprunts à l'arabe et au tamazight. Le résultat est un petit glossaire commenté. Le mémoire précise la démarche de collecte, les choix d'analyse et les limites de l'étude, puis propose des prolongements possibles pour un travail de doctorat ou pour l'enseignement du français dans les universités algériennes, en tenant compte des langues réellement en contact dans la région.",
+    "methode": "Repérage semi-automatique sur corpus et typologie des procédés néologiques de Sablayrolles",
+    "corpus": "300 articles d'un quotidien algérien en ligne, 2024-2025",
+    "faisabilite": "Les articles sont en libre accès ; un concordancier gratuit suffit pour le repérage.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "tamazight"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "La presse en ligne est la source du corpus."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "[EXEMPLE] La néologie dans la presse écrite algérienne",
+      "auteur": "Auteure Exemple",
+      "institution": "Université Exemple 2",
+      "pays": "Algérie",
+      "annee": 2019,
+      "type": "memoire-master",
+      "url": "https://example.org/memoire-exemple-3",
+      "verifie": "2026-11-30",
+      "preuve": "Exemple : aucune vérification réelle."
+    },
+    "angleOuvert": "Le travail source étudiait la presse papier ; la presse en ligne et ses commentaires de lecteurs restent à décrire.",
+    "startup": null,
+    "motsCles": [
+      "néologie",
+      "presse",
+      "emprunt"
+    ]
+  },
+  {
+    "num": 4,
+    "slug": "exemple-enseignes-commerciales-bba",
+    "titre": "[EXEMPLE] Le paysage linguistique des enseignes commerciales de Bordj Bou Arréridj",
+    "question": "Quelles langues et quelles écritures les enseignes commerciales de Bordj Bou Arréridj donnent-elles à voir ?",
+    "sousDomaine": "semiotique",
+    "resume": "Fiche d'exemple, remplacée par le curateur. L'étudiant photographie les enseignes de deux rues commerçantes, code pour chacune les langues, les alphabets et la place de chaque langue, puis interroge quelques commerçants sur leurs choix. Le travail décrit la hiérarchie visible des langues dans la ville. Le mémoire précise la démarche de collecte, les choix d'analyse et les limites de l'étude, puis propose des prolongements possibles pour un travail de doctorat ou pour l'enseignement du français dans les universités algériennes, en tenant compte des langues réellement en contact dans la région.",
+    "methode": "Paysage linguistique (Landry et Bourhis), analyse sémiotique de l'image, entretiens courts",
+    "corpus": "200 photographies d'enseignes, 10 entretiens avec des commerçants",
+    "faisabilite": "Terrain sur place, réalisable en quelques jours de collecte.",
+    "langues": [
+      "francais",
+      "arabe-standard",
+      "tamazight",
+      "anglais"
+    ],
+    "technologie": [],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "paysage linguistique",
+      "enseignes",
+      "plurilinguisme"
+    ]
+  },
+  {
+    "num": 5,
+    "slug": "exemple-politesse-messagerie-administrative",
+    "titre": "[EXEMPLE] Les formules de politesse dans les courriels d'étudiants à leurs enseignants",
+    "question": "Comment les étudiants algériens marquent-ils la politesse dans les courriels qu'ils adressent à leurs enseignants ?",
+    "sousDomaine": "pragmatique",
+    "resume": "Fiche d'exemple, remplacée par le curateur. L'étudiant réunit, avec l'accord des auteurs, des courriels anonymisés adressés à des enseignants, et y analyse les ouvertures, les clôtures, les requêtes et les adoucisseurs. Il compare ensuite ces usages aux normes du courriel en français de France. Le mémoire précise la démarche de collecte, les choix d'analyse et les limites de l'étude, puis propose des prolongements possibles pour un travail de doctorat ou pour l'enseignement du français dans les universités algériennes, en tenant compte des langues réellement en contact dans la région.",
+    "methode": "Analyse des actes de langage et des marqueurs de politesse (Brown et Levinson, Kerbrat-Orecchioni)",
+    "corpus": "150 courriels anonymisés reçus par des enseignants du département",
+    "faisabilite": "Collecte possible auprès des enseignants du département en deux semaines.",
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "La messagerie électronique est le canal étudié."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "politesse",
+      "courriel",
+      "actes de langage"
+    ]
+  },
+  {
+    "num": 6,
+    "slug": "exemple-prononciation-voyelles-nasales",
+    "titre": "[EXEMPLE] La réalisation des voyelles nasales du français chez des étudiants arabophones et kabylophones",
+    "question": "Les voyelles nasales du français sont-elles réalisées différemment par des étudiants arabophones et kabylophones ?",
+    "sousDomaine": "phonetique",
+    "resume": "Fiche d'exemple, remplacée par le curateur. L'étudiant enregistre la lecture d'une liste de mots par deux groupes d'étudiants, mesure les voyelles avec Praat et compare les réalisations. Le travail propose ensuite quelques exercices de correction phonétique. Le mémoire précise la démarche de collecte, les choix d'analyse et les limites de l'étude, puis propose des prolongements possibles pour un travail de doctorat ou pour l'enseignement du français dans les universités algériennes, en tenant compte des langues réellement en contact dans la région.",
+    "methode": "Phonétique expérimentale, mesures acoustiques sous Praat",
+    "corpus": "20 locuteurs, lecture d'une liste de 40 mots",
+    "faisabilite": "Enregistrements au département avec un micro simple ; Praat est gratuit.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "tamazight"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "outil",
+        "detail": "Le logiciel Praat sert aux mesures acoustiques."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "[EXEMPLE] Les difficultés de prononciation des voyelles du français",
+      "auteur": "Auteur Exemple 3",
+      "institution": "Université Exemple 3",
+      "pays": "Maroc",
+      "annee": 2020,
+      "type": "memoire-master",
+      "url": "https://example.org/memoire-exemple-6",
+      "verifie": "2026-11-30",
+      "preuve": "Exemple : aucune vérification réelle."
+    },
+    "angleOuvert": "Le travail source portait sur des arabophones seuls ; la comparaison avec des locuteurs kabylophones reste à faire.",
+    "startup": null,
+    "motsCles": [
+      "phonétique",
+      "voyelles nasales",
+      "Praat"
+    ]
+  }
+]

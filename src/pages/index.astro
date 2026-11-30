@@ -1,0 +1,11 @@
+---
+import Base from '../layouts/Base.astro';
+import { totaux } from '../lib/idees';
+import { lien } from '../lib/chemin.mjs';
+const p = Astro.url.pathname;
+---
+<Base titre="Accueil" actif="accueil">
+  <h1>{totaux.total} idées de mémoire</h1>
+  <p class="chapeau">{totaux.existants} travaux existants, {totaux.nouveaux} idées nouvelles.</p>
+  <p><a href={lien(p, 'idees/')}>Voir les idées</a></p>
+</Base>

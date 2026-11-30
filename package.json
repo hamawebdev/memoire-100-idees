@@ -1,0 +1,23 @@
+{
+  "name": "idees-memoire-m2-linguistique",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "100 idées de mémoire de Master 2 en sciences du langage (français), site statique Astro.",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "start": "astro build && astro preview",
+    "check:data": "node scripts/validate-ideas.mjs",
+    "check:data:final": "node scripts/validate-ideas.mjs --final",
+    "test": "node tests/site.test.mjs"
+  },
+  "dependencies": {
+    "astro": "^7.4.13",
+    "marked": "^18.3.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.1"
+  }
+}
