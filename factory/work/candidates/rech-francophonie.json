@@ -179,7 +179,7 @@
   },
   {
     "num": null,
-    "slug": "voyelles-anterieures-arrondies-etudiants-bba-praat-reconnaissance-vocale",
+    "slug": "voyelles-arrondies-etudiants-bba-praat-reconnaissance-vocale",
     "titre": "La prononciation des voyelles antérieures arrondies du français par des étudiants arabophones et kabylophones : analyse acoustique et test de reconnaissance vocale",
     "question": "Comment des étudiants de français arabophones et kabylophones de Bordj Bou Arréridj réalisent-ils les voyelles /y/, /ø/ et /œ/, et un système de reconnaissance vocale les identifie-t-il comme un auditeur francophone ?",
     "sousDomaine": "phonetique",
@@ -680,6 +680,469 @@
       "masculinité",
       "éthos",
       "viralité"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "negation-ne-francais-parle-algerien-youtube",
+    "titre": "La particule « ne » dans la négation en français parlé algérien : variation selon les locuteurs et les situations, d'après un corpus de vidéos en ligne",
+    "question": "Les locuteurs algériens qui parlent français dans des vidéos en ligne (vlogs, podcasts, interviews) conservent-ils ou omettent-ils le « ne » de négation, et quels facteurs linguistiques et sociaux expliquent cette variation ?",
+    "sousDomaine": "syntaxe-semantique",
+    "resume": "Un mémoire de l'Université de Montréal a mesuré, sur des corpus oraux de 1971 à 2012, la réalisation de la particule négative « ne » en français montréalais. L'étudiant applique la même analyse variationniste au français parlé par des Algériens dans des vidéos publiques : il transcrit les énoncés négatifs, code chaque occurrence (présence ou absence de « ne », type de sujet, verbe, forme négative, registre de la situation, profil du locuteur) et compare le taux de rétention du « ne » à celui des français de France et du Québec. Le travail apporte une donnée chiffrée inédite sur la syntaxe du français parlé en Algérie.",
+    "methode": "Sociolinguistique variationniste (codage des occurrences, analyse multifactorielle simple avec tableur ou R/Rbrul)",
+    "corpus": "8 à 10 heures de vidéos YouTube et podcasts algériens en français (interviews, vlogs, débats universitaires), 20 locuteurs environ, transcription des énoncés négatifs (400 à 600 occurrences)",
+    "faisabilite": "Les vidéos sont publiques ; la transcription automatique corrigée accélère le repérage ; le codage de quelques centaines d'occurrences et l'analyse tiennent dans un semestre.",
+    "langues": [
+      "francais"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les vidéos YouTube et podcasts en ligne fournissent le corpus oral."
+      },
+      {
+        "type": "ia",
+        "role": "outil",
+        "detail": "La transcription automatique (Whisper ou sous-titres automatiques) sert de premier jet avant correction manuelle."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "La réalisation de la particule négative NE en français montréalais : analyses comparatives des corpus oraux de 1971 à 2012",
+      "auteur": "Yisheng Zhi",
+      "institution": "Université de Montréal, Maîtrise (M.A.) en linguistique",
+      "pays": "Canada (Québec)",
+      "annee": 2025,
+      "type": "memoire-master",
+      "url": "https://umontreal.scholaris.ca/handle/1866/42033",
+      "verifie": "2026-11-30",
+      "preuve": "Papyrus (API DSpace /server/api/pid/find) : dc.title=La réalisation de la particule négative NE en français montréalais : analyses comparatives des corpus oraux de 1971 à 2012 ; dc.contributor.author=Zhi, Yisheng ; dc.date.issued=2025-09 ; etd.degree.grantor=Université de Montréal ; etd.degree.level=Maîtrise / Master's ; etd.degree.discipline=Linguistique."
+    },
+    "angleOuvert": "Le mémoire source décrit une variété native (Montréal) à partir de corpus d'entretiens anciens ; le français parlé en Algérie, langue seconde en contact avec l'arabe et le tamazight, et les corpus vidéo en ligne n'y figurent pas.",
+    "startup": null,
+    "motsCles": [
+      "négation",
+      "variation",
+      "français parlé",
+      "français d'Algérie",
+      "corpus oral"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "emojis-vocabulaire-emotions-fle-primaire-algerien",
+    "titre": "Enseigner le vocabulaire des émotions avec des émojis en FLE à l'école primaire algérienne : une expérimentation en 4e année",
+    "question": "Une séquence fondée sur les émojis améliore-t-elle l'acquisition et le réemploi du vocabulaire des émotions chez des élèves algériens de 4e année primaire, par rapport à une séquence avec images classiques ?",
+    "sousDomaine": "didactique",
+    "resume": "Un mémoire de l'Université de Montréal a testé l'apprentissage du vocabulaire des émotions par l'entremise des émojis auprès d'élèves allophones du primaire. L'étudiant transpose l'expérience à l'école primaire algérienne, où le français est enseigné comme langue étrangère dès la 3e année : il conçoit une courte séquence numérique (émojis, cartes interactives, jeu d'association), la met en œuvre dans une classe et compare les résultats à ceux d'une classe témoin (pré-test, post-test, test différé). Il remet la séquence comme ressource réutilisable.",
+    "methode": "Quasi-expérimentation (groupe expérimental / groupe témoin, pré-test, post-test, test différé) + grille d'observation",
+    "corpus": "Deux classes de 4e année primaire d'une école de Bordj Bou Arréridj (50 élèves environ)",
+    "faisabilite": "La séquence dure 3 à 4 séances et se mène avec l'accord du directeur et de l'enseignant ; les tests se corrigent rapidement ; l'ensemble tient dans un semestre.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "livrable",
+        "detail": "La séquence d'activités interactives (cartes et jeux d'émojis sur une plateforme en ligne gratuite) est remise avec le mémoire."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Apprentissage du vocabulaire des émotions par l’entremise des émojis auprès des élèves allophones du 2e cycle du primaire",
+      "auteur": "Mariem Ammar",
+      "institution": "Université de Montréal, Maîtrise (M.A.) en sciences de l'éducation – didactique",
+      "pays": "Canada (Québec)",
+      "annee": 2022,
+      "type": "memoire-master",
+      "url": "https://umontreal.scholaris.ca/handle/1866/28090",
+      "verifie": "2026-11-30",
+      "preuve": "Papyrus (API DSpace /server/api/pid/find) : dc.title=Apprentissage du vocabulaire des émotions par l’entremise des émojis auprès des élèves allophones du 2e cycle du primaire ; dc.contributor.author=Ammar, Mariem ; dc.date.issued=2022-10 ; etd.degree.grantor=Université de Montréal ; etd.degree.level=Maîtrise / Master's ; etd.degree.discipline=Sciences de l'éducation - Didactique."
+    },
+    "angleOuvert": "Le mémoire source vise des allophones immergés au Québec ; une classe de FLE en contexte non francophone (Algérie), avec comparaison à un groupe témoin et une séquence numérique réutilisable, reste à tester.",
+    "startup": null,
+    "motsCles": [
+      "émojis",
+      "vocabulaire des émotions",
+      "FLE",
+      "primaire",
+      "expérimentation"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "normalisation-automatique-ecrit-numerique-algerien-arabizi",
+    "titre": "Du message numérique algérien à l'écrit normé : normalisation automatique d'un corpus français-arabizi par un modèle de langue",
+    "question": "Un modèle de langue comme ChatGPT peut-il normaliser des messages numériques algériens mêlant français abrégé et darija en arabizi, et quels phénomènes (abréviations, graphies phonétiques, chiffres-lettres, alternance codique) lui résistent ?",
+    "sousDomaine": "linguistique-de-corpus-tal",
+    "resume": "Un mémoire de l'Université Laval a étudié la traduction automatique du langage SMS vers l'écrit normé. L'étudiant reprend la tâche sur un écrit plus complexe : les messages d'internautes algériens qui mêlent français abrégé et darija écrite en caractères latins et chiffres (arabizi : « 3lach », « m3a », « 9al »). Il constitue un petit corpus de référence normalisé à la main, demande la même normalisation à un modèle de langue avec plusieurs consignes, puis calcule les taux d'erreur et classe les échecs. Le corpus aligné peut être remis comme ressource.",
+    "methode": "Annotation manuelle d'un corpus de référence + évaluation automatique (taux d'erreur par mot) + typologie qualitative des erreurs",
+    "corpus": "300 à 500 messages publics (commentaires Facebook/YouTube algériens) en français abrégé et arabizi, normalisés manuellement par l'étudiant",
+    "faisabilite": "Les messages sont publics ; l'étudiant, locuteur de la darija, peut normaliser quelques centaines de messages en un mois ; les calculs se font dans un tableur ; l'ensemble tient dans un semestre.",
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "La normalisation produite par un modèle de langue (ChatGPT ou équivalent) est évaluée."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Du texto vers la norme : traduire automatiquement le langage SMS",
+      "auteur": "Jessy Munger",
+      "institution": "Université Laval, Maîtrise en linguistique",
+      "pays": "Canada (Québec)",
+      "annee": 2021,
+      "type": "memoire-master",
+      "url": "https://corpus.ulaval.ca/handle/20.500.11794/71032",
+      "verifie": "2026-11-30",
+      "preuve": "CorpusUL (API DSpace /server/api/pid/find + page) : dc.title=Du texto vers la norme : traduire automatiquement le langage SMS ; dc.contributor.author=Munger, Jessy ; dc.date.issued=2021 ; dc.type=mémoire de maîtrise ; etdms.degree.grantor=Université Laval ; etdms.degree.discipline=Maîtrise en linguistique."
+    },
+    "angleOuvert": "Le mémoire source traite le français SMS monolingue avec des méthodes antérieures aux grands modèles de langue ; l'écrit numérique bilingue français-arabizi et l'évaluation d'un modèle de langue actuel sur cette tâche ne sont pas traités.",
+    "startup": null,
+    "motsCles": [
+      "normalisation",
+      "arabizi",
+      "écrit numérique",
+      "TAL",
+      "modèle de langue"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "correcteurs-automatiques-erreurs-etudiants-algeriens",
+    "titre": "Correcteurs orthographiques et grammaticaux automatiques face aux erreurs d'apprenants algériens : LanguageTool, Word et ChatGPT comparés",
+    "question": "Quelles erreurs des écrits d'étudiants algériens en français (accord, prépositions, articles, interférences de l'arabe et du kabyle) les correcteurs automatiques détectent-ils et corrigent-ils, et lesquelles leur échappent ?",
+    "sousDomaine": "linguistique-de-corpus-tal",
+    "resume": "Un mémoire de l'Université Laval a comparé des approches d'apprentissage automatique pour la correction orthographique contextuelle et en a décrit les limites. L'étudiant teste ces outils sur un public pour lequel ils n'ont pas été conçus : des étudiants dont le français est langue étrangère. Il annote manuellement les erreurs d'un corpus de copies, les classe (orthographe lexicale, grammaticale, syntaxe, interférences), soumet les textes à trois correcteurs et calcule rappel et précision par type d'erreur. Les résultats indiquent quels outils recommander aux étudiants et pour quelles erreurs.",
+    "methode": "Annotation d'erreurs (typologie d'analyse d'erreurs) + évaluation d'outils (rappel, précision) par catégorie",
+    "corpus": "60 à 80 productions écrites d'étudiants de L1-L2 français de l'Université de BBA (environ 15 000 mots), anonymisées",
+    "faisabilite": "Les copies se recueillent en TD ; LanguageTool et ChatGPT sont gratuits ; l'annotation de 15 000 mots et les calculs tiennent dans un semestre.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "tamazight"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les correcteurs automatiques (LanguageTool, correcteur de Word, ChatGPT) sont évalués sur les erreurs d'apprenants."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Étude des perspectives et limites de la correction orthographique contextuelle : comparaison d'approches basées sur l'apprentissage automatique",
+      "auteur": "Jessica Carrier",
+      "institution": "Université Laval, Maîtrise en linguistique",
+      "pays": "Canada (Québec)",
+      "annee": 2025,
+      "type": "memoire-master",
+      "url": "https://corpus.ulaval.ca/handle/20.500.11794/163484",
+      "verifie": "2026-11-30",
+      "preuve": "CorpusUL (API DSpace /server/api/pid/find) : dc.title=Étude des perspectives et limites de la correction orthographique contextuelle : comparaison d'approches basées sur l'apprentissage automatique ; dc.contributor.author=Carrier, Jessica ; dc.date.issued=2025 ; dc.type=mémoire de maîtrise ; etdms.degree.grantor=Université Laval ; etdms.degree.discipline=Maîtrise en linguistique - avec mémoire."
+    },
+    "angleOuvert": "Le mémoire source compare des approches techniques sur des erreurs de francophones ; l'efficacité des correcteurs grand public sur les erreurs typiques d'apprenants arabophones et kabylophones n'est pas mesurée.",
+    "startup": null,
+    "motsCles": [
+      "correction automatique",
+      "analyse d'erreurs",
+      "LanguageTool",
+      "ChatGPT",
+      "écrit d'apprenants"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "impolitesse-actes-de-langage-commentaires-football-algerien",
+    "titre": "Insultes et attaques verbales dans les commentaires des pages Facebook du football algérien : une analyse pragmatique de l'impolitesse en ligne",
+    "question": "Quels actes de langage violents (insulte, menace, moquerie, disqualification) les supporters algériens produisent-ils dans les commentaires en ligne, sous quelles formes plurilingues, et comment les autres internautes y réagissent-ils ?",
+    "sousDomaine": "pragmatique",
+    "resume": "Un mémoire de l'Université Laval a étudié les actes de langage violents et le déploiement du langage haineux dans des milieux numériques radicaux. L'étudiant applique les outils de la pragmatique de l'impolitesse à un terrain algérien moins sensible mais très actif : les commentaires publiés sous les publications de pages Facebook consacrées aux derbys et aux clubs de football. Il classe les actes (typologie de Culpeper), décrit leurs formes (français, darija, arabizi, émojis), leurs cibles et les réactions qu'ils suscitent (escalade, réprobation, humour).",
+    "methode": "Pragmatique de l'impolitesse (Culpeper), théorie des actes de langage, analyse des séquences d'échanges",
+    "corpus": "500 à 800 commentaires publics extraits de 10 à 15 publications de pages Facebook de football algérien (matchs à fort enjeu, 2023-2026)",
+    "faisabilite": "Les commentaires sont publics et se relèvent manuellement ; l'annotation de quelques centaines de commentaires tient dans un semestre ; les données sont anonymisées.",
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les commentaires des pages Facebook de football forment le corpus."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Les actes de langage violents à titre de comportements collectifs radicaux : étude du déploiement du langage haineux au sein des dynamiques de radicalisation dans les milieux numériques de l'extrême-droite",
+      "auteur": "Joël Pinard-Moisan",
+      "institution": "Université Laval, Maîtrise (M.A.) sur mesure",
+      "pays": "Canada (Québec)",
+      "annee": 2022,
+      "type": "memoire-master",
+      "url": "https://corpus.ulaval.ca/handle/20.500.11794/74181",
+      "verifie": "2026-11-30",
+      "preuve": "CorpusUL (API DSpace /server/api/pid/find) : dc.title=Les actes de langage violents à titre de comportements collectifs radicaux : étude du déploiement du langage haineux au sein des dynamiques de radicalisation dans les milieux numériques de l'extrême-d[roite] ; dc.contributor.author=Pinard-Moisan, Joël ; dc.date.issued=2022 ; dc.type=mémoire de maîtrise ; etdms.degree.grantor=Université Laval."
+    },
+    "angleOuvert": "Le mémoire source étudie le langage haineux de milieux radicaux d'extrême-droite ; l'impolitesse ordinaire d'un espace numérique plurilingue algérien (supporters de football) et sa forme en français-darija ne sont pas décrites.",
+    "startup": null,
+    "motsCles": [
+      "impolitesse",
+      "actes de langage",
+      "insulte",
+      "commentaires Facebook",
+      "football"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "publicites-operateurs-telephonie-algerie-semiotique-plurilingue",
+    "titre": "La dynamique des langues dans les publicités des opérateurs de téléphonie en Algérie (Djezzy, Mobilis, Ooredoo) : formes et valeurs",
+    "question": "Comment les publicités en ligne de Djezzy, Mobilis et Ooredoo combinent-elles français, arabe standard, darija, tamazight et anglais avec l'image, et quelles valeurs (modernité, proximité, identité nationale) ces choix construisent-ils ?",
+    "sousDomaine": "semiotique",
+    "resume": "Un mémoire de l'Université de Yaoundé I a analysé la dynamique langagière des publicités d'Orange et MTN au Cameroun. L'étudiant transpose l'étude aux trois opérateurs algériens, dont les campagnes sur Facebook, Instagram et YouTube mêlent plusieurs langues et écritures. Il constitue un corpus d'affiches et de spots, décrit les langues et alphabets employés, les procédés (slogans, jeux de mots, alternance codique, néologismes) et le rapport texte-image, puis dégage les valeurs et les publics visés.",
+    "methode": "Sémiotique de l'image publicitaire (Barthes : messages linguistique, iconique codé et non codé) + analyse sociolinguistique du plurilinguisme publicitaire",
+    "corpus": "60 à 90 publicités (affiches numériques et spots courts) publiées par Djezzy, Mobilis et Ooredoo sur leurs pages officielles, 2022-2026",
+    "faisabilite": "Les publicités sont archivées sur les pages officielles des opérateurs ; leur collecte et leur analyse tiennent dans un semestre.",
+    "langues": [
+      "francais",
+      "arabe-standard",
+      "arabe-algerien",
+      "tamazight",
+      "anglais"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les publicités diffusées sur les pages Facebook, Instagram et YouTube des opérateurs forment le corpus."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "La dynamique langagière dans les publicités d’orange et mtn Cameroun : formes et valeurs",
+      "auteur": "Laure Viviane Mendomo",
+      "institution": "Université de Yaoundé I",
+      "pays": "Cameroun",
+      "annee": 2024,
+      "type": "memoire-master",
+      "url": "https://dicames.online/jspui/handle/20.500.12177/11842",
+      "verifie": "2026-11-30",
+      "preuve": "DICAMES (notice mode=full) : dc.title=La dynamique langagière dans les publicités d’orange et mtn Cameroun : formes et valeurs ; dc.contributor.author=Mendomo, Laure Viviane ; dc.contributor.advisor=Eloundou Eloundou, Venant ; dc.publisher=Université de yaoundé 1 ; dc.date.issued=2024 ; collection « Mémoires soutenus » ; PDF FALSH_MEM_BC_24_0052."
+    },
+    "angleOuvert": "Le mémoire source porte sur le plurilinguisme camerounais (français, anglais, langues locales) ; la situation algérienne, avec l'arabe standard, la darija, le tamazight et deux alphabets, et les formats publicitaires des réseaux sociaux restent à analyser.",
+    "startup": null,
+    "motsCles": [
+      "publicité",
+      "sémiotique de l'image",
+      "plurilinguisme",
+      "téléphonie mobile",
+      "slogans"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "lexique-gamers-algeriens-etude-lexico-semantique",
+    "titre": "Le parler des gamers algériens : étude lexico-sémantique du vocabulaire du jeu vidéo en ligne (Free Fire, PUBG, eFootball)",
+    "question": "Quels mots et expressions les joueurs algériens de jeux en ligne emploient-ils, d'où viennent-ils (anglais, français, darija), comment sont-ils adaptés et quels glissements de sens subissent-ils ?",
+    "sousDomaine": "lexicologie",
+    "resume": "Un mémoire de l'Université de Yaoundé I a étudié l'influence de l'e-gaming sur le parler des gamers camerounais. L'étudiant transpose l'enquête aux joueurs algériens, très nombreux sur Free Fire, PUBG ou eFootball. Il recueille leur vocabulaire dans des vidéos et diffusions en direct de streamers algériens, dans des groupes de discussion et par un questionnaire, puis établit un glossaire raisonné : origine des termes, adaptation phonétique et morphologique (« yrespawni », « camper », « noob »), sens dans le jeu et emplois hors du jeu.",
+    "methode": "Lexicologie descriptive : relevé de corpus + questionnaire + analyse morphologique et sémantique (glissements de sens, emprunts, hybrides)",
+    "corpus": "10 à 15 heures de vidéos et diffusions de streamers algériens + commentaires associés ; questionnaire auprès de 60 à 80 joueurs de 15 à 25 ans de BBA",
+    "faisabilite": "Les vidéos sont publiques et les joueurs faciles à atteindre en ligne ; le relevé de quelques centaines de termes et leur analyse tiennent dans un semestre.",
+    "langues": [
+      "francais",
+      "anglais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les jeux vidéo en ligne et les plateformes de diffusion (YouTube, TikTok Live, Discord) sont le terrain du lexique étudié."
+      },
+      {
+        "type": "site-web",
+        "role": "livrable",
+        "detail": "Le glossaire du parler gamer algérien peut être remis sous forme de page web consultable."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Influence de l’e-gaming sur le parler Des gamers camerounais : Une étude Lexico-sémantique",
+      "auteur": "Paule Manuela Bilongo",
+      "institution": "Université de Yaoundé I",
+      "pays": "Cameroun",
+      "annee": 2022,
+      "type": "memoire-master",
+      "url": "https://dicames.online/jspui/handle/20.500.12177/12511",
+      "verifie": "2026-11-30",
+      "preuve": "DICAMES (notice mode=full) : dc.title=Influence de l’e-gaming sur le parler Des gamers camerounais : Une étude Lexico-sémantique ; dc.contributor.author=Bilongo, Paule Manuela ; dc.contributor.advisor=Ubanako, Valentine ; dc.publisher=Université de Yaoundé I ; dc.date.issued=2022 ; collection « Mémoires soutenus »."
+    },
+    "angleOuvert": "Le mémoire source décrit le contact anglais-français-langues camerounaises ; le parler des gamers algériens, où l'anglais se combine au français et à la darija, et la remise d'un glossaire en ligne n'y figurent pas.",
+    "startup": null,
+    "motsCles": [
+      "lexique",
+      "jeu vidéo",
+      "emprunt",
+      "glissement de sens",
+      "parler jeune"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "paysage-linguistique-bordj-bou-arreridj-francais-arabe",
+    "titre": "Concurrence des langues dans le paysage linguistique de Bordj Bou Arréridj : enseignes, affichage public et représentations des habitants",
+    "question": "Quelle place le français, l'arabe standard, le tamazight et l'anglais occupent-ils dans l'affichage public et commercial de Bordj Bou Arréridj, et comment les habitants perçoivent-ils cette concurrence entre les langues ?",
+    "sousDomaine": "sociolinguistique",
+    "resume": "Un mémoire de l'Université de Yaoundé I a analysé le conflit linguistique entre le français et l'arabe dans la ville d'Abéché au Tchad. L'étudiant observe la même concurrence dans sa propre ville, à travers le paysage linguistique : il photographie et géolocalise les enseignes commerciales, panneaux administratifs et affiches de quartiers choisis, code les langues, les écritures et leur hiérarchie visuelle, puis recueille l'avis de commerçants et de passants sur le choix des langues. Il remet une carte en ligne des photos codées.",
+    "methode": "Étude du paysage linguistique (Landry et Bourhis ; codage des signes par langue, écriture, dominance) + entretiens courts",
+    "corpus": "400 à 600 signes photographiés dans 3 ou 4 quartiers et artères de Bordj Bou Arréridj ; 15 à 20 entretiens avec des commerçants et habitants",
+    "faisabilite": "Le terrain est la ville de l'étudiant ; la collecte photographique se fait en deux à trois semaines au smartphone ; le codage dans un tableur et la carte en ligne tiennent dans un semestre.",
+    "langues": [
+      "francais",
+      "arabe-standard",
+      "arabe-algerien",
+      "tamazight",
+      "anglais"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "livrable",
+        "detail": "Une carte en ligne (Google My Maps ou uMap) des signes photographiés et codés est remise avec le mémoire."
+      },
+      {
+        "type": "application",
+        "role": "outil",
+        "detail": "Le smartphone et une application de géolocalisation des photos servent à la collecte."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Conflit linguistique français- arabe dans la ville d’abéché au Tchad",
+      "auteur": "Amine Souleyman Abdel-Faradj",
+      "institution": "Université de Yaoundé I",
+      "pays": "Cameroun",
+      "annee": 2024,
+      "type": "memoire-master",
+      "url": "https://dicames.online/jspui/handle/20.500.12177/12850",
+      "verifie": "2026-11-30",
+      "preuve": "DICAMES (notice mode=full) : dc.title=Conflit linguistique français- arabe dans la ville d’abéché au Tchad ; dc.contributor.author=Abdel-Faradj, Amine Souleyman ; dc.contributor.advisor=Sol épouse Amougou, Marie-Désirée ; dc.publisher=Université de Yaoundé 1 ; dc.date.issued=2024-11 ; collection « Mémoires soutenus »."
+    },
+    "angleOuvert": "Le mémoire source étudie le conflit français-arabe au Tchad à partir des revendications des locuteurs ; l'approche par le paysage linguistique, la présence du tamazight et de l'anglais, et le terrain algérien ne sont pas traités.",
+    "startup": null,
+    "motsCles": [
+      "paysage linguistique",
+      "conflit linguistique",
+      "enseignes",
+      "politique linguistique",
+      "Bordj Bou Arréridj"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "metaphore-titres-presse-algerienne-francophone-ia",
+    "titre": "La métaphore dans les titres de la presse algérienne francophone en ligne : fonctionnement sémantique et interprétation par l'IA",
+    "question": "Quels types de métaphores les titres de la presse algérienne francophone en ligne emploient-ils, quels domaines conceptuels mobilisent-ils, et un modèle de langue les interprète-t-il comme un lecteur algérien ?",
+    "sousDomaine": "syntaxe-semantique",
+    "resume": "Un mémoire de l'Université de Yaoundé I (ENS) a étudié la métaphore dans les titres de deux quotidiens camerounais. L'étudiant reprend l'objet sur la presse algérienne francophone en ligne : il relève les titres métaphoriques, les analyse avec la sémantique cognitive (domaines source et cible, métaphores conventionnelles ou créatives, références culturelles algériennes) et teste ensuite si ChatGPT en restitue correctement le sens, en particulier lorsque la métaphore s'appuie sur une expression arabe ou un fait local.",
+    "methode": "Sémantique cognitive (métaphore conceptuelle de Lakoff et Johnson, procédure MIP d'identification) + test d'interprétation par un modèle de langue",
+    "corpus": "150 à 200 titres métaphoriques relevés sur 3 sites de presse algérienne francophone (2024-2026) ; 50 d'entre eux soumis à ChatGPT",
+    "faisabilite": "Les archives des journaux en ligne sont accessibles ; le relevé et l'analyse de 150 titres tiennent dans un semestre.",
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les titres sont tirés des sites de presse algérienne francophone."
+      },
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "L'interprétation des métaphores par ChatGPT est comparée à l'analyse humaine."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "La métaphore dans les titres de la presse écrite camerounaise : le cas de Cameroun Tribune et de Mutations",
+      "auteur": "Armand Mowoundo",
+      "institution": "Université de Yaoundé I (École normale supérieure)",
+      "pays": "Cameroun",
+      "annee": 2019,
+      "type": "memoire-autre",
+      "url": "https://dicames.online/jspui/handle/20.500.12177/4755",
+      "verifie": "2026-11-30",
+      "preuve": "DICAMES (notice mode=full) : dc.title=La métaphore dans les titres de la presse écrite camerounaise : le cas de Cameroun Tribune et de Mutations. ; dc.contributor.author=Mowoundo, Armand ; dc.contributor.advisor=Bemmo, Odette ; dc.publisher=Université de Yaoundé I ; dc.date.issued=2019 ; collection « Mémoires soutenus » ; PDF ENS_20_0322 (mémoire de l'ENS)."
+    },
+    "angleOuvert": "Le mémoire source aborde la métaphore par la rhétorique dans la presse imprimée camerounaise ; l'approche cognitive, la presse algérienne en ligne et la question de l'interprétation des métaphores culturelles par l'IA n'y figurent pas.",
+    "startup": null,
+    "motsCles": [
+      "métaphore conceptuelle",
+      "titres de presse",
+      "sémantique cognitive",
+      "presse algérienne",
+      "ChatGPT"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "intensifieurs-adjectifs-francais-influenceurs-algeriens",
+    "titre": "« Trop bien », « grave », « bezzaf » : l'intensification des adjectifs dans le français des créateurs de contenu algériens",
+    "question": "Quels intensifieurs (très, trop, vraiment, grave, super, emprunts à la darija) les créateurs de contenu algériens francophones emploient-ils devant les adjectifs, et leur choix varie-t-il selon l'âge, le sexe, le thème et l'alternance avec la darija ?",
+    "sousDomaine": "syntaxe-semantique",
+    "resume": "Un mémoire de l'Université de Montréal a analysé, dans une perspective variationniste, l'intensification des adjectifs dans le cinéma québécois de 2000 à 2020. L'étudiant applique la démarche au français oral des créateurs de contenu algériens (YouTube, Instagram, TikTok) : il relève toutes les constructions « intensifieur + adjectif », code la forme et le sens de l'intensifieur, l'adjectif, le contexte et le profil du locuteur, puis mesure quels intensifieurs dominent et lesquels sont en progression. Il observe aussi les intensifieurs empruntés à la darija dans des énoncés en français.",
+    "methode": "Analyse variationniste (codage des occurrences, fréquences et croisements) + analyse sémantique des intensifieurs",
+    "corpus": "10 à 12 heures de vidéos de 15 à 20 créateurs de contenu algériens francophones, transcrites (300 à 500 occurrences d'adjectifs intensifiés)",
+    "faisabilite": "Les vidéos sont publiques ; la transcription automatique corrigée permet de repérer vite les occurrences ; le codage et l'analyse tiennent dans un semestre.",
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les vidéos des créateurs de contenu en ligne constituent le corpus oral."
+      },
+      {
+        "type": "ia",
+        "role": "outil",
+        "detail": "La transcription automatique des vidéos sert de premier jet corrigé à la main."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Ben fin, très drôle, vraiment cool : analyse variationniste de l’intensification d’adjectifs dans le cinéma québécois des années 2000 à 2020",
+      "auteur": "María José Vargas Alvarez",
+      "institution": "Université de Montréal, Maîtrise (M.A.) en linguistique",
+      "pays": "Canada (Québec)",
+      "annee": 2024,
+      "type": "memoire-master",
+      "url": "https://umontreal.scholaris.ca/handle/1866/41229",
+      "verifie": "2026-11-30",
+      "preuve": "Papyrus (API DSpace /server/api/pid/find) : dc.title=Ben fin, très drôle, vraiment cool : analyse variationniste de l’intensification d’adjectifs dans le cinéma québécois des années 2000 à 2020 ; dc.contributor.author=Vargas Alvarez, María José ; dc.date.issued=2024-12 ; etd.degree.grantor=Université de Montréal ; etd.degree.level=Maîtrise / Master's ; etd.degree.discipline=Linguistique."
+    },
+    "angleOuvert": "Le mémoire source porte sur des dialogues de films québécois, langue scénarisée d'une variété native ; le français spontané de locuteurs algériens en ligne et l'apport des intensifieurs de la darija ne sont pas étudiés.",
+    "startup": null,
+    "motsCles": [
+      "intensification",
+      "adjectif",
+      "variation",
+      "créateurs de contenu",
+      "français d'Algérie"
     ]
   }
 ]
