@@ -1,0 +1,245 @@
+[
+  {
+    "num": null,
+    "slug": "chatgpt-revision-ecrits-etudiants-bba",
+    "titre": "Écrire avec ou contre l'IA générative : analyse comparée des brouillons et des versions révisées par ChatGPT chez les étudiants de licence de français de l'Université de Bordj Bou Arréridj",
+    "question": "Quelles transformations linguistiques (lexicales, syntaxiques, textuelles) ChatGPT introduit-il dans les textes des étudiants de licence de français, et ces transformations sont-elles reprises, rejetées ou comprises par les étudiants ?",
+    "sousDomaine": "didactique",
+    "resume": "Le mémoire de Chougui, Mouhoubi et Saadaoui (BBA, 2025) a mesuré, par une démarche quasi expérimentale, l'effet du recours à l'IA sur la compétence rédactionnelle. Le présent sujet déplace la focale vers le texte lui-même : l'étudiant recueille des paires « brouillon de l'étudiant / version révisée par ChatGPT », les annote selon une grille d'analyse des erreurs et des reformulations, puis interroge les scripteurs sur ce qu'ils gardent et pourquoi. Il éclaire ce que l'IA corrige, ce qu'elle uniformise (registre, connecteurs, lexique) et ce que l'apprenant apprend réellement, question centrale pour les enseignants de français en Algérie.",
+    "methode": "Analyse d'erreurs et de reformulations sur corpus apparié (grille inspirée de la typologie de Catach et des opérations de révision de Fabre) + entretiens d'explicitation avec les scripteurs",
+    "corpus": "30 à 40 paires de textes argumentatifs produits par des étudiants de L1/L2 de français à l'Université Mohamed El Bachir El Ibrahimi (BBA), avec leur accord, et la version révisée par ChatGPT version gratuite ; 8 à 10 entretiens enregistrés",
+    "faisabilite": "Les textes sont recueillis en une séance de TD et la révision par ChatGPT se fait en ligne gratuitement. L'annotation de 30 à 40 paires et une dizaine d'entretiens tiennent en un semestre pour une seule personne.",
+    "langues": ["francais"],
+    "technologie": [
+      { "type": "ia", "role": "objet", "detail": "Les révisions produites par ChatGPT sont l'objet même de l'analyse linguistique." }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "L'impact du recours à l'intelligence artificielle sur la compétence rédactionnelle. Cas des étudiants de 1ère année au département du français, université de BBA",
+      "auteur": "Chahd Chougui, Ikram Mouhoubi, Souad Saadaoui",
+      "institution": "Université Mohamed El Bachir El Ibrahimi de Bordj Bou Arréridj",
+      "pays": "Algérie",
+      "annee": 2025,
+      "type": "memoire-master",
+      "url": "https://dspace.univ-bba.dz/items/f4403f45-39dc-4a8b-bd0a-452ed4ad07cc",
+      "verifie": "2026-11-30",
+      "preuve": "Page de notice ouverte (HTTP 200) : citation_title=« L’impact du recours à l’intelligence artificielle sur la compétence rédactionnelle. Cas des étudiants de 1ère année au département du français, université de BBA » ; citation_author=CHAHD CHOUGUI IKRAM MOUHOUBI SAADAOUI SOUAD ; citation_publication_date=2025 ; citation_dissertation_institution=جامعة محمد البشير الابراهمي برج بوعريريج ; dc.identifier.uri=https://dspace.univ-bba.dz/handle/123456789/782. Page de garde du PDF : « Mémoire de fin d’études … diplôme de Master en langue française, Option : Didactique », Université Mohamed El-Bachir El-Ibrahimi Bordj Bou Arreridj."
+    },
+    "angleOuvert": "Le travail source mesure un effet global par pré-test et post-test. Il n'analyse pas linguistiquement ce que l'IA modifie dans les textes, ni ce que les étudiants retiennent de ces modifications.",
+    "startup": null,
+    "motsCles": ["intelligence artificielle", "ChatGPT", "révision", "production écrite", "analyse d'erreurs"]
+  },
+  {
+    "num": null,
+    "slug": "duolingo-competence-orale-prononciation-fle",
+    "titre": "Ce que les applications d'apprentissage enseignent du français : analyse linguistique des contenus de Duolingo pour arabophones et de leur réception par des étudiants algériens",
+    "question": "Quelle norme du français (lexique, registres, prononciation, culture) les parcours Duolingo accessibles depuis l'arabe et l'anglais transmettent-ils, et en quoi correspond-elle aux besoins communicatifs d'étudiants algériens de français ?",
+    "sousDomaine": "didactique",
+    "resume": "Benaissa, Hammouche et Messagier (BBA, 2025) ont évalué l'influence de Duolingo et Babbel sur la maîtrise du FLE chez des étudiants de L3. Le sujet proposé ne mesure plus un effet. Il analyse le contenu de l'application comme un corpus : phrases-types, lexique, registres, représentations culturelles et modèles de prononciation, dans les parcours « français depuis l'arabe » et « français depuis l'anglais ». Ce corpus est ensuite confronté aux usages réels du français en Algérie et aux attentes de 40 étudiants. Le travail débouche sur une liste critique de ce que ces applications ne couvrent pas pour un public algérien.",
+    "methode": "Analyse de contenu et analyse lexicométrique d'un corpus d'items extraits de l'application + questionnaire et focus group",
+    "corpus": "Items des 3 premières unités des parcours Duolingo « français depuis l'arabe » et « français depuis l'anglais », relevés par captures d'écran (environ 600 phrases) ; 40 étudiants de licence de français de BBA",
+    "faisabilite": "L'application est gratuite et le relevé se fait sur smartphone. Le traitement lexicométrique avec un outil libre (AntConc ou TXM) et un questionnaire en ligne tiennent en un semestre.",
+    "langues": ["francais", "arabe-standard", "anglais"],
+    "technologie": [
+      { "type": "application", "role": "objet", "detail": "L'application Duolingo est le corpus analysé." },
+      { "type": "application", "role": "outil", "detail": "Un concordancier libre (AntConc ou TXM) sert à traiter le corpus d'items." }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "L'influence des applications mobiles Duolingo et Babbel sur la maîtrise du français langue étrangère (FLE) chez les étudiants en licence 3eme de l'université de BBA",
+      "auteur": "Noureddine Benaissa, Oussama Hammouche, Mohamed Yanis Messagier",
+      "institution": "Université Mohamed El Bachir El Ibrahimi de Bordj Bou Arréridj",
+      "pays": "Algérie",
+      "annee": 2025,
+      "type": "memoire-master",
+      "url": "https://dspace.univ-bba.dz/items/cd904b3f-771d-450d-a0cb-b93a3ea8c1d8",
+      "verifie": "2026-11-30",
+      "preuve": "Page de notice ouverte (HTTP 200) : citation_title=« L'influence des applications mobiles Duolingo et Babbel sur la maîtrise du français langue étrangère (FLE) chez les étudiants en licence 3eme de l'université de BBA » ; citation_author=Benaissa Noureddine / Hammouche Oussama / Messagier Mohamed Yanis ; citation_publication_date=2025 ; institution=جامعة محمد البشير الابراهمي برج بوعريريج ; handle 123456789/807. Page de garde du PDF : « Mémoire de fin d’études … diplôme de Master, Option : didactique des langues étrangères », Université Mohamed El-Bachir El-Ibrahimi Bordj Bou-Arreridj."
+    },
+    "angleOuvert": "Le mémoire source mesure l'influence des applications sur les apprenants. Il ne décrit pas linguistiquement la langue qu'elles enseignent (norme, registres, culture) et ne la confronte pas au français tel qu'il est parlé en Algérie.",
+    "startup": null,
+    "motsCles": ["Duolingo", "application mobile", "norme", "FLE", "analyse de contenu"]
+  },
+  {
+    "num": null,
+    "slug": "plurilinguisme-groupes-whatsapp-etudiants-francais-bba",
+    "titre": "Pratiques plurilingues dans les groupes WhatsApp des étudiants de français de l'Université de Bordj Bou Arréridj : alternance codique, translittération et choix d'écriture",
+    "question": "Comment les étudiants de français de BBA répartissent-ils le français, l'arabe algérien (écrit en caractères latins ou arabes), l'arabe standard, le kabyle et l'anglais dans leurs groupes WhatsApp de promotion, et quelles fonctions remplissent ces alternances ?",
+    "sousDomaine": "sociolinguistique",
+    "resume": "Herrache et Maouche (BBA, 2025) ont montré l'émergence d'un bi-plurilinguisme dans les échanges des étudiants de FLE. Le sujet proposé transpose cette question à l'écrit numérique, là où les étudiants échangent le plus : les groupes WhatsApp de promotion. L'étudiant constitue un corpus anonymisé de messages et code chaque alternance (langue, script, translittération en arabizi avec chiffres 3, 7, 9). Il en dégage les fonctions (citation, connivence, humour, consigne) selon Gumperz. Des entretiens complètent l'analyse pour comprendre les choix d'écriture. Le travail décrit une pratique quotidienne encore peu documentée dans les Hauts-Plateaux.",
+    "methode": "Analyse sociolinguistique interactionnelle des alternances codiques (Gumperz, Poplack) + comptage par type d'alternance et par script + entretiens semi-directifs",
+    "corpus": "2 000 à 3 000 messages de 3 groupes WhatsApp de promotion (L1, L3, M1 de français à BBA), recueillis avec le consentement des membres et anonymisés ; 10 entretiens",
+    "faisabilite": "Le corpus est accessible à l'étudiant, membre de sa propre promotion, et WhatsApp permet d'exporter une discussion en texte. Le codage manuel de 2 000 messages tient en deux mois.",
+    "langues": ["francais", "arabe-algerien", "arabe-standard", "tamazight", "anglais"],
+    "technologie": [
+      { "type": "application", "role": "objet", "detail": "Les échanges sur l'application WhatsApp forment le terrain étudié." }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "L’émergence du Bi-plurilinguisme dans l'échanges des étudiants universitaire FLE",
+      "auteur": "Nour Elhouda Herrache, Intissar Maouche",
+      "institution": "Université Mohamed El Bachir El Ibrahimi de Bordj Bou Arréridj",
+      "pays": "Algérie",
+      "annee": 2025,
+      "type": "memoire-master",
+      "url": "https://dspace.univ-bba.dz/items/94f1e432-bf3c-4c29-aabc-38b85a55aeaf",
+      "verifie": "2026-11-30",
+      "preuve": "Page de notice ouverte (HTTP 200) : citation_title=« L’émergence du Bi-plurilinguisme dans l'échanges des étudiants universitaireFLE » ; citation_author=HERRACHE Nour Elhouda / MAOUCHE Intissar ; citation_publication_date=2025 ; handle 123456789/811 sur dspace.univ-bba.dz. Page de garde du PDF : « Université Mohamed El-Bachir El-Ibrahimi Bordj Bou-Arréridj … Mémoire de fin d’étude … diplôme de Master, Option : didactique du FLE », encadré par Mme Nadjar Aroua."
+    },
+    "angleOuvert": "Le travail source observe les échanges des étudiants en contexte universitaire, oral et en classe. Les échanges écrits numériques (WhatsApp), où l'arabizi et la translittération ajoutent la question du choix d'écriture, n'y sont pas traités.",
+    "startup": null,
+    "motsCles": ["plurilinguisme", "alternance codique", "WhatsApp", "arabizi", "étudiants"]
+  },
+  {
+    "num": null,
+    "slug": "anglais-langue-mediatrice-classe-fle-reseaux",
+    "titre": "L'anglais, nouvelle langue-pont des jeunes Algériens ? Représentations et usages de l'anglais chez les collégiens et lycéens de Bordj Bou Arréridj, de la classe de français à TikTok",
+    "question": "Dans quelle mesure l'anglais, renforcé par sa place à l'école depuis 2022 et sur les plateformes numériques, se substitue-t-il au français comme langue de recours et de prestige chez les élèves de BBA ?",
+    "sousDomaine": "sociolinguistique",
+    "resume": "Hamoudi, Bouarif et Belmiloud (BBA, 2023) ont observé que l'anglais sert de langue médiatrice en classe de FLE au cycle moyen. Le sujet proposé élargit l'enquête hors de la classe. L'étudiant croise un questionnaire de représentations, administré à des élèves de 4AM et de 2AS, avec l'observation de leurs pratiques déclarées sur TikTok, YouTube et les jeux en ligne. Il mesure ainsi si l'anglais concurrence le français comme langue de prestige et de modernité. L'introduction de l'anglais au primaire en 2022 donne à cette question une actualité forte dans le paysage linguistique algérien.",
+    "methode": "Enquête par questionnaire (échelles d'attitudes) + test d'association libre de mots + entretiens de groupe",
+    "corpus": "150 élèves de deux CEM et d'un lycée de BBA (questionnaire), 3 entretiens de groupe de 6 élèves, avec autorisation de la direction de l'éducation",
+    "faisabilite": "Les établissements de la wilaya sont accessibles via les stages et les enseignants associés. Le questionnaire, administré en une séance, est traité dans un tableur.",
+    "langues": ["francais", "anglais", "arabe-algerien"],
+    "technologie": [
+      { "type": "site-web", "role": "objet", "detail": "Les plateformes TikTok et YouTube sont étudiées comme lieux d'exposition à l'anglais et au français." }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "L’usage de l’anglais, comme langue médiatrice dans les pratiques langagières des enseignants/apprenants en classe de FLE au cycle moyen. Cas de 2AM Etablissement Abdallah Abdeslam, BBA",
+      "auteur": "Chemseddine Hamoudi, Rania Bouarif, Hanna Belmiloud",
+      "institution": "Université Mohamed El Bachir El Ibrahimi de Bordj Bou Arréridj",
+      "pays": "Algérie",
+      "annee": 2023,
+      "type": "memoire-master",
+      "url": "https://dspace.univ-bba.dz/items/7dfb85ff-28b8-44a5-b67f-b5edbb95594b",
+      "verifie": "2026-11-30",
+      "preuve": "Page de notice ouverte (HTTP 200) : <title> et citation_title=« L’usage de l’anglais, comme langue médiatrice dans les pratiques langagières des enseignants/apprenants en classe de FLE au cycle moyen. Cas de 2AM Etablissement Abdallah Abdeslam, BBA » ; citation_author=« Hamoudi Chemseddine, Bouarif Rania. » et « Belmiloud Hanna. » ; citation_publication_date=2023 ; institution=جامعة محمد البشير الابراهيمي - برج بوعريريج. Page de garde du PDF : « Mémoire de fin d’études … diplôme de Master, Option : didactique des langues étrangères », Université Mohamed El-Bachir El-Ibrahimi Bordj Bou-Arreridj."
+    },
+    "angleOuvert": "Le mémoire source se limite aux interactions en classe de FLE en 2AM. Il n'étudie ni les représentations de l'anglais face au français, ni les pratiques numériques des élèves, ni l'effet de l'introduction de l'anglais au primaire.",
+    "startup": null,
+    "motsCles": ["anglais", "représentations", "concurrence des langues", "élèves", "réseaux sociaux"]
+  },
+  {
+    "num": null,
+    "slug": "parler-jeunes-hauts-plateaux-tiktok",
+    "titre": "Le parler jeune des Hauts-Plateaux sur TikTok : innovations lexicales et alternance français/arabe algérien dans les vidéos de créateurs de Sétif et de Bordj Bou Arréridj",
+    "question": "Quelles innovations lexicales et quels procédés d'alternance français/darija caractérisent le parler des jeunes créateurs de contenu sétifiens et bordjiens sur TikTok, et en quoi diffèrent-ils du parler jeune décrit par enquête de terrain ?",
+    "sousDomaine": "sociolinguistique",
+    "resume": "Fetha (Sétif 2, 2023) a décrit le parler des jeunes du Sétifois par questionnaire, entretiens et relevés lexicaux, ainsi que les représentations qui l'entourent. Le sujet proposé observe le même parler dans sa vitrine la plus visible, les vidéos TikTok. L'étudiant transcrit un corpus de vidéos de créateurs locaux, à l'aide d'une transcription automatique corrigée à la main. Il relève les innovations lexicales (emprunts au français, troncations, verlan, suffixations hybrides) et les alternances, puis compare les résultats avec ceux de l'enquête de 2023. On apprend ainsi ce que la mise en scène numérique ajoute à la variété jeune.",
+    "methode": "Sociolinguistique variationniste et lexicologie (typologie des procédés de création lexicale) sur corpus oral numérique transcrit + transcription assistée par IA (Whisper) corrigée manuellement",
+    "corpus": "40 vidéos TikTok publiques (environ 2 heures) de 8 à 10 créateurs de Sétif et de BBA, sélectionnées par mots-dièse locaux ; métadonnées (vues, commentaires)",
+    "faisabilite": "Les vidéos sont publiques et téléchargeables. Whisper fournit un premier jet de transcription en ligne ou en local, corrigé à la main en quelques semaines.",
+    "langues": ["francais", "arabe-algerien"],
+    "technologie": [
+      { "type": "site-web", "role": "objet", "detail": "La plateforme TikTok fournit le corpus de vidéos analysées." },
+      { "type": "ia", "role": "outil", "detail": "Le modèle de reconnaissance vocale Whisper produit le premier jet de transcription, corrigé ensuite." }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Le parler des jeunes dans le sétifois",
+      "auteur": "Maissa Nour El Houda Fetha",
+      "institution": "Université Mohamed Lamine Debaghine Sétif 2",
+      "pays": "Algérie",
+      "annee": 2023,
+      "type": "these",
+      "url": "https://dspace.univ-setif2.dz/items/fd100035-fe7a-43c4-816d-d09752246807",
+      "verifie": "2026-11-30",
+      "preuve": "La notice (HTTP 200) s'affiche côté navigateur (application Angular) ; métadonnées lues via l'API du même dépôt https://dspace.univ-setif2.dz/server/api/core/items/fd100035-fe7a-43c4-816d-d09752246807 : dc.title=« Le parler des jeunes dans le sétifois » ; dc.contributor.author=Fetha, Maissa Nour El houda ; dc.date.issued=2023 ; dc.publisher=Université Mohamed Lamine Debaghine -Setif2 ; handle 123456789/2443. Page de garde du PDF : « Université Mohamed Lamine Debaghine - Setif2 … Département de Langue et Littérature Françaises, Thèse Doctorat, Option : Linguistique … Le parler des jeunes dans le sétifois. Approche sociolinguistique », dir. Pr Boubakeur Bouzidi."
+    },
+    "angleOuvert": "La thèse repose sur questionnaires, entretiens et tableaux lexicaux recueillis sur le terrain. Elle ne traite ni la production numérique des jeunes (TikTok), ni la région de BBA, ni l'apport d'outils automatiques de transcription.",
+    "startup": null,
+    "motsCles": ["parler jeune", "TikTok", "néologie", "alternance codique", "Sétif"]
+  },
+  {
+    "num": null,
+    "slug": "proverbes-algeriens-interpretation-ia",
+    "titre": "L'IA comprend-elle nos proverbes ? Interprétation sémantico-pragmatique de proverbes algériens par des locuteurs et par des modèles de langage (ChatGPT, Gemini)",
+    "question": "Les grands modèles de langage restituent-ils le sens implicite et la visée pragmatique de proverbes en arabe algérien, et où leurs interprétations divergent-elles de celles des locuteurs natifs ?",
+    "sousDomaine": "pragmatique",
+    "resume": "Bendris (Sétif 2, 2025) a interprété un corpus de proverbes algériens des Aurès selon une approche sémantico-pragmatique, en décrivant le processus inférentiel partagé par les locuteurs. Le sujet proposé confronte ce savoir partagé à l'IA. L'étudiant soumet 40 proverbes en arabe algérien, en arabe et en français à deux modèles de langage, recueille leurs explications et leurs équivalents français, puis les compare aux interprétations de 30 locuteurs de BBA. Le travail montre où se loge l'implicite culturel que la machine ne restitue pas, et alimente la réflexion sur la traduction et l'enseignement des proverbes.",
+    "methode": "Analyse sémantico-pragmatique (implicite, inférence selon Kerbrat-Orecchioni et Grice) + protocole comparatif humains/IA avec grille d'évaluation des interprétations",
+    "corpus": "40 proverbes en arabe algérien recueillis à BBA et dans la littérature parémiologique ; réponses de ChatGPT et de Gemini (versions gratuites) ; interprétations écrites de 30 locuteurs natifs",
+    "faisabilite": "Les modèles sont accessibles gratuitement en ligne et les locuteurs sont l'entourage et les étudiants. La grille d'évaluation se remplit en quelques semaines.",
+    "langues": ["arabe-algerien", "francais", "arabe-standard"],
+    "technologie": [
+      { "type": "ia", "role": "objet", "detail": "Les interprétations de proverbes produites par ChatGPT et Gemini sont analysées et comparées à celles des locuteurs." }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Le proverbe algérien d’expression arabe de la région des Aurès : approche sémantico-pragmatique",
+      "auteur": "Imene Bendris",
+      "institution": "Université Mohamed Lamine Debaghine Sétif 2",
+      "pays": "Algérie",
+      "annee": 2025,
+      "type": "these",
+      "url": "https://dspace.univ-setif2.dz/items/2c6ab123-222b-49ec-be61-19113ec736a0",
+      "verifie": "2026-11-30",
+      "preuve": "La notice (HTTP 200) s'affiche côté navigateur ; métadonnées lues via l'API https://dspace.univ-setif2.dz/server/api/core/items/2c6ab123-222b-49ec-be61-19113ec736a0 : dc.title=« Le proverbe algérien d’expression arabe de la région des Aurès : approche sémantico-pragmatique » ; dc.contributor.author=Bendris Imen ; dc.date.issued=2025 ; dc.publisher=Université Mohamed Lamine debaghine Setif2 ; handle 123456789/2911. Page de garde du PDF : « Université Mohamed Lamine Debaghine Sétif 2 … Thèse DOCTORAT, Spécialité : Linguistique, Présentée par : Bendris Imene »."
+    },
+    "angleOuvert": "La thèse décrit l'interprétation humaine des proverbes des Aurès. Elle ne teste pas la capacité des outils d'IA à saisir cet implicite culturel, ne compare pas avec d'autres régions comme BBA et n'aborde pas l'équivalence en français.",
+    "startup": null,
+    "motsCles": ["proverbes", "implicite", "pragmatique", "intelligence artificielle", "arabe algérien"]
+  },
+  {
+    "num": null,
+    "slug": "atlas-sonore-parlers-bba-arabe-berbere",
+    "titre": "Pour un atlas sonore en ligne des parlers de la wilaya de Bordj Bou Arréridj : traits phonétiques du contact arabe/berbère et emprunts au français",
+    "question": "Quels traits phonétiques et lexicaux distinguent les parlers arabes et berbérophones de la wilaya de BBA, et comment les rendre consultables sous forme d'un atlas sonore en ligne ?",
+    "sousDomaine": "phonetique",
+    "resume": "Kimouche (Sétif 2, 2026) a décrit le parler de Jijel aux niveaux phonétique, morphologique et lexical, et montré l'influence du berbère sur ses variations. Le sujet proposé applique cette démarche à la wilaya de BBA, où coexistent des parlers arabes (Bordj ville, Ras El Oued, Mansourah) et des parlers kabyles (Djaâfra, Bordj Zemmoura). L'étudiant enregistre une liste de mots et de phrases auprès de locuteurs de quatre localités, puis analyse sous Praat des traits choisis (réalisation de /q/, des interdentales, de l'accent lexical) et les emprunts au français. Il publie les extraits sur un petit site cartographique, ressource réutilisable par le département.",
+    "methode": "Enquête dialectologique par questionnaire lexical et phrases à lire, analyse acoustique sous Praat + réalisation d'un site statique cartographié (carte libre Leaflet)",
+    "corpus": "Enregistrements de 16 locuteurs (4 localités × 4 locuteurs, deux générations), 80 mots et 10 phrases chacun",
+    "faisabilite": "Les localités sont à moins de 60 km de l'université, et un smartphone et Praat (gratuit) suffisent. Le site se monte avec un modèle statique gratuit.",
+    "langues": ["arabe-algerien", "tamazight", "francais"],
+    "technologie": [
+      { "type": "site-web", "role": "livrable", "detail": "Un atlas sonore en ligne présente les enregistrements sur une carte de la wilaya." },
+      { "type": "application", "role": "outil", "detail": "Le logiciel Praat sert aux mesures acoustiques." }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Le parler de Jijel. Approche lexico-morphophonétique",
+      "auteur": "Abdelkader Kimouche",
+      "institution": "Université Mohamed Lamine Debaghine Sétif 2",
+      "pays": "Algérie",
+      "annee": 2026,
+      "type": "these",
+      "url": "https://dspace.univ-setif2.dz/items/0885833a-ad95-48de-b929-93ba737b5ac0",
+      "verifie": "2026-11-30",
+      "preuve": "La notice (HTTP 200) s'affiche côté navigateur ; métadonnées lues via l'API https://dspace.univ-setif2.dz/server/api/core/items/0885833a-ad95-48de-b929-93ba737b5ac0 : dc.title=« Le parler de Jijel. Approche lexico-morphophonétique » ; dc.contributor.author=Kimouche Abdelkader ; dc.date.issued=2026 ; dc.publisher=Université Mohamed Lamine debaghine Setif2 ; handle 123456789/3105. Page de garde du PDF : « Université Mohamed Lamine Debaghine – Sétif 2 … Thèse DOCTORAT, Spécialité : Linguistique, Présentée par : KIMOUCHE Abdelkader »."
+    },
+    "angleOuvert": "La thèse porte sur la seule ville de Jijel et sa description reste imprimée. La wilaya de BBA, où parlers arabes et kabyles se côtoient, n'est pas décrite, et aucune ressource sonore consultable en ligne n'a été produite.",
+    "startup": "Un atlas sonore en ligne des parlers locaux peut devenir un produit de valorisation du patrimoine linguistique destiné aux écoles et aux collectivités.",
+    "motsCles": ["dialectologie", "phonétique", "Praat", "contact arabe-berbère", "atlas sonore"]
+  },
+  {
+    "num": null,
+    "slug": "feminisation-noms-metiers-traduction-automatique",
+    "titre": "Le genre en traduction automatique : la féminisation des noms de métiers et de fonctions entre l'arabe et le français dans Google Traduction, DeepL et ChatGPT",
+    "question": "Comment les systèmes de traduction automatique traitent-ils le genre grammatical des noms de métiers et de fonctions entre l'arabe et le français, et reproduisent-ils des asymétries sémantiques ou des stéréotypes ?",
+    "sousDomaine": "syntaxe-semantique",
+    "resume": "Bendaamouche (Sétif 2, 2024) a comparé la féminisation des désignations humaines en arabe et en français et les dissymétries sémantiques qu'engendre le féminin, à partir d'un questionnaire à des enseignants-chercheurs. Le sujet proposé teste ces dissymétries dans les traducteurs automatiques. L'étudiant construit 120 phrases arabes contenant des noms de métiers au féminin et au masculin (« مديرة », « قاضية », « ممرض »…), les fait traduire par trois systèmes, dans les deux sens, puis analyse accords, choix lexicaux et stéréotypes. Le travail croise sémantique du genre et évaluation de l'IA, sur une paire de langues peu étudiée sous cet angle.",
+    "methode": "Corpus de test construit + analyse sémantique et morphosyntaxique des sorties de traduction (grille d'erreurs de genre) + statistiques descriptives",
+    "corpus": "120 phrases de test (60 arabe→français, 60 français→arabe) traduites par Google Traduction, DeepL et ChatGPT, soit 360 sorties analysées",
+    "faisabilite": "Les trois outils sont gratuits en ligne. La construction du jeu de phrases et l'analyse de 360 sorties tiennent en un semestre.",
+    "langues": ["francais", "arabe-standard"],
+    "technologie": [
+      { "type": "ia", "role": "objet", "detail": "Les sorties de trois systèmes de traduction automatique sont analysées." }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "La féminisation linguistique. Étude contrastive de l’arabe et du français",
+      "auteur": "Oumaima Bendaamouche",
+      "institution": "Université Mohamed Lamine Debaghine Sétif 2",
+      "pays": "Algérie",
+      "annee": 2024,
+      "type": "these",
+      "url": "https://dspace.univ-setif2.dz/items/8154ca99-3008-4342-b634-98be4c9e962f",
+      "verifie": "2026-11-30",
+      "preuve": "La notice (HTTP 200) s'affiche côté navigateur ; métadonnées lues via l'API https://dspace.univ-setif2.dz/server/api/core/items/8154ca99-3008-4342-b634-98be4c9e962f : dc.title=« La féminisation linguistique Etude contrastive de l'arbre [sic] et du français » ; dc.contributor.author=Oumaima Ben daamouche ; dc.date.issued=2024 ; dc.publisher=Université Mohamed Lamine Debaghine -Setif2 ; handle 123456789/2523. Page de garde du PDF : « Université Mohamed Lamine Debaghine Sétif 2 … Thèse DOCTORAT, Spécialité : linguistique, Présentée par : Oumaima BENDAAMOUCHE, Titre : La féminisation linguistique. Étude contrastive de l’arabe et du français »."
+    },
+    "angleOuvert": "La thèse compare les deux systèmes linguistiques et recueille l'avis de spécialistes. Elle n'examine pas le traitement du genre par les outils de traduction automatique que les étudiants et traducteurs utilisent chaque jour.",
+    "startup": null,
+    "motsCles": ["féminisation", "genre grammatical", "traduction automatique", "arabe-français", "biais"]
+  }
+]
