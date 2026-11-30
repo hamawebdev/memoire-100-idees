@@ -1,0 +1,9 @@
+{
+  "name": "factory-tools",
+  "private": true,
+  "type": "module",
+  "description": "Means of seeing for the factory run: instance start/stop, static server, headless screenshots.",
+  "dependencies": {
+    "playwright-core": "1.65.1"
+  }
+}
