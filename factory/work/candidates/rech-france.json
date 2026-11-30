@@ -656,5 +656,439 @@
       "presse algérienne",
       "traduction automatique"
     ]
+  },
+  {
+    "num": null,
+    "slug": "detection-ia-memoires-discours-etudiants-enseignants-algeriens",
+    "titre": "ChatGPT et la peur d'être « détecté » : discours d'étudiants et d'enseignants algériens sur l'usage et la détection de l'IA dans les écrits universitaires",
+    "question": "Comment les étudiants et les enseignants de français d'une université algérienne parlent-ils de l'usage de l'IA générative dans les écrits universitaires et de sa détection, et quelles figures (le tricheur, la victime, le contrôleur) construisent-ils dans leurs discours ?",
+    "sousDomaine": "analyse-du-discours",
+    "resume": "Depuis 2023, les écrits universitaires algériens, mémoires compris, sont soupçonnés d'être rédigés par ChatGPT, et des logiciels de détection circulent. L'étudiant réunit les discours tenus sur ce sujet dans des groupes Facebook d'étudiants algériens et les complète par un questionnaire et des entretiens à l'université de Bordj Bou Arréridj. Il analyse comment chacun nomme l'IA et la triche, comment il se positionne (énonciation, modalisation) et quelles figures d'acteurs apparaissent. Le mémoire éclaire un changement en cours dans le rapport à l'écrit universitaire, au cœur même de l'exercice du mémoire.",
+    "methode": "Analyse du discours (désignations, positionnement énonciatif, figures d'acteurs) sur corpus numérique + questionnaire (100 étudiants) et 10 entretiens semi-directifs avec des enseignants ; analyse thématique.",
+    "corpus": "400 publications et commentaires de groupes Facebook publics d'étudiants algériens (2023-2026) ; questionnaire auprès d'étudiants de licence et master de français de Bordj Bou Arréridj ; 10 enseignants.",
+    "faisabilite": "Les groupes sont publics et le terrain est l'université même de l'étudiant ; le questionnaire se diffuse en ligne ; un semestre suffit.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "L'IA générative et les détecteurs d'IA sont l'objet des discours étudiés."
+      },
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Une partie du corpus provient de groupes Facebook d'étudiants."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Victimes et bourreaux de l’IA : analyse de discours d’usagers de Reddit autour de la détection de l’IA (2022-2025)",
+      "auteur": "Tanguy Sourd",
+      "institution": "Sorbonne Université",
+      "pays": "France",
+      "annee": 2026,
+      "type": "memoire-master",
+      "url": "https://dumas.ccsd.cnrs.fr/dumas-05748724v1",
+      "verifie": "2026-11-30",
+      "preuve": "API HAL https://api.archives-ouvertes.fr/search/?q=halId_s:dumas-05748724 : title_s=« Victimes et bourreaux de l’IA : analyse de discours d’usagers de Reddit autour de la détection de l’IA (2022-2025) » ; authFullName_s=Tanguy Sourd ; institution=Sorbonne Université ; producedDateY_i=2026 ; docType_s=MEM (mémoire déposé sur DUMAS) ; director_s=Pascal Froissart ; uri_s=https://dumas.ccsd.cnrs.fr/dumas-05748724v1. La page DUMAS elle-même renvoie un contrôle anti-robot depuis la machine de recherche (curl : « Making sure you're not a bot! » ; Chrome headless : « Access Denied ») ; l'enregistrement a donc été lu dans l'API officielle de HAL/DUMAS, dont uri_s est l'URL donnée."
+    },
+    "angleOuvert": "Le mémoire de 2026 analyse le « détectionnisme » à partir de 23 000 publications YouTube et Reddit et d'un questionnaire auprès de 93 étudiants français. Il ne couvre ni l'université algérienne, ni la parole des enseignants qui encadrent les mémoires, ni un corpus plurilingue ; c'est l'objet du nouveau travail.",
+    "startup": null,
+    "motsCles": [
+      "IA générative",
+      "détection",
+      "écrit universitaire",
+      "représentations",
+      "analyse du discours"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "llm-strategies-persuasion-desinformation-sante-facebook-algerien",
+    "titre": "Les grands modèles de langage peuvent-ils repérer les stratégies de persuasion de la désinformation de santé ? Le cas des pages Facebook algériennes de remèdes « miracles »",
+    "question": "Quelles stratégies discursives de persuasion emploient les publications algériennes de remèdes et traitements « miracles » sur Facebook, et un grand modèle de langage les annote-t-il de façon fiable par rapport à une annotation humaine ?",
+    "sousDomaine": "linguistique-de-corpus-tal",
+    "resume": "Les pages Facebook algériennes vantant herbes, cures et produits « qui guérissent tout » touchent un large public, en français, en arabe standard et en arabe algérien. L'étudiant élabore une grille des stratégies de persuasion (appel à l'autorité, témoignage, peur, urgence, religion, pseudo-science), annote à la main un corpus de publications, puis demande à un grand modèle de langage d'annoter le même corpus avec la même grille et mesure l'accord entre les deux annotations, langue par langue. Le mémoire décrit un discours qui pèse sur la santé publique et évalue honnêtement ce qu'un outil d'IA peut faire pour l'analyser.",
+    "methode": "Analyse du discours persuasif (rhétorique, ethos, pathos) ; annotation manuelle selon un guide ; annotation automatique par LLM avec le même guide ; mesure d'accord (kappa de Cohen) et analyse des erreurs.",
+    "corpus": "400 publications publiques (texte et légende de vidéo) de 10 pages Facebook algériennes de santé non médicale, 2024-2026, réparties entre français, arabe standard et arabe algérien.",
+    "faisabilite": "La collecte est manuelle et légère ; l'annotation de 400 publications prend environ un mois ; l'annotation par LLM se fait avec un compte gratuit ; le calcul d'accord se fait dans un tableur.",
+    "langues": [
+      "francais",
+      "arabe-standard",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "outil",
+        "detail": "Un grand modèle de langage annote automatiquement les stratégies de persuasion."
+      },
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "La fiabilité de cette annotation automatique est elle-même évaluée."
+      },
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les publications proviennent de Facebook."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Application des grands modèles de langue dans l'analyse de la manipulation de l'opinion et l'identification des stratégies discursives déployées au travers des médias et réseaux sociaux",
+      "auteur": "Marie-Salomé Nsingi Kinkela Butel",
+      "institution": "Université Grenoble Alpes",
+      "pays": "France",
+      "annee": 2025,
+      "type": "memoire-master",
+      "url": "https://dumas.ccsd.cnrs.fr/dumas-05176574v1",
+      "verifie": "2026-11-30",
+      "preuve": "API HAL https://api.archives-ouvertes.fr/search/?q=halId_s:dumas-05176574 : title_s=« Application des grands modèles de langue dans l'analyse de la manipulation de l'opinion et l'identification des stratégies discursives déployées au travers des médias et réseaux sociaux » ; authFullName_s=Marie-Salomé Nsingi Kinkela Butel ; institution=Université Grenoble Alpes ; producedDateY_i=2025 ; docType_s=MEM (mémoire déposé sur DUMAS) ; director_s=Olivier Kraif, Clément Benesse ; uri_s=https://dumas.ccsd.cnrs.fr/dumas-05176574v1. La page DUMAS elle-même renvoie un contrôle anti-robot depuis la machine de recherche (curl : « Making sure you're not a bot! » ; Chrome headless : « Access Denied ») ; l'enregistrement a donc été lu dans l'API officielle de HAL/DUMAS, dont uri_s est l'URL donnée."
+    },
+    "angleOuvert": "Le mémoire de 2025 applique des grands modèles de langue à l'analyse de la manipulation de l'opinion dans des médias et réseaux sociaux, en français. Restent ouverts un corpus algérien plurilingue, le domaine de la santé, et la question de savoir si la fiabilité de l'annotation automatique change selon la langue (français, arabe standard, arabe algérien).",
+    "startup": null,
+    "motsCles": [
+      "désinformation",
+      "persuasion",
+      "grand modèle de langage",
+      "annotation",
+      "santé"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "traduction-automatique-administratif-arabe-francais-post-edition",
+    "titre": "Traduire les documents administratifs algériens de l'arabe vers le français avec DeepL, Google Traduction et ChatGPT : qualité d'usage et effort de post-édition",
+    "question": "Parmi DeepL, Google Traduction et ChatGPT, quel système produit les prétraductions arabe-français de documents administratifs algériens les plus utilisables, mesuré par le temps et l'ampleur de la post-édition faite par des étudiants de français, et quels types d'erreurs résistent ?",
+    "sousDomaine": "linguistique-de-corpus-tal",
+    "resume": "Actes, attestations, règlements et annonces administratives algériens sont rédigés en arabe et souvent traduits en français, de plus en plus à l'aide de la traduction automatique. L'étudiant constitue un petit corpus de ces documents, les fait traduire par trois systèmes, puis fait post-éditer les prétraductions par des étudiants de master en mesurant le temps passé et le nombre de modifications. Il classe les erreurs (terminologie administrative, noms propres, formules figées, syntaxe, registre). Le mémoire fournit une évaluation utile aux étudiants et aux traducteurs et une typologie d'erreurs propre à ce genre de textes.",
+    "methode": "Évaluation de la traduction automatique par la tâche de post-édition (temps, taux d'édition HTER), typologie des erreurs (grille MQM simplifiée), questionnaire aux post-éditeurs.",
+    "corpus": "20 documents administratifs algériens publics en arabe (formulaires, avis, extraits de textes réglementaires publiés en ligne), 3 prétraductions chacun, post-éditées par 12 étudiants de master de Bordj Bou Arréridj.",
+    "faisabilite": "Les documents sont publics ; les systèmes sont gratuits ; les post-éditions se font en séances encadrées ; l'analyse tient dans un semestre.",
+    "langues": [
+      "francais",
+      "arabe-standard"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les traductions de DeepL, Google Traduction et ChatGPT sont l'objet évalué."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Évaluation comparative de la qualité d'usage de plusieurs systèmes TA français-chinois en fonction de la tâche de post-édition",
+      "auteur": "Haozhou Wang",
+      "institution": "Université Grenoble Alpes",
+      "pays": "France",
+      "annee": 2015,
+      "type": "memoire-master",
+      "url": "https://dumas.ccsd.cnrs.fr/dumas-01299704v1",
+      "verifie": "2026-11-30",
+      "preuve": "API HAL https://api.archives-ouvertes.fr/search/?q=halId_s:dumas-01299704 : title_s=« Évaluation comparative de la qualité d'usage de plusieurs systèmes TA français-chinois en fonction de la tâche de post-édition » ; authFullName_s=Haozhou Wang ; institution=Université Grenoble Alpes [2016-2019] ; producedDateY_i=2015 ; docType_s=MEM (mémoire déposé sur DUMAS) ; director_s=Christian Boitet ; uri_s=https://dumas.ccsd.cnrs.fr/dumas-01299704v1. La page DUMAS elle-même renvoie un contrôle anti-robot depuis la machine de recherche (curl : « Making sure you're not a bot! » ; Chrome headless : « Access Denied ») ; l'enregistrement a donc été lu dans l'API officielle de HAL/DUMAS, dont uri_s est l'URL donnée."
+    },
+    "angleOuvert": "Le mémoire de 2015 propose une formule de qualité d'usage pour choisir la meilleure prétraduction français-chinois en vue de la post-édition, avec des systèmes de l'époque. Restent ouverts la paire arabe-français, le genre administratif algérien, et les systèmes neuronaux et génératifs actuels.",
+    "startup": null,
+    "motsCles": [
+      "traduction automatique",
+      "post-édition",
+      "arabe-français",
+      "documents administratifs",
+      "évaluation"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "evaluation-productions-ecrites-cycle-moyen-ia-vs-enseignants",
+    "titre": "Évaluer les productions écrites en FLE au cycle moyen algérien avec l'IA : comparaison des notes et des commentaires de ChatGPT et des enseignants",
+    "question": "Lorsqu'on lui fournit la grille officielle d'évaluation, un grand modèle de langage note-t-il les productions écrites d'élèves de quatrième année moyenne comme les enseignants de français, et ses commentaires sont-ils exploitables pour l'évaluation formative ?",
+    "sousDomaine": "didactique",
+    "resume": "La correction des productions écrites pèse lourd sur les enseignants de français du cycle moyen, et l'IA générative leur est proposée comme aide. L'étudiant recueille, avec autorisation, des copies anonymes d'élèves de quatrième année moyenne, les fait noter par plusieurs enseignants avec la grille officielle, puis par un grand modèle de langage avec la même grille et la même consigne. Il compare les notes (écarts, corrélations, accord entre correcteurs) et analyse la qualité des commentaires produits. Le mémoire mesure ce qu'une IA apporte réellement à l'évaluation au collège algérien et où elle échoue.",
+    "methode": "Étude comparative quantitative (corrélation, écarts moyens, accord inter-correcteurs) et qualitative (analyse des commentaires selon les critères de l'évaluation formative) ; entretiens avec les enseignants.",
+    "corpus": "60 productions écrites anonymes d'élèves de 4e année moyenne de deux collèges de Bordj Bou Arréridj, notées par 4 enseignants et par un LLM.",
+    "faisabilite": "L'accès aux copies passe par un stage ou un enseignant partenaire ; la saisie de 60 copies et leur double notation tiennent en un mois ; le reste du semestre sert à l'analyse.",
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "outil",
+        "detail": "Un grand modèle de langage note et commente les copies avec la grille officielle."
+      },
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "La fiabilité de cette notation est l'objet de la comparaison."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "L’évaluation en FLE à l’école primaire publique en Algérie : formations, représentations et pratiques",
+      "auteur": "Mohamed Mehdi Aoudache",
+      "institution": "Université Grenoble Alpes",
+      "pays": "France",
+      "annee": 2014,
+      "type": "memoire-master",
+      "url": "https://dumas.ccsd.cnrs.fr/dumas-01078272v1",
+      "verifie": "2026-11-30",
+      "preuve": "API HAL https://api.archives-ouvertes.fr/search/?q=halId_s:dumas-01078272 : title_s=« L’évaluation en FLE à l’école primaire publique en Algérie : formations, représentations et pratiques » ; authFullName_s=Mohamed Mehdi Aoudache ; institution=Université Grenoble Alpes [2016-2019], Université Stendhal - Grenoble 3 ; producedDateY_i=2014 ; docType_s=MEM (mémoire déposé sur DUMAS) ; director_s=Laura Abou Haidar ; uri_s=https://dumas.ccsd.cnrs.fr/dumas-01078272v1. La page DUMAS elle-même renvoie un contrôle anti-robot depuis la machine de recherche (curl : « Making sure you're not a bot! » ; Chrome headless : « Access Denied ») ; l'enregistrement a donc été lu dans l'API officielle de HAL/DUMAS, dont uri_s est l'URL donnée."
+    },
+    "angleOuvert": "Le mémoire de 2014 analyse, par questionnaire auprès de 82 enseignants du primaire de la circonscription d'Azzaba, l'écart entre les pratiques d'évaluation en FLE et les recommandations officielles. Restent ouverts le cycle moyen, l'évaluation réelle de copies d'élèves plutôt que les déclarations, et l'arrivée de l'IA comme correcteur.",
+    "startup": null,
+    "motsCles": [
+      "évaluation",
+      "production écrite",
+      "cycle moyen",
+      "IA générative",
+      "FLE"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "paysage-linguistique-bordj-bou-arreridj-carte-en-ligne",
+    "titre": "« Quand les murs parlent » à Bordj Bou Arréridj : le paysage linguistique de la ville et sa cartographie en ligne",
+    "question": "Quelles langues et quelles écritures (arabe, français, tifinagh, anglais, darija en lettres latines) occupent l'espace public de Bordj Bou Arréridj, selon les quartiers et les types de signes, et que disent-elles des hiérarchies linguistiques locales ?",
+    "sousDomaine": "sociolinguistique",
+    "resume": "Enseignes, panneaux officiels, affiches, graffitis et vitrines montrent quelles langues une ville affiche et pour qui. L'étudiant photographie et géolocalise les signes écrits de plusieurs quartiers de Bordj Bou Arréridj, les code (langue, écriture, auteur officiel ou privé, domaine commercial) et compare les quartiers. Il interroge quelques commerçants sur leur choix de langue et publie le corpus sous forme de carte en ligne consultable par tous. Le mémoire décrit pour la première fois le paysage linguistique de la ville et livre un outil réutilisable par d'autres étudiants.",
+    "methode": "Enquête de paysage linguistique (Landry et Bourhis ; Backhaus) : photographie systématique, codage des signes, statistiques par quartier ; entretiens semi-directifs avec 10 commerçants ; cartographie en ligne (uMap).",
+    "corpus": "Environ 400 photographies géolocalisées de signes écrits dans 4 quartiers et rues commerçantes de Bordj Bou Arréridj ; 10 entretiens.",
+    "faisabilite": "Le terrain est la ville de l'étudiant ; un smartphone suffit ; le codage se fait dans un tableur et la carte avec un outil gratuit ; le semestre suffit.",
+    "langues": [
+      "francais",
+      "arabe-standard",
+      "arabe-algerien",
+      "tamazight",
+      "anglais"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "livrable",
+        "detail": "Le corpus est publié comme carte en ligne interactive (uMap) des signes photographiés."
+      },
+      {
+        "type": "application",
+        "role": "outil",
+        "detail": "Les photographies sont prises et géolocalisées avec le smartphone."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "« Quand les murs parlent » : les paysages linguistiques à Brest",
+      "auteur": "Chloé Berg",
+      "institution": "Université de Brest",
+      "pays": "France",
+      "annee": 2026,
+      "type": "memoire-master",
+      "url": "https://dumas.ccsd.cnrs.fr/dumas-05685966v1",
+      "verifie": "2026-11-30",
+      "preuve": "API HAL https://api.archives-ouvertes.fr/search/?q=halId_s:dumas-05685966 : title_s=« « Quand les murs parlent » : les paysages linguistiques à Brest » ; authFullName_s=Chloé Berg ; institution=Université de Brest ; producedDateY_i=2026 ; docType_s=MEM (mémoire déposé sur DUMAS) ; director_s=Gaëlle Le Corre ; uri_s=https://dumas.ccsd.cnrs.fr/dumas-05685966v1. La page DUMAS elle-même renvoie un contrôle anti-robot depuis la machine de recherche (curl : « Making sure you're not a bot! » ; Chrome headless : « Access Denied ») ; l'enregistrement a donc été lu dans l'API officielle de HAL/DUMAS, dont uri_s est l'URL donnée."
+    },
+    "angleOuvert": "Le mémoire de 2026 étudie la présence des langues étrangères et régionales (breton) dans l'espace public de Brest à partir de 144 photographies et d'entretiens. La démarche n'a pas été appliquée à une ville algérienne, où se rencontrent arabe, français, tamazight en tifinagh et anglais, ni accompagnée d'une carte en ligne publiée.",
+    "startup": null,
+    "motsCles": [
+      "paysage linguistique",
+      "espace public",
+      "tifinagh",
+      "cartographie",
+      "Bordj Bou Arréridj"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "neologismes-presse-algerienne-en-ligne-reperage-semi-automatique",
+    "titre": "Les néologismes du français dans la presse algérienne en ligne (2020-2026) : repérage semi-automatique et confrontation aux dictionnaires et à ChatGPT",
+    "question": "Quels néologismes (emprunts à l'arabe algérien et au tamazight, dérivations, sigles, créations liées au numérique et à l'actualité) apparaissent dans la presse algérienne francophone en ligne depuis 2020, et sont-ils connus des dictionnaires de référence et d'un grand modèle de langage ?",
+    "sousDomaine": "lexicologie",
+    "resume": "La presse algérienne francophone crée et emprunte sans cesse des mots : hirakiste, harraga, chkara, termes du numérique ou de la pandémie. L'étudiant constitue un corpus d'articles récents, en extrait automatiquement les mots absents d'une grande liste de référence du français, trie à la main les vrais néologismes et les classe selon leur matrice (emprunt, dérivation, composition, sigle, néologie de sens). Il vérifie ensuite leur présence dans les dictionnaires usuels et demande à un grand modèle de langage de les définir, pour voir si l'outil connaît le français d'Algérie. Le mémoire actualise la description lexicale du français d'Algérie.",
+    "methode": "Néologie sur corpus : extraction semi-automatique par comparaison à une liste de référence (Lexique 3 ou Morphalou), tri manuel, typologie des matrices (Sablayrolles), vérification lexicographique ; test de définitions par LLM.",
+    "corpus": "Environ 1 million de mots d'articles de 3 quotidiens algériens francophones en ligne (2020-2026), collectés depuis leurs sites.",
+    "faisabilite": "Un script simple (ou l'outil AntConc) suffit pour l'extraction ; le tri manuel de quelques centaines de candidats prend un mois ; l'ensemble tient dans un semestre.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "tamazight"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Le corpus est collecté sur les sites des quotidiens."
+      },
+      {
+        "type": "ia",
+        "role": "outil",
+        "detail": "Un grand modèle de langage est interrogé pour vérifier s'il connaît et définit correctement les néologismes."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Étude comparative des néologismes contemporains du français de France et du français algérien",
+      "auteur": "Souaad Zeddek",
+      "institution": "Sorbonne Paris Cité",
+      "pays": "France",
+      "annee": 2016,
+      "type": "these",
+      "url": "https://theses.fr/2016USPCD018",
+      "verifie": "2026-11-30",
+      "preuve": "Page https://theses.fr/2016USPCD018 récupérée le 2026-11-30 (HTTP 200) : elle affiche le titre et le nom de l'auteur ; API theses.fr /api/v1/theses/these/2016USPCD018 : titrePrincipal=« Étude comparative des néologismes contemporains du français de France et du français algérien » ; auteur=Souaad Zeddek ; etabSoutenance=Sorbonne Paris Cité ; dateSoutenance=14/11/2016 ; discipline=Sciences du langage ; status=soutenue."
+    },
+    "angleOuvert": "La thèse de 2016 compare les néologismes de la presse écrite française et algérienne recueillis en 2012-2013 et suivis jusqu'en 2015. Restent ouverts la période récente (Hirak, pandémie, numérique), le repérage semi-automatique sur la presse en ligne, et la question de la reconnaissance de ces mots par les outils d'IA.",
+    "startup": null,
+    "motsCles": [
+      "néologie",
+      "français d'Algérie",
+      "presse en ligne",
+      "emprunt",
+      "lexicographie"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "morphosyntaxe-francais-parle-jeunes-algeriens-vlogs-notes-vocales",
+    "titre": "Particularités morphosyntaxiques du français parlé par de jeunes Algériens dans les vlogs YouTube et les notes vocales",
+    "question": "Quelles particularités morphosyntaxiques (déterminants, prépositions, accords, ordre des mots, calques de l'arabe algérien) caractérisent le français spontané de jeunes Algériens des Hauts-Plateaux dans les genres oraux numériques, et sont-elles régulières ?",
+    "sousDomaine": "syntaxe-semantique",
+    "resume": "Le français parlé spontanément en Algérie présente des constructions récurrentes (« je suis rentré à la maison » pour « je suis entré », prépositions et articles calqués, accords particuliers) rarement décrites pour l'est du pays. L'étudiant constitue un corpus oral de vlogs et podcasts de créateurs algériens et de notes vocales données avec consentement, le transcrit avec l'aide d'un outil automatique, relève et classe les écarts au français de référence et cherche s'ils sont réguliers et explicables par l'arabe algérien ou le kabyle. Le mémoire contribue à une grammaire du français d'Algérie fondée sur des données récentes.",
+    "methode": "Linguistique descriptive sur corpus oral : transcription (assistée par Whisper puis corrigée), relevé et typologie des particularités morphosyntaxiques, comparaison avec les structures de l'arabe algérien et du kabyle.",
+    "corpus": "6 heures de vlogs et podcasts YouTube de 10 créateurs algériens parlant français (2023-2026) et 60 notes vocales WhatsApp d'étudiants de Bordj Bou Arréridj, recueillies avec consentement.",
+    "faisabilite": "Les vidéos sont publiques ; les notes vocales sont recueillies auprès de camarades volontaires ; la transcription assistée réduit le travail à quelques semaines ; le semestre suffit.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "tamazight"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "outil",
+        "detail": "Les enregistrements sont transcrits automatiquement (Whisper) puis corrigés."
+      },
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Le corpus provient de YouTube et de notes vocales WhatsApp."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Les particularités du français employé spontanément par des locuteurs algériens de la région de Mostaganem",
+      "auteur": "Azzedine Malek",
+      "institution": "Cergy-Pontoise",
+      "pays": "France",
+      "annee": 2016,
+      "type": "these",
+      "url": "https://theses.fr/2016CERG0823",
+      "verifie": "2026-11-30",
+      "preuve": "Page https://theses.fr/2016CERG0823 récupérée le 2026-11-30 (HTTP 200) : elle affiche le titre et le nom de l'auteur ; API theses.fr /api/v1/theses/these/2016CERG0823 : titrePrincipal=« Les particularités du français employé spontanément par des locuteurs algériens de la région de Mostaganem » ; auteur=Azzedine Malek ; etabSoutenance=Cergy-Pontoise ; dateSoutenance=25/11/2016 ; discipline=Sciences du langage - Cergy ; status=soutenue."
+    },
+    "angleOuvert": "La thèse de 2016 décrit les particularités du français employé spontanément par des locuteurs de la région de Mostaganem, à l'oral et à l'écrit, en vue d'un dictionnaire des faits de contact. Restent ouverts la morphosyntaxe étudiée pour elle-même, les genres oraux numériques des années 2020 et une autre région (Hauts-Plateaux de l'est).",
+    "startup": null,
+    "motsCles": [
+      "morphosyntaxe",
+      "français d'Algérie",
+      "oral spontané",
+      "contact de langues",
+      "YouTube"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "alternance-codique-rap-algerien-plateformes-streaming",
+    "titre": "Le choix des langues dans le rap algérien diffusé sur YouTube et Spotify (2020-2026) : alternance codique, fonctions et réception",
+    "question": "Comment les rappeurs algériens de la génération du streaming répartissent-ils le français, l'arabe algérien, l'arabe standard, le tamazight et l'anglais dans leurs textes, quelles fonctions remplit chaque langue, et comment les auditeurs commentent-ils ces choix ?",
+    "sousDomaine": "sociolinguistique",
+    "resume": "Le rap est devenu le genre musical le plus écouté par les jeunes Algériens, et il se diffuse surtout sur YouTube et les plateformes de streaming. L'étudiant réunit les paroles d'une quarantaine de titres récents d'une dizaine d'artistes, les transcrit lorsqu'elles ne sont pas publiées, repère les alternances de langue et leur fonction (rime, emphase, citation, identité, humour) et analyse les commentaires des auditeurs qui portent sur la langue. Le mémoire décrit le plurilinguisme d'une forme culturelle majeure de la jeunesse algérienne d'aujourd'hui.",
+    "methode": "Analyse sociolinguistique de l'alternance codique (fonctions selon Gumperz), comptages par artiste et par titre ; analyse des commentaires épilinguistiques des auditeurs.",
+    "corpus": "40 titres de 10 rappeurs algériens publiés en 2020-2026 sur YouTube et Spotify (paroles transcrites) et 1 000 commentaires YouTube.",
+    "faisabilite": "Les titres et commentaires sont publics ; la transcription de 40 chansons prend trois semaines ; l'analyse tient dans le semestre.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard",
+      "tamazight",
+      "anglais"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les titres sont diffusés et commentés sur YouTube et Spotify."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "La chanson algérienne contemporaine : Variations sociolinguistiques et littéraires",
+      "auteur": "Omar Ikhlef",
+      "institution": "Université Grenoble Alpes (ComUE)",
+      "pays": "France",
+      "annee": 2018,
+      "type": "these",
+      "url": "https://theses.fr/2018GREAL013",
+      "verifie": "2026-11-30",
+      "preuve": "Page https://theses.fr/2018GREAL013 récupérée le 2026-11-30 (HTTP 200) : elle affiche le titre et le nom de l'auteur ; API theses.fr /api/v1/theses/these/2018GREAL013 : titrePrincipal=« La chanson algérienne contemporaine : Variations sociolinguistiques et littéraires » ; auteur=Omar Ikhlef ; etabSoutenance=Université Grenoble Alpes (ComUE) ; dateSoutenance=17/10/2018 ; discipline=Lettres et arts spécialité langue française ; status=soutenue."
+    },
+    "angleOuvert": "La thèse de 2018 observe le contact des langues dans la chanson algérienne contemporaine de la « nouvelle vague » (groupes comme El Dey, Djmawi Africa, Freeklane, Labess) avec une double approche sociolinguistique et littéraire. Le rap de la génération du streaming et la réception des choix de langue par les auditeurs en ligne n'y sont pas traités.",
+    "startup": null,
+    "motsCles": [
+      "rap algérien",
+      "alternance codique",
+      "streaming",
+      "plurilinguisme",
+      "réception"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "kabyle-numerique-discours-epilinguistiques-etudiants-kabylophones",
+    "titre": "Le kabyle à l'ère numérique : discours épilinguistiques d'étudiants kabylophones de Bordj Bou Arréridj sur leur langue, ses écritures et ses outils",
+    "question": "Comment des étudiants kabylophones de Bordj Bou Arréridj, dans une ville majoritairement arabophone, parlent-ils de la place du kabyle face à l'arabe et au français, de ses écritures (latine, tifinagh, arabe) et des outils numériques qui permettent de l'écrire et de l'apprendre ?",
+    "sousDomaine": "sociolinguistique",
+    "resume": "Bordj Bou Arréridj est une ville arabophone entourée de communes kabylophones, et beaucoup de ses étudiants parlent kabyle à la maison. L'étudiant mène des entretiens avec des étudiants kabylophones sur leurs usages du kabyle, du français et de l'arabe, sur l'écriture qu'ils choisissent pour le kabyle en ligne et sur les outils numériques qu'ils utilisent ou attendent (claviers tifinagh, applications d'apprentissage, traduction automatique, contenus YouTube). Il analyse les hiérarchies entre langues et espaces que construisent ces discours. Le mémoire donne la parole à une communauté linguistique peu étudiée dans la région.",
+    "methode": "Enquête qualitative par entretiens semi-directifs (15 étudiants) et questionnaire (60 étudiants) ; analyse des discours épilinguistiques (représentations, hiérarchisation des langues, insécurité linguistique).",
+    "corpus": "15 entretiens et 60 questionnaires auprès d'étudiants kabylophones de l'université de Bordj Bou Arréridj, tous départements confondus.",
+    "faisabilite": "Les participants sont sur le campus ; entretiens et transcriptions prennent un mois ; le questionnaire se diffuse en ligne ; le semestre suffit.",
+    "langues": [
+      "francais",
+      "tamazight",
+      "arabe-algerien",
+      "arabe-standard"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les usages et représentations des outils numériques pour écrire et apprendre le kabyle sont un des thèmes de l'enquête."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Discours épilinguistique et construction identitaire dans le contexte kabyle : espaces de référence multiples et identité",
+      "auteur": "Nadir Issaadi",
+      "institution": "Lyon 3",
+      "pays": "France",
+      "annee": 2014,
+      "type": "these",
+      "url": "https://theses.fr/2014LYO30045",
+      "verifie": "2026-11-30",
+      "preuve": "Page https://theses.fr/2014LYO30045 récupérée le 2026-11-30 (HTTP 200) : elle affiche le titre et le nom de l'auteur ; API theses.fr /api/v1/theses/these/2014LYO30045 : titrePrincipal=« Discours épilinguistique et construction identitaire dans le contexte kabyle : espaces de référence multiples et identité » ; auteur=Nadir Issaadi ; etabSoutenance=Lyon 3 ; dateSoutenance=05/09/2014 ; discipline=Sciences du langage ; status=soutenue."
+    },
+    "angleOuvert": "La thèse de 2014 analyse les discours épilinguistiques et la construction identitaire de locuteurs en Kabylie même, et la hiérarchisation des langues et des espaces qui en découle. Restent ouverts des kabylophones vivant dans une ville arabophone voisine, la période postérieure à l'officialisation du tamazight (2016) et la place des outils numériques dans le rapport à la langue.",
+    "startup": null,
+    "motsCles": [
+      "kabyle",
+      "discours épilinguistiques",
+      "représentations",
+      "écriture",
+      "numérique"
+    ]
   }
 ]
