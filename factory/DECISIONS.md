@@ -39,3 +39,8 @@ Ce travail a été mené sans pouvoir vous poser de questions. Chaque point lais
 **Décision :** cinq agents de recherche par zone géographique, un agent pour le cadre réglementaire algérien, deux rédacteurs d'idées nouvelles, puis un curateur qui retient les 100 idées. Un vérificateur de liens et des testeurs indépendants passent ensuite.
 **Pourquoi :** les zones sont indépendantes et peuvent être explorées en parallèle. Le curateur garantit l'absence de doublons et l'équilibre entre domaines et langues.
 **Écarté :** un intégrateur de code séparé. Seules deux parties écrivent du code, sur des fichiers distincts.
+
+## D9. Liens DUMAS / HAL confirmés par l'API officielle de HAL
+**Constat :** les pages DUMAS et hal.science opposent désormais une vérification anti-robot aux programmes : un navigateur ordinaire, comme le vôtre, les ouvre normalement, mais nos agents automatiques sont refusés.
+**Décision :** pour ces dépôts, la correspondance entre le lien et le travail (titre, auteur, établissement, année) est confirmée par l'API publique de HAL (`api.archives-ouvertes.fr`), qui renvoie la notice exacte de l'adresse citée. La méthode employée est indiquée pour chaque lien.
+**Écarté :** retirer tous les mémoires français de DUMAS (on perdrait la principale archive de mémoires de master en France) ; considérer ces liens comme confirmés sans aucune vérification.
