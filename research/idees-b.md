@@ -36,3 +36,23 @@ Rédacteur : agent `idees-b`. Fichier de candidats : `factory/work/candidates/id
 | Prosodie de l'alternance codique | « mémoire prosodie intonation alternance codique arabe algérien français Praat » | Corpus de recherche FACST (LIMSI) et travaux sur la gémination et les voyelles dans la parole alternée ; rien sur l'intonation dans des vlogs | Gardée |
 | Synthèse vocale et toponymes | « synthèse vocale prononciation noms propres arabes toponymes algériens évaluation perceptive » | Campagne d'évaluation EvaSy (noms propres = principale source d'erreurs), thèse de Blida sur la synthèse de l'arabe standard ; rien sur les toponymes algériens en français | Gardée |
 | Adaptation phonologique des emprunts ; messages vocaux des opérateurs | pas de recherche séparée : la recherche « emprunts darija » (lexicologie) couvre le premier ; le second n'a pas d'équivalent connu | — | Gardées |
+| Omission du « ne » | « mémoire master omission du ne négation français écrit Facebook algériens » | Mémoires de Béjaïa et Tizi Ouzou sur le français écrit sur Facebook (erreurs, alternance) ; un mémoire de Tizi Ouzou cite l'omission de la négation parmi d'autres « erreurs » | Gardée, angle variationniste quantitatif (facteurs de l'omission), et non « erreur » |
+| Syntaxe des titres de presse | « mémoire master syntaxe titres presse algérienne francophone phrase nominale » | Mémoire d'Ouargla (2022, Boukadir et Baba) sur la syntaxe des titres de Liberté ; mémoire de Béjaïa sur les titres des quotidiens ; article de Tahar (Synergies Algérie, 2012) | Écrite comme **travail existant** : source Ouargla ouverte et vérifiée (notice + PDF) ; angle ouvert = sites nés en ligne et reformulation pour Facebook |
+| Métaphores de la harga | « mémoire métaphores conceptuelles harga presse algérienne Lakoff Johnson » | Aucun travail sur la harga en sémantique cognitive | Gardée |
+| Contraintes syntaxiques de l'alternance | « mémoire master contraintes syntaxiques alternance codique Myers-Scotton matrice arabe algérien français » | Nombreux mémoires sur les fonctions et la typologie de l'alternance (Tizi Ouzou, Constantine, Béjaïa, Ouargla) ; aucun application du modèle de la langue matrice à des messages franco-arabes et franco-kabyles | Gardée |
+| Passé composé / imparfait | « mémoire passé composé imparfait récits étudiants algériens aspect arabe erreurs » | Études sur les temps verbaux au lycée (Insaniyat, Djelfa) et article d'Amara ; rien sur des récits oraux d'étudiants ni sur la comparaison arabophones / kabylophones | Gardée |
+| Polysémie et traduction automatique ; ChatGPT et jugements de grammaticalité | pas de recherche séparée : couverts par les recherches « traduction automatique » et « ChatGPT production écrite » ci-dessus, qui n'ont rien donné sur ces objets | — | Gardées |
+
+## Bilan
+
+- 37 idées : lexicologie 8, linguistique de corpus et TAL 8, didactique du FLE 7, phonétique 7, syntaxe et sémantique 7.
+- 35 sur 37 mobilisent l'IA, une application ou un site web (IA 13, application 18, site web 14 ; plusieurs idées en combinent deux). Les deux sans technologie (genre grammatical, passé composé/imparfait) sont gardées parce qu'elles sont solides et classiques.
+- Langues : français 37, arabe algérien 27, arabe standard 12, tamazight 12, anglais 3.
+- 3 travaux existants, chacun ouvert et vérifié (notice du dépôt + PDF) : BBA 2025 (traduction automatique darija), Ouargla 2025 (ChatGPT et production écrite), Ouargla 2022 (syntaxe des titres de Liberté).
+- Startup : champ laissé vide (le cadre n'était pas encore établi). Si la règle « Un diplôme – Une startup » est confirmée, les idées dont le livrable a des utilisateurs pourraient être examinées : application d'homophones, glossaire LMD en ligne, corpus oral en ligne.
+
+## Points à signaler au curateur
+
+- Deux idées voisines mais distinctes : « correcteurs automatiques face aux erreurs d'interférence » (taux de détection de trois outils sur des textes entiers) et « ChatGPT et jugements de grammaticalité » (tâche de jugement comparée à des enseignants, justesse des explications). Garder les deux ou n'en garder qu'une selon la place.
+- « Métaphores de la harga » touche au discours de presse ; vérifier qu'idees-a n'a pas un sujet sur la harga dans la presse.
+- Les communes kabylophones citées pour la wilaya de BBA (Djaafra, El Main) sont données comme exemples de terrain ; l'étudiant choisira sur place.

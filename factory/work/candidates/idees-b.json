@@ -1061,5 +1061,248 @@
       "téléphonie mobile",
       "parole publique"
     ]
+  },
+  {
+    "num": null,
+    "slug": "omission-ne-negation-commentaires-facebook-algeriens",
+    "titre": "L'omission du « ne » de négation dans le français écrit des internautes algériens sur Facebook : une analyse variationniste",
+    "question": "À quelle fréquence les internautes algériens qui écrivent en français sur Facebook omettent-ils le « ne » de négation, et quels facteurs linguistiques (sujet pronom ou nom, type de verbe, second élément de la négation) et situationnels (type de page, sujet traité) favorisent cette omission ?",
+    "sousDomaine": "syntaxe-semantique",
+    "resume": "En français parlé, le « ne » de négation tombe très souvent (« je sais pas ») ; l'écrit numérique reprend cette tendance. Le français écrit des Algériens sur les réseaux sociaux, appris surtout à l'école et dans des registres soutenus, suit-il le même chemin ? L'étudiant relève toutes les négations dans un corpus de commentaires Facebook en français, code chaque occurrence (présence ou absence de « ne », sujet, verbe, second élément : pas, jamais, rien, plus) ainsi que le type de page, puis calcule les taux et les effets de chaque facteur. Il compare ses résultats à ceux publiés pour la France, la Belgique et le Québec. Le mémoire situe le français écrit d'Algérie dans la variation francophone.",
+    "methode": "Sociolinguistique variationniste quantitative appliquée à une variable syntaxique : extraction des négations avec un concordancier, codage multifactoriel, tableaux croisés et tests du khi-deux",
+    "corpus": "Environ 800 énoncés négatifs extraits de 4 000 commentaires en français publiés sous des pages Facebook algériennes de types différents (presse, université, humour, sport)",
+    "faisabilite": "Les commentaires sont publics ; l'extraction des négations se fait avec AntConc en quelques jours. Le codage de 800 occurrences et les calculs sur tableur tiennent en un mois.",
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les commentaires publiés sur des pages Facebook algériennes forment le corpus."
+      },
+      {
+        "type": "application",
+        "role": "outil",
+        "detail": "Le concordancier AntConc sert à repérer toutes les négations du corpus."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "négation",
+      "variation syntaxique",
+      "écrit numérique",
+      "Facebook",
+      "français d'Algérie"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "verbes-polysemiques-francais-traduction-automatique-arabe",
+    "titre": "La polysémie verbale à l'épreuve de la traduction automatique : les verbes « prendre », « passer » et « tenir » traduits vers l'arabe par Google Traduction et ChatGPT",
+    "question": "Google Traduction et ChatGPT distinguent-ils les différents sens des verbes polysémiques français « prendre », « passer » et « tenir » lorsqu'ils les traduisent vers l'arabe standard, et quels contextes syntaxiques et sémantiques les conduisent à se tromper ?",
+    "sousDomaine": "syntaxe-semantique",
+    "resume": "Un même verbe français peut avoir des dizaines de sens : « prendre le bus », « prendre froid », « prendre une décision », « la mayonnaise prend ». La traduction automatique doit choisir à chaque fois le bon équivalent arabe. L'étudiant construit, à partir des définitions d'un dictionnaire et d'exemples authentiques de la presse algérienne, une batterie de phrases couvrant les principaux sens de trois verbes, les fait traduire vers l'arabe standard par deux systèmes, puis évalue chaque traduction. Il relie ensuite les réussites et les erreurs à la construction du verbe (transitif, pronominal, locution figée) et au type de sens (propre, figuré). Le mémoire articule sémantique lexicale et évaluation de l'IA.",
+    "methode": "Sémantique lexicale (découpage des acceptions selon un dictionnaire de référence et analyse des constructions) + évaluation des traductions par l'étudiant et par un second juge arabisant + analyse des erreurs",
+    "corpus": "180 phrases (60 par verbe, couvrant chacune une acception définie dans le Trésor de la langue française informatisé ou Le Robert en ligne), tirées en partie d'articles d'El Watan et de TSA ; 360 traductions vers l'arabe standard",
+    "faisabilite": "Les deux systèmes sont gratuits ; la constitution des phrases prend deux semaines. L'évaluation de 360 traductions courtes est réaliste en un mois.",
+    "langues": [
+      "francais",
+      "arabe-standard"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Google Traduction et ChatGPT sont évalués sur leur traitement de la polysémie verbale."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "polysémie",
+      "sémantique lexicale",
+      "traduction automatique",
+      "verbes",
+      "arabe standard"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "syntaxe-titres-sites-information-algeriens-en-ligne",
+    "titre": "La syntaxe des titres de l'information algérienne en ligne : structures des titres de TSA et d'Algérie 360 sur le site et sur Facebook",
+    "question": "Quelles structures syntaxiques (phrase nominale, phrase verbale, interrogation, deux-points, annonce cataphorique du type « voici… ») les sites d'information algériens en ligne emploient-ils dans leurs titres, et ces structures changent-elles entre le titre de l'article et sa publication sur Facebook ?",
+    "sousDomaine": "syntaxe-semantique",
+    "resume": "Un mémoire soutenu à Ouargla en 2022 a décrit la syntaxe des titres du quotidien Liberté, journal imprimé qui a cessé de paraître la même année. L'information algérienne en français passe désormais surtout par des sites nés en ligne, qui titrent pour les moteurs de recherche et les réseaux sociaux. L'étudiant relève les titres de deux sites pendant un mois, ainsi que les textes d'accroche des mêmes articles publiés sur leurs pages Facebook. Il classe chaque titre selon sa structure syntaxique et observe les procédés propres au web : questions, deux-points, pronoms annonçant une information cachée, mots-clés en tête. Le mémoire montre comment le support transforme la syntaxe du titre de presse.",
+    "methode": "Analyse syntaxique des titres (typologie des structures phrastiques et non phrastiques) + comparaison quantitative entre titre de site et publication Facebook + relevé des procédés d'accroche",
+    "corpus": "600 titres publiés par TSA et Algérie 360 pendant un mois, et les 600 textes de publication Facebook correspondants, relevés chaque jour par l'étudiant",
+    "faisabilite": "Les titres sont publics et se copient quotidiennement en quelques minutes. Le classement de 1 200 énoncés courts tient en un mois.",
+    "langues": [
+      "francais"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les sites d'information en ligne et leurs pages Facebook sont la source des titres étudiés."
+      }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Syntaxe des titres journalistiques. Cas du quotidien algérien francophone « Liberté » (2021-2022)",
+      "auteur": "Leyla Boukadir, Aicha Baba",
+      "institution": "Université Kasdi Merbah Ouargla, département de lettres et langue française",
+      "pays": "Algérie",
+      "annee": 2022,
+      "type": "memoire-master",
+      "url": "https://dspace.univ-ouargla.dz/jspui/handle/123456789/32465",
+      "verifie": "2026-11-30",
+      "preuve": "Notice DSpace d'Ouargla (handle 123456789/32465) : dc.title « Syntaxe des titres journalistiques. Cas du quotidien algérien francophone », titre alternatif « « Liberté » (2021-2022) », auteurs Boukadir, Leyla et Baba, Aicha, directrice Amarni, Asma, date 2022, Kasdi Merbah Ouargla University, type Thesis. PDF ouvert : « Mémoire présenté en vue de l'obtention du master », département de lettres et langue française, année universitaire 2021-2022."
+    },
+    "angleOuvert": "Le mémoire d'Ouargla porte sur un seul quotidien imprimé (Liberté) et relie la syntaxe des titres au genre et à la visée du journaliste. Il ne traite ni des sites d'information nés en ligne ni de la reformulation des titres pour Facebook, ni des procédés d'accroche propres au web ; c'est ce que fait ce nouveau mémoire.",
+    "startup": null,
+    "motsCles": [
+      "titre de presse",
+      "syntaxe",
+      "presse en ligne",
+      "Facebook",
+      "phrase nominale"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "chatgpt-jugements-grammaticalite-phrases-apprenants",
+    "titre": "ChatGPT juge-t-il la grammaire comme un enseignant ? Jugements de grammaticalité sur des phrases d'étudiants algériens marquées par l'interférence",
+    "question": "Les jugements de grammaticalité et les explications que ChatGPT donne sur des phrases d'étudiants algériens contenant des calques de l'arabe (prépositions, déterminants, ordre des mots) concordent-ils avec ceux d'enseignants de français, et ses explications sont-elles linguistiquement justes ?",
+    "sousDomaine": "syntaxe-semantique",
+    "resume": "Beaucoup d'étudiants demandent aujourd'hui à ChatGPT si une phrase est correcte et pourquoi. L'étudiant réunit des phrases authentiques tirées de copies d'étudiants, certaines correctes, d'autres contenant des constructions calquées sur l'arabe (« il m'a demandé sur toi », « je suis entré à la maison de mon ami »). Il fait juger chaque phrase par des enseignants de français et par ChatGPT, qui doit aussi expliquer son jugement. Il compare les jugements, puis analyse la justesse grammaticale des explications de l'IA : règle exacte, règle inventée, terminologie confuse. Le mémoire évalue la fiabilité d'un outil désormais utilisé comme grammaire de référence.",
+    "methode": "Tâche de jugement de grammaticalité (échelle à cinq points) auprès d'enseignants et de ChatGPT + mesure de l'accord + analyse qualitative des explications grammaticales selon une grille de justesse",
+    "corpus": "80 phrases tirées de copies anonymisées d'étudiants de licence de français de l'université de Bordj Bou Arréridj (50 avec interférence, 30 correctes) ; 10 enseignants de français du département ; 3 passages par ChatGPT",
+    "faisabilite": "Les phrases se collectent dans des copies déjà corrigées ; le questionnaire aux enseignants prend 30 minutes. L'analyse de 240 explications courtes est réaliste en un mois.",
+    "langues": [
+      "francais",
+      "arabe-standard",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les jugements et explications grammaticales de ChatGPT sont comparés à ceux d'enseignants."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "grammaticalité",
+      "interférence",
+      "ChatGPT",
+      "explication grammaticale",
+      "calque"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "metaphores-conceptuelles-harga-presse-algerienne",
+    "titre": "Les métaphores conceptuelles de la « harga » dans la presse algérienne d'expression française : une analyse sémantique cognitive",
+    "question": "Par quelles métaphores conceptuelles (le voyage, la guerre, la mort, le rêve, le flux) la presse algérienne francophone se représente-t-elle la migration irrégulière par la mer, et ces métaphores diffèrent-elles d'un journal à l'autre ?",
+    "sousDomaine": "syntaxe-semantique",
+    "resume": "La « harga », départ clandestin vers l'Europe par la mer, occupe régulièrement la presse algérienne. Les journalistes en parlent avec des images : « vague » de départs, « la mer qui avale nos jeunes », « rêve d'ailleurs », « fuite ». L'étudiant constitue un corpus d'articles sur le sujet, repère avec un concordancier les passages contenant les termes clés, puis identifie les expressions métaphoriques selon la procédure MIP du groupe Pragglejaz. Il regroupe ces expressions en métaphores conceptuelles selon la théorie de Lakoff et Johnson et compare leur fréquence d'un journal à l'autre. Le mémoire montre comment le sens d'un phénomène social se construit dans la langue.",
+    "methode": "Sémantique cognitive : identification des métaphores selon la procédure MIP (Pragglejaz Group), regroupement en métaphores conceptuelles (Lakoff et Johnson), comptages comparés par journal ; repérage préalable avec AntConc",
+    "corpus": "100 articles sur la harga publiés entre 2018 et 2025 par El Watan, Le Soir d'Algérie et TSA, collectés sur leurs sites avec les mots-clés « harga », « harraga », « migration clandestine »",
+    "faisabilite": "Les articles sont en libre accès et se collectent en deux semaines. La procédure MIP est longue mais bien balisée ; appliquée aux passages repérés par le concordancier, elle tient dans le semestre.",
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "outil",
+        "detail": "Le concordancier AntConc sert à repérer les passages contenant les termes clés avant l'identification des métaphores."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "métaphore conceptuelle",
+      "sémantique cognitive",
+      "harga",
+      "presse algérienne",
+      "procédure MIP"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "passe-compose-imparfait-recits-oraux-etudiants",
+    "titre": "Passé composé et imparfait dans les récits oraux d'étudiants algériens : l'aspect verbal entre le français, l'arabe et le kabyle",
+    "question": "Comment des étudiants de français arabophones et kabylophones répartissent-ils le passé composé et l'imparfait entre premier plan et arrière-plan lorsqu'ils racontent oralement une histoire, et leurs choix reflètent-ils l'opposition aspectuelle accompli/inaccompli de leur langue première ?",
+    "sousDomaine": "syntaxe-semantique",
+    "resume": "Le choix entre passé composé et imparfait reste difficile pour les apprenants algériens, même avancés. Les études existantes portent surtout sur des exercices écrits au lycée. L'étudiant propose une tâche plus naturelle : des étudiants regardent un court-métrage muet de quelques minutes puis le racontent oralement en français. Il transcrit les récits, relève chaque verbe au passé, le classe selon sa fonction dans le récit (événement de premier plan, description d'arrière-plan) et selon le type de procès (état, activité, accomplissement, achèvement), puis compare les choix des deux groupes. Le mémoire teste l'hypothèse aspectuelle sur un corpus oral réel.",
+    "methode": "Sémantique de l'aspect (classes aspectuelles de Vendler, opposition premier plan/arrière-plan) + tâche de récit oral à partir d'un film muet + transcription et codage des formes verbales",
+    "corpus": "30 étudiants de troisième année de licence de français de l'université de Bordj Bou Arréridj (15 arabophones, 15 kabylophones), un récit de 3 à 5 minutes chacun ; environ 900 formes verbales",
+    "faisabilite": "La tâche dure dix minutes par étudiant et se fait en une semaine. La transcription de deux heures et demie de récits et le codage tiennent en six semaines.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard",
+      "tamazight"
+    ],
+    "technologie": [],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "aspect verbal",
+      "temps du passé",
+      "récit oral",
+      "interlangue",
+      "kabyle"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "contraintes-syntaxiques-alternance-codique-messages-whatsapp",
+    "titre": "Où peut-on changer de langue dans une phrase ? Contraintes syntaxiques de l'alternance intraphrastique dans les messages WhatsApp d'étudiants arabophones et kabylophones",
+    "question": "Les alternances à l'intérieur de la phrase entre le français et l'arabe algérien ou le kabyle, dans les messages WhatsApp d'étudiants, respectent-elles les prédictions du modèle de la langue matrice de Myers-Scotton, et quels constituants (nom, verbe, déterminant, complément) changent le plus souvent de langue ?",
+    "sousDomaine": "syntaxe-semantique",
+    "resume": "Les mémoires algériens sur l'alternance codique en étudient surtout les fonctions sociales et la typologie inter- ou intraphrastique. Sa grammaire reste moins décrite : on ne change pas de langue n'importe où dans une phrase. L'étudiant recueille, avec le consentement écrit des participants, des messages de groupes WhatsApp d'étudiants, en extrait les phrases mixtes, puis détermine pour chacune la langue matrice (celle qui fournit l'ordre des mots et les morphèmes grammaticaux) et la nature des éléments insérés. Il vérifie si les prédictions du modèle se confirment et compare les phrases franco-arabes et franco-kabyles. Le mémoire apporte une description grammaticale du parler bilingue des étudiants.",
+    "methode": "Analyse morphosyntaxique selon le modèle de la langue matrice (Matrix Language Frame) de Myers-Scotton + typologie des constituants alternés + comptages",
+    "corpus": "Messages de 4 groupes WhatsApp d'étudiants de l'université de Bordj Bou Arréridj (deux groupes arabophones, deux groupes comprenant des kabylophones), exportés avec le consentement écrit des membres et anonymisés ; 400 phrases mixtes retenues",
+    "faisabilite": "L'export des conversations WhatsApp est intégré à l'application ; le consentement se recueille en une semaine. L'analyse de 400 phrases est réaliste en un mois et demi.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "tamazight"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les conversations de groupes WhatsApp d'étudiants forment le corpus."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "alternance codique",
+      "langue matrice",
+      "syntaxe",
+      "WhatsApp",
+      "kabyle"
+    ]
   }
 ]
