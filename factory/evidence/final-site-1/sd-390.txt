@@ -1,0 +1,410 @@
+Aller au contenu
+100
+idées de mémoire
+Master 2 · Sciences du langage · Français
+Accueil
+Les 100 idées
+Sous-domaines
+Méthode
+Décisions
+Les 9 sous-domaines
+
+Chaque idée relève d’un sous-domaine des sciences du langage. Ouvrez un sous-domaine dans le catalogue pour le filtrer et y chercher, ou choisissez directement une idée dans les listes ci-dessous.
+
+Sociolinguistique
+17
+Analyse du discours
+14
+Pragmatique et interactions
+10
+Sémiotique
+12
+Lexicologie, terminologie et néologie
+10
+Linguistique de corpus et TAL
+10
+Didactique du FLE
+9
+Phonétique et phonologie
+10
+Syntaxe et sémantique
+8
+Sociolinguistique
+17 idée(s)
+
+14 travail(aux) existant(s), 3 idée(s) nouvelle(s) · Ouvrir dans le catalogue
+
+N° 1Le paysage linguistique de Bordj Bou Arréridj : langues et écritures des enseignes commerciales, et carte interactive en ligne
+Travail existant
+Site web
+N° 2Pratiques plurilingues dans les groupes WhatsApp des étudiants de français de l'Université de Bordj Bou Arréridj : alternance codique, translittération et choix d'écriture
+Travail existant
+Application
+N° 3Le parler jeune des Hauts-Plateaux sur TikTok : innovations lexicales et alternance français/arabe algérien dans les vidéos de créateurs de Sétif et de Bordj Bou Arréridj
+Travail existant
+Site web
+IA
+N° 4Kabyle, darija et français chez les créateurs de contenu kabylophones sur TikTok : formes et fonctions de l'alternance codique trilingue
+Travail existant
+Application
+N° 5L'alternance codique dans la publicité numérique des opérateurs de téléphonie mobile en Algérie : Djezzy, Mobilis et Ooredoo sur Facebook, Instagram et TikTok (2023-2025)
+Travail existant
+Application
+IA
+N° 6Le technolecte des étudiants en informatique algériens sur les réseaux sociaux numériques : emprunts, abréviations et alternance français/anglais/darija
+Travail existant
+Application
+N° 7L'anglais, nouvelle langue-pont des jeunes Algériens ? Représentations et usages de l'anglais chez les collégiens et lycéens de Bordj Bou Arréridj, de la classe de français à TikTok
+Travail existant
+Site web
+N° 8Français ou anglais pour nos enfants ? Représentations des parents algériens et choix des applications d'apprentissage des langues pour les enfants
+Travail existant
+Application
+N° 9Quelles langues pour l'enfant autiste ? Les applications d'aide à la communication utilisées en Algérie et les choix linguistiques des familles et des orthophonistes
+Travail existant
+Application
+N° 10Les langues des plateformes numériques de l'administration algérienne : entre textes officiels et usages affichés
+Idée nouvelle
+Site web
+N° 11Vitalité du kabyle dans le nord de la wilaya de Bordj Bou Arréridj : pratiques déclarées et transmission chez les jeunes
+Idée nouvelle
+N° 12Le kabyle sur les écrans : pratiques numériques, choix d'écriture (latin, tifinagh, arabe) et représentations chez les étudiants kabylophones de la wilaya de Bordj Bou Arréridj
+Travail existant
+Application
+N° 13Tifinagh, latin ou arabe ? Les choix graphiques pour écrire le tamazight sur les pages Facebook kabyles et chaouies autour de Yennayer
+Idée nouvelle
+Site web
+N° 14Écrire ou parler en français sur les réseaux ? Insécurité linguistique et recours aux messages vocaux, aux correcteurs et à l'IA chez les étudiants de français
+Travail existant
+Application
+IA
+N° 15« Il ne sait même pas parler français ! » : discours puristes et insécurité linguistique dans les pages Facebook algériennes qui épinglent les fautes de français
+Travail existant
+Application
+N° 16Dans quelle langue parle-t-on à l'IA ? Choix linguistiques des étudiants algériens dans leurs requêtes (prompts) adressées aux assistants conversationnels
+Travail existant
+IA
+N° 17La darija algérienne vue par les agents conversationnels : représentations linguistiques dans les réponses de ChatGPT et de Gemini
+Travail existant
+IA
+Analyse du discours
+14 idée(s)
+
+8 travail(aux) existant(s), 6 idée(s) nouvelle(s) · Ouvrir dans le catalogue
+
+N° 18De l'annonce à la mise en œuvre : le discours institutionnel et médiatique sur l'enseignement en anglais à l'université algérienne (2023–2026)
+Travail existant
+Site web
+N° 19Le discours sur la darija et le tamazight dans la presse algérienne francophone en ligne (2019-2025) : discours rapporté, éthos et postures énonciatives
+Travail existant
+Site web
+Application
+N° 20L'intelligence artificielle dans la presse algérienne d'expression française (2023–2026) : promesse, menace ou enjeu de souveraineté ?
+Idée nouvelle
+IA
+Application
+N° 21Couper Internet pour sauver le baccalauréat ? Légitimation et contestation dans le discours de la presse et des internautes algériens
+Idée nouvelle
+Site web
+N° 22De l'éditorial au fil de commentaires : argumentation et contre-argumentation des lecteurs sous les chroniques de la presse algérienne en ligne
+Travail existant
+Site web
+N° 23L'ethos numérique de l'université algérienne : discours et langues de la page Facebook officielle de l'université de Bordj Bou Arréridj
+Idée nouvelle
+Site web
+N° 24La rhétorique de la réussite : promesses et preuves dans les publicités Instagram des formations en ligne en Algérie
+Idée nouvelle
+Application
+N° 25Publicités algériennes rédigées par des humains et publicités générées par l'IA : étude comparative des stratégies argumentatives
+Travail existant
+IA
+N° 26L'ethos du vulgarisateur : discours des youtubeurs algériens de vulgarisation scientifique, transcrit avec l'aide de la reconnaissance automatique de la parole
+Idée nouvelle
+Site web
+IA
+N° 27Le discours des influenceurs algériens de « coaching » sur TikTok : figures de la masculinité et stratégies de viralité
+Travail existant
+Application
+IA
+N° 28La violence verbale envers les femmes dans les commentaires Facebook algériens : annotation humaine et détection automatique par l'intelligence artificielle
+Travail existant
+IA
+Site web
+N° 29Vrai ou généré ? Discours de croyance et de dévoilement face aux images produites par l'intelligence artificielle dans les commentaires Facebook algériens
+Idée nouvelle
+IA
+N° 30ChatGPT et la peur d'être « détecté » : discours d'étudiants et d'enseignants algériens sur l'usage et la détection de l'IA dans les écrits universitaires
+Travail existant
+IA
+Application
+N° 31La subjectivité dans les mémoires de master : marques énonciatives des écrits d'étudiants algériens comparées à des textes scientifiques générés par l'IA
+Travail existant
+IA
+Application
+Pragmatique et interactions
+10 idée(s)
+
+6 travail(aux) existant(s), 4 idée(s) nouvelle(s) · Ouvrir dans le catalogue
+
+N° 32« Bonsoir Monsieur, svp… » : formes d'adresse et politesse dans les messages des étudiants à leurs enseignants (courriel, Messenger, groupes de promotion) à l'Université de BBA
+Travail existant
+Application
+N° 33Dire merci à une machine : formules de politesse et stratégies de requête des étudiants dans leurs échanges avec ChatGPT
+Idée nouvelle
+IA
+N° 34Se plaindre en ligne : actes de réclamation des clients et réponses des gestionnaires de pages Facebook d'Algérie Télécom et de Sonelgaz
+Idée nouvelle
+Site web
+N° 35Inchallah, el hamdoulillah, saha : valeurs pragmatiques des formules d'origine religieuse dans les conversations en français d'étudiants de Bordj Bou Arréridj
+Idée nouvelle
+N° 36Chevauchements et interruptions dans les podcasts algériens diffusés sur YouTube : analyse conversationnelle d'échanges en français et en darija
+Travail existant
+IA
+Site web
+N° 37Les médecins algériens sur TikTok et Instagram : analyse pragmatique des interactions entre médecins vulgarisateurs et internautes
+Travail existant
+Application
+N° 38L'implicite et l'humour dans les web-séries algériennes sur YouTube : analyse pragmatique de l'alternance darija/français dans les sketchs de créateurs en ligne
+Travail existant
+Site web
+N° 39L'IA comprend-elle l'humour algérien ? Explication et traduction de sketchs d'humoristes algériens sur Instagram par des modèles de langage
+Travail existant
+IA
+Application
+N° 40L'IA comprend-elle nos proverbes ? Interprétation sémantico-pragmatique de proverbes algériens par des locuteurs et par des modèles de langage (ChatGPT, Gemini)
+Travail existant
+IA
+N° 41L'ironie dans les commentaires Facebook algériens sur l'actualité : repérage par des lecteurs humains et par un modèle de langue
+Idée nouvelle
+IA
+Site web
+Sémiotique
+12 idée(s)
+
+8 travail(aux) existant(s), 4 idée(s) nouvelle(s) · Ouvrir dans le catalogue
+
+N° 42De l'affiche à la vidéo courte : sémiotique multimodale de la communication numérique de Condor sur Instagram, TikTok et YouTube
+Travail existant
+Application
+N° 43De l'affiche au reel Instagram : approche sémio-pragmatique des publicités numériques des opérateurs de téléphonie mobile en Algérie (Mobilis, Djezzy, Ooredoo)
+Travail existant
+Site web
+N° 44Sémiotique de l'interface : icônes, couleurs et langues dans les applications mobiles algériennes de services (BaridiMob, Yassir, applications d'opérateurs)
+Idée nouvelle
+Application
+N° 45Faire cliquer : sémiotique des miniatures YouTube de créateurs algériens
+Idée nouvelle
+Site web
+N° 46Rire du baccalauréat : étude sémio-linguistique des mèmes algériens en darija et en français sur Facebook
+Travail existant
+Site web
+N° 47Mèmes et caricatures générées par l'IA sur les pages Facebook algériennes : analyse sémiotique d'un nouveau genre satirique
+Travail existant
+IA
+Site web
+N° 48Les mèmes des pages Facebook et Instagram amazighes (kabyles et chaouies) : sémiotique d'un discours multimodal et plurilingue
+Travail existant
+Application
+N° 49Des smileys aux stickers : fonctions pragmatiques et sémiotiques des émojis, stickers et GIF dans les conversations WhatsApp d'étudiants algériens
+Travail existant
+Application
+N° 50Les tifos des ultras algériens, du stade aux réseaux sociaux : langues, images et réception en ligne
+Travail existant
+Site web
+N° 51Yennayer dans la publicité : signes amazighs (tifinagh, motifs, bijoux, costumes) dans les publications des marques algériennes sur les réseaux sociaux
+Idée nouvelle
+Site web
+N° 52Ce que dit l'emballage : langues, images et signes d'origine sur les emballages de produits alimentaires algériens
+Idée nouvelle
+N° 53Contes populaires amazighs des Bibans (Bordj Bou Arréridj) : collecte, archive numérique et analyse sémio-pragmatique
+Travail existant
+Site web
+Lexicologie, terminologie et néologie
+10 idée(s)
+
+7 travail(aux) existant(s), 3 idée(s) nouvelle(s) · Ouvrir dans le catalogue
+
+N° 54Repérer les néologismes de la presse algérienne en ligne : extraction semi-automatique et observatoire numérique des créations lexicales (TSA, El Watan, Liberté)
+Travail existant
+Site web
+Application
+N° 55Les particularités lexicales du français d'Algérie connues des modèles de langage ? Évaluation de ChatGPT sur un inventaire d'algérianismes et glossaire en ligne
+Travail existant
+IA
+Site web
+N° 56L'hybridation lexicale français-darija dans le discours numérique algérien : formation et circulation des mots hybrides sur Facebook et TikTok
+Travail existant
+Site web
+Application
+N° 57Les noms des applications et des start-up algériennes (Yassir, Temtem, Ouedkniss…) : procédés de formation et choix des langues
+Idée nouvelle
+Application
+N° 58Le lexique de l'université LMD dans le parler des étudiants de Bordj Bou Arréridj : description et élaboration d'un glossaire en ligne
+Idée nouvelle
+Site web
+N° 59Les xénismes culinaires dans les blogs de recettes algériennes en français : marquage, glose et intégration
+Idée nouvelle
+Site web
+N° 60Les noms des rues et quartiers de Bordj Bou Arréridj : dénominations officielles, usages des habitants et noms affichés sur Google Maps
+Travail existant
+Site web
+N° 61La néologie dans le tamazight numérique : création lexicale sur Wikipédia en kabyle et sur les pages Facebook amazighes
+Travail existant
+Site web
+N° 62Le défigement des expressions figées dans les mèmes et les publicités algériennes sur Facebook : approche lexico-pragmatique
+Travail existant
+Application
+N° 63Expressions figées de l'arabe algérien et du français à l'épreuve de la traduction automatique : littéralité, équivalence et perte de sens
+Travail existant
+IA
+Linguistique de corpus et TAL
+10 idée(s)
+
+7 travail(aux) existant(s), 3 idée(s) nouvelle(s) · Ouvrir dans le catalogue
+
+N° 64La traduction automatique de l'arabe algérien vers le français par Google Traduction, DeepL et ChatGPT : typologie linguistique des erreurs
+Travail existant
+IA
+N° 65Construire un petit corpus annoté de commentaires algériens plurilingues : identification de la langue mot à mot et évaluation d'un modèle de langage
+Travail existant
+IA
+Site web
+N° 66Du message numérique algérien à l'écrit normé : normalisation automatique d'un corpus français-arabizi par un modèle de langue
+Travail existant
+IA
+N° 67L'étiquetage morphosyntaxique automatique du français écrit des internautes algériens : erreurs de TreeTagger sur les emprunts, l'arabizi et les graphies non standard
+Idée nouvelle
+Application
+Site web
+N° 68Annoter l'opinion dans les commentaires algériens : accord entre annotateurs humains et ChatGPT et sources linguistiques des désaccords
+Idée nouvelle
+IA
+Site web
+N° 69Les grands modèles de langage peuvent-ils repérer les stratégies de persuasion de la désinformation de santé ? Le cas des pages Facebook algériennes de remèdes « miracles »
+Travail existant
+IA
+Application
+N° 70L'IA sait-elle « rapper algérien » ? Alternance codique dans des textes de rap générés par intelligence artificielle et dans des textes authentiques
+Travail existant
+IA
+N° 71Les détecteurs de textes générés par l'IA face aux écrits d'étudiants algériens en français : fiabilité, faux positifs et indices linguistiques
+Travail existant
+IA
+Application
+N° 72Les correcteurs automatiques face à l'interlangue des étudiants algériens : détection des interférences arabe/français par LanguageTool, Grammarly et ChatGPT
+Travail existant
+IA
+Application
+N° 73Constitution et mise en ligne d'un corpus oral du français parlé par des étudiants de Bordj Bou Arréridj : les marqueurs discursifs (genre, bon, ya3ni, wallah)
+Idée nouvelle
+Site web
+IA
+Didactique du FLE
+9 idée(s)
+
+6 travail(aux) existant(s), 3 idée(s) nouvelle(s) · Ouvrir dans le catalogue
+
+N° 74Écrire avec ou contre l'IA générative : analyse comparée des brouillons et des versions révisées par ChatGPT chez les étudiants de licence de français de l'Université de Bordj Bou Arréridj
+Travail existant
+IA
+N° 75ChatGPT, assistant de l'enseignant de FLE ? Analyse de séquences générées pour le cycle moyen algérien et des usages déclarés des enseignants de Bordj Bou Arréridj
+Travail existant
+IA
+N° 76Évaluer les productions écrites en FLE au cycle moyen algérien avec l'IA : comparaison des notes et des commentaires de ChatGPT et des enseignants
+Travail existant
+IA
+N° 77Simplifier un texte littéraire pour la classe de français avec ChatGPT : comparaison avec les adaptations des manuels algériens
+Travail existant
+IA
+Site web
+N° 78Ce que les applications d'apprentissage enseignent du français : analyse linguistique des contenus de Duolingo pour arabophones et de leur réception par des étudiants algériens
+Travail existant
+Application
+N° 79Les chaînes YouTube algériennes de préparation à l'épreuve de français du BEM : discours didactique et place de l'arabe dans les explications
+Idée nouvelle
+Site web
+N° 80Concevoir un module de français médical en ligne pour les étudiants de première année de médecine : analyse des besoins et apport de l'IA générative
+Travail existant
+Site web
+IA
+N° 81Conception et expérimentation d'une application mobile d'entraînement aux homophones grammaticaux (a/à, et/est, son/sont, ces/ses) auprès d'élèves de quatrième année moyenne
+Idée nouvelle
+Application
+N° 82Les erreurs d'attribution du genre grammatical en français chez des lycéens arabophones et kabylophones de la wilaya de Bordj Bou Arréridj : le rôle du transfert
+Idée nouvelle
+Phonétique et phonologie
+10 idée(s)
+
+8 travail(aux) existant(s), 2 idée(s) nouvelle(s) · Ouvrir dans le catalogue
+
+N° 83La réalisation des voyelles nasales du français par des étudiants arabophones et kabylophones de Bordj Bou Arréridj : étude acoustique
+Idée nouvelle
+Application
+N° 84La liaison en lecture à voix haute chez des étudiants de français de licence et de master : réalisation des liaisons obligatoires, facultatives et interdites
+Idée nouvelle
+Application
+N° 85L'accent en français des étudiants de Bordj Bou Arréridj : le /r/, les voyelles moyennes et le e caduc, entre mesure acoustique et test de perception en ligne
+Travail existant
+Site web
+Application
+N° 86Le rythme du français parlé par des étudiants algériens : mesures automatiques de durée et comparaison avec des locuteurs natifs
+Travail existant
+Site web
+IA
+N° 87Corriger la prononciation des voyelles antérieures arrondies du français chez des étudiants algériens : apport d'un retour visuel et d'une application de reconnaissance vocale
+Travail existant
+Application
+IA
+N° 88Perception et production des voyelles orales du français par des élèves algériens de troisième année primaire : étude acoustique et pistes de remédiation numérique
+Travail existant
+Application
+Site web
+N° 89Les erreurs de la transcription automatique face à la parole plurilingue algérienne : analyse phonétique des sorties de Whisper sur un corpus kabyle–darija–français
+Travail existant
+IA
+Application
+N° 90Voix humaine ou voix de synthèse ? Effets sur la compréhension orale de documents en français chez des étudiants algériens
+Travail existant
+IA
+Application
+N° 91« Partagi, télécharjit, storya » : intégration phonétique et morphologique des emprunts français du numérique dans l'arabe algérien de Bordj Bou Arréridj
+Travail existant
+Application
+Site web
+N° 92Pour un atlas sonore en ligne des parlers de la wilaya de Bordj Bou Arréridj : traits phonétiques du contact arabe/berbère et emprunts au français
+Travail existant
+Site web
+Application
+Syntaxe et sémantique
+8 idée(s)
+
+5 travail(aux) existant(s), 3 idée(s) nouvelle(s) · Ouvrir dans le catalogue
+
+N° 93Où peut-on changer de langue dans une phrase ? Contraintes syntaxiques de l'alternance intraphrastique dans les messages WhatsApp d'étudiants arabophones et kabylophones
+Idée nouvelle
+Application
+N° 94La syntaxe de l'oral dans les commentaires TikTok en français d'internautes algériens : interrogation, dislocation et ellipse
+Travail existant
+Application
+IA
+N° 95La particule « ne » dans la négation en français parlé algérien : variation selon les locuteurs et les situations, d'après un corpus de vidéos en ligne
+Travail existant
+Site web
+IA
+N° 96« Trop bien », « grave », « bezzaf » : l'intensification des adjectifs dans le français des créateurs de contenu algériens
+Travail existant
+Site web
+IA
+N° 97Passé composé et imparfait dans les récits oraux d'étudiants algériens : l'aspect verbal entre le français, l'arabe et le kabyle
+Idée nouvelle
+N° 98La syntaxe des titres de l'information algérienne en ligne : structures des titres de TSA et d'Algérie 360 sur le site et sur Facebook
+Travail existant
+Site web
+N° 99Les métaphores conceptuelles de la « harga » dans la presse algérienne d'expression française : une analyse sémantique cognitive
+Idée nouvelle
+Application
+N° 100Le genre en traduction automatique : la féminisation des noms de métiers et de fonctions entre l'arabe et le français dans Google Traduction, DeepL et ChatGPT
+Travail existant
+IA
+
+Site personnel de consultation, sans compte ni administration. Les titres et problématiques sont rédigés pour une page de garde de mémoire.

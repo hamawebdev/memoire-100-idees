@@ -1,0 +1,70 @@
+Aller au contenu
+100
+idées de mémoire
+Master 2 · Sciences du langage · Français
+Accueil
+Les 100 idées
+Sous-domaines
+Méthode
+Décisions
+
+← Les 100 idées
+
+IDÉE N° 42
+
+Travail existant
+Sémiotique
+Application
+De l'affiche à la vidéo courte : sémiotique multimodale de la communication numérique de Condor sur Instagram, TikTok et YouTube
+
+PROBLÉMATIQUE
+
+Comment la marque Condor, née à Bordj Bou Arréridj, construit-elle son identité dans ses vidéos publicitaires sur les réseaux sociaux, par l'articulation de l'image, du son, du texte et des langues (français, arabe, darija) ?
+
+SOUS-DOMAINE
+Sémiotique
+RÉSUMÉ
+Condor, entreprise d'électronique fondée à Bordj Bou Arréridj, est une marque familière de tout étudiant de la wilaya. Ses affiches publicitaires ont déjà fait l'objet d'un mémoire de master. Mais l'essentiel de sa communication passe aujourd'hui par des vidéos courtes sur Instagram, TikTok et YouTube, où l'image animée, la musique, les sous-titres et la voix se combinent. Le mémoire analyse un corpus de ces vidéos selon la sémiotique multimodale : plans, couleurs, personnages, rythme, slogans, choix de langue à l'oral et à l'écrit, place de l'ancrage local et algérien face à l'image technologique internationale. L'étudiant compare ses résultats avec ceux de l'étude des affiches.
+MÉTHODE
+Sémiotique de l'image (Barthes, Joly) et analyse multimodale (Kress et van Leeuwen) ; grille de découpage des vidéos plan par plan ; comparaison avec l'étude antérieure des affiches.
+CORPUS OU TERRAIN
+30 vidéos publicitaires de Condor publiées de 2023 à 2026 sur ses comptes officiels Instagram, TikTok et YouTube, relevées avec leur date et leur nombre de vues.
+FAISABILITÉ EN UN SEMESTRE
+Les vidéos sont publiques et courtes ; le découpage de 30 vidéos se fait en un mois. La marque étant locale, un entretien avec son service de communication est envisageable.
+LANGUES EN JEU
+Français · Arabe standard · Arabe algérien (darija) · Anglais
+IA, APPLICATION OU SITE WEB
+Application, objet d'étude : Les vidéos publicitaires diffusées sur Instagram, TikTok et YouTube sont l'objet de l'analyse sémiotique.
+MOTS-CLÉS
+sémiotique multimodale
+publicité vidéo
+Condor
+réseaux sociaux
+identité de marque
+Travail existant sur lequel s’appuyer
+TITRE
+Analyse sémiotique des affiches publicitaires de la gamme Condor Electronics
+AUTEUR
+Mourad Benchikh et Elmahdi Belayali
+ÉTABLISSEMENT
+Université Mohamed Boudiaf de M'Sila, département des lettres et langue française (Algérie)
+ANNÉE
+2025
+TYPE DE TRAVAIL
+Mémoire de master
+LIEN
+Ouvrir le travail (nouvel onglet)
+https://depot.univ-msila.dz/items/78aa2ea3-d33f-44b3-8499-cf59e7bc6a37
+Lien ouvert et vérifié le 30 novembre 2026.
+Angle resté ouvert
+
+Le mémoire de M'Sila analyse des affiches publicitaires fixes. Il ne traite ni des vidéos courtes diffusées sur les réseaux sociaux, ni du son, du mouvement et des sous-titres, ni des choix de langue à l'oral, ni de l'ancrage local de la marque à Bordj Bou Arréridj.
+
+← N° 41
+L'ironie dans les commentaires Facebook algériens sur l'actualité : repérage par des lecteurs humains et par un modèle de langue
+N° 43 →
+De l'affiche au reel Instagram : approche sémio-pragmatique des publicités numériques des opérateurs de téléphonie mobile en Algérie (Mobilis, Djezzy, Ooredoo)
+
+Retour au catalogue
+
+Site personnel de consultation, sans compte ni administration. Les titres et problématiques sont rédigés pour une page de garde de mémoire.

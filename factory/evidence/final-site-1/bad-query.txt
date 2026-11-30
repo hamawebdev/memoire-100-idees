@@ -1,0 +1,484 @@
+Aller au contenu
+100
+idées de mémoire
+Master 2 · Sciences du langage · Français
+Accueil
+Les 100 idées
+Sous-domaines
+Méthode
+Décisions
+Les 100 idées
+
+Filtrez par sous-domaine, par statut (travail existant ou idée nouvelle) et par technologie, ou cherchez un mot. Cliquez sur un titre pour lire la fiche complète.
+
+Rechercher
+Sous-domaine
+Tous les sous-domaines
+Sociolinguistique (17)
+Analyse du discours (14)
+Pragmatique et interactions (10)
+Sémiotique (12)
+Lexicologie, terminologie et néologie (10)
+Linguistique de corpus et TAL (10)
+Didactique du FLE (9)
+Phonétique et phonologie (10)
+Syntaxe et sémantique (8)
+Statut
+Tous
+Travail existant (69)
+Idée nouvelle (31)
+Technologie
+Toutes
+IA (43)
+Application (44)
+Site web (45)
+Sans technologie (5)
+Projet startup seulement (7)
+Filtrer
+Tout afficher
+
+42 idée(s) sur 100
+
+N° 1
+
+Le paysage linguistique de Bordj Bou Arréridj : langues et écritures des enseignes commerciales, et carte interactive en ligne
+
+Quelle place occupent le français, l'arabe standard, la darija, le tamazight et l'anglais sur les enseignes commerciales de BBA, selon les quartiers et les secteurs d'activité, et que révèle ce paysage des hiérarchies entre langues ?
+
+Travail existant
+Sociolinguistique
+Site web
+
+N° 3
+
+Le parler jeune des Hauts-Plateaux sur TikTok : innovations lexicales et alternance français/arabe algérien dans les vidéos de créateurs de Sétif et de Bordj Bou Arréridj
+
+Quelles innovations lexicales et quels procédés d'alternance français/darija caractérisent le parler des jeunes créateurs de contenu sétifiens et bordjiens sur TikTok, et en quoi diffèrent-ils du parler jeune décrit par enquête de terrain ?
+
+Travail existant
+Sociolinguistique
+Site web
+IA
+
+N° 4
+
+Kabyle, darija et français chez les créateurs de contenu kabylophones sur TikTok : formes et fonctions de l'alternance codique trilingue
+
+Comment les créateurs de contenu kabylophones sur TikTok alternent-ils entre kabyle, darija et français, et quelles fonctions (identitaire, humoristique, expressive, d'élargissement du public) cette alternance remplit-elle selon le type de vidéo ?
+
+Travail existant
+Sociolinguistique
+Application
+
+N° 6
+
+Le technolecte des étudiants en informatique algériens sur les réseaux sociaux numériques : emprunts, abréviations et alternance français/anglais/darija
+
+Comment les étudiants algériens en informatique construisent-ils leur vocabulaire technique sur les réseaux sociaux, et quelle place y occupent respectivement le français, l'anglais et la darija ?
+
+Travail existant
+Sociolinguistique
+Application
+
+N° 9
+
+Quelles langues pour l'enfant autiste ? Les applications d'aide à la communication utilisées en Algérie et les choix linguistiques des familles et des orthophonistes
+
+Dans quelles langues sont proposées les applications d'aide à la communication et d'apprentissage utilisées avec les enfants autistes en Algérie, et comment parents et orthophonistes de Bordj Bou Arréridj arbitrent-ils entre arabe, darija, français et tamazight ?
+
+Travail existant
+Sociolinguistique
+Application
+
+N° 12
+
+Le kabyle sur les écrans : pratiques numériques, choix d'écriture (latin, tifinagh, arabe) et représentations chez les étudiants kabylophones de la wilaya de Bordj Bou Arréridj
+
+Comment les étudiants kabylophones originaires du nord de la wilaya de BBA (Djaâfra, Bordj Zemmoura, Tefreg) écrivent-ils et utilisent-ils le kabyle sur les réseaux sociaux et les messageries, face au français et à l'arabe, et que disent ces choix de leur sécurité linguistique ?
+
+Travail existant
+Sociolinguistique
+Application
+
+N° 14
+
+Écrire ou parler en français sur les réseaux ? Insécurité linguistique et recours aux messages vocaux, aux correcteurs et à l'IA chez les étudiants de français
+
+Les étudiants de français qui se déclarent en insécurité linguistique contournent-ils l'écrit en français sur les réseaux sociaux (messages vocaux, passage à la darija, correction par l'IA), et ces stratégies réduisent-elles leur sentiment d'insécurité ?
+
+Travail existant
+Sociolinguistique
+Application
+IA
+
+N° 16
+
+Dans quelle langue parle-t-on à l'IA ? Choix linguistiques des étudiants algériens dans leurs requêtes (prompts) adressées aux assistants conversationnels
+
+En quelles langues (français, arabe standard, darija en caractères latins ou arabes, anglais, mélanges) les étudiants de Bordj Bou Arréridj rédigent-ils leurs requêtes à ChatGPT et aux autres assistants, et quelles représentations de ces langues et de l'IA expliquent ces choix ?
+
+Travail existant
+Sociolinguistique
+IA
+
+N° 17
+
+La darija algérienne vue par les agents conversationnels : représentations linguistiques dans les réponses de ChatGPT et de Gemini
+
+Quelles représentations de la darija algérienne les agents conversationnels construisent-ils dans leurs réponses en français, et rejoignent-elles celles des étudiants de Bordj Bou Arréridj ?
+
+Travail existant
+Sociolinguistique
+IA
+
+N° 19
+
+Le discours sur la darija et le tamazight dans la presse algérienne francophone en ligne (2019-2025) : discours rapporté, éthos et postures énonciatives
+
+Comment la presse algérienne francophone en ligne met-elle en scène la darija et le tamazight, et quelles postures énonciatives les journalistes adoptent-ils à leur égard ?
+
+Travail existant
+Analyse du discours
+Site web
+Application
+
+N° 22
+
+De l'éditorial au fil de commentaires : argumentation et contre-argumentation des lecteurs sous les chroniques de la presse algérienne en ligne
+
+Comment les lecteurs de la presse algérienne en ligne d'expression française reprennent-ils, contestent-ils ou détournent-ils l'argumentation des chroniques et éditoriaux dans leurs commentaires ?
+
+Travail existant
+Analyse du discours
+Site web
+
+N° 24
+
+La rhétorique de la réussite : promesses et preuves dans les publicités Instagram des formations en ligne en Algérie
+
+Par quels procédés rhétoriques (ethos, pathos, logos) les publicités Instagram de formations en ligne destinées aux Algériens (langues, marketing digital, intelligence artificielle) construisent-elles la promesse de réussite ?
+
+Idée nouvelle
+Analyse du discours
+Application
+
+N° 26
+
+L'ethos du vulgarisateur : discours des youtubeurs algériens de vulgarisation scientifique, transcrit avec l'aide de la reconnaissance automatique de la parole
+
+Comment les youtubeurs algériens de vulgarisation scientifique construisent-ils leur crédibilité et leur proximité avec le public, et quel rôle joue l'alternance entre le français, l'arabe standard et la darija dans cet ethos ?
+
+Idée nouvelle
+Analyse du discours
+Site web
+IA
+
+N° 27
+
+Le discours des influenceurs algériens de « coaching » sur TikTok : figures de la masculinité et stratégies de viralité
+
+Quelles représentations de l'homme et de la femme les créateurs algériens de contenus de « coaching » et de « développement personnel » diffusent-ils sur TikTok, et par quels procédés discursifs et techniques (formats, hashtags, alternance français-darija) cherchent-ils la viralité ?
+
+Travail existant
+Analyse du discours
+Application
+IA
+
+N° 28
+
+La violence verbale envers les femmes dans les commentaires Facebook algériens : annotation humaine et détection automatique par l'intelligence artificielle
+
+Dans quelle mesure un outil d'intelligence artificielle repère-t-il les formes de violence verbale (insulte, mépris, menace, ironie) que l'analyse du discours identifie dans des commentaires plurilingues algériens, et quelles formes lui échappent ?
+
+Travail existant
+Analyse du discours
+IA
+Site web
+
+N° 36
+
+Chevauchements et interruptions dans les podcasts algériens diffusés sur YouTube : analyse conversationnelle d'échanges en français et en darija
+
+Comment les participants des podcasts algériens gèrent-ils les tours de parole, et que révèlent leurs chevauchements et interruptions sur la relation entre animateurs et invités et sur le passage d'une langue à l'autre ?
+
+Travail existant
+Pragmatique et interactions
+IA
+Site web
+
+N° 37
+
+Les médecins algériens sur TikTok et Instagram : analyse pragmatique des interactions entre médecins vulgarisateurs et internautes
+
+Par quelles stratégies pragmatiques (questions, reformulations, ménagement des faces, humour, alternance de langues) les médecins algériens qui publient sur TikTok et Instagram vulgarisent-ils le savoir médical et répondent-ils aux questions des internautes ?
+
+Travail existant
+Pragmatique et interactions
+Application
+
+N° 38
+
+L'implicite et l'humour dans les web-séries algériennes sur YouTube : analyse pragmatique de l'alternance darija/français dans les sketchs de créateurs en ligne
+
+Comment l'alternance entre l'arabe algérien et le français sert-elle la construction de l'implicite et de l'effet humoristique dans les web-séries et sketchs algériens diffusés sur YouTube, et le public en saisit-il les sous-entendus ?
+
+Travail existant
+Pragmatique et interactions
+Site web
+
+N° 39
+
+L'IA comprend-elle l'humour algérien ? Explication et traduction de sketchs d'humoristes algériens sur Instagram par des modèles de langage
+
+Les modèles de langage parviennent-ils à expliquer et à traduire les ressorts pragmatiques de l'humour algérien (implicite, sous-entendus culturels, jeux sur les langues, ironie) dans des sketchs publiés sur Instagram, et où échouent-ils ?
+
+Travail existant
+Pragmatique et interactions
+IA
+Application
+
+N° 41
+
+L'ironie dans les commentaires Facebook algériens sur l'actualité : repérage par des lecteurs humains et par un modèle de langue
+
+Quels indices linguistiques et contextuels permettent de reconnaître l'ironie dans les commentaires Facebook algériens sur l'actualité, et un modèle de langue parvient-il à la repérer aussi bien que des lecteurs humains ?
+
+Idée nouvelle
+Pragmatique et interactions
+IA
+Site web
+
+N° 42
+
+De l'affiche à la vidéo courte : sémiotique multimodale de la communication numérique de Condor sur Instagram, TikTok et YouTube
+
+Comment la marque Condor, née à Bordj Bou Arréridj, construit-elle son identité dans ses vidéos publicitaires sur les réseaux sociaux, par l'articulation de l'image, du son, du texte et des langues (français, arabe, darija) ?
+
+Travail existant
+Sémiotique
+Application
+
+N° 43
+
+De l'affiche au reel Instagram : approche sémio-pragmatique des publicités numériques des opérateurs de téléphonie mobile en Algérie (Mobilis, Djezzy, Ooredoo)
+
+Comment les opérateurs de téléphonie mobile algériens combinent-ils image, texte multilingue (arabe, darija, français, tamazight) et format vidéo dans leurs publicités sur Instagram et Facebook, et quelles stratégies de persuasion en résultent ?
+
+Travail existant
+Sémiotique
+Site web
+
+N° 45
+
+Faire cliquer : sémiotique des miniatures YouTube de créateurs algériens
+
+Quels procédés visuels et verbaux (visage expressif, couleurs, flèches, texte en darija ou en français) les miniatures YouTube de créateurs algériens emploient-elles pour attirer le clic, et ces procédés varient-ils selon le genre de la chaîne ?
+
+Idée nouvelle
+Sémiotique
+Site web
+
+N° 46
+
+Rire du baccalauréat : étude sémio-linguistique des mèmes algériens en darija et en français sur Facebook
+
+Comment les mèmes algériens consacrés au baccalauréat articulent-ils l'image et le texte en darija et en français pour produire l'humour, et quelles références culturelles partagées supposent-ils chez le lecteur ?
+
+Travail existant
+Sémiotique
+Site web
+
+N° 47
+
+Mèmes et caricatures générées par l'IA sur les pages Facebook algériennes : analyse sémiotique d'un nouveau genre satirique
+
+Quels procédés sémiotiques (détournement, intertexte, rapport texte/image) caractérisent les mèmes et caricatures produits avec des générateurs d'images par IA sur les pages Facebook algériennes, et en quoi diffèrent-ils de la caricature dessinée ?
+
+Travail existant
+Sémiotique
+IA
+Site web
+
+N° 48
+
+Les mèmes des pages Facebook et Instagram amazighes (kabyles et chaouies) : sémiotique d'un discours multimodal et plurilingue
+
+Comment les mèmes publiés par des pages amazighes associent-ils image, texte en tamazight (latin, tifinagh ou arabe), darija et français pour produire de l'humour et affirmer une identité ?
+
+Travail existant
+Sémiotique
+Application
+
+N° 49
+
+Des smileys aux stickers : fonctions pragmatiques et sémiotiques des émojis, stickers et GIF dans les conversations WhatsApp d'étudiants algériens
+
+Quelles fonctions (modalisation, atténuation, ironie, ponctuation, remplacement d'un énoncé) remplissent les émojis, stickers et GIF dans les conversations WhatsApp d'étudiants algériens, et varient-elles selon la langue du message ?
+
+Travail existant
+Sémiotique
+Application
+
+N° 50
+
+Les tifos des ultras algériens, du stade aux réseaux sociaux : langues, images et réception en ligne
+
+Quelles langues et quels signes visuels composent les tifos des ultras algériens, notamment ceux de l'Entente de Sétif et du CA Bordj Bou Arréridj, et comment ces tifos sont-ils commentés lorsqu'ils circulent sur les pages Facebook et Instagram des groupes ?
+
+Travail existant
+Sémiotique
+Site web
+
+N° 54
+
+Repérer les néologismes de la presse algérienne en ligne : extraction semi-automatique et observatoire numérique des créations lexicales (TSA, El Watan, Liberté)
+
+Quels néologismes formels et sémantiques la presse algérienne francophone en ligne a-t-elle produits récemment, et une méthode d'extraction semi-automatique par comparaison à un dictionnaire de référence permet-elle de les repérer de façon fiable ?
+
+Travail existant
+Lexicologie, terminologie et néologie
+Site web
+Application
+Projet startup
+
+N° 56
+
+L'hybridation lexicale français-darija dans le discours numérique algérien : formation et circulation des mots hybrides sur Facebook et TikTok
+
+Par quels procédés morphologiques se forment les mots hybrides français-darija (verbes en « -i », dérivés, troncations, mots-valises) dans les publications numériques algériennes, et lesquels se stabilisent ?
+
+Travail existant
+Lexicologie, terminologie et néologie
+Site web
+Application
+
+N° 57
+
+Les noms des applications et des start-up algériennes (Yassir, Temtem, Ouedkniss…) : procédés de formation et choix des langues
+
+Par quels procédés de formation (emprunt, mot-valise, troncation, dérivation, graphie latinisée de l'arabe) sont construits les noms des applications et start-up algériennes, et quelles langues mobilisent-ils pour séduire leurs utilisateurs ?
+
+Idée nouvelle
+Lexicologie, terminologie et néologie
+Application
+
+N° 62
+
+Le défigement des expressions figées dans les mèmes et les publicités algériennes sur Facebook : approche lexico-pragmatique
+
+Par quels procédés les mèmes et les publicités algériennes diffusés sur Facebook défigent-ils proverbes et expressions figées du français et de la darija, et quels effets de sens produisent-ils ?
+
+Travail existant
+Lexicologie, terminologie et néologie
+Application
+
+N° 63
+
+Expressions figées de l'arabe algérien et du français à l'épreuve de la traduction automatique : littéralité, équivalence et perte de sens
+
+Les outils de traduction automatique rendent-ils les expressions figées de l'arabe algérien par une équivalence idiomatique française, par un calque ou par un contresens, et quels types de figement leur résistent le plus ?
+
+Travail existant
+Lexicologie, terminologie et néologie
+IA
+
+N° 64
+
+La traduction automatique de l'arabe algérien vers le français par Google Traduction, DeepL et ChatGPT : typologie linguistique des erreurs
+
+Quelles erreurs lexicales, morphosyntaxiques et pragmatiques commettent les systèmes de traduction automatique grand public lorsqu'ils traduisent vers le français des énoncés en arabe algérien écrits en graphie arabe et en arabizi, et lesquelles tiennent aux propriétés de la darija ?
+
+Travail existant
+Linguistique de corpus et TAL
+IA
+
+N° 65
+
+Construire un petit corpus annoté de commentaires algériens plurilingues : identification de la langue mot à mot et évaluation d'un modèle de langage
+
+Comment annoter mot à mot la langue (français, darija en latin ou en arabe, arabe standard, tamazight, anglais) dans des commentaires algériens en ligne, et un modèle de langage peut-il reproduire cette annotation de manière fiable ?
+
+Travail existant
+Linguistique de corpus et TAL
+IA
+Site web
+
+N° 66
+
+Du message numérique algérien à l'écrit normé : normalisation automatique d'un corpus français-arabizi par un modèle de langue
+
+Un modèle de langue comme ChatGPT peut-il normaliser des messages numériques algériens mêlant français abrégé et darija en arabizi, et quels phénomènes (abréviations, graphies phonétiques, chiffres-lettres, alternance codique) lui résistent ?
+
+Travail existant
+Linguistique de corpus et TAL
+IA
+
+N° 68
+
+Annoter l'opinion dans les commentaires algériens : accord entre annotateurs humains et ChatGPT et sources linguistiques des désaccords
+
+Dans quelle mesure ChatGPT s'accorde-t-il avec des annotateurs humains sur la polarité (positive, négative, neutre) de commentaires algériens plurilingues, et quels faits de langue (ironie, négation, alternance codique, émojis) expliquent les désaccords ?
+
+Idée nouvelle
+Linguistique de corpus et TAL
+IA
+Site web
+
+N° 70
+
+L'IA sait-elle « rapper algérien » ? Alternance codique dans des textes de rap générés par intelligence artificielle et dans des textes authentiques
+
+Les textes de rap « algérien » produits par un modèle de langage reproduisent-ils les types, les fréquences et les fonctions de l'alternance codique français/darija observés dans les textes de rappeurs algériens ?
+
+Travail existant
+Linguistique de corpus et TAL
+IA
+
+N° 88
+
+Perception et production des voyelles orales du français par des élèves algériens de troisième année primaire : étude acoustique et pistes de remédiation numérique
+
+Quelles voyelles orales du français (notamment /y/, /ø/, /œ/, /e/-/ɛ/) les élèves de troisième année primaire de Bordj Bou Arréridj perçoivent-ils et produisent-ils mal, et pourquoi au regard de la darija et de l'arabe standard ?
+
+Travail existant
+Phonétique et phonologie
+Application
+Site web
+Projet startup
+
+N° 89
+
+Les erreurs de la transcription automatique face à la parole plurilingue algérienne : analyse phonétique des sorties de Whisper sur un corpus kabyle–darija–français
+
+Quels traits phonétiques et phonologiques de la parole plurilingue algérienne (emphatiques, spirantisation kabyle, voyelles du français prononcées à l'algérienne, frontières d'alternance) expliquent les erreurs d'un système de reconnaissance automatique de la parole ?
+
+Travail existant
+Phonétique et phonologie
+IA
+Application
+
+N° 91
+
+« Partagi, télécharjit, storya » : intégration phonétique et morphologique des emprunts français du numérique dans l'arabe algérien de Bordj Bou Arréridj
+
+Selon quelles règles phonologiques et morphologiques les emprunts français liés au numérique (téléphone, réseaux sociaux, jeux) s'intègrent-ils dans l'arabe algérien des jeunes de BBA, et l'intégration varie-t-elle avec l'âge et le niveau de français ?
+
+Travail existant
+Phonétique et phonologie
+Application
+Site web
+
+N° 96
+
+« Trop bien », « grave », « bezzaf » : l'intensification des adjectifs dans le français des créateurs de contenu algériens
+
+Quels intensifieurs (très, trop, vraiment, grave, super, emprunts à la darija) les créateurs de contenu algériens francophones emploient-ils devant les adjectifs, et leur choix varie-t-il selon l'âge, le sexe, le thème et l'alternance avec la darija ?
+
+Travail existant
+Syntaxe et sémantique
+Site web
+IA
+
+Parcourir par sous-domaine
+
+Site personnel de consultation, sans compte ni administration. Les titres et problématiques sont rédigés pour une page de garde de mémoire.

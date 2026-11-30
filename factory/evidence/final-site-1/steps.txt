@@ -1,0 +1,20 @@
+final-site-1 — last-pass site walk on commit c8cd64c (instance fs1, factory/tools/instance.sh start --commit c8cd64c --name fs1)
+
+1. walk.mjs <home> <width> <out.json>, run 4 times: HTTP and file:// (dist/index.html), at 1280 and 390 (touch).
+   From the home page: click « Les 100 idées » in the header, read every card, click every card to its fiche (100 fiches),
+   read the fiche (badges, fields, techs, source link, angle), go Back. Then every option of every filter select and the
+   startup checkbox through the form, one 3-way combination, 90 searches typed into the field (queries.json), Enter + reload
+   + Back from a fiche, the home search box (« Praat » + Chercher), and every link in the home page's main area.
+   Results: walk-{http,file}-{1280,390}.json. Checked with analyse.py (counts from the fiches vs filter counts vs labels)
+   and search.py (an independent matcher over titre/question/résumé/méthode/corpus/mots-clés/source titre+auteur).
+   All four runs: 0 console errors, 0 page errors, 0 HTTP >= 400; identical filter and search results.
+2. shots.mjs: 29 fiches + methode, decisions, sous-domaines, 404 at 390 and 1280 (fiches/), no horizontal overflow on any.
+   tablecheck.mjs: the Méthode tables at 390 scroll horizontally inside themselves (fiches/methode-390-table-scrolled.png).
+3. sources.mjs: from home -> catalogue -> card -> « Ouvrir le travail (nouvel onglet) », 22 existing works, read the new tab
+   (sources/sources.json, sources/src-N.png). src22.mjs re-reads n° 22 with a longer wait. curl/HAL API for blocked ones.
+4. npm start exactly as in README, in a clean git-archive copy of c8cd64c (scratchpad): npm install (5 s), npm start
+   (build of 106 pages, preview at http://localhost:4321), walked home -> catalogue -> fiche 42, ?q=darija, 404 (npmstart/);
+   then npx astro preview status / stop: stopped, port closed.
+5. README « Le plus simple : ouvrez dist/index.html »: dist/ is git-ignored, absent from c8cd64c and absent from the working tree.
+6. enter.mjs: Enter in the home search box, HTTP and file://, 1280 and 390 -> catalogue with q, 11 idée(s) for « Néologie ».
+   (shot.mjs --type + --press Enter does not submit there: a tool artefact, the real key press works.)

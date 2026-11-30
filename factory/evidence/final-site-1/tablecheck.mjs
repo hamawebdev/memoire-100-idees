@@ -1,0 +1,14 @@
+import { chromium } from '/mnt/data/ideas 100/factory/tools/node_modules/playwright-core/index.mjs';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome', headless: true });
+const ctx = await b.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, locale: 'fr-FR' });
+const p = await ctx.newPage();
+await p.goto(process.argv[2], { waitUntil: 'load' });
+await p.click('header >> role=link[name="Méthode"]'); await p.waitForLoadState('load');
+const info = await p.$$eval('table', ts => ts.map(t => { const w = t.parentElement; const cs = getComputedStyle(w); const tc = getComputedStyle(t);
+  return { wrapper: w.tagName + '.' + w.className, wOverflowX: cs.overflowX, wClient: w.clientWidth, wScroll: w.scrollWidth, tableOverflowX: tc.overflowX, tableDisplay: tc.display, tClient: t.clientWidth, tScroll: t.scrollWidth, tWidth: t.getBoundingClientRect().width }; }));
+console.log(JSON.stringify(info, null, 1));
+const t = p.locator('table').first(); await t.scrollIntoViewIfNeeded();
+const sc = await p.evaluate(() => { const t = document.querySelector('table'); const el = getComputedStyle(t).overflowX === 'auto' ? t : t.parentElement; el.scrollLeft = 9999; return el.scrollLeft; });
+console.log('scrolled to', sc);
+await t.screenshot({ path: 'fiches/methode-390-table-scrolled.png' });
+await b.close();
