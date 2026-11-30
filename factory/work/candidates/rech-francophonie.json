@@ -1,0 +1,154 @@
+[
+  {
+    "num": null,
+    "slug": "emprunts-francais-darija-jeunes-bba-reseaux-sociaux",
+    "titre": "Les emprunts au français dans la darija des jeunes de Bordj Bou Arréridj : usages en ligne et représentations",
+    "question": "Quels emprunts au français les jeunes de Bordj Bou Arréridj intègrent-ils à leur darija sur TikTok et Instagram, comment les adaptent-ils et quelles valeurs sociales leur attribuent-ils ?",
+    "sousDomaine": "sociolinguistique",
+    "resume": "L'étudiant inverse la situation étudiée à Liège, où des jeunes francophones empruntent des mots arabes : il observe ici les mots français intégrés à la darija des 18-25 ans de Bordj Bou Arréridj. Il relève les emprunts dans des commentaires et vidéos publiés par des jeunes de la région, décrit leur adaptation (phonétique, morphologique, graphique en arabizi ou en lettres arabes) puis interroge, par questionnaire et entretiens, la valeur qu'ils leur donnent (prestige, modernité, ironie). Le mémoire éclaire la place réelle du français dans le parler jeune algérien d'aujourd'hui.",
+    "methode": "Enquête sociolinguistique mixte : questionnaire quantitatif (100 jeunes) + 4 à 6 entretiens semi-directifs + relevé d'emprunts dans un corpus numérique",
+    "corpus": "500 à 800 commentaires et légendes publics TikTok/Instagram de comptes de jeunes de la wilaya de BBA ; questionnaire diffusé à 100 étudiants de l'Université de Bordj Bou Arréridj",
+    "faisabilite": "Le questionnaire se diffuse en ligne et sur le campus en deux semaines ; le relevé d'emprunts dans un corpus de quelques centaines de commentaires et les entretiens tiennent dans un semestre.",
+    "langues": ["francais", "arabe-algerien"],
+    "technologie": [
+      { "type": "application", "role": "objet", "detail": "Les commentaires et vidéos de TikTok et Instagram constituent le terrain où les emprunts sont relevés." }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Des mots arabes pour parler français : Représentations et usages des emprunts arabes par les jeunes de la province de Liège dans leur langage",
+      "auteur": "Ambre Lemaire",
+      "institution": "Université de Liège (ULiège), Master en langues et lettres françaises et romanes, orientation FLE",
+      "pays": "Belgique",
+      "annee": 2023,
+      "type": "memoire-master",
+      "url": "https://matheo.uliege.be/handle/2268.2/19093",
+      "verifie": "2026-11-30",
+      "preuve": "Notice MatheO (mode=full) : dc.title=Des mots arabes pour parler français : Représentations et usages des emprunts arabes par les jeunes de la province de Liège dans leur langage ; dc.creator=Lemaire, Ambre ; dc.publisher=Université de Liège, Liège, Belgique ; dc.date.issued=2023-08-24 ; collection Master en langues et lettres françaises et romanes, orientation FLE. Résumé : enquête quantitative (100 jeunes) + 4 interviews."
+    },
+    "angleOuvert": "Le mémoire liégeois étudie des mots arabes dans le français de jeunes Belges, à partir d'un questionnaire déclaratif ; le sens inverse (français dans la darija), en contexte algérien et sur un corpus réel de réseaux sociaux, n'y est pas traité.",
+    "startup": null,
+    "motsCles": ["emprunt lexical", "darija", "parler jeune", "représentations", "réseaux sociaux"]
+  },
+  {
+    "num": null,
+    "slug": "insecurite-linguistique-etudiants-francais-bba-chatgpt",
+    "titre": "Insécurité linguistique et recours à l'IA générative chez les étudiants de français de l'Université de Bordj Bou Arréridj",
+    "question": "L'insécurité linguistique ressentie par les étudiants de français de l'Université de Bordj Bou Arréridj les conduit-elle à déléguer leurs écrits et leurs prises de parole à des outils d'IA générative, et comment en parlent-ils ?",
+    "sousDomaine": "sociolinguistique",
+    "resume": "Un mémoire liégeois a montré, chez des Camerounais en Belgique, que l'accent et la norme sont sources d'insécurité linguistique. L'étudiant transpose la question à ses camarades de licence et de master de français, locuteurs d'arabe algérien ou de tamazight, et y ajoute un fait nouveau : l'usage de ChatGPT et des correcteurs automatiques pour « sécuriser » l'écrit et préparer l'oral. Il mesure l'insécurité (échelle de Calvet ou de Francard adaptée), relève les usages déclarés de l'IA et recueille par entretiens les discours sur la norme, la faute et l'accent.",
+    "methode": "Questionnaire d'insécurité linguistique (indice d'insécurité de Labov/Francard adapté) + entretiens semi-directifs + analyse thématique",
+    "corpus": "80 à 120 étudiants du département de français de l'Université de Bordj Bou Arréridj (L1 à M2) ; 10 entretiens enregistrés",
+    "faisabilite": "Le terrain est le département de l'étudiant lui-même ; questionnaire en ligne et entretiens se réalisent en un mois, l'analyse en deux mois.",
+    "langues": ["francais", "arabe-algerien", "tamazight"],
+    "technologie": [
+      { "type": "ia", "role": "objet", "detail": "Les usages déclarés de ChatGPT et des correcteurs automatiques comme stratégie face à l'insécurité linguistique sont étudiés." }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Insécurité linguistique et construction identitaire en contexte migratoire : une analyse des représentations et de l'accommodation langagière des Camerounais en Belgique",
+      "auteur": "Marie Monique Ngo Mbea Minka",
+      "institution": "Université de Liège (ULiège), Master en linguistique à finalité approfondie",
+      "pays": "Belgique",
+      "annee": 2025,
+      "type": "memoire-master",
+      "url": "https://matheo.uliege.be/handle/2268.2/24988",
+      "verifie": "2026-11-30",
+      "preuve": "Notice MatheO (mode=full) : dc.title=Insécurité linguistique et construction identitaire en contexte migratoire : une analyse des représentations et de l'accommodation langagière des Camerounais en Belgique ; dc.creator=Ngo Mbea Minka, Marie Monique ; dc.publisher=Université de Liège, Liège, Belgique ; dc.date.issued=2025-08-24 ; collection Master en linguistique, à finalité approfondie. Résumé : entretiens approfondis auprès de 10 Camerounais."
+    },
+    "angleOuvert": "Le mémoire source porte sur des migrants en Belgique et sur l'accent ; l'insécurité des étudiants algériens spécialistes du français, et le rôle nouveau de l'IA générative comme béquille normative, n'y sont pas abordés.",
+    "startup": null,
+    "motsCles": ["insécurité linguistique", "norme", "étudiants de français", "IA générative", "représentations"]
+  },
+  {
+    "num": null,
+    "slug": "hybridation-lexicale-francais-darija-facebook-algerien",
+    "titre": "L'hybridation lexicale français-darija dans le discours numérique algérien : formation et circulation des mots hybrides sur Facebook et TikTok",
+    "question": "Par quels procédés morphologiques se forment les mots hybrides français-darija (verbes en « -i », dérivés, troncations, mots-valises) dans les publications numériques algériennes, et lesquels se stabilisent ?",
+    "sousDomaine": "lexicologie",
+    "resume": "À partir du constat d'un mémoire liégeois sur l'hybridation lexicale dans un sociolecte de Twitter, l'étudiant constitue un corpus de publications et commentaires algériens où des bases françaises reçoivent une morphologie arabe (ex. « ychargi », « tbloka », « mfaxi ») ou l'inverse. Il classe les procédés de formation, mesure leur fréquence et leur dispersion avec un concordancier, et vérifie lesquels figurent déjà dans des ressources lexicographiques en ligne. Le travail apporte un inventaire raisonné de néologismes hybrides algériens.",
+    "methode": "Lexicologie de corpus : extraction semi-automatique (AntConc), typologie morphologique des procédés de néologie, analyse de fréquence et de dispersion",
+    "corpus": "Corpus de 30 000 à 50 000 mots de commentaires publics sur des pages Facebook et comptes TikTok algériens (humour, sport, téléphonie), collectés manuellement ou par export",
+    "faisabilite": "Le corpus se collecte en ligne depuis l'Algérie en trois à quatre semaines ; l'outil AntConc est gratuit et l'analyse d'un inventaire de quelques centaines de formes tient dans un semestre.",
+    "langues": ["francais", "arabe-algerien"],
+    "technologie": [
+      { "type": "site-web", "role": "objet", "detail": "Les publications Facebook et TikTok algériennes fournissent le corpus de néologismes hybrides." },
+      { "type": "application", "role": "outil", "detail": "Le concordancier AntConc sert à extraire et compter les formes hybrides." }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "L'oiseau aux mille couleurs. Hybridation lexicale dans le discours numérique. Le cas du sociolecte dans l'écologie de Twitter",
+      "auteur": "Stéphane Dubois",
+      "institution": "Université de Liège (ULiège), Master en langues et lettres françaises et romanes",
+      "pays": "Belgique",
+      "annee": 2021,
+      "type": "memoire-master",
+      "url": "https://matheo.uliege.be/handle/2268.2/13895",
+      "verifie": "2026-11-30",
+      "preuve": "Notice MatheO (mode=full) : dc.title=L'oiseau aux mille couleurs. Hybridation lexicale dans le discours numérique. Le cas du sociolecte dans l'écologie de Twitter ; dc.creator=Dubois, Stéphane ; dc.publisher=Université de Liège, Liège, Belgique ; dc.date.issued=2021-01-23 ; collection Master en langues et lettres françaises et romanes, orientation générale."
+    },
+    "angleOuvert": "Le mémoire source traite l'hybridation lexicale dans un sociolecte francophone de Twitter ; l'hybridation entre deux langues en contact (français et darija), sur les plateformes réellement utilisées en Algérie, reste à décrire.",
+    "startup": null,
+    "motsCles": ["néologie", "hybridation lexicale", "darija", "discours numérique", "morphologie"]
+  },
+  {
+    "num": null,
+    "slug": "traduction-automatique-humour-algerien-darija-ia",
+    "titre": "Traduire l'humour algérien par la machine : Google Traduction, DeepL et ChatGPT face aux publications humoristiques en darija",
+    "question": "Comment Google Traduction, DeepL et ChatGPT restituent-ils en français les ressorts de l'humour (jeux de mots, alternance codique, références culturelles) de publications humoristiques algériennes en darija ?",
+    "sousDomaine": "linguistique-de-corpus-tal",
+    "resume": "Un mémoire liégeois a comparé DeepL et ChatGPT sur la traduction de l'humour d'un texte anglais. L'étudiant reprend la grille avec une langue que ces systèmes maîtrisent mal : la darija algérienne, écrite en lettres arabes ou en arabizi. Il réunit un corpus de publications humoristiques algériennes, les fait traduire vers le français par trois systèmes, puis classe les erreurs et les pertes (jeu de mots, référence culturelle, alternance codique, registre) et les compare à une traduction humaine de référence.",
+    "methode": "Évaluation qualitative de traduction automatique : typologie d'erreurs (grille MQM simplifiée) + annotation des procédés humoristiques + comparaison à une traduction de référence",
+    "corpus": "60 à 100 publications humoristiques algériennes publiques (pages Facebook d'humour, légendes de sketchs YouTube) en darija et arabizi, traduites par trois systèmes",
+    "faisabilite": "Les outils sont gratuits et accessibles depuis l'Algérie ; un corpus d'une centaine d'énoncés courts s'analyse en un semestre, l'étudiant étant locuteur natif de la darija.",
+    "langues": ["arabe-algerien", "francais"],
+    "technologie": [
+      { "type": "ia", "role": "objet", "detail": "Les traductions produites par Google Traduction, DeepL et ChatGPT sont l'objet évalué." }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Analyse linguistique comparative de traductions humoristiques : DeepL vs. ChatGPT",
+      "auteur": "Marie Henquet",
+      "institution": "Université de Liège (ULiège), Master en traduction",
+      "pays": "Belgique",
+      "annee": 2025,
+      "type": "memoire-master",
+      "url": "https://matheo.uliege.be/handle/2268.2/24887",
+      "verifie": "2026-11-30",
+      "preuve": "Notice MatheO (mode=full) : dc.title=Analyse linguistique comparative de traductions humoristiques : DeepL vs. ChatGPT ; dc.creator=Henquet, Marie ; dc.publisher=Université de Liège, Liège, Belgique ; dc.date.issued=2025-08-24 ; collection Master en traduction, à finalité spécialisée. Corpus : chapitre de A Very Punchable Face de Colin Jost."
+    },
+    "angleOuvert": "Le mémoire source évalue la traduction d'un texte anglais publié ; une langue peu dotée et non standardisée comme la darija, avec alternance codique et écriture arabizi, n'est pas testée.",
+    "startup": null,
+    "motsCles": ["traduction automatique", "humour", "darija", "ChatGPT", "évaluation"]
+  },
+  {
+    "num": null,
+    "slug": "voyelles-anterieures-arrondies-etudiants-bba-praat-reconnaissance-vocale",
+    "titre": "La prononciation des voyelles antérieures arrondies du français par des étudiants arabophones et kabylophones : analyse acoustique et test de reconnaissance vocale",
+    "question": "Comment des étudiants de français arabophones et kabylophones de Bordj Bou Arréridj réalisent-ils les voyelles /y/, /ø/ et /œ/, et un système de reconnaissance vocale les identifie-t-il comme un auditeur francophone ?",
+    "sousDomaine": "phonetique",
+    "resume": "Un mémoire liégeois a décrit par Praat l'accent de locuteurs slovaques en français. L'étudiant applique la même démarche acoustique (formants F1-F2) à des étudiants algériens dont la langue première est l'arabe algérien ou le kabyle, deux langues sans voyelles antérieures arrondies. Il enregistre une liste de mots et de phrases, mesure les voyelles, puis soumet les enregistrements à un système de reconnaissance vocale grand public pour voir si les confusions de la machine recoupent celles des auditeurs. Le résultat peut nourrir la correction phonétique au département.",
+    "methode": "Phonétique acoustique (Praat, mesure des formants F1/F2) + test de perception auprès de 10 auditeurs + test de transcription automatique",
+    "corpus": "Lecture d'une liste de 40 mots et 10 phrases par 12 à 16 étudiants de L1-L2 français de l'Université de BBA (moitié arabophones, moitié kabylophones), enregistrés au smartphone en salle calme",
+    "faisabilite": "L'enregistrement se fait en une semaine sur le campus ; Praat et les outils de reconnaissance vocale sont gratuits ; une centaine de voyelles par locuteur s'analysent en deux mois.",
+    "langues": ["francais", "arabe-algerien", "tamazight"],
+    "technologie": [
+      { "type": "ia", "role": "outil", "detail": "Un système de reconnaissance vocale (dictée Google ou Whisper) sert de « juge » d'intelligibilité comparé aux auditeurs humains." },
+      { "type": "application", "role": "outil", "detail": "Le logiciel Praat sert à mesurer les formants des voyelles." }
+    ],
+    "statut": "existant",
+    "source": {
+      "titre": "Accent étranger en FLE : Particularités de la prononciation des locuteurs slovaques en français. Étude acoustique des phénomènes segmentaux et suprasegmentaux",
+      "auteur": "Andrea Hovancikova",
+      "institution": "Université de Liège (ULiège), Master en langues et lettres françaises et romanes, orientation FLE",
+      "pays": "Belgique",
+      "annee": 2025,
+      "type": "memoire-master",
+      "url": "https://matheo.uliege.be/handle/2268.2/24753",
+      "verifie": "2026-11-30",
+      "preuve": "Notice MatheO (mode=full) : dc.title=Accent étranger en FLE : Particularités de la prononciation des locuteurs slovaques en français. Étude acoustique des phénomènes segmentaux et suprasegmentaux ; dc.creator=Hovancikova, Andrea ; dc.publisher=Université de Liège, Liège, Belgique ; dc.date.issued=2025-08-26 ; collection Master en langues et lettres françaises et romanes, orientation FLE. Résumé : parole lue de dix locutrices, analysée avec Praat."
+    },
+    "angleOuvert": "Le mémoire source porte sur des slovacophones et sur un jugement purement acoustique ; des apprenants algériens arabophones et kabylophones, et la confrontation avec la reconnaissance vocale automatique, n'y figurent pas.",
+    "startup": null,
+    "motsCles": ["phonétique acoustique", "voyelles arrondies", "Praat", "reconnaissance vocale", "kabyle"]
+  }
+]
