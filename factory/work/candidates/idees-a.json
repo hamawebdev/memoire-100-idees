@@ -1,0 +1,345 @@
+[
+  {
+    "num": null,
+    "slug": "alternance-codique-commentaires-tiktok-identification-automatique",
+    "titre": "L'alternance codique français / arabe algérien dans les commentaires TikTok de créateurs algériens : annotation manuelle et identification automatique des langues",
+    "question": "Quelles formes d'alternance entre le français, l'arabe algérien et l'anglais les internautes algériens produisent-ils dans les commentaires TikTok, et dans quelle mesure un outil d'identification automatique des langues parvient-il à les repérer ?",
+    "sousDomaine": "sociolinguistique",
+    "resume": "Le mémoire décrit l'alternance codique dans les commentaires laissés sous des vidéos TikTok de créateurs algériens (humour, cuisine, conseils d'études). L'étudiant relève un corpus de commentaires, les annote à la main selon la typologie de Poplack (alternance interphrastique, intraphrastique, extraphrastique) et selon la langue de chaque segment, puis soumet le même corpus à un modèle de langue utilisé comme annotateur automatique. La comparaison des deux annotations montre où l'outil échoue (darija en caractères latins, emprunts intégrés, mots hybrides) et ce que ces échecs révèlent du continuum linguistique algérien. Les travaux existants portent sur les créateurs eux-mêmes ou sur Facebook ; les commentaires TikTok et l'évaluation d'un outil automatique restent peu étudiés.",
+    "methode": "Analyse sociolinguistique de l'alternance codique (typologie de Poplack, fonctions selon Gumperz) ; annotation manuelle puis annotation par un modèle de langue (ChatGPT ou équivalent) avec calcul du taux d'accord.",
+    "corpus": "600 commentaires publics relevés sous 20 vidéos de 5 créateurs algériens de TikTok (captures d'écran datées), anonymisés.",
+    "faisabilite": "Relevé du corpus en deux semaines, annotation manuelle en un mois, test de l'outil et comparaison en trois semaines ; le reste du semestre pour l'analyse et la rédaction.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "anglais"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les commentaires de l'application TikTok constituent le terrain étudié."
+      },
+      {
+        "type": "ia",
+        "role": "outil",
+        "detail": "Un modèle de langue sert d'annotateur automatique des langues, dont les résultats sont vérifiés et comparés à l'annotation manuelle."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "alternance codique",
+      "TikTok",
+      "darija",
+      "identification automatique des langues",
+      "commentaires en ligne"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "paysage-linguistique-bordj-bou-arreridj-enseignes-google-maps",
+    "titre": "Le paysage linguistique commercial de Bordj Bou Arréridj : des enseignes de rue aux fiches Google Maps",
+    "question": "Les commerces de Bordj Bou Arréridj affichent-ils les mêmes langues et les mêmes graphies sur leurs enseignes de rue et sur leurs fiches Google Maps, et que révèlent les écarts entre ces deux vitrines ?",
+    "sousDomaine": "sociolinguistique",
+    "resume": "L'étudiant photographie les enseignes commerciales de deux artères du centre-ville de Bordj Bou Arréridj, puis retrouve pour chaque commerce sa fiche Google Maps (nom, catégorie, description, réponses aux avis). Il compare les langues (arabe standard, français, darija, anglais, tamazight) et les graphies (arabe, latine, arabizi) des deux supports. L'hypothèse est que la vitrine numérique, tournée vers des clients plus jeunes ou de passage, fait davantage de place au français et à l'anglais que l'enseigne physique. Les mémoires existants sur la ville portent sur les graffitis ou les noms de rues ; la confrontation entre paysage linguistique physique et numérique d'une même ville n'a pas été faite.",
+    "methode": "Analyse du paysage linguistique (Landry et Bourhis, Backhaus) : grille de codage des langues, graphies et ordre des langues ; comparaison quantitative et qualitative des deux supports.",
+    "corpus": "150 enseignes photographiées sur deux artères commerçantes du centre-ville de Bordj Bou Arréridj et les 150 fiches Google Maps correspondantes (captures datées).",
+    "faisabilite": "Les photographies se prennent en deux ou trois sorties ; les fiches Google Maps sont consultables librement. Le codage tient dans un tableur.",
+    "langues": [
+      "francais",
+      "arabe-standard",
+      "arabe-algerien",
+      "anglais",
+      "tamazight"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les fiches Google Maps des commerces forment le versant numérique du paysage linguistique étudié."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "paysage linguistique",
+      "enseignes commerciales",
+      "Google Maps",
+      "Bordj Bou Arréridj",
+      "plurilinguisme"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "langue-choisie-pour-interroger-ia-etudiants-bordj-bou-arreridj",
+    "titre": "Français, anglais ou arabe pour s'adresser à l'intelligence artificielle ? Choix de langue et représentations chez les étudiants de l'université de Bordj Bou Arréridj",
+    "question": "Dans quelle langue les étudiants de l'université de Bordj Bou Arréridj rédigent-ils leurs requêtes aux assistants d'intelligence artificielle, et quelles représentations des langues justifient ces choix ?",
+    "sousDomaine": "sociolinguistique",
+    "resume": "Les assistants conversationnels (ChatGPT, Gemini, Copilot) sont devenus un usage quotidien des étudiants. Le mémoire interroge un fait nouveau : la langue dans laquelle on s'adresse à la machine. L'étudiant combine un questionnaire auprès d'étudiants de plusieurs facultés, l'examen de requêtes réelles partagées volontairement et anonymisées, et des entretiens. Il montre si le français garde son statut de langue du savoir, si l'anglais le remplace depuis la généralisation de l'anglais à l'université, et quelle place reçoivent l'arabe standard et la darija. Les travaux existants traitent de ChatGPT et de l'écriture ou de l'insécurité linguistique ; le choix de la langue de la requête et ses représentations n'ont pas été étudiés.",
+    "methode": "Enquête par questionnaire (statistiques descriptives), analyse des langues de requêtes réelles, entretiens semi-directifs analysés selon la théorie des représentations sociolinguistiques.",
+    "corpus": "Questionnaire auprès de 120 étudiants de quatre facultés de l'université de Bordj Bou Arréridj ; 200 requêtes partagées volontairement et anonymisées ; 12 entretiens.",
+    "faisabilite": "Le terrain est l'université de l'étudiant ; le questionnaire se diffuse en une semaine par les groupes de promotion, les entretiens se mènent sur place.",
+    "langues": [
+      "francais",
+      "anglais",
+      "arabe-standard",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "ia",
+        "role": "objet",
+        "detail": "Les échanges des étudiants avec les assistants d'IA (ChatGPT, Gemini, Copilot) sont l'objet de l'enquête."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "représentations linguistiques",
+      "intelligence artificielle",
+      "choix de langue",
+      "étudiants",
+      "anglais"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "arabizi-darija-groupes-whatsapp-etudiants-normes-graphiques",
+    "titre": "Écrire la darija en lettres latines et en chiffres : normes graphiques spontanées de l'arabizi dans les groupes WhatsApp d'étudiants",
+    "question": "Quelles correspondances graphiques stables les étudiants utilisent-ils pour écrire l'arabe algérien en caractères latins et en chiffres sur WhatsApp, et ces choix varient-ils selon le sexe, la filière et le scripteur ?",
+    "sousDomaine": "sociolinguistique",
+    "resume": "Sur WhatsApp, beaucoup de jeunes Algériens écrivent la darija avec l'alphabet latin et des chiffres (3 pour ع, 7 pour ح, 9 pour ق). Le mémoire cherche si cette écriture, réputée anarchique, obéit à des normes partagées. Avec le consentement des membres, l'étudiant exporte les messages de groupes de promotion, isole les segments en darija latinisée et dresse un tableau des correspondances son / graphie, avec leur fréquence. Il compare ensuite les scripteurs selon le sexe et la filière, et interroge quelques-uns d'entre eux sur leurs choix. Le résultat est une description précise d'une norme graphique émergente, que les études sur les SMS ou la messagerie n'ont pas établie systématiquement.",
+    "methode": "Analyse graphématique quantitative (relevé des correspondances phonie-graphie, fréquences), comparaison de sous-groupes, entretiens courts d'explicitation.",
+    "corpus": "Environ 1 500 messages exportés de trois groupes WhatsApp de promotion de l'université de Bordj Bou Arréridj, avec l'accord écrit des membres, anonymisés.",
+    "faisabilite": "L'export WhatsApp donne directement un fichier texte ; le relevé se fait dans un tableur en un mois. Les entretiens d'explicitation se font en une semaine.",
+    "langues": [
+      "francais",
+      "arabe-algerien"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les messages écrits dans l'application WhatsApp constituent le corpus étudié."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "arabizi",
+      "darija",
+      "graphie",
+      "WhatsApp",
+      "écrit numérique"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "vitalite-kabyle-nord-wilaya-bordj-bou-arreridj-jeunes",
+    "titre": "Vitalité du kabyle dans le nord de la wilaya de Bordj Bou Arréridj : pratiques déclarées et transmission chez les jeunes",
+    "question": "Les jeunes des communes kabylophones du nord de la wilaya de Bordj Bou Arréridj parlent-ils encore le kabyle en famille et entre pairs, et comment se répartissent chez eux le kabyle, l'arabe algérien et le français selon les situations ?",
+    "sousDomaine": "sociolinguistique",
+    "resume": "Le nord de la wilaya de Bordj Bou Arréridj compte des communes kabylophones, au contact quotidien de l'arabe algérien parlé au chef-lieu. Le mémoire mesure la vitalité du kabyle chez les jeunes de ces communes : langue parlée avec les parents, les grands-parents, les frères et sœurs, les amis, à l'école, en ville. L'étudiant construit un questionnaire de pratiques déclarées par domaines (Fishman), le passe à des lycéens et à des étudiants originaires de ces communes, puis mène des entretiens sur la transmission et l'attachement à la langue. Ce terrain intermédiaire entre la Kabylie et les Hauts Plateaux reste peu décrit.",
+    "methode": "Enquête sociolinguistique par questionnaire (domaines d'usage de Fishman, échelle de vitalité de l'UNESCO) et entretiens semi-directifs ; analyse thématique.",
+    "corpus": "Questionnaire auprès d'environ 80 jeunes de 15 à 25 ans originaires de communes kabylophones du nord de la wilaya (par exemple Djaâfra ou El Main), dont des étudiants de l'université de Bordj Bou Arréridj ; 10 entretiens.",
+    "faisabilite": "Une partie de l'échantillon se trouve à l'université même ; le reste se joint par les lycées et les réseaux familiaux. Le questionnaire est court et les entretiens durent 20 minutes.",
+    "langues": [
+      "francais",
+      "tamazight",
+      "arabe-algerien"
+    ],
+    "technologie": [],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "vitalité linguistique",
+      "kabyle",
+      "transmission",
+      "Bordj Bou Arréridj",
+      "contact de langues"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "graphies-tamazight-facebook-pages-kabyles-chaouies-yennayer",
+    "titre": "Tifinagh, latin ou arabe ? Les choix graphiques pour écrire le tamazight sur les pages Facebook kabyles et chaouies autour de Yennayer",
+    "question": "Quelles graphies les pages Facebook associatives kabyles et chaouies utilisent-elles pour écrire le tamazight à l'occasion de Yennayer, et ces choix diffèrent-ils entre les deux aires ?",
+    "sousDomaine": "sociolinguistique",
+    "resume": "Depuis l'officialisation du tamazight et de Yennayer, le Nouvel An amazigh donne lieu chaque année à une floraison de messages écrits en tamazight sur les réseaux sociaux. Le choix de la graphie (tifinagh, caractères latins, caractères arabes) y reste ouvert et chargé de sens identitaire. L'étudiant constitue un corpus de publications d'associations culturelles kabyles et chaouies (Aurès) publiées autour de Yennayer sur trois années, code la graphie, la langue de chaque segment et la place du français et de l'arabe. La comparaison kabyle / chaoui, peu faite, montre si les deux aires suivent la même norme graphique ou des voies distinctes.",
+    "methode": "Analyse sociolinguistique de corpus numérique : codage des graphies et des langues par segment, comparaison quantitative entre aires, analyse qualitative des commentaires sur la graphie.",
+    "corpus": "300 publications de 10 pages Facebook d'associations culturelles kabyles et chaouies, publiées autour de Yennayer (janvier) de 2024 à 2026, relevées par captures datées.",
+    "faisabilite": "Les publications sont publiques et datées ; le relevé prend deux semaines. Le codage n'exige pas de maîtriser le tamazight au-delà de la reconnaissance des graphies, avec l'aide d'un locuteur pour les cas douteux.",
+    "langues": [
+      "francais",
+      "tamazight",
+      "arabe-standard"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les pages Facebook associatives constituent le terrain d'observation."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "tamazight",
+      "graphie",
+      "tifinagh",
+      "Yennayer",
+      "Facebook"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "langue-interface-smartphones-jeunes-bordj-bou-arreridj",
+    "titre": "Arabe, français ou anglais ? La langue d'interface que les jeunes de Bordj Bou Arréridj choisissent pour leur smartphone et leurs applications",
+    "question": "Quelle langue d'interface les jeunes de Bordj Bou Arréridj choisissent-ils pour leur téléphone et leurs applications, et que révèle ce choix de leur rapport au français, à l'arabe et à l'anglais ?",
+    "sousDomaine": "sociolinguistique",
+    "resume": "Choisir la langue de son téléphone est un geste de politique linguistique individuelle, répété chaque jour par des millions d'Algériens. Le mémoire relève, avec l'accord des participants, la langue système de leur smartphone et celle de leurs applications les plus utilisées (réseaux sociaux, banque, transport, jeux), puis les interroge sur les raisons de ces choix et sur les changements éventuels de langue. L'étudiant croise ces données avec l'âge, le sexe, la filière et le niveau déclaré en français. Le sujet éclaire, à partir d'un geste concret et vérifiable, la concurrence actuelle entre le français et l'anglais dans les usages numériques algériens.",
+    "methode": "Enquête par relevé direct (langue système et langue des applications constatées sur l'appareil), questionnaire et entretiens courts ; analyse statistique descriptive et analyse des représentations.",
+    "corpus": "100 jeunes de 18 à 30 ans à Bordj Bou Arréridj (étudiants et non-étudiants) ; relevé des paramètres de langue sur leur appareil en leur présence, sans capture de données personnelles.",
+    "faisabilite": "Chaque relevé prend cinq minutes ; 100 participants se réunissent en deux à trois semaines sur le campus et en ville.",
+    "langues": [
+      "francais",
+      "arabe-standard",
+      "anglais"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "La langue d'interface du système et des applications mobiles est l'objet observé."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "politique linguistique individuelle",
+      "langue d'interface",
+      "smartphone",
+      "jeunes",
+      "anglais"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "langues-plateformes-numeriques-administration-algerienne",
+    "titre": "Les langues des plateformes numériques de l'administration algérienne : entre textes officiels et usages affichés",
+    "question": "Quelles langues les sites et plateformes numériques des administrations algériennes utilisent-ils dans leurs menus, formulaires et messages, et cette répartition correspond-elle au statut que la Constitution donne à l'arabe, au tamazight et au français ?",
+    "sousDomaine": "sociolinguistique",
+    "resume": "La numérisation des services publics multiplie les sites et plateformes par lesquels les Algériens accomplissent leurs démarches : inscriptions universitaires, poste, sécurité sociale, emploi, état civil. Le mémoire fait l'inventaire des langues présentes dans une quinzaine de ces interfaces, élément par élément (menus, formulaires, messages d'erreur, documents téléchargeables), et le confronte au cadre juridique (Constitution de 2020, lois sur la généralisation de la langue arabe). L'étudiant montre où le français persiste, où le tamazight apparaît, et quelles incohérences l'usager rencontre. Les travaux existants portent sur la communication ou l'interactivité de ces sites, non sur leur politique linguistique effective.",
+    "methode": "Analyse du paysage linguistique numérique (inventaire codé des langues par type d'élément d'interface), analyse documentaire des textes juridiques, comparaison.",
+    "corpus": "15 sites et plateformes publics consultables librement (ministères, université, poste, sécurité sociale, emploi), relevés par captures datées des pages publiques.",
+    "faisabilite": "Tout le corpus est accessible en ligne sans compte pour les pages publiques ; le relevé et le codage se font en un mois.",
+    "langues": [
+      "francais",
+      "arabe-standard",
+      "tamazight",
+      "anglais"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les sites et plateformes publics sont l'objet de l'analyse linguistique."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "politique linguistique",
+      "administration numérique",
+      "sites web publics",
+      "arabisation",
+      "tamazight"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "langues-graphies-petites-annonces-ouedkniss",
+    "titre": "Les langues du commerce en ligne algérien : français, darija et arabe standard dans les petites annonces d'Ouedkniss",
+    "question": "Comment les vendeurs algériens répartissent-ils le français, l'arabe standard et la darija dans les petites annonces d'Ouedkniss, et cette répartition varie-t-elle selon la catégorie de produit ?",
+    "sousDomaine": "sociolinguistique",
+    "resume": "Ouedkniss est le premier site algérien de petites annonces : voitures, téléphones, immobilier, vêtements. Ses annonces, rédigées par des particuliers, offrent un témoignage direct de l'écrit ordinaire en Algérie. L'étudiant constitue un corpus équilibré par catégorie et code la langue et la graphie de chaque titre et de chaque description, ainsi que les termes techniques empruntés. L'hypothèse est que le français domine dans les catégories techniques (automobile, informatique) et recule au profit de la darija et de l'arabe standard dans d'autres (vêtements, immobilier). Le mémoire décrit ainsi une répartition fonctionnelle des langues dans l'économie numérique ordinaire.",
+    "methode": "Analyse sociolinguistique quantitative d'un corpus écrit (codage des langues et graphies, tableaux croisés par catégorie) et analyse qualitative des emprunts et des mélanges.",
+    "corpus": "400 annonces publiques d'Ouedkniss localisées dans la wilaya de Bordj Bou Arréridj, réparties en quatre catégories (100 chacune), relevées par captures datées.",
+    "faisabilite": "Les annonces sont publiques et filtrables par wilaya ; le relevé prend deux semaines et le codage un mois.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard"
+    ],
+    "technologie": [
+      {
+        "type": "site-web",
+        "role": "objet",
+        "detail": "Les annonces publiées sur le site Ouedkniss constituent le corpus."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "écrit ordinaire",
+      "petites annonces",
+      "Ouedkniss",
+      "répartition fonctionnelle",
+      "emprunts"
+    ]
+  },
+  {
+    "num": null,
+    "slug": "francais-precoce-enfants-contenus-youtube-representations-parents",
+    "titre": "Dessins animés en ligne et langues de l'enfant : représentations de parents de Bordj Bou Arréridj sur l'exposition précoce au français et à l'anglais",
+    "question": "Comment des parents de Bordj Bou Arréridj perçoivent-ils les mots et expressions en français et en anglais que leurs enfants acquièrent par YouTube et les dessins animés en ligne, et quelles politiques linguistiques familiales en découlent ?",
+    "sousDomaine": "sociolinguistique",
+    "resume": "Beaucoup de parents constatent que leurs jeunes enfants emploient des mots français, anglais ou d'arabe standard appris dans des dessins animés et des vidéos en ligne. Le mémoire étudie ce phénomène du point de vue des parents : quelles langues l'enfant regarde, ce qu'il en retient selon eux, si cela les inquiète ou les réjouit, et ce qu'ils font en conséquence (choisir la langue des vidéos, encourager ou freiner). L'étudiant interroge des parents d'enfants de 3 à 8 ans par questionnaire et entretiens. Le sujet relie la sociolinguistique familiale, peu étudiée en Algérie, aux nouvelles pratiques numériques de l'enfance.",
+    "methode": "Enquête par questionnaire et entretiens semi-directifs ; analyse des politiques linguistiques familiales (Spolsky, King) et des représentations.",
+    "corpus": "Questionnaire auprès de 80 parents d'enfants de 3 à 8 ans à Bordj Bou Arréridj (via écoles et crèches) et 10 entretiens.",
+    "faisabilite": "Les parents se joignent par les écoles maternelles et le réseau de l'étudiant ; le questionnaire et les entretiens tiennent en un mois.",
+    "langues": [
+      "francais",
+      "arabe-algerien",
+      "arabe-standard",
+      "anglais"
+    ],
+    "technologie": [
+      {
+        "type": "application",
+        "role": "objet",
+        "detail": "Les contenus vus par l'enfant sur YouTube et les applications de dessins animés sont au centre de l'enquête."
+      }
+    ],
+    "statut": "nouveau",
+    "source": null,
+    "angleOuvert": null,
+    "startup": null,
+    "motsCles": [
+      "politique linguistique familiale",
+      "enfance",
+      "YouTube",
+      "représentations",
+      "plurilinguisme"
+    ]
+  }
+]
