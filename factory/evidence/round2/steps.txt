@@ -1,0 +1,6 @@
+Round 2 re-check. Instances: ts2 from 2dff92d (regression walk, stopped) and ts3 from f180fa9 (R6d search plus all re-checks). Seed data (6 [EXEMPLE] records) at both commits.
+Scripts (Playwright, headless Chrome fr-FR): scratchpad walk.mjs (catalogue filters, back, deep links), walk2.mjs (home links, sous-domaines, fiches, nav, 404), walk3.mjs (search queries + combinations, each compared with an expected list).
+Expected lists come from oracle.py, an independent Python matcher over the seed (short words whole-word or with plural -s; 4+ letters as substrings; sous-domaine and tech labels included). The only manual correction is « l’alternance » -> 1 (the oracle drops the curly apostrophe). See expected.json.
+search-http-390/, search-file-390/, search-file-1280/: 57 queries + 10 combinations + the « IA » mot-clé link on fiche 2 + the home search, giving 67 OK and 0 MISMATCH in each folder. No console problems.
+regress-http-390-f180fa9/, nav-file-390-f180fa9/, walk-file-390/ + nav-http-390/ (2dff92d): R6a–R6c, fiches and navigation give the same results as round 1. No overflow, no problems.
+home-390.png (search hint no longer cut off), sd-390.png (« · » at the end of the line), 404-serve.txt (French 404; its links work from nested paths). French 404 confirmed under astro preview; `npx astro preview stop` from the README stops it.

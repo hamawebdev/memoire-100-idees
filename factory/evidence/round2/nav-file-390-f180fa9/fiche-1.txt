@@ -1,0 +1,57 @@
+← Les 6 idées
+
+IDÉE N° 1
+
+Travail existant
+Sociolinguistique
+Application
+IA
+[EXEMPLE] L'alternance codique français / darija dans les vidéos TikTok d'influenceurs algériens
+
+PROBLÉMATIQUE
+
+Quelles fonctions discursives l'alternance codique remplit-elle dans les vidéos TikTok d'influenceurs algériens ?
+
+SOUS-DOMAINE
+Sociolinguistique
+RÉSUMÉ
+Fiche d'exemple, remplacée par le curateur. L'étudiant constitue un corpus de vidéos TikTok publiées par des influenceurs algériens, transcrit les passages où le français et la darija alternent, puis classe chaque alternance selon sa fonction (citation, emphase, connivence, réitération). Le travail montre comment une jeune génération construit son identité linguistique en ligne, et fournit une grille d'analyse réutilisable pour d'autres plateformes et d'autres régions du pays.
+MÉTHODE
+Analyse conversationnelle et typologie fonctionnelle de Gumperz
+CORPUS OU TERRAIN
+40 vidéos TikTok publiques de 8 influenceurs algériens, transcrites à la main
+FAISABILITÉ EN UN SEMESTRE
+Corpus accessible en ligne gratuitement ; la transcription de 40 vidéos courtes tient en trois semaines, l'analyse en deux mois.
+LANGUES EN JEU
+Français · Arabe algérien (darija)
+IA, APPLICATION OU SITE WEB
+Application, objet d'étude : TikTok est le terrain d'observation du discours étudié.
+IA, outil d'analyse : Une transcription automatique (Whisper) sert de premier jet, corrigé à la main.
+MOTS-CLÉS
+alternance codique
+TikTok
+darija
+identité
+Travail existant sur lequel s’appuyer
+TITRE
+[EXEMPLE] L'alternance codique chez les étudiants algériens
+AUTEUR
+Auteur Exemple
+ÉTABLISSEMENT
+Université Exemple (Algérie)
+ANNÉE
+2021
+TYPE DE TRAVAIL
+Mémoire de master
+LIEN
+Ouvrir le travail (nouvel onglet)
+https://example.org/memoire-exemple-1
+Lien ouvert et vérifié le 30 novembre 2026.
+Angle resté ouvert
+
+Le travail source portait sur des conversations orales en face à face ; les vidéos courtes en ligne, et leur public, restent à étudier.
+
+N° 2 →
+[EXEMPLE] Un agent conversationnel pour l'entraînement à l'oral en FLE : conception et évaluation
+
+Retour au catalogue

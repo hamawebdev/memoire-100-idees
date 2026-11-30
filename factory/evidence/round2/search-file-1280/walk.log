@@ -1,0 +1,135 @@
+[q="IA"] {"url":"…/idees/index.html?q=IA","nums":"1,2","count":"2 idée(s) sur 6","q":"IA","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 1,2 OK
+[q="ia"] {"url":"…/idees/index.html?q=ia","nums":"1,2","count":"2 idée(s) sur 6","q":"ia","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 1,2 OK
+[q="Ia"] {"url":"…/idees/index.html?q=Ia","nums":"1,2","count":"2 idée(s) sur 6","q":"Ia","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 1,2 OK
+[q="Intelligence artificielle"] {"url":"…/idees/index.html?q=Intelligence+artificielle","nums":"1,2","count":"2 idée(s) sur 6","q":"Intelligence artificielle","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 1,2 OK
+[q="intelligence"] {"url":"…/idees/index.html?q=intelligence","nums":"1,2","count":"2 idée(s) sur 6","q":"intelligence","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 1,2 OK
+[q="TAL"] {"url":"…/idees/index.html?q=TAL","nums":"","count":"0 idée(s) sur 6","q":"TAL","sd":"","statut":"","tech":"","startup":false,"empty":"Aucune idée ne correspond à ces critères. Tout afficher","overflow":false}
+   expect  OK
+[q="tal"] {"url":"…/idees/index.html?q=tal","nums":"","count":"0 idée(s) sur 6","q":"tal","sd":"","statut":"","tech":"","startup":false,"empty":"Aucune idée ne correspond à ces critères. Tout afficher","overflow":false}
+   expect  OK
+[q="FLE"] {"url":"…/idees/index.html?q=FLE","nums":"2","count":"1 idée(s) sur 6","q":"FLE","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 2 OK
+[q="fle"] {"url":"…/idees/index.html?q=fle","nums":"2","count":"1 idée(s) sur 6","q":"fle","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 2 OK
+[q="socio"] {"url":"…/idees/index.html?q=socio","nums":"1","count":"1 idée(s) sur 6","q":"socio","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 1 OK
+[q="SOCIO"] {"url":"…/idees/index.html?q=SOCIO","nums":"1","count":"1 idée(s) sur 6","q":"SOCIO","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 1 OK
+[q="linguistique"] {"url":"…/idees/index.html?q=linguistique","nums":"1,4","count":"2 idée(s) sur 6","q":"linguistique","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 1,4 OK
+[q="Linguistique de corpus"] {"url":"…/idees/index.html?q=Linguistique+de+corpus","nums":"1","count":"1 idée(s) sur 6","q":"Linguistique de corpus","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 1 OK
+[q="application"] {"url":"…/idees/index.html?q=application","nums":"1,5,6","count":"3 idée(s) sur 6","q":"application","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 1,5,6 OK
+[q="applications"] {"url":"…/idees/index.html?q=applications","nums":"","count":"0 idée(s) sur 6","q":"applications","sd":"","statut":"","tech":"","startup":false,"empty":"Aucune idée ne correspond à ces critères. Tout afficher","overflow":false}
+   expect  OK
+[q="app"] {"url":"…/idees/index.html?q=app","nums":"","count":"0 idée(s) sur 6","q":"app","sd":"","statut":"","tech":"","startup":false,"empty":"Aucune idée ne correspond à ces critères. Tout afficher","overflow":false}
+   expect  OK
+[q="site web"] {"url":"…/idees/index.html?q=site+web","nums":"2,3","count":"2 idée(s) sur 6","q":"site web","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 2,3 OK
+[q="web"] {"url":"…/idees/index.html?q=web","nums":"2,3","count":"2 idée(s) sur 6","q":"web","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 2,3 OK
+[q="Site"] {"url":"…/idees/index.html?q=Site","nums":"2,3,4,5,6","count":"5 idée(s) sur 6","q":"Site","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 2,3,4,5,6 OK
+[q="startup"] {"url":"…/idees/index.html?q=startup","nums":"","count":"0 idée(s) sur 6","q":"startup","sd":"","statut":"","tech":"","startup":false,"empty":"Aucune idée ne correspond à ces critères. Tout afficher","overflow":false}
+   expect  OK
+[q="néolog"] {"url":"…/idees/index.html?q=n%C3%A9olog","nums":"3","count":"1 idée(s) sur 6","q":"néolog","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 3 OK
+[q="NEOLOG"] {"url":"…/idees/index.html?q=NEOLOG","nums":"3","count":"1 idée(s) sur 6","q":"NEOLOG","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 3 OK
+[q="néologisme"] {"url":"…/idees/index.html?q=n%C3%A9ologisme","nums":"3","count":"1 idée(s) sur 6","q":"néologisme","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 3 OK
+[q="Phonétique"] {"url":"…/idees/index.html?q=Phon%C3%A9tique","nums":"6","count":"1 idée(s) sur 6","q":"Phonétique","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 6 OK
+[q="PHONETIQUE"] {"url":"…/idees/index.html?q=PHONETIQUE","nums":"6","count":"1 idée(s) sur 6","q":"PHONETIQUE","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 6 OK
+[q="phonetique"] {"url":"…/idees/index.html?q=phonetique","nums":"6","count":"1 idée(s) sur 6","q":"phonetique","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 6 OK
+[q="kabyl"] {"url":"…/idees/index.html?q=kabyl","nums":"6","count":"1 idée(s) sur 6","q":"kabyl","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 6 OK
+[q="alternance codique"] {"url":"…/idees/index.html?q=alternance+codique","nums":"1","count":"1 idée(s) sur 6","q":"alternance codique","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 1 OK
+[q="codique alternance"] {"url":"…/idees/index.html?q=codique+alternance","nums":"1","count":"1 idée(s) sur 6","q":"codique alternance","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 1 OK
+[q="darija tiktok"] {"url":"…/idees/index.html?q=darija+tiktok","nums":"1","count":"1 idée(s) sur 6","q":"darija tiktok","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 1 OK
+[q="l’alternance"] {"url":"…/idees/index.html?q=l%E2%80%99alternance","nums":"1","count":"1 idée(s) sur 6","q":"l’alternance","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 1 OK
+[q="l'alternance"] {"url":"…/idees/index.html?q=l%27alternance","nums":"1","count":"1 idée(s) sur 6","q":"l'alternance","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 1 OK
+[q="Bordj Bou Arréridj"] {"url":"…/idees/index.html?q=Bordj+Bou+Arr%C3%A9ridj","nums":"4","count":"1 idée(s) sur 6","q":"Bordj Bou Arréridj","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 4 OK
+[q="praat"] {"url":"…/idees/index.html?q=praat","nums":"6","count":"1 idée(s) sur 6","q":"praat","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 6 OK
+[q="Auteur Exemple"] {"url":"…/idees/index.html?q=Auteur+Exemple","nums":"1,3,5,6","count":"4 idée(s) sur 6","q":"Auteur Exemple","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 1,3,5,6 OK
+[q="étudiant"] {"url":"…/idees/index.html?q=%C3%A9tudiant","nums":"1,2,3,4,5,6","count":"6 idée(s)","q":"étudiant","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 1,2,3,4,5,6 OK
+[q="ETUDIANTS"] {"url":"…/idees/index.html?q=ETUDIANTS","nums":"1,2,5,6","count":"4 idée(s) sur 6","q":"ETUDIANTS","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 1,2,5,6 OK
+[q="zzzz"] {"url":"…/idees/index.html?q=zzzz","nums":"","count":"0 idée(s) sur 6","q":"zzzz","sd":"","statut":"","tech":"","startup":false,"empty":"Aucune idée ne correspond à ces critères. Tout afficher","overflow":false}
+   expect  OK
+[q="nasales zzzz"] {"url":"…/idees/index.html?q=nasales+zzzz","nums":"","count":"0 idée(s) sur 6","q":"nasales zzzz","sd":"","statut":"","tech":"","startup":false,"empty":"Aucune idée ne correspond à ces critères. Tout afficher","overflow":false}
+   expect  OK
+[q="ales"] {"url":"…/idees/index.html?q=ales","nums":"2,4,6","count":"3 idée(s) sur 6","q":"ales","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 2,4,6 OK
+[q="didactique"] {"url":"…/idees/index.html?q=didactique","nums":"2","count":"1 idée(s) sur 6","q":"didactique","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 2 OK
+[q="sémiotique"] {"url":"…/idees/index.html?q=s%C3%A9miotique","nums":"4","count":"1 idée(s) sur 6","q":"sémiotique","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 4 OK
+[q="Semiotique"] {"url":"…/idees/index.html?q=Semiotique","nums":"4","count":"1 idée(s) sur 6","q":"Semiotique","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 4 OK
+[q="pragmatique"] {"url":"…/idees/index.html?q=pragmatique","nums":"5","count":"1 idée(s) sur 6","q":"pragmatique","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 5 OK
+[q="courriel"] {"url":"…/idees/index.html?q=courriel","nums":"5","count":"1 idée(s) sur 6","q":"courriel","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 5 OK
+[q="courriels"] {"url":"…/idees/index.html?q=courriels","nums":"5","count":"1 idée(s) sur 6","q":"courriels","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 5 OK
+[q="agent conversationnel"] {"url":"…/idees/index.html?q=agent+conversationnel","nums":"2","count":"1 idée(s) sur 6","q":"agent conversationnel","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 2 OK
+[q="Gumperz"] {"url":"…/idees/index.html?q=Gumperz","nums":"1","count":"1 idée(s) sur 6","q":"Gumperz","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 1 OK
+[q="CECRL"] {"url":"…/idees/index.html?q=CECRL","nums":"2","count":"1 idée(s) sur 6","q":"CECRL","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 2 OK
+[q="oral"] {"url":"…/idees/index.html?q=oral","nums":"2","count":"1 idée(s) sur 6","q":"oral","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 2 OK
+[q="orale"] {"url":"…/idees/index.html?q=orale","nums":"2","count":"1 idée(s) sur 6","q":"orale","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 2 OK
+[q="presse"] {"url":"…/idees/index.html?q=presse","nums":"3","count":"1 idée(s) sur 6","q":"presse","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 3 OK
+[q="le"] {"url":"…/idees/index.html?q=le","nums":"1,2,3,4,5,6","count":"6 idée(s)","q":"le","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 1,2,3,4,5,6 OK
+[q="de"] {"url":"…/idees/index.html?q=de","nums":"1,2,3,4,5,6","count":"6 idée(s)","q":"de","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 1,2,3,4,5,6 OK
+[q="   "] {"url":"…/idees/index.html","nums":"1,2,3,4,5,6","count":"6 idée(s)","q":"   ","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 1,2,3,4,5,6 OK
+[combo ?q=IA&statut=existant] {"url":"…/idees/index.html?q=IA&statut=existant","nums":"1","count":"1 idée(s) sur 6","q":"IA","sd":"","statut":"existant","tech":"","startup":false,"empty":"","overflow":false}
+   expect 1 OK
+[combo ?q=IA&statut=nouveau] {"url":"…/idees/index.html?q=IA&statut=nouveau","nums":"2","count":"1 idée(s) sur 6","q":"IA","sd":"","statut":"nouveau","tech":"","startup":false,"empty":"","overflow":false}
+   expect 2 OK
+[combo ?q=FLE&statut=existant] {"url":"…/idees/index.html?q=FLE&statut=existant","nums":"","count":"0 idée(s) sur 6","q":"FLE","sd":"","statut":"existant","tech":"","startup":false,"empty":"Aucune idée ne correspond à ces critères. Tout afficher","overflow":false}
+   expect  OK
+[combo ?q=socio&sd=phonetique] {"url":"…/idees/index.html?q=socio&sd=phonetique","nums":"","count":"0 idée(s) sur 6","q":"socio","sd":"phonetique","statut":"","tech":"","startup":false,"empty":"Aucune idée ne correspond à ces critères. Tout afficher","overflow":false}
+   expect  OK
+[combo ?q=application&tech=ia] {"url":"…/idees/index.html?q=application&tech=ia","nums":"1","count":"1 idée(s) sur 6","q":"application","sd":"","statut":"","tech":"ia","startup":false,"empty":"","overflow":false}
+   expect 1 OK
+[combo ?q=linguistique&statut=nouveau&tech=aucune] {"url":"…/idees/index.html?q=linguistique&statut=nouveau&tech=aucune","nums":"4","count":"1 idée(s) sur 6","q":"linguistique","sd":"","statut":"nouveau","tech":"aucune","startup":false,"empty":"","overflow":false}
+   expect 4 OK
+[combo ?q=IA&startup=1] {"url":"…/idees/index.html?q=IA&startup=1","nums":"2","count":"1 idée(s) sur 6","q":"IA","sd":"","statut":"","tech":"","startup":true,"empty":"","overflow":false}
+   expect 2 OK
+[combo ?q=web&sd=lexicologie] {"url":"…/idees/index.html?q=web&sd=lexicologie","nums":"3","count":"1 idée(s) sur 6","q":"web","sd":"lexicologie","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 3 OK
+[combo ?q=Phon%C3%A9tique&tech=application&statut=existant] {"url":"…/idees/index.html?q=Phon%C3%A9tique&tech=application&statut=existant","nums":"6","count":"1 idée(s) sur 6","q":"Phonétique","sd":"","statut":"existant","tech":"application","startup":false,"empty":"","overflow":false}
+   expect 6 OK
+[combo ?q=TAL&sd=linguistique-de-corpus-tal] {"url":"…/idees/index.html?q=TAL&sd=linguistique-de-corpus-tal","nums":"","count":"0 idée(s) sur 6","q":"TAL","sd":"linguistique-de-corpus-tal","statut":"","tech":"","startup":false,"empty":"Aucune idée ne correspond à ces critères. Tout afficher","overflow":false}
+   expect  OK
+[fiche2 keyword IA] {"url":"…/idees/index.html?q=IA","nums":"1,2","count":"2 idée(s) sur 6","q":"IA","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 1,2 OK
+[home search ia] {"url":"…/idees/index.html?q=ia","nums":"1,2","count":"2 idée(s) sur 6","q":"ia","sd":"","statut":"","tech":"","startup":false,"empty":"","overflow":false}
+   expect 1,2 OK
+PROBLEMS []

@@ -1,0 +1,47 @@
+← Les 6 idées
+
+IDÉE N° 2
+
+Idée nouvelle
+Didactique du FLE
+IA
+Site web
+Projet startup
+[EXEMPLE] Un agent conversationnel pour l'entraînement à l'oral en FLE : conception et évaluation
+
+PROBLÉMATIQUE
+
+Un agent conversationnel peut-il améliorer l'aisance orale d'apprenants algériens de FLE en première année universitaire ?
+
+SOUS-DOMAINE
+Didactique du FLE
+RÉSUMÉ
+Fiche d'exemple, remplacée par le curateur. L'étudiant conçoit un petit agent conversationnel qui propose des situations de communication orale, le fait utiliser pendant six semaines par un groupe d'étudiants de licence, puis compare leurs productions orales avant et après avec celles d'un groupe témoin. Le mémoire mesure l'apport réel de l'outil et en décrit les limites, ce qui intéresse directement les enseignants du département.
+MÉTHODE
+Quasi-expérimentation pré-test / post-test avec groupe témoin, grille d'évaluation du CECRL
+CORPUS OU TERRAIN
+Deux groupes de 15 étudiants de L1 français, productions orales enregistrées
+FAISABILITÉ EN UN SEMESTRE
+Les étudiants sont accessibles au département ; l'agent repose sur un service existant configuré, sans programmation lourde.
+LANGUES EN JEU
+Français
+IA, APPLICATION OU SITE WEB
+IA, livrable du mémoire : Un agent conversationnel configuré est remis avec le mémoire.
+Site web, livrable du mémoire : Une page web simple donne accès à l'agent.
+PROJET STARTUP (« UN DIPLÔME – UNE STARTUP »)
+[EXEMPLE] Le livrable est un service utilisable par des apprenants, qui peut devenir un produit.
+MOTS-CLÉS
+FLE
+oral
+agent conversationnel
+IA
+Idée nouvelle
+
+Aucun travail de fin d’études n’est cité comme point d’appui : le sujet est proposé tel quel.
+
+← N° 1
+[EXEMPLE] L'alternance codique français / darija dans les vidéos TikTok d'influenceurs algériens
+N° 3 →
+[EXEMPLE] Les néologismes dans la presse électronique algérienne d'expression française
+
+Retour au catalogue
