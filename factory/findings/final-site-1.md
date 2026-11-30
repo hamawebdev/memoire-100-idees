@@ -61,3 +61,34 @@ Enter, reload, Back from a fiche and the home search box all keep the query (HTT
 - **Arabic examples are reordered on n° 100.** The résumé's « (« مديرة », « قاضية », « ممرض »…) » is drawn with its guillemets and commas out of place (« (« ,« مديرة» « قاضية »… »), a bidi effect of Arabic inside a French paragraph (`fiches/100-390-arabic.png`). Only this fiche has Arabic script. Wrapping each Arabic word in `<bdi>` would fix it.
 - **Prev/next titles are cut without an ellipsis.** The « N° x → » cards cut the next idea's title with no « … » (« Repérer les néologismes de la presse algérienne en ligne : extraction semi-automatique et observatoire »), while the « ← » card does show « … ». Cosmetic.
 - **D6 and Méthode give different thresholds.** On /decisions/, D6 says « Chacun compte au moins 5 idées. La didactique est plafonnée à 12 », while Méthode §5 says « au moins 8 idées chacun ; didactique limitée à 9 ». They are not contradictory (one is a rule, the other the outcome), but a reader may stumble on it.
+
+## Fixer (site), on the final-site-1 findings
+
+### R6d: language search. Fixed (commit 88659be)
+- Reproduced with the 100 ideas and the old index: « darija » found 42 of the 78 ideas tagged arabe-algérien, « tamazight » 19 of 29, « mozabite » 0 of 29, « chaoui » 3, « anglais » 17 of 19, and « arabe standard » 14 of 49.
+- Cause: `indexRecherche()` did not include the `langues` labels that the fiche shows.
+- Fix: each idea's language labels (C3: Français, Arabe standard, Arabe algérien (darija), Tamazight (kabyle, chaoui, mozabite…), Anglais) are added to its index. « Autre » is left out, because it is a common word.
+- Results after the fix: every tagged idea is found. darija 78/78, kabyle 29/29, chaoui 29/29, mozabite 29/29.
+- Some counts exceed the tagged count. The extra ideas mention the language in their own text without carrying the tag:
+  - tamazight: 30 found, 29 tagged.
+  - anglais: 20 found, 19 tagged.
+  - arabe standard: 50 found, 49 tagged.
+  - « arabe algérien »: 87 found. Words are matched separately (AND), not as a phrase, so ideas tagged « Arabe standard » that say « algérien » elsewhere are included. I kept the AND rule (decision): a phrase rule would change every multi-word search.
+- Test: for darija, arabe algérien, tamazight, kabyle, chaoui, mozabite, anglais and arabe standard, every idea tagged with that language must be among the results. The count must also equal the reference matcher. This fails on 36bb2f5 (see the list above) and passes after the fix.
+
+### D1: README, `dist/` missing. Fixed (commit 08e9529)
+- `npm install` then `npm start` is now the main way to open the site, followed by how to stop the server.
+- Then « Sans serveur, depuis le disque » says that `dist/` does not ship with the project, and to run `npm install` then `npm run build` before double-clicking `dist/index.html`. It also notes that `npm start` builds that folder as well.
+- Checked: an instance (a copy of the tree, `npm install`, `npm run build`) has `dist/index.html`, and the file:// walks of the tests use it.
+
+### Also noticed: fixed
+- **Short forms** (88659be): « pub » finds the ideas with publicité, publicitaire and the like. Any word starting with « publicit » adds « pub » to the index: 8 results, 0 before. « Tik Tok » and « tik-tok » equal « TikTok » (11, 0 before). « chat gpt » equals « ChatGPT » (20, 0 before). This goes through the two-way abbreviation table (`SIGLES` gained tiktok ↔ tik tok and chatgpt ↔ chat gpt) plus a small `ABREGES` table (pub ← publicit). Tests are in `tests/site.test.mjs` and fail on 36bb2f5.
+- **Arabic on n° 100** (6541e06): runs of Arabic script are wrapped at render time in `<bdi dir="rtl" lang="ar">` (`src/lib/bidi.mjs` and `src/components/Texte.astro`). This covers the fiche's titre, question, résumé, méthode, corpus, faisabilité, tech details, startup, source titre and angle, and the card's titre and question. The guillemets and commas now stay in place: « (« مديرة », « قاضية », « ممرض »…) ». Test: on every fiche whose idea contains Arabic script, no Arabic text node may sit outside a `<bdi>`. This fails on 36bb2f5. Evidence: `factory/evidence/R6d/final-fix/n100-arabic-{before,after}-390.png`.
+- **Prev/next « … »** (6541e06):
+  - Cause: Chrome does not draw the line-clamp ellipsis on a right-aligned line. Seen on n° 53 at 390 px, where the card for n° 54 cut « néologismes de la » with no « … ». With `text-align: left` on the same element, the « … » appears.
+  - Fix: the title in the « N° x → » card is now left-aligned. The « N° x → » heading stays on the right.
+  - Test: no clamped prev/next title may be right-aligned. Checked on the fiche before the longest title. This fails on 36bb2f5.
+  - Evidence: `prevnext-{before,after}-390.png`.
+- Not changed: « mème/même » (lead's decision), and D6 against Méthode (not in my paths).
+
+Full suite on the fixed tree with the current 100 ideas: 4384 checks, 0 failures (HTTP and file://). On the build of 36bb2f5, 44 failures, all from the new checks. `src/data/ideas.json` was not touched.
