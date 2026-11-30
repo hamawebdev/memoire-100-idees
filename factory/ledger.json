@@ -24,7 +24,7 @@
   "part": "site",
   "owner": "site",
   "status": "verified",
-  "evidence": "factory/findings/contenu-b-2.md (fce6402) + contenu-a-1/b-1 | last pass factory/findings/final-site-1.md (c8cd64c, real 100)"
+  "evidence": "factory/findings/contenu-b-2.md (fce6402) + contenu-a-1/b-1 | last pass factory/findings/final-site-1.md (c8cd64c, real 100) | live site: factory/findings/live-1.md (93bd322 published)"
  },
  {
   "id": "R2",
@@ -51,7 +51,7 @@
   "part": "curation+site",
   "owner": "curateur",
   "status": "verified",
-  "evidence": "final-site-1: 69 existant fiches show source+link+angle, 31 nouveau none; 15 links seen opening the work headless, HAL/ULaval/UCLouvain via href+API (anti-bot vs headless)"
+  "evidence": "final-site-1: 69 existant fiches show source+link+angle, 31 nouveau none; 15 links seen opening the work headless, HAL/ULaval/UCLouvain via href+API (anti-bot vs headless) | live site: factory/findings/live-1.md (93bd322 published)"
  },
  {
   "id": "R3c",
@@ -60,7 +60,7 @@
   "part": "link-verification",
   "owner": null,
   "status": "verified",
-  "evidence": "factory/findings/liens-a-1.md (35/35) + liens-b-1.md (34/34) on 5b15925; 9 via HAL API, 13 via DSpace 7 API + Chrome render; evidence factory/evidence/R3c/. Replaced ideas from fix-contenu to be re-verified. | n° 76 new BBA source verified liens-b-2 (b67c923)"
+  "evidence": "factory/findings/liens-a-1.md (35/35) + liens-b-1.md (34/34) on 5b15925; 9 via HAL API, 13 via DSpace 7 API + Chrome render; evidence factory/evidence/R3c/. Replaced ideas from fix-contenu to be re-verified. | n° 76 new BBA source verified liens-b-2 (b67c923) | live site: factory/findings/live-1.md (93bd322 published)"
  },
  {
   "id": "R4",
@@ -105,7 +105,7 @@
   "part": "site",
   "owner": "site",
   "status": "verified",
-  "evidence": "factory/findings/site-1.md (test-site r1, fd29d1a, seed data; re-walk on final data in last pass) | last pass factory/findings/final-site-1.md (c8cd64c, real 100)"
+  "evidence": "factory/findings/site-1.md (test-site r1, fd29d1a, seed data; re-walk on final data in last pass) | last pass factory/findings/final-site-1.md (c8cd64c, real 100) | live site: factory/findings/live-1.md (93bd322 published)"
  },
  {
   "id": "R6b",
@@ -114,7 +114,7 @@
   "part": "site",
   "owner": "site",
   "status": "verified",
-  "evidence": "factory/findings/site-1.md (test-site r1, fd29d1a, seed data; re-walk on final data in last pass) | last pass factory/findings/final-site-1.md (c8cd64c, real 100)"
+  "evidence": "factory/findings/site-1.md (test-site r1, fd29d1a, seed data; re-walk on final data in last pass) | last pass factory/findings/final-site-1.md (c8cd64c, real 100) | live site: factory/findings/live-1.md (93bd322 published)"
  },
  {
   "id": "R6c",
@@ -123,7 +123,7 @@
   "part": "site",
   "owner": "site",
   "status": "verified",
-  "evidence": "factory/findings/site-1.md (test-site r1, fd29d1a, seed data; re-walk on final data in last pass) | last pass factory/findings/final-site-1.md (c8cd64c, real 100)"
+  "evidence": "factory/findings/site-1.md (test-site r1, fd29d1a, seed data; re-walk on final data in last pass) | last pass factory/findings/final-site-1.md (c8cd64c, real 100) | live site: factory/findings/live-1.md (93bd322 published)"
  },
  {
   "id": "R6d",
@@ -131,8 +131,8 @@
   "kind": "requirement",
   "part": "site",
   "owner": "site",
-  "status": "built",
-  "evidence": "fixed 88659be/08e9529 (final-site-1 Fixer notes); re-walk final-site-2 pending"
+  "status": "verified",
+  "evidence": "factory/findings/final-site-2.md (README followed, language search) + live-1.md"
  },
  {
   "id": "R6e",
@@ -141,7 +141,7 @@
   "part": "site",
   "owner": "site",
   "status": "verified",
-  "evidence": "factory/findings/site-1.md (test-site r1, fd29d1a, seed data; re-walk on final data in last pass) | last pass factory/findings/final-site-1.md (c8cd64c, real 100)"
+  "evidence": "factory/findings/site-1.md (test-site r1, fd29d1a, seed data; re-walk on final data in last pass) | last pass factory/findings/final-site-1.md (c8cd64c, real 100) | live site: factory/findings/live-1.md (93bd322 published)"
  },
  {
   "id": "R6f",
@@ -150,7 +150,7 @@
   "part": "site",
   "owner": "site",
   "status": "verified",
-  "evidence": "factory/findings/site-1.md (test-site r1, fd29d1a, seed data; re-walk on final data in last pass) | last pass factory/findings/final-site-1.md (c8cd64c, real 100)"
+  "evidence": "factory/findings/site-1.md (test-site r1, fd29d1a, seed data; re-walk on final data in last pass) | last pass factory/findings/final-site-1.md (c8cd64c, real 100) | live site: factory/findings/live-1.md (93bd322 published)"
  },
  {
   "id": "R6g",
@@ -204,7 +204,7 @@
   "part": "site",
   "owner": "site",
   "status": "verified",
-  "evidence": "factory/findings/site-1.md (test-site r1, fd29d1a, seed data; re-walk on final data in last pass) | last pass factory/findings/final-site-1.md (c8cd64c, real 100)"
+  "evidence": "factory/findings/site-1.md (test-site r1, fd29d1a, seed data; re-walk on final data in last pass) | last pass factory/findings/final-site-1.md (c8cd64c, real 100) | live site: factory/findings/live-1.md (93bd322 published)"
  },
  {
   "id": "REC4",
@@ -240,7 +240,7 @@
   "part": "lead+site",
   "owner": "site",
   "status": "verified",
-  "evidence": "factory/findings/site-1.md (test-site r1, fd29d1a, seed data; re-walk on final data in last pass) | last pass factory/findings/final-site-1.md (c8cd64c, real 100)"
+  "evidence": "factory/findings/site-1.md (test-site r1, fd29d1a, seed data; re-walk on final data in last pass) | last pass factory/findings/final-site-1.md (c8cd64c, real 100) | live site: factory/findings/live-1.md (93bd322 published)"
  },
  {
   "id": "LIM2",
@@ -257,8 +257,8 @@
   "kind": "done",
   "part": "final-pass",
   "owner": null,
-  "status": "built",
-  "evidence": "fixed 88659be/08e9529 (final-site-1 Fixer notes); re-walk final-site-2 pending"
+  "status": "verified",
+  "evidence": "factory/findings/final-site-2.md (README followed, language search) + live-1.md"
  },
  {
   "id": "D2",
@@ -266,8 +266,8 @@
   "kind": "done",
   "part": "report",
   "owner": null,
-  "status": "open",
-  "evidence": null
+  "status": "verified",
+  "evidence": "factory/REPORT.md"
  },
  {
   "id": "D3",
@@ -275,8 +275,8 @@
   "kind": "done",
   "part": "report",
   "owner": null,
-  "status": "open",
-  "evidence": null
+  "status": "verified",
+  "evidence": "factory/REPORT.md"
  },
  {
   "id": "D4",
@@ -284,8 +284,8 @@
   "kind": "done",
   "part": "report",
   "owner": null,
-  "status": "open",
-  "evidence": null
+  "status": "verified",
+  "evidence": "factory/REPORT.md"
  },
  {
   "id": "D5",
@@ -293,8 +293,8 @@
   "kind": "done",
   "part": "report",
   "owner": null,
-  "status": "open",
-  "evidence": null
+  "status": "verified",
+  "evidence": "factory/REPORT.md"
  },
  {
   "id": "D6",
@@ -302,8 +302,8 @@
   "kind": "done",
   "part": "report",
   "owner": null,
-  "status": "open",
-  "evidence": null
+  "status": "verified",
+  "evidence": "factory/REPORT.md"
  },
  {
   "id": "D7",
@@ -311,7 +311,7 @@
   "kind": "done",
   "part": "report",
   "owner": null,
-  "status": "open",
-  "evidence": null
+  "status": "verified",
+  "evidence": "factory/REPORT.md"
  }
 ]

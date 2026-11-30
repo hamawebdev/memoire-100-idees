@@ -47,3 +47,5 @@ Agents: have WebSearch, WebFetch, SendMessage, Agent. WebFetch refused by DUMAS 
 - verif-liens-a — done: 35/35 verified (liens-a-1.md, cdea1b1)
 - verif-liens-b — done: 34/34 verified (liens-b-1.md, 0b23b49)
 - test-final-site — a7bbd97b294c52fc0 — last-pass site — r1 done: 11 ok, 2 failed (R6d languages, D1 README)
+- test-live — a070d01d54435271b — live site walk — done: 12/12 verified (live-1.md)
+## Run finished 2026-11-30 ~21:20. Published https://hamawebdev.github.io/memoire-100-idees/ (gh-pages from af1ae4b). Report: factory/REPORT.md. All ledger rows verified.
