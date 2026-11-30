@@ -3,3 +3,4 @@ dist/
 .astro/
 factory/tmp/
 factory/tools/node_modules/
+.claude/
